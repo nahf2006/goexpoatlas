@@ -147,7 +147,7 @@ form.in button{min-height:46px;border:0;border-radius:12px;background:var(--cora
 </div></div>
 
 <script src="config.js"></script>
-<script src="data.js?v=2" charset="utf-8"></script>
+<script src="data.js?v=3" charset="utf-8"></script>
 <script>
 {
 const LANGS=[['ar','العربية'],['en','English'],['fr','Français'],['es','Español'],['ru','Русский'],['zh','中文'],['de','Deutsch'],['tr','Türkçe'],['pt','Português'],['hi','हिन्दी'],['ur','اردو'],['id','Bahasa Indonesia'],['ja','日本語'],['ko','한국어']];
@@ -318,7 +318,7 @@ function where(x){
   const q=ad&&ad[2]?ad[2]:x.real?(ve?ve+', '+cE:x.name+', '+cE):'Exhibition Centre, '+cE;
   return{a:ad&&ad[0]?ad[lang==='ar'?0:1]:t('addrNA'),u:'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(q),e:'https://www.google.com/maps?q='+encodeURIComponent(q)+'&output=embed&hl='+lang}}
 function xrows(x){const d=x.x;if(!d)return'';const r=(k,v)=>v==null||v===''?'':`<dt>${esc(t(k))}</dt><dd>${v}</dd>`,n=v=>typeof v==='number'?esc(v.toLocaleString(lang)+(v>=1000?'+':'')):esc(v),ok=u=>/^https:\/\//.test(u||'');
-return r('xEd',d.ed!=null?n(d.ed):null)+r('xHrs',d.hrs?esc(d.hrs):null)+r('xAud',d.aud!=null&&[0,1,2].includes(d.aud)?esc(t('xAud'+d.aud)):null)+r('xFee',d.fee!=null&&[0,1,2].includes(d.fee)?esc(t('xFee'+d.fee)):null)+r('xExh',d.exh!=null?n(d.exh):null)+r('xVis',d.vis!=null?n(d.vis):null)+r('xCty',d.cty!=null?n(d.cty):null)+r('xWeb',ok(d.web)?`<a style="color:#fff" href="${esc(d.web)}" target="_blank" rel="noopener">${esc(new URL(d.web).hostname.replace('www.',''))}</a>`:null)+(ok(d.reg)?`</dl><p><a style="color:#fff;text-decoration:underline" href="${esc(d.reg)}" target="_blank" rel="noopener">${esc(t('xReg'))} ↗</a></p><dl>`:'')}
+return r('xOrg',d.org?esc(d.org):null)+r('xEd',d.ed!=null?n(d.ed):null)+r('xHrs',d.hrs?esc(d.hrs):null)+r('xAud',d.aud!=null&&[0,1,2].includes(d.aud)?esc(t('xAud'+d.aud)):null)+r('xFee',d.fee!=null&&[0,1,2].includes(d.fee)?esc(t('xFee'+d.fee)):null)+r('xExh',d.exh!=null?n(d.exh):null)+r('xVis',d.vis!=null?n(d.vis):null)+r('xCty',d.cty!=null?n(d.cty):null)+r('xWeb',ok(d.web)?`<a style="color:#fff" href="${esc(d.web)}" target="_blank" rel="noopener">${esc(new URL(d.web).hostname.replace('www.',''))}</a>`:null)+(ok(d.reg)?`</dl><p><a style="color:#fff;text-decoration:underline" href="${esc(d.reg)}" target="_blank" rel="noopener">${esc(t('xReg'))} ↗</a></p><dl>`:'')}
 function xdesc(x){const d=x.x&&x.x.desc;if(!d)return'';const p=d.split('|');return`<p style="opacity:.95">${esc(lang==='ar'?p[0]:(p[1]||p[0]))}</p>`}
 function fair(id){
   const p=id.split('-'),y=+p[1],w=W1(p[2]);if(!w)return home();
@@ -326,7 +326,7 @@ function fair(id){
   if(!w.c.includes(p[3]))return cities(w);
   const x=fairs(year,w.k,p[3]).find(f=>f.id===id);if(!x)return city(w,p[3]);cur=x;const cn=cityN(p[3]),ty=typeN(x.ti);
   V.innerHTML=crumbs([[`c-${w.k}`,ctry(w.k)],[`c-${w.k}-${p[3]}`,cn],['',ty]])+`<div class="detail"><div class="badge"><h2>${esc(fname(x))}</h2>${xdesc(x)}<p style="opacity:.9">${esc(x.real?t('srcNote'):t('about',{e:x.ed,t:ty,x:x.ex,n:x.cn}))}</p>
-  <dl><dt>${esc(t('dT'))}</dt><dd>${esc(ty)}</dd><dt>${esc(t('dD'))}</dt><dd>${esc(fmt(x.s,{weekday:'long',day:'numeric',month:'long'}))} – ${esc(fmt(x.e,{day:'numeric',month:'long',year:'numeric'}))}</dd><dt>${esc(t('dL'))}</dt><dd>${esc(t('dLv',{n:x.dur+1}))}</dd><dt>${esc(t('dS'))}</dt><dd>${esc(x.h==null?t('byOrg'):t('dSv',{t:tm(x.h)}))}</dd><dt>${esc(t('dP'))}</dt><dd>${esc(x.real?(x.ven?VEN[x.ven].split('|')[lang==='ar'?0:1]+' — ':'')+cn:t('dPv',{c:cn,w:ctry(w.k)}))}</dd><dt>${esc(t('dE'))}</dt><dd>${esc(x.x&&x.x.org?x.x.org:x.real?t('org'):t('dEv'))}</dd>${xrows(x)}<dt>${esc(t('addr'))}</dt><dd>${esc(where(x).a)}</dd>${x.real?`<dt>${esc(t('src'))}</dt><dd><a style="color:#fff" href="${esc(x.src)}" target="_blank" rel="noopener">${esc(new URL(x.src).hostname.replace('www.',''))}</a></dd>`:''}</dl>
+  <dl><dt>${esc(t('dT'))}</dt><dd>${esc(ty)}</dd><dt>${esc(t('dD'))}</dt><dd>${esc(fmt(x.s,{weekday:'long',day:'numeric',month:'long'}))} – ${esc(fmt(x.e,{day:'numeric',month:'long',year:'numeric'}))}</dd><dt>${esc(t('dL'))}</dt><dd>${esc(t('dLv',{n:x.dur+1}))}</dd><dt>${esc(t('dS'))}</dt><dd>${esc(x.h==null?t('byOrg'):t('dSv',{t:tm(x.h)}))}</dd><dt>${esc(t('dP'))}</dt><dd>${esc(x.real?(x.ven?VEN[x.ven].split('|')[lang==='ar'?0:1]+' — ':'')+cn:t('dPv',{c:cn,w:ctry(w.k)}))}</dd><dt>${esc(t('dE'))}</dt><dd>${esc(x.real?t('org'):t('dEv'))}</dd>${xrows(x)}<dt>${esc(t('addr'))}</dt><dd>${esc(where(x).a)}</dd>${x.real?`<dt>${esc(t('src'))}</dt><dd><a style="color:#fff" href="${esc(x.src)}" target="_blank" rel="noopener">${esc(new URL(x.src).hostname.replace('www.',''))}</a></dd>`:''}</dl>
   <div class="mapwrap"><iframe class="gmap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="map" src="${esc(where(x).e)}"></iframe></div><a class="mapcard" href="${esc(where(x).u)}" target="_blank" rel="noopener"><div class="mapcap"><b>${esc(x.real&&x.ven?VEN[x.ven].split('|')[lang==='ar'?0:1]:cn)}</b><span>${esc(t('map'))} ↗</span></div></a>
   ${x.past?`<p><b>${esc(t('ended'))}</b></p>`:`<button class="cta" id="book">${esc(t('cta'))}</button>`}</div>
   <div class="side"><div class="ad">${esc(t('adH'))}</div><div class="ad">${esc(t('adF',{c:cn}))}</div><div class="ad">${esc(t('adS'))}</div></div></div>${sample(w.k)}`;
