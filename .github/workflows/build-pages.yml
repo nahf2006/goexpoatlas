@@ -53,4 +53,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' > /tmp/changed.txt; fi
           [ -s /tmp/changed.txt ] || exit 0
           (echo https://goexpoatlas.com/; echo https://goexpoatlas.com/guide/; cat /tmp/changed.txt) | sort -u | python3 -c "import sys,json; u=[l.strip() for l in sys.stdin if l.strip()][:9000]; print(json.dumps({'host':'goexpoatlas.com','key':'$KEY','keyLocation':'https://goexpoatlas.com/'+'$KEY'+'.txt','urlList':u}))" > /tmp/indexnow.json
-          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/indexnow.json
+          head -c 300 /tmp/indexnow.json; echo
+          for EP in https://api.indexnow.org/indexnow https://www.bing.com/indexnow https://yandex.com/indexnow; do
+            echo "== $EP"; curl -s -w "\nHTTP %{http_code}\n" -X POST "$EP" -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/indexnow.json | tail -c 400
+          done
