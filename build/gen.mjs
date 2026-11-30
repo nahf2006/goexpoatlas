@@ -114,7 +114,7 @@ for (const f of fairs) {
   const body = `<p class="mut"><a href="/">الرئيسية</a> › <a href="/country/${f.cc}/">${esc(cAr)}</a> › <a href="/city/${f.ci}/">${esc(cityAr)}</a></p>
 <div class="card"><span class="tag ${sc}">${esc(sAr)} · ${esc(sEn)}</span>
 <h1>${esc(f.name)}</h1><p>${esc(descAr)}</p><p class="en">${esc(descEn)}</p>
-${f.past || x.st === 2 || x.book === 0 ? '' : `<a class="cta" href="/#${f.id}">احجز زيارتك مجاناً · Book your visit</a>`}</div>
+${f.past || x.st === 2 || x.book === 0 ? '' : `<a class="cta" href="/#f-${f.slug}">احجز زيارتك مجاناً · Book your visit</a>`}</div>
 <div class="card"><dl>
 ${row('القطاع', 'Industry', esc(tAr + ' · ' + tEn))}
 ${row('التاريخ', 'Dates', esc(`${fmtAr(f.s)} – ${fmtAr(f.e)}`) + `<br><span class="en">${esc(fmtEn(f.s) + ' – ' + fmtEn(f.e))}</span>`)}
