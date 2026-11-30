@@ -95,3 +95,73 @@
   };
   window.industryIcon = ti => `<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${I[ti] || I[12]}</g></svg>`;
 })();
+
+/* ---- صور حقيقية لكل نوع معرض (Unsplash — مجانية الاستخدام) مع حركة تفاعلية ---- */
+(function () {
+  const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1400&q=70`;
+  const PH = [
+    ['1518770660439-4636190af475', '1562408590-e32931084e23', '1505373877841-8d25f7d46678'],
+    ['1550989460-0adf9ea622e2', '1488459716781-31db52582fe9', '1542838132-92c53300491e'],
+    ['1687180498602-5a1046defaa4', '1760611656148-063d3b9a8dbc', '1687180497278-ca4d736ecc99'],
+    ['1615634260167-c8cdede054de', '1775210727581-1fda6b9f1170', '1718466044521-d38654f3ba0a'],
+    ['1692406069831-0bb7ea297645', '1764013290175-2b76e9a00b2e', '1788178243401-854e12eeb8b1'],
+    ['1602497485099-e41a116a272c', '1741023705492-48561fc75bab', '1759044814280-e2b98b9609a6'],
+    ['1532187863486-abf9dbad1b69', '1606206591513-adbfbdd7a177', '1518152006812-edab29b069ac'],
+    ['1441984904996-e0b6ba687e04', '1532453288672-3a27e9be9efd', '1489987707025-afc232f7ea0f'],
+    ['1603058817990-2b9a9abbce86', '1709924168698-620ea32c3488', '1625053376622-e462848c453f'],
+    ['1436491865332-7a61a109cc05', '1779699566895-1fa744a1e418', '1519666336592-e225a99dcd2f'],
+    ['1509391366360-2e959784a276', '1508514177221-188b1cf16e9d', '1768839722298-0491a671634d'],
+    ['1627556704290-2b1f5853ff78', '1590012314607-cda9d9b699ae', '1639765766830-d829d2fe4219'],
+    ['1496247749665-49cf5b1022e9', '1716191299980-a6e8827ba10b', '1647427060118-4911c9821b82'],
+    ['1496368077930-c1e31b4e5b44', '1618482914248-29272d021005', '1589935447067-5531094415d1'],
+    ['1518998053901-5348d3961a04', '1780933333107-903b8c065b4d', '1554907984-15263bfd63bd'],
+    ['1489944440615-453fc2b6a9a9', '1522778119026-d647f0596c20', '1762013315117-1c8005ad2b41'],
+  ];
+  const css = `.badge.ph{background:#0a3f4a!important;isolation:isolate}
+.badge.ph:before{z-index:2}
+.bph{position:absolute!important;inset:0;z-index:0;overflow:hidden;border-radius:inherit}
+.bph .im{position:absolute;inset:-6%;background-size:cover;background-position:center;opacity:0;transform:scale(1.08) translate3d(var(--px,0),var(--py,0),0);transition:opacity 1.4s ease,transform .6s cubic-bezier(.2,.7,.2,1);will-change:transform,opacity}
+.bph .im.on{opacity:1;animation:kb 14s ease-in-out infinite alternate}
+@keyframes kb{to{background-position:60% 40%;scale:1.08}}
+.bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06262d33 0%,#06262d22 18%,#0a3f4acc 34%,#0a3f4aee 55%,#06262d 100%),radial-gradient(600px 300px at 100% 0%,#ff6a3d40,transparent 60%)}
+.badge.ph>*:not(.bph){position:relative;z-index:1}
+.bdots{position:absolute!important;top:16px;inset-inline-start:18px;z-index:3!important;display:flex;gap:7px}
+.bdots button{width:10px;height:10px;padding:0;border-radius:99px;border:0;background:#ffffff66;cursor:pointer;transition:width .3s,background .3s}
+.bdots button.on{width:26px;background:#ffc857}
+.badge.ph{padding-top:170px}.badge.ph h2{text-shadow:0 2px 18px #000a}
+@media(max-width:600px){.badge.ph{padding-top:130px}}
+@media(prefers-reduced-motion:reduce){.bph .im.on{animation:none}.bph .im{transition:opacity .4s}}`;
+  const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  // نحمّل الصور مسبقاً حتى يكون التبديل ناعماً
+  window.industryPhotos = ti => (PH[ti] || PH[12]).map(U);
+  let timer = null, offMove = null;
+  function bind(b) {
+    if (!b || b.dataset.ph) return; const ti = +b.dataset.ti; if (isNaN(ti)) return;
+    b.dataset.ph = 1; const L = industryPhotos(ti);
+    const wrap = document.createElement('div'); wrap.className = 'bph'; wrap.setAttribute('aria-hidden', 'true');
+    wrap.innerHTML = L.map((u, i) => `<div class="im${i ? '' : ' on'}" style="background-image:url('${u}')"></div>`).join('');
+    const dots = document.createElement('div'); dots.className = 'bdots';
+    dots.innerHTML = L.map((_, i) => `<button type="button" aria-label="${i + 1}" class="${i ? '' : 'on'}"></button>`).join('');
+    b.classList.add('ph'); b.removeAttribute('style'); b.prepend(wrap); b.prepend(dots);
+    const ims = wrap.children, ds = dots.children; let cur = 0;
+    const show = i => { cur = (i + L.length) % L.length; [...ims].forEach((e, k) => e.classList.toggle('on', k === cur)); [...ds].forEach((e, k) => e.classList.toggle('on', k === cur)); };
+    const auto = () => { clearInterval(timer); timer = setInterval(() => { if (!document.body.contains(b)) return clearInterval(timer); show(cur + 1); }, 6000); };
+    [...ds].forEach((d, k) => d.addEventListener('click', e => { e.stopPropagation(); show(k); auto(); }));
+    // سحب أفقي بالجوال للتنقل بين الصور
+    let sx = null; b.addEventListener('touchstart', e => { sx = e.touches[0].clientX }, { passive: true });
+    b.addEventListener('touchend', e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) { show(cur + (dx < 0 ? 1 : -1)); auto(); } }, { passive: true });
+    // حركة الصورة مع الماوس (بارالاكس) ومع ميلان الجوال ومع التمرير
+    const set = (x, y) => wrap.style.cssText = `--px:${(x * 18).toFixed(1)}px;--py:${(y * 18).toFixed(1)}px`;
+    b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); set(-((e.clientX - r.left) / r.width - .5), -((e.clientY - r.top) / r.height - .5)); });
+    b.addEventListener('pointerleave', () => set(0, 0));
+    const onScroll = () => { if (!document.body.contains(b)) return; const r = b.getBoundingClientRect(); set(0, Math.max(-1, Math.min(1, (r.top + r.height / 2 - innerHeight / 2) / innerHeight))); };
+    const onTilt = e => { if (e.gamma == null) return; set(Math.max(-1, Math.min(1, e.gamma / 30)) * -1, Math.max(-1, Math.min(1, (e.beta - 45) / 30)) * -1); };
+    offMove && offMove();
+    addEventListener('scroll', onScroll, { passive: true }); addEventListener('deviceorientation', onTilt);
+    offMove = () => { removeEventListener('scroll', onScroll); removeEventListener('deviceorientation', onTilt); };
+    auto();
+  }
+  const scan = () => document.querySelectorAll('.badge[data-ti]').forEach(bind);
+  new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+  addEventListener('DOMContentLoaded', scan);
+})();

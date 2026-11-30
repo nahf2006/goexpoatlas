@@ -164,7 +164,7 @@ form.in button{min-height:46px;border:0;border-radius:12px;background:var(--cora
 
 <script src="config.js"></script>
 <script src="data.js?v=8" charset="utf-8"></script>
-<script src="landmarks.js?v=2"></script>
+<script src="landmarks.js?v=3"></script>
 <script>
 {
 const LANGS=[['ar','العربية'],['en','English'],['fr','Français'],['es','Español'],['ru','Русский'],['zh','中文'],['de','Deutsch'],['tr','Türkçe'],['pt','Português'],['hi','हिन्दी'],['ur','اردو'],['id','Bahasa Indonesia'],['ja','日本語'],['ko','한국어']];
@@ -399,7 +399,7 @@ function fair(id){
   const p=id.split('-'),y=+p[1],w=W1(p[2]);if(!w)return home();
   if(!w.c.includes(p[3]))return cities(w);
   const x=fairs(y,w.k,p[3]).find(f=>f.id===id);if(!x)return city(w,p[3]);cur=x;const cn=cityN(p[3]),ty=typeN(x.ti);
-  V.innerHTML=crumbs([[`c-${w.k}`,ctry(w.k)],[`c-${w.k}-${p[3]}`,cn],['',ty]])+`<div class="detail"><div class="badge" style="${window.industryBg?industryBg(x.ti):''}"><h2>${esc(fname(x))}</h2>${cd(x)?`<p><span class="tag" style="background:var(--coral);color:#fff">${esc(cd(x))}</span></p>`:''}${xdesc(x)}<p style="opacity:.9">${esc(x.real?t('srcNote'):t('about',{e:x.ed,t:ty,x:x.ex,n:x.cn}))}</p>
+  V.innerHTML=crumbs([[`c-${w.k}`,ctry(w.k)],[`c-${w.k}-${p[3]}`,cn],['',ty]])+`<div class="detail"><div class="badge" data-ti="${x.ti}" style="${window.industryBg?industryBg(x.ti):''}"><h2>${esc(fname(x))}</h2>${cd(x)?`<p><span class="tag" style="background:var(--coral);color:#fff">${esc(cd(x))}</span></p>`:''}${xdesc(x)}<p style="opacity:.9">${esc(x.real?t('srcNote'):t('about',{e:x.ed,t:ty,x:x.ex,n:x.cn}))}</p>
   <dl><dt>${esc(t('dT'))}</dt><dd>${esc(ty)}</dd><dt>${esc(t('dD'))}</dt><dd>${esc(fmt(x.s,{weekday:'long',day:'numeric',month:'long'}))} – ${esc(fmt(x.e,{day:'numeric',month:'long',year:'numeric'}))}</dd><dt>${esc(t('dL'))}</dt><dd>${esc(t('dLv',{n:x.dur+1}))}</dd><dt>${esc(t('dS'))}</dt><dd>${esc(x.h==null?t('byOrg'):t('dSv',{t:tm(x.h)}))}</dd><dt>${esc(t('dP'))}</dt><dd>${esc(x.real?(x.ven?VEN[x.ven].split('|')[lang==='ar'?0:1]+' — ':'')+cn:t('dPv',{c:cn,w:ctry(w.k)}))}</dd><dt>${esc(t('dE'))}</dt><dd>${esc(x.x&&[0,1,2].includes(x.x.fee)?t('xFee'+x.x.fee):x.real?t('org'):t('dEv'))}</dd>${xrows(x)}<dt>${esc(t('addr'))}</dt><dd>${esc(where(x).a)}</dd>${x.real?`<dt>${esc(t('src'))}</dt><dd><a style="color:#fff" href="${esc(x.src)}" target="_blank" rel="noopener">${esc(new URL(x.src).hostname.replace('www.',''))}</a></dd>`:''}</dl>
   <div class="mapwrap"><iframe class="gmap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="map" src="${esc(where(x).e)}"></iframe></div><a class="mapcard" href="${esc(where(x).u)}" target="_blank" rel="noopener"><div class="mapcap"><b>${esc(x.real&&x.ven?VEN[x.ven].split('|')[lang==='ar'?0:1]:cn)}</b><span>${esc(t('map'))} ↗</span></div></a>
   ${x.past?'':`<div class="acts"><a href="${esc(calLinks(x).g)}" target="_blank" rel="noopener">📅 ${esc(t('cal'))} · Google</a><a href="${esc(calLinks(x).i)}" download="${esc(x.id)}.ics">📅 Apple / Outlook</a><button type="button" id="shr">↗ ${esc(t('share'))}</button></div>`}${(()=>{const E=editions(x);return E.length?`<p style="margin:14px 0 0"><b>${esc(t('eds'))}</b></p><ul class="eds">${E.map(f=>`<li><a href="#${f.slug?'f-'+f.slug:f.id}">${esc(fname(f))}</a> — ${esc(fmt(f.s,{day:'numeric',month:'short',year:'numeric'}))}</li>`).join('')}</ul>`:''})()}
