@@ -485,7 +485,8 @@ function exploreView(){
   const on=(id,ev,f)=>document.getElementById(id).addEventListener(ev,e=>{f(e.target);EXQ.n=30;draw()});
   on('xq','input',e=>EXQ.q=e.value);on('xt','change',e=>EXQ.ti=+e.value);on('xm','change',e=>EXQ.m=e.value);on('xc','change',e=>EXQ.c=e.value);on('xa','change',e=>EXQ.a=+e.value);on('xo','change',e=>EXQ.o=e.checked);on('xs','change',e=>EXQ.so=e.value);
   document.getElementById('xmore').addEventListener('click',()=>{EXQ.n+=30;draw()});draw()}
-function route(){const h=location.hash.slice(1);let m;document.getElementById('chat').classList.remove('on');
+function hit(){try{let v=localStorage.getItem('expoVid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('expoVid',v)}if(location.hostname.endsWith('goexpoatlas.com'))fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname+location.hash,r:document.referrer,v})}).catch(()=>{})}catch(e){}}
+function route(){const h=location.hash.slice(1);let m;hit();document.getElementById('chat').classList.remove('on');
   if(h==='join')joinView();
   else if(h==='explore')exploreView();
   else if(h==='add')addView();

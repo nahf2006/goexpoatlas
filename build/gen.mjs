@@ -77,6 +77,7 @@ const page = ({ title, desc, url, body, jsonld }) => `<!DOCTYPE html>
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:site_name" content="أطلس المعارض · Expo Atlas">
 <meta property="og:image" content="${SITE}/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og.jpg">${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <style>${CSS}</style></head><body><header><a href="/">● أطلس المعارض · Expo Atlas</a></header><main>${body}</main>
+<script>try{var v=localStorage.getItem('expoVid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('expoVid',v)}fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname,r:document.referrer,v:v})})}catch(e){}</script>
 <footer>أطلس المعارض · Expo Atlas — <a href="/">goexpoatlas.com</a> · <a href="/#explore">استكشف كل المعارض</a> · <a href="/#add">أضف معرضك</a></footer></body></html>`;
 
 const status = f => f.past ? ['g', 'انتهى', 'Ended'] : f.x.st === 2 ? ['r', 'ملغي', 'Cancelled'] : f.x.st === 1 ? ['y', 'مؤجّل', 'Postponed'] : f.x.book === 0 ? ['g', 'غير متاح للتسجيل', 'Registration not available'] : ['', 'متاح للحجز', 'Open for booking'];

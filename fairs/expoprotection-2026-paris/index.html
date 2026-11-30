@@ -43,4 +43,5 @@ footer{text-align:center;color:#5b7378;font-size:14px;padding:24px}@media(max-wi
 <p><a href="https://www.google.com/maps/search/?api=1&query=Paris%20Expo%20Porte%20de%20Versailles%2C%20Paris" rel="noopener">الخريطة والاتجاهات · Map &amp; directions ↗</a></p></div>
 
 <div class="card"><a href="/city/par/">كل معارض باريس · All exhibitions in Paris</a></div></main>
+<script>try{var v=localStorage.getItem('expoVid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('expoVid',v)}fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname,r:document.referrer,v:v})})}catch(e){}</script>
 <footer>أطلس المعارض · Expo Atlas — <a href="/">goexpoatlas.com</a> · <a href="/#explore">استكشف كل المعارض</a> · <a href="/#add">أضف معرضك</a></footer></body></html>
