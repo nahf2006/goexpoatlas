@@ -62,14 +62,14 @@ fairs.forEach(f => {
   used.add(s); f.slug = s;
 });
 
-const CSS = `*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.7;color:#13262b;background:#f6fafa}
-a{color:#0e5560}header{background:#0b3d45;color:#fff;padding:14px 18px}header a{color:#fff;text-decoration:none;font-weight:700}
-main{max-width:860px;margin:0 auto;padding:18px}.card{background:#fff;border:1px solid #d7e5e7;border-radius:16px;padding:18px;margin:14px 0}
+const CSS = `*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.7;color:#1a1433;background:#fbfaff}
+a{color:#6b3fd6}header{background:linear-gradient(135deg,#120a29,#2b145c);color:#fff;padding:12px 18px}header a{color:#fff;text-decoration:none;font-weight:700}
+main{max-width:860px;margin:0 auto;padding:18px}.card{background:#fff;border:1px solid #e3dcf6;border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 10px 30px -14px #3a1f7840}
 h1{font-size:26px;line-height:1.3;margin:6px 0 8px}h2{font-size:20px;margin:18px 0 8px}dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}
-dt{color:#5b7378}dd{margin:0;font-weight:600}.cta{display:inline-block;background:#ff6b3d;color:#fff;font-weight:700;border-radius:12px;padding:12px 18px;text-decoration:none;margin:6px 0}
+dt{color:#6b6488}dd{margin:0;font-weight:600}.cta{display:inline-block;background:linear-gradient(135deg,#ff9a5c,#ff4f7b 50%,#8a4dff);color:#fff;font-weight:700;border-radius:999px;padding:12px 18px;text-decoration:none;margin:6px 0}
 .tag{display:inline-block;font-size:13px;font-weight:700;border-radius:20px;padding:3px 12px;background:#2e9e6b;color:#fff}.tag.g{background:#ddd;color:#444}.tag.r{background:#d64545}.tag.y{background:#f6b73c;color:#3a2600}
-.en{direction:ltr;text-align:left}ul.l{list-style:none;padding:0;margin:0}ul.l li{padding:10px 0;border-bottom:1px solid #e6eff0}small,.mut{color:#5b7378}
-footer{text-align:center;color:#5b7378;font-size:14px;padding:24px}@media(max-width:600px){dl{grid-template-columns:1fr;gap:0}dt{margin-top:10px;font-size:14px}}`;
+.en{direction:ltr;text-align:left}ul.l{list-style:none;padding:0;margin:0}ul.l li{padding:10px 0;border-bottom:1px solid #eee8fb}small,.mut{color:#6b6488}
+footer{text-align:center;color:#6b6488;font-size:14px;padding:24px}@media(max-width:600px){dl{grid-template-columns:1fr;gap:0}dt{margin-top:10px;font-size:14px}}`;
 
 const page = ({ title, desc, url, body, jsonld }) => `<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
