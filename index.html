@@ -335,7 +335,7 @@ const stTag=x=>x.past?['',t('past')]:x.st===2?[' st2',t('st2')]:x.st===1?[' st1'
 const baseN=n=>n.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/,'').trim().toLowerCase();
 function editions(x){if(!x.real)return[];const w=W.find(w=>w.c.includes(x.ci)),b=baseN(x.name);return YEARS.flatMap(y=>fairs(y,w.k,x.ci)).filter(f=>f.real&&f.id!==x.id&&baseN(f.name)===b).sort((a,b)=>a.s-b.s)}
 const pad=n=>String(n).padStart(2,'0'),ymd=d=>`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}`;
-function calLinks(x){const e1=new Date(x.e);e1.setDate(e1.getDate()+1);const loc=(x.ven?VEN[x.ven].split('|')[1]+', ':'')+((CITY[x.ci]||'').split('|')[1]||'');const url=location.origin+location.pathname+'#'+x.id;
+function calLinks(x){const e1=new Date(x.e);e1.setDate(e1.getDate()+1);const loc=(x.ven?VEN[x.ven].split('|')[1]+', ':'')+((CITY[x.ci]||'').split('|')[1]||'');const url=location.origin+'/#'+(x.slug?'f-'+x.slug:x.id);
  const g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(fname(x))+'&dates='+ymd(x.s)+'/'+ymd(e1)+'&details='+encodeURIComponent(url)+'&location='+encodeURIComponent(loc);
  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Expo Atlas//goexpoatlas.com//EN','BEGIN:VEVENT','UID:'+x.id+'@goexpoatlas.com','DTSTAMP:'+ymd(new Date())+'T000000Z','DTSTART;VALUE=DATE:'+ymd(x.s),'DTEND;VALUE=DATE:'+ymd(e1),'SUMMARY:'+fname(x).replace(/[,;]/g,' '),'LOCATION:'+loc.replace(/[,;]/g,' '),'URL:'+url,'END:VEVENT','END:VCALENDAR'].join('\r\n');
  return{g,i:URL.createObjectURL(new Blob([ics],{type:'text/calendar'}))}}
