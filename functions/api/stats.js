@@ -9,5 +9,5 @@ export async function onRequestGet({ request }) {
   }
   const r = await fetch(SB_URL + '/rest/v1/rpc/visit_stats', { method: 'POST', headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ d: day }) });
   const body = await r.text();
-  return new Response(body, { status: r.ok ? 200 : 502, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
+  return new Response(r.ok ? body : JSON.stringify({ error: 'stats_unavailable', status: r.status, detail: body.slice(0, 300) }), { status: 200, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
