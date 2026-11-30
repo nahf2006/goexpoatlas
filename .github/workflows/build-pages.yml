@@ -1,0 +1,43 @@
+# يعيد توليد صفحات المعارض الثابتة وخريطة الموقع كل ما تغيّرت البيانات
+# Regenerates the static exhibition pages and sitemap whenever the data changes.
+name: Build SEO pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['data.js', 'index.html', 'build/**']
+  schedule:
+    - cron: '7 3 * * *'   # daily refresh so "upcoming/ended" labels stay correct
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate pages
+        run: node build/gen.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "expo-atlas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A fairs city country sitemap.xml
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "تحديث صفحات المعارض وخريطة الموقع تلقائياً"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
