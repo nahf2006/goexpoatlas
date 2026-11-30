@@ -75,7 +75,7 @@ const page = ({ title, desc, url, body, jsonld }) => `<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}">
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:site_name" content="أطلس المعارض · Expo Atlas">
-<meta name="twitter:card" content="summary">${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
+<meta property="og:image" content="${SITE}/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE}/og.jpg">${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <style>${CSS}</style></head><body><header><a href="/">● أطلس المعارض · Expo Atlas</a></header><main>${body}</main>
 <footer>أطلس المعارض · Expo Atlas — <a href="/">goexpoatlas.com</a> · <a href="/#explore">استكشف كل المعارض</a> · <a href="/#add">أضف معرضك</a></footer></body></html>`;
 
