@@ -164,7 +164,7 @@ form.in button{min-height:46px;border:0;border-radius:12px;background:var(--cora
 
 <script src="config.js"></script>
 <script src="data.js?v=8" charset="utf-8"></script>
-<script src="landmarks.js?v=3"></script>
+<script src="landmarks.js?v=4"></script>
 <script>
 {
 const LANGS=[['ar','العربية'],['en','English'],['fr','Français'],['es','Español'],['ru','Русский'],['zh','中文'],['de','Deutsch'],['tr','Türkçe'],['pt','Português'],['hi','हिन्दी'],['ur','اردو'],['id','Bahasa Indonesia'],['ja','日本語'],['ko','한국어']];
@@ -353,7 +353,7 @@ function calLinks(x){const e1=new Date(x.e);e1.setDate(e1.getDate()+1);const loc
  return{g,i:URL.createObjectURL(new Blob([ics],{type:'text/calendar'}))}}
 function stats(){let a=0,u=0,c=0;W.forEach(w=>w.c.forEach(k=>{const L=fairs(year,w.k,k);a+=L.length;u+=L.filter(x=>!x.past&&!x.nb).length;c++}));
   document.getElementById('stats').innerHTML=`<div><b>${a}</b><span>${esc(yl('sF'))}</span></div><div><b>${u}</b><span>${esc(t('sO'))}</span></div><div><b>${W.length}</b><span>${esc(t('sP',{c}))}</span></div>`}
-const scene=(cc,ci,title,sub)=>`<div class="scene">${window.landmarkFor?landmarkFor(cc,ci):''}<div class="sc-t"><h2>${esc(title)}</h2>${sub?`<p>${esc(sub)}</p>`:''}</div></div>`;
+const scene=(cc,ci,title,sub)=>`<div class="scene" data-ph="${window.landmarkPhotos?landmarkPhotos(cc,ci).join(' '):''}">${window.landmarkFor?landmarkFor(cc,ci):''}<div class="sc-t"><h2>${esc(title)}</h2>${sub?`<p>${esc(sub)}</p>`:''}</div></div>`;
 const crumbs=a=>{const sep=RTL()?' ‹ ':' › ';return`<nav class="crumbs"><a href="#">${esc(t('all'))}</a>${a.map(([h,x])=>sep+(h?`<a href="#${h}">${esc(x)}</a>`:`<span>${esc(x)}</span>`)).join('')}</nav>`};
 const sample=k=>`<p class="note">${esc(REALC.has(k)?t('realNote',{d:fmt(UPD,{day:'numeric',month:'long',year:'numeric'})}):t('sample'))}</p>`;
 function home(){

@@ -96,9 +96,14 @@
   window.industryIcon = ti => `<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${I[ti] || I[12]}</g></svg>`;
 })();
 
-/* ---- صور حقيقية لكل نوع معرض (Unsplash — مجانية الاستخدام) مع حركة تفاعلية ---- */
+/* ---- صور حقيقية (Unsplash — مجانية الاستخدام) للمعالم وأنواع المعارض، مع حركة تفاعلية ---- */
 (function () {
-  const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1400&q=70`;
+  const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1600&q=70`;
+const LP={"ruh":["1694018359679-49465b4c0d61","1506795213373-430e921fe2ed"],"jed":["1586715065342-98d1f6016fd1","1781762258140-fae77c26ae5b"],"dmm":["1654416419250-7f1f998b4616","1578895101408-1a36b834405b"],"dxb":["1512453979798-5ea266f8880c","1788129114206-a7069503007f"],"auh":["1512632578888-169bbbc64f33","1590075865003-e48277faa558"],"shj":["1778067217860-971b430b84c6","1566555108172-f8a02274a3d3"],"cai":["1568322445389-f64ac2515020","1600520611035-84157ad4084d"],"ist":["1623439844752-524658b16ce6","1564407727371-3eece6c58961"],"par":["1511739001486-6bfe10ce785f","1774084930616-fce8eba59264"],"mil":["1610016302534-6f67f1c968d8","1520440229-6469a149ac59"],"bcn":["1770323169830-703c8c80a758","1558560354-c17a5af844d6"],"tyo":["1513407030348-c983a97b98d8","1787762323980-1c1d9f163b5c"],"sha":["1538428494232-9c0d8a3ab403","1545893835-abaa50cbe628"],"jnb":["1636706519609-988babca3dd5","1577948000111-9c970dfe3743"],"nbo":["1741991110666-88115e724741","1741991109902-98bf764fb35d"],"dus":["1600081926664-b4224c1abc0d","1653559082653-3cba57090b69"],"mad":["1570698473651-b2de99bae12f","1551792343-d9c6f7255970"],"lon":["1454793147212-9e7e57e89a4f","1486299267070-83823f5448dd"],"del":["1587474260584-136574528ed5","1705927122615-02dcef3b1465"],"los":["1618828665347-d870c38c95c7","1618828665011-0abd973f7bb8"],"fra":["1626447637943-4c9d412fa8cf","1774112168823-63b5842067a1"],"cgn":["1608322460360-009ddc765b99","1773311583232-0a5765cf08ac"],"blq":["1635469019177-7264fc1e013c","1765191739520-be9e96d58eeb"],"mow":["1596484552834-6a58f850e0a1","1547448415-e9f5b28e570d"],"bkk":["1613672803979-a6edfc5a179b","1563492065599-3520f775eeed"],"sao":["1764444218574-d7458950bf4c","1554168848-228452c09d60"],"cpt":["1626894169601-482d26b23f35","1588455471455-4b28e9ab3cd5"],"muc":["1655644068192-4acc0fb73c84","1692726781304-fa1d2f1cc4c5"],"poz":["1712333423902-4c19b21ead6c","1656006319773-055beac4ec45"],"waw":["1607078486875-a697a8a38e87","1739181733691-4b01e4ee94b9"],"sin":["1525625293386-3f8f99389edd","1628221680019-f28a2716e727"],"las":["1772314323794-1480138dd3f9","1581351721010-8cf859cb14a4"],"chi":["1477959858617-67f85cf4f1df","1776238133864-ec648b403dd0"],"abj":["1648770664367-54d43741edf1","1785095617583-e408f4b451ca"],"hel":["1578054320992-0986d8c8a033","1641237608414-f90192f9b380"],"ams":["1534351590666-13e3e96b5017","1512470876302-972faa2aa9a4"],"rix":["1685470934582-3636319a3be9","1683730796330-06e60e3438d8"],"can":["1563090162-6b4c2a20d658","1657516967038-2efe4bd6d3ce"],"hkg":["1620015092538-e33c665fc181","1536599018102-9f803c140fc1"],"sel":["1570191913384-7b4ff11716e7","1765375783767-6f48d65d336c"],"jkt":["1635924201021-e8ae80c2bdc0","1662808782878-941ea16adbdc"],"yto":["1509118796018-30cc4ce216f1","1632857997897-9418428d7368"],"ber":["1587330979470-3595ac045ab0","1597932552386-ad91621e4c8a"],"han":["1715439008680-a02afc9afcca","1550788283-95dbc75d2b63"],"vie":["1573599852326-2d4da0bbe613","1615232867241-ebf770bc68b5"],"syd":["1506973035872-a4ec16b8e8d9","1624138784614-87fd1b6528f8"],"kul":["1597148543182-830ef7bbb904","1472017053394-b29fded587cd"],"nyc":["1503572327579-b5c6afe5c5c5","1605130284535-11dd9eedc58a"],"taj":["1564507592333-c60657eea523","1587135941948-670b381f08ce"],"vn":["1643029891412-92f9a81a8c16","1764645859246-8c6db98330a7"],"kh":["1566706546199-a93ba33ce9f7","1768904532098-7ac5bcee6b65"],"rio":["1683331404237-64c763c70f5b","1775958489123-2101d2be03d4"],"mx":["1568402102990-bc541580b59f","1518638150340-f706e86654de"],"gt":["1775132678892-54a608a85766","1637966201771-b0b251baa2ef"],"gh":["1759448540391-fef2fa3bb158","1630386226447-af0a955c1009"],"et":["1775743241025-5d354dcefcd6","1734865934450-719ef6f59a37"],"na":["1696894134220-cfc38c3bf7a1","1563985336376-568060942b80"],"tg":["1734868198180-645349d586f4"],"bd":["1706640254398-3b04782e8c76","1653932133705-851f4547eb2b"],"al":["1759731578292-8de79f6174e7","1632353913765-9b56b7b4bd55"]};
+const LCA={"yyz":"yto","rio":"rio","acc":"gh","add":"et","swp":"na","lfw":"tg","dac":"bd","tia":"al","pnh":"kh","sgn":"vn","hanvn":"vn","mex":"mx","gua":"gt","noi":"taj"};
+const LCC={"sa":"ruh","ae":"dxb","eg":"cai","tr":"ist","de":"ber","fr":"par","es":"bcn","it":"mil","cn":"sha","us":"nyc","gb":"lon","nl":"ams","at":"vie","pl":"waw","ru":"mow","jp":"tyo","kr":"sel","au":"syd","in":"taj","sg":"sin","my":"kul","th":"bkk","kh":"kh","id":"jkt","vn":"vn","ca":"yto","br":"rio","mx":"mx","gt":"gt","za":"cpt","ke":"nbo","ng":"los","gh":"gh","et":"et","na":"na","tg":"tg","ci":"abj","fi":"hel","lv":"rix","hk":"hkg","bd":"bd","al":"al"};
+
+  window.landmarkPhotos = (cc, ci) => { const k = (ci && (LP[ci] ? ci : LCA[ci])) || LCC[cc]; return (LP[k] || []).map(U); };
   const PH = [
     ['1518770660439-4636190af475', '1562408590-e32931084e23', '1505373877841-8d25f7d46678'],
     ['1550989460-0adf9ea622e2', '1488459716781-31db52582fe9', '1542838132-92c53300491e'],
@@ -117,51 +122,55 @@
     ['1518998053901-5348d3961a04', '1780933333107-903b8c065b4d', '1554907984-15263bfd63bd'],
     ['1489944440615-453fc2b6a9a9', '1522778119026-d647f0596c20', '1762013315117-1c8005ad2b41'],
   ];
+  window.industryPhotos = ti => (PH[ti] || PH[12]).map(U);
   const css = `.badge.ph{background:#0a3f4a!important;isolation:isolate}
 .badge.ph:before{z-index:2}
 .bph{position:absolute!important;inset:0;z-index:0;overflow:hidden;border-radius:inherit}
 .bph .im{position:absolute;inset:-6%;background-size:cover;background-position:center;opacity:0;transform:scale(1.08) translate3d(var(--px,0),var(--py,0),0);transition:opacity 1.4s ease,transform .6s cubic-bezier(.2,.7,.2,1);will-change:transform,opacity}
 .bph .im.on{opacity:1;animation:kb 14s ease-in-out infinite alternate}
 @keyframes kb{to{background-position:60% 40%;scale:1.08}}
-.bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06262d33 0%,#06262d22 18%,#0a3f4acc 34%,#0a3f4aee 55%,#06262d 100%),radial-gradient(600px 300px at 100% 0%,#ff6a3d40,transparent 60%)}
+.badge .bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06262d33 0%,#06262d22 18%,#0a3f4acc 34%,#0a3f4aee 55%,#06262d 100%),radial-gradient(600px 300px at 100% 0%,#ff6a3d40,transparent 60%)}
+.scene .bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06262d99 0%,transparent 40%,transparent 60%,#06262daa 100%),linear-gradient(270deg,#06262dcc 0%,transparent 55%)}
+[dir=ltr] .scene .bph:after{background:linear-gradient(180deg,#06262d99 0%,transparent 40%,transparent 60%,#06262daa 100%),linear-gradient(90deg,#06262dcc 0%,transparent 55%)}
 .badge.ph>*:not(.bph){position:relative;z-index:1}
+.scene.ph{height:clamp(240px,34vw,380px);background:#0a3f4a}
+.scene.ph:before,.scene.ph:after{display:none}
+.scene.ph .sc-t{z-index:2}
 .bdots{position:absolute!important;top:16px;inset-inline-start:18px;z-index:3!important;display:flex;gap:7px}
+.scene .bdots{top:auto;bottom:16px}
 .bdots button{width:10px;height:10px;padding:0;border-radius:99px;border:0;background:#ffffff66;cursor:pointer;transition:width .3s,background .3s}
 .bdots button.on{width:26px;background:#ffc857}
 .badge.ph{padding-top:170px}.badge.ph h2{text-shadow:0 2px 18px #000a}
-@media(max-width:600px){.badge.ph{padding-top:130px}}
+@media(max-width:600px){.badge.ph{padding-top:130px}.scene.ph{height:240px}}
 @media(prefers-reduced-motion:reduce){.bph .im.on{animation:none}.bph .im{transition:opacity .4s}}`;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-  // نحمّل الصور مسبقاً حتى يكون التبديل ناعماً
-  window.industryPhotos = ti => (PH[ti] || PH[12]).map(U);
-  let timer = null, offMove = null;
+  const live = new Set();
+  const setP = (el, x, y) => el._w.style.cssText = `--px:${(x * 18).toFixed(1)}px;--py:${(y * 18).toFixed(1)}px`;
+  addEventListener('scroll', () => live.forEach(el => { if (!el.isConnected) return live.delete(el); const r = el.getBoundingClientRect(); setP(el, 0, Math.max(-1, Math.min(1, (r.top + r.height / 2 - innerHeight / 2) / innerHeight))); }), { passive: true });
+  addEventListener('deviceorientation', e => { if (e.gamma == null) return; live.forEach(el => el.isConnected ? setP(el, -Math.max(-1, Math.min(1, e.gamma / 30)), -Math.max(-1, Math.min(1, (e.beta - 45) / 30))) : live.delete(el)); });
   function bind(b) {
-    if (!b || b.dataset.ph) return; const ti = +b.dataset.ti; if (isNaN(ti)) return;
-    b.dataset.ph = 1; const L = industryPhotos(ti);
+    if (b.dataset.phOn) return;
+    const L = b.dataset.ph ? b.dataset.ph.split(' ').filter(Boolean) : industryPhotos(+b.dataset.ti);
+    if (!L.length) return; b.dataset.phOn = 1;
     const wrap = document.createElement('div'); wrap.className = 'bph'; wrap.setAttribute('aria-hidden', 'true');
     wrap.innerHTML = L.map((u, i) => `<div class="im${i ? '' : ' on'}" style="background-image:url('${u}')"></div>`).join('');
+    b.classList.add('ph'); if (b.classList.contains('badge')) b.removeAttribute('style');
+    b.querySelector('.lm')?.remove(); b.prepend(wrap); b._w = wrap; live.add(b);
+    if (L.length < 2) return;
     const dots = document.createElement('div'); dots.className = 'bdots';
     dots.innerHTML = L.map((_, i) => `<button type="button" aria-label="${i + 1}" class="${i ? '' : 'on'}"></button>`).join('');
-    b.classList.add('ph'); b.removeAttribute('style'); b.prepend(wrap); b.prepend(dots);
-    const ims = wrap.children, ds = dots.children; let cur = 0;
+    b.prepend(dots);
+    const ims = wrap.children, ds = dots.children; let cur = 0, timer;
     const show = i => { cur = (i + L.length) % L.length; [...ims].forEach((e, k) => e.classList.toggle('on', k === cur)); [...ds].forEach((e, k) => e.classList.toggle('on', k === cur)); };
-    const auto = () => { clearInterval(timer); timer = setInterval(() => { if (!document.body.contains(b)) return clearInterval(timer); show(cur + 1); }, 6000); };
+    const auto = () => { clearInterval(timer); timer = setInterval(() => { if (!b.isConnected) return clearInterval(timer); show(cur + 1); }, 6000); };
     [...ds].forEach((d, k) => d.addEventListener('click', e => { e.stopPropagation(); show(k); auto(); }));
-    // سحب أفقي بالجوال للتنقل بين الصور
     let sx = null; b.addEventListener('touchstart', e => { sx = e.touches[0].clientX }, { passive: true });
     b.addEventListener('touchend', e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) { show(cur + (dx < 0 ? 1 : -1)); auto(); } }, { passive: true });
-    // حركة الصورة مع الماوس (بارالاكس) ومع ميلان الجوال ومع التمرير
-    const set = (x, y) => wrap.style.cssText = `--px:${(x * 18).toFixed(1)}px;--py:${(y * 18).toFixed(1)}px`;
-    b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); set(-((e.clientX - r.left) / r.width - .5), -((e.clientY - r.top) / r.height - .5)); });
-    b.addEventListener('pointerleave', () => set(0, 0));
-    const onScroll = () => { if (!document.body.contains(b)) return; const r = b.getBoundingClientRect(); set(0, Math.max(-1, Math.min(1, (r.top + r.height / 2 - innerHeight / 2) / innerHeight))); };
-    const onTilt = e => { if (e.gamma == null) return; set(Math.max(-1, Math.min(1, e.gamma / 30)) * -1, Math.max(-1, Math.min(1, (e.beta - 45) / 30)) * -1); };
-    offMove && offMove();
-    addEventListener('scroll', onScroll, { passive: true }); addEventListener('deviceorientation', onTilt);
-    offMove = () => { removeEventListener('scroll', onScroll); removeEventListener('deviceorientation', onTilt); };
+    b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); setP(b, -((e.clientX - r.left) / r.width - .5), -((e.clientY - r.top) / r.height - .5)); });
+    b.addEventListener('pointerleave', () => setP(b, 0, 0));
     auto();
   }
-  const scan = () => document.querySelectorAll('.badge[data-ti]').forEach(bind);
+  const scan = () => document.querySelectorAll('.badge[data-ti],.scene[data-ph]').forEach(bind);
   new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
   addEventListener('DOMContentLoaded', scan);
 })();
