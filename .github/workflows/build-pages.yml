@@ -5,7 +5,7 @@ name: Build SEO pages
 on:
   push:
     branches: [main]
-    paths: ['data.js', 'index.html', 'build/**']
+    paths: ['data.js', 'index.html', 'build/**', 'content/**']
   schedule:
     - cron: '7 3 * * *'   # daily refresh so "upcoming/ended" labels stay correct
   workflow_dispatch:
@@ -33,11 +33,23 @@ jobs:
         run: |
           git config user.name "expo-atlas-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A fairs city country sitemap.xml
+          git add -A $(ls -d fairs city country industry month guide guides feed.xml sitemap.xml 2>/dev/null)
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          CHANGED=$(git diff --cached --name-only | grep '/index.html$' | sed 's#/index.html$#/#' | sed 's#^#https://goexpoatlas.com/#' | head -9000)
+          echo "$CHANGED" > /tmp/changed.txt
           git commit -m "تحديث صفحات المعارض وخريطة الموقع تلقائياً"
+          ok=0
           for i in 1 2 3; do
-            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then ok=1; break; fi
             sleep 10
           done
-          exit 1
+          [ "$ok" = 1 ] || exit 1
+      - name: Tell search engines (IndexNow)
+        continue-on-error: true
+        run: |
+          sleep 90  # give Cloudflare Pages time to publish
+          KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/.txt$//')
+          [ -n "$KEY" ] || exit 0
+          [ -s /tmp/changed.txt ] || exit 0
+          (echo https://goexpoatlas.com/; echo https://goexpoatlas.com/guide/; cat /tmp/changed.txt) | sort -u | python3 -c "import sys,json; u=[l.strip() for l in sys.stdin if l.strip()][:9000]; print(json.dumps({'host':'goexpoatlas.com','key':'$KEY','keyLocation':'https://goexpoatlas.com/'+'$KEY'+'.txt','urlList':u}))" > /tmp/indexnow.json
+          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/indexnow.json
