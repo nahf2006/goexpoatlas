@@ -136,6 +136,8 @@ const LCC={"sa":"ruh","ae":"dxb","eg":"cai","tr":"ist","de":"ber","fr":"par","es
 .scene.ph{height:clamp(240px,34vw,380px);background:#0a3f4a}
 .scene.ph:before,.scene.ph:after{display:none}
 .scene.ph .sc-t{z-index:2}
+.scene .bph .im{background-position:50% 22%}.scene .bph .im.on{animation-name:kbs}
+@keyframes kbs{to{background-position:56% 30%;scale:1.06}}
 .bdots{position:absolute!important;top:16px;inset-inline-start:18px;z-index:3!important;display:flex;gap:7px}
 .scene .bdots{top:auto;bottom:16px}
 .bdots button{width:10px;height:10px;padding:0;border-radius:99px;border:0;background:#ffffff66;cursor:pointer;transition:width .3s,background .3s}
