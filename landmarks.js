@@ -91,7 +91,7 @@
     const g = I[ti] || I[12];
     const tile = encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><g fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".09" transform="translate(16 16)">${g}</g></svg>`);
     const big = encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".16">${g}</g></svg>`);
-    return `background-image:url('data:image/svg+xml,${big}'),url('data:image/svg+xml,${tile}'),radial-gradient(500px 300px at 100% 0%,#8a4dff66,transparent 60%),linear-gradient(160deg,#24124f,#1b0f3b);background-repeat:no-repeat,repeat,no-repeat,no-repeat;background-position:right -40px bottom -40px,0 0,0 0,0 0;background-size:300px 300px,96px 96px,auto,auto`;
+    return `background-image:url('data:image/svg+xml,${big}'),url('data:image/svg+xml,${tile}'),radial-gradient(500px 300px at 100% 0%,#ff6a3d40,transparent 60%),linear-gradient(160deg,#0f5866,#0a3f4a);background-repeat:no-repeat,repeat,no-repeat,no-repeat;background-position:right -40px bottom -40px,0 0,0 0,0 0;background-size:300px 300px,96px 96px,auto,auto`;
   };
   window.industryIcon = ti => `<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${I[ti] || I[12]}</g></svg>`;
 })();
