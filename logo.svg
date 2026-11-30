@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+ <linearGradient id="sp" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset=".35" stop-color="#ff9a5c"/><stop offset=".65" stop-color="#ff4f7b"/><stop offset="1" stop-color="#8a4dff"/></linearGradient>
+ <linearGradient id="or" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#ffe3c2"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+ <mask id="stripes"><rect width="400" height="400" fill="#fff"/>
+  <g fill="#000"><rect x="0" y="206" width="400" height="7"/><rect x="0" y="232" width="400" height="10"/><rect x="0" y="262" width="400" height="13"/><rect x="0" y="295" width="400" height="16"/></g></mask>
+ <clipPath id="top"><rect x="0" y="0" width="400" height="200"/></clipPath>
+ <clipPath id="bot"><rect x="0" y="200" width="400" height="200"/></clipPath>
+</defs>
+<g transform="rotate(-20 200 200)"><ellipse cx="200" cy="200" rx="178" ry="46" fill="none" stroke="url(#or)" stroke-width="9" clip-path="url(#top)" opacity=".85"/></g>
+<circle cx="200" cy="200" r="122" fill="url(#sp)" mask="url(#stripes)"/>
+<g transform="rotate(-20 200 200)">
+ <ellipse cx="200" cy="200" rx="178" ry="46" fill="none" stroke="#1b0f3b" stroke-width="22" clip-path="url(#bot)"/>
+ <ellipse cx="200" cy="200" rx="178" ry="46" fill="none" stroke="url(#or)" stroke-width="9" clip-path="url(#bot)"/>
+</g>
+<g fill="#ffe08a"><path d="M330 72 L336 88 L352 94 L336 100 L330 116 L324 100 L308 94 L324 88Z"/><path d="M78 318 L82 328 L92 332 L82 336 L78 346 L74 336 L64 332 L74 328Z" opacity=".8"/><circle cx="96" cy="92" r="4" opacity=".7"/></g>
+</svg>
