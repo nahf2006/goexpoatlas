@@ -499,7 +499,14 @@ function exploreView(){
   const on=(id,ev,f)=>document.getElementById(id).addEventListener(ev,e=>{f(e.target);EXQ.n=30;draw()});
   on('xq','input',e=>EXQ.q=e.value);on('xt','change',e=>EXQ.ti=+e.value);on('xm','change',e=>EXQ.m=e.value);on('xc','change',e=>EXQ.c=e.value);on('xa','change',e=>EXQ.a=+e.value);on('xo','change',e=>EXQ.o=e.checked);on('xs','change',e=>EXQ.so=e.value);
   document.getElementById('xmore').addEventListener('click',()=>{EXQ.n+=30;draw()});draw()}
-function hit(){try{let v=localStorage.getItem('expoVid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('expoVid',v)}if(location.hostname.endsWith('goexpoatlas.com'))fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname+location.hash,r:document.referrer,v})}).catch(()=>{})}catch(e){}}
+// عدّاد الزوار: ما يسجّل إلا بعد تفاعل أو 5 ثواني والصفحة ظاهرة، ويتجاهل المتصفحات الآلية وزياراتك (?me=1 يستثنيك، ?me=0 يرجّعك)
+let HQ=[],HOK=0,HON=0,HV='';
+function hitSend(p){fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p,r:document.referrer,v:HV})}).catch(()=>{})}
+function hitOpen(){if(HOK)return;HOK=1;HQ.forEach(hitSend);HQ=[]}
+function hit(){try{if(!location.hostname.endsWith('goexpoatlas.com'))return;const s=localStorage,q=location.search;if(/[?&]me=1/.test(q))s.setItem('expoMe','1');if(/[?&]me=0/.test(q))s.removeItem('expoMe');if(s.getItem('expoMe')||navigator.webdriver)return;
+  if(!HV){HV=s.getItem('expoVid');if(!HV){HV=Math.random().toString(36).slice(2)+Date.now().toString(36);s.setItem('expoVid',HV)}}
+  const p=location.pathname+location.hash;if(HOK){hitSend(p);return}HQ.push(p);
+  if(!HON){HON=1;['pointerdown','scroll','keydown','touchstart'].forEach(e=>addEventListener(e,hitOpen,{once:true,passive:true}));let t=0;const i=setInterval(()=>{if(HOK)clearInterval(i);else if(document.visibilityState==='visible'&&++t>=5){clearInterval(i);hitOpen()}},1000)}}catch(e){}}
 function route(){const h=location.hash.slice(1);let m;hit();document.getElementById('chat').classList.remove('on');
   if(h==='join')joinView();
   else if(h==='explore')exploreView();
