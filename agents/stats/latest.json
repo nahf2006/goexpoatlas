@@ -1,0 +1,233 @@
+{
+ "for_day": "2026-12-03",
+ "fetched_at_utc": "2026-12-03T23:43:26Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-03",
+   "views": 46,
+   "visitors": 29,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 24,
+     "views": 26
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 14
+    },
+    {
+     "country": "JP",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "CA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "IN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "HK",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 9
+    },
+    {
+     "path": "/#f-saudi-stitch-and-tex-2026-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/#c-uz",
+     "views": 2
+    },
+    {
+     "path": "/fairs/festival-du-livre-de-paris-2027-paris/",
+     "views": 1
+    },
+    {
+     "path": "/#c-ma-cas",
+     "views": 1
+    },
+    {
+     "path": "/fairs/artigiano-in-fiera-2026-milan/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/semicon-southeast-asia-2027-kuala-lumpur/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/riyadh-international-book-fair-2026-riyadh/",
+     "views": 1
+    },
+    {
+     "path": "/#c-sa",
+     "views": 1
+    },
+    {
+     "path": "/country/hu/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 27
+    },
+    {
+     "source": "google.com",
+     "visitors": 2
+    },
+    {
+     "source": "google.com.hk",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 823
+  },
+  "day_before": {
+   "day": "2026-12-02",
+   "views": 729,
+   "visitors": 713,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 711,
+     "views": 727
+    },
+    {
+     "country": "BR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TW",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 6
+    },
+    {
+     "path": "/country/kh/",
+     "views": 3
+    },
+    {
+     "path": "/country/sa/",
+     "views": 3
+    },
+    {
+     "path": "/guide/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/indo-defence-2027-expo-and-forum-tangerang/",
+     "views": 3
+    },
+    {
+     "path": "/country/kr/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/salone-internazionale-del-mobile-2027-milan/",
+     "views": 3
+    },
+    {
+     "path": "/industry/automotive/",
+     "views": 3
+    },
+    {
+     "path": "/country/ae/",
+     "views": 3
+    },
+    {
+     "path": "/country/gb/",
+     "views": 3
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 713
+    }
+   ],
+   "total_all_time": 823
+  },
+  "today_so_far": {
+   "day": "2026-12-04",
+   "views": 9,
+   "visitors": 9,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 9,
+     "views": 9
+    }
+   ],
+   "pages": [
+    {
+     "path": "/city/rak/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/crufts-2027-birmingham/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/semicon-taiwan-2027-taipei/",
+     "views": 1
+    },
+    {
+     "path": "/city/ebl/",
+     "views": 1
+    },
+    {
+     "path": "/country/gr/",
+     "views": 1
+    },
+    {
+     "path": "/country/tz/",
+     "views": 1
+    },
+    {
+     "path": "/country/ma/",
+     "views": 1
+    },
+    {
+     "path": "/country/mo/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/fehova-2027-fishing-hunting-and-arms-international-exhibition-budapest/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 9
+    }
+   ],
+   "total_all_time": 823
+  }
+ }
+}
