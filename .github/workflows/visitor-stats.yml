@@ -1,0 +1,56 @@
+# يحفظ إحصائيات الزوار في المستودع كل ليلة، عشان وكيل «عدّاد الزوار» يقرأها من هنا بدل ما يفتح الموقع
+# Saves the visitor stats into the repo nightly so the visitor-counter agent can read them without web access.
+name: Save visitor stats
+
+on:
+  schedule:
+    - cron: '5 21 * * *'    # 00:05 Riyadh — right after the day ends
+    - cron: '25 21 * * *'   # 00:25 Riyadh — backup run in case the first is delayed or fails
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitor-stats
+  cancel-in-progress: false
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Fetch stats
+        run: |
+          mkdir -p agents/stats
+          ok=0
+          for i in 1 2 3 4 5; do
+            if curl -sf --max-time 30 https://goexpoatlas.com/api/stats -o /tmp/stats.json && python3 -c "import json; json.load(open('/tmp/stats.json'))"; then ok=1; break; fi
+            sleep 20
+          done
+          [ "$ok" = 1 ] || { echo "could not fetch stats"; exit 1; }
+          DAY=$(TZ=Asia/Riyadh date -d yesterday +%F)
+          python3 - "$DAY" <<'EOF'
+          import json, sys, datetime
+          day = sys.argv[1]
+          data = json.load(open('/tmp/stats.json'))
+          out = {"for_day": day, "fetched_at_utc": datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ'), "stats": data}
+          s = json.dumps(out, ensure_ascii=False, indent=1)
+          open('agents/stats/latest.json', 'w').write(s)
+          open(f'agents/stats/{day}.json', 'w').write(s)
+          EOF
+      - name: Commit
+        run: |
+          git config user.name "expo-atlas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add agents/stats
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "عدّاد الزوار: حفظ إحصائيات $(TZ=Asia/Riyadh date -d yesterday +%F)"
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+            sleep 10
+          done
+          [ "$ok" = 1 ] || exit 1
