@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beef-australia-2027-rockhampton@goexpoatlas.com
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270509
+SUMMARY:Beef Australia 2027
+LOCATION:Rockhampton Showgrounds\, Rockhampton\, Australia
+URL:https://goexpoatlas.com/fairs/beef-australia-2027-rockhampton/
+DESCRIPTION:Australia's national beef industry exposition in Rockhampton: 
+ a week-long event with cattle judging\, a large trade fair and industry s
+ eminars. — https://goexpoatlas.com/fairs/beef-australia-2027-rockhampto
+ n/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:osaka-motorcycle-show-2027-osaka@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:Osaka Motorcycle Show 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/osaka-motorcycle-show-2027-osaka/
+DESCRIPTION:Western Japan's main motorcycle show at INTEX Osaka\, held a w
+ eek before the Tokyo show\, with an outdoor area for demos and test exper
+ iences. — https://goexpoatlas.com/fairs/osaka-motorcycle-show-2027-osak
+ a/
+END:VEVENT
+END:VCALENDAR

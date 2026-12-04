@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aplf-leather-and-materials-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:APLF Leather & Materials+ 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/aplf-leather-and-materials-2027-hong-kon
+ g/
+DESCRIPTION:Asia Pacific Leather Fair for leather and materials for footwe
+ ar and bags\, held together with the Fashion Access bags and accessories 
+ fair. — https://goexpoatlas.com/fairs/aplf-leather-and-materials-2027-h
+ ong-kong/
+END:VEVENT
+END:VCALENDAR

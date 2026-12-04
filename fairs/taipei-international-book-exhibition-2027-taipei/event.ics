@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taipei-international-book-exhibition-2027-taipei@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270222
+SUMMARY:Taipei International Book Exhibition 2027
+LOCATION:Taipei World Trade Center (TWTC) Exhibition Hall 1\, Taipei\, Tai
+ wan
+URL:https://goexpoatlas.com/fairs/taipei-international-book-exhibition-202
+ 7-taipei/
+DESCRIPTION:Taiwan's largest book fair\, held in TWTC Hall 1\; Czechia is 
+ Guest of Honour for the 2027 edition. — https://goexpoatlas.com/fairs/t
+ aipei-international-book-exhibition-2027-taipei/
+END:VEVENT
+END:VCALENDAR

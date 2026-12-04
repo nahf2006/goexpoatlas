@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:brisbane-truck-show-2027-brisbane@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:Brisbane Truck Show 2027
+LOCATION:Brisbane Convention & Exhibition Centre\, Brisbane\, Australia
+URL:https://goexpoatlas.com/fairs/brisbane-truck-show-2027-brisbane/
+DESCRIPTION:Australia's largest heavy-vehicle and truck exhibition\, held 
+ every two years across all three levels of the Brisbane Convention & Exhi
+ bition Centre. — https://goexpoatlas.com/fairs/brisbane-truck-show-2027
+ -brisbane/
+END:VEVENT
+END:VCALENDAR

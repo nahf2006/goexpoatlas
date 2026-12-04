@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seoul-living-design-fair-2027-seoul@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:Seoul Living Design Fair 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/seoul-living-design-fair-2027-seoul/
+DESCRIPTION:Korea's leading lifestyle and interior design fair\, filling a
+ ll of COEX's halls with furniture\, decor and tableware from Korean and i
+ nternational brands. — https://goexpoatlas.com/fairs/seoul-living-desig
+ n-fair-2027-seoul/
+END:VEVENT
+END:VCALENDAR

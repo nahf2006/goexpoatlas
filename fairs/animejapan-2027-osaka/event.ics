@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:animejapan-2027-osaka@goexpoatlas.com
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:AnimeJapan 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/animejapan-2027-osaka/
+DESCRIPTION:Japan's largest anime event moves from Tokyo to INTEX Osaka fo
+ r the first time in 2027\, with studio and publisher booths and new-title
+  showcases for fans\; business days run alongside. — https://goexpoatla
+ s.com/fairs/animejapan-2027-osaka/
+END:VEVENT
+END:VCALENDAR

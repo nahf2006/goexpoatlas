@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intertextile-shanghai-home-textiles-spring-edition-2027-shanghai@goexp
+ oatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Intertextile Shanghai Home Textiles – Spring Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-home-textiles-spri
+ ng-edition-2027-shanghai/
+DESCRIPTION:Spring edition of Intertextile's home-textile fair in Shanghai
+ \, co-located with Intertextile Apparel Fabrics at NECC. — https://goex
+ poatlas.com/fairs/intertextile-shanghai-home-textiles-spring-edition-2027
+ -shanghai/
+END:VEVENT
+END:VCALENDAR

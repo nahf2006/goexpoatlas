@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:education-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Education Korea 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/education-korea-2027-seoul/
+DESCRIPTION:Korea's largest education fair\, held each January at COEX\, s
+ howing edtech\, digital content and school equipment to teachers and admi
+ nistrators. — https://goexpoatlas.com/fairs/education-korea-2027-seoul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:guangzhou-international-lighting-exhibition-gile-2027-guangzhou@goexpo
+ atlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:Guangzhou International Lighting Exhibition (GILE) 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/guangzhou-international-lighting-exhibit
+ ion-gile-2027-guangzhou/
+DESCRIPTION:Messe Frankfurt's Guangzhou lighting fair covering LED\, smart
+  lighting and building technology\, held at the Canton Fair Complex toget
+ her with GEBT. — https://goexpoatlas.com/fairs/guangzhou-international-
+ lighting-exhibition-gile-2027-guangzhou/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interzum-guangzhou-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270401
+SUMMARY:interzum guangzhou 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/interzum-guangzhou-2027-guangzhou/
+DESCRIPTION:Asia's leading fair for woodworking machinery\, furniture prod
+ uction components and upholstery materials\, held alongside CIFF Phase 2 
+ at the Canton Fair Complex. — https://goexpoatlas.com/fairs/interzum-gu
+ angzhou-2027-guangzhou/
+END:VEVENT
+END:VCALENDAR

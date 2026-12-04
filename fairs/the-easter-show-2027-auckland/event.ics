@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-easter-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270330
+SUMMARY:The Easter Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/the-easter-show-2027-auckland/
+DESCRIPTION:Auckland's traditional Easter show (formerly the Royal Easter 
+ Show) at Auckland Showgrounds\, with an exhibitor market\, farmyard anima
+ ls\, art exhibition\, food and carnival. — https://goexpoatlas.com/fair
+ s/the-easter-show-2027-auckland/
+END:VEVENT
+END:VCALENDAR

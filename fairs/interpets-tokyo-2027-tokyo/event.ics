@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interpets-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Interpets Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interpets-tokyo-2027-tokyo/
+DESCRIPTION:Japan's largest international pet-industry fair\, run by Messe
+  Frankfurt\; the first day is trade-only and the remaining three days are
+  open to the public. — https://goexpoatlas.com/fairs/interpets-tokyo-20
+ 27-tokyo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medical-japan-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:MEDICAL JAPAN TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/medical-japan-tokyo-2027-tokyo/
+DESCRIPTION:Comprehensive Japanese trade show for healthcare\, bringing to
+ gether hospital suppliers\, medical devices\, elderly-care services and p
+ harmacy\; the 2027 edition moves to Tokyo Big Sight. — https://goexpoat
+ las.com/fairs/medical-japan-tokyo-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

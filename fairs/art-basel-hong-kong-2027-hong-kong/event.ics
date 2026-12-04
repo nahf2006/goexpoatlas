@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-basel-hong-kong-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Art Basel Hong Kong 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/art-basel-hong-kong-2027-hong-kong/
+DESCRIPTION:Asia's leading international art fair with 232 galleries\; pre
+ view days are March 23–24\, with the main show running March 25–27. 
+ — https://goexpoatlas.com/fairs/art-basel-hong-kong-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

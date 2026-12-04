@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:melbourne-international-coffee-expo-mice-2027-melbourne@goexpoatlas.co
+ m
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Melbourne International Coffee Expo (MICE) 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/melbourne-international-coffee-expo-mice
+ -2027-melbourne/
+DESCRIPTION:Asia-Pacific's leading coffee trade expo bringing together roa
+ sters\, baristas\, producers and café owners\, with competitions\, a Tri
+ p to Origin feature and café-owner education. — https://goexpoatlas.co
+ m/fairs/melbourne-international-coffee-expo-mice-2027-melbourne/
+END:VEVENT
+END:VCALENDAR

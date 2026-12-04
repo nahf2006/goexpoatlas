@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-expo-2027-ulaanbaatar@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Beauty Expo 2027
+LOCATION:Buyant Ukhaa Sport Palace\, Ulaanbaatar\, Mongolia
+URL:https://goexpoatlas.com/fairs/beauty-expo-2027-ulaanbaatar/
+DESCRIPTION:Mongolia's sixth beauty and cosmetics fair\, bringing local an
+ d international brands together with B2B meetings\, product presentations
+  and training sessions at the Buyant-Ukhaa Sports Palace. — https://goe
+ xpoatlas.com/fairs/beauty-expo-2027-ulaanbaatar/
+END:VEVENT
+END:VCALENDAR

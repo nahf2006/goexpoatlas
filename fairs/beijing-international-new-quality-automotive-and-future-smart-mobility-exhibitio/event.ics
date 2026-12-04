@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beijing-international-new-quality-automotive-and-future-smart-mobility
+ -exhibitio@goexpoatlas.com
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270406
+SUMMARY:Beijing International New-Quality Automotive & Future Smart Mobili
+ ty Exhibition (Beijing Auto Show) 2027
+LOCATION:China International Exhibition Center (Shunyi Hall)\, Beijing\, B
+ eijing\, China
+URL:https://goexpoatlas.com/fairs/beijing-international-new-quality-automo
+ tive-and-future-smart-mobility-exhibitio/
+DESCRIPTION:Beijing auto and smart mobility show\; public days from 31 Mar
+ ch. — https://goexpoatlas.com/fairs/beijing-international-new-quality-a
+ utomotive-and-future-smart-mobility-exhibitio/
+END:VEVENT
+END:VCALENDAR

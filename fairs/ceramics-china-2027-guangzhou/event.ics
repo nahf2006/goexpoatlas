@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ceramics-china-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Ceramics China 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/ceramics-china-2027-guangzhou/
+DESCRIPTION:China's leading ceramics-industry technology fair in Guangzhou
+ \, covering tile and sanitaryware production lines\, kilns\, glazes and r
+ aw materials. — https://goexpoatlas.com/fairs/ceramics-china-2027-guang
+ zhou/
+END:VEVENT
+END:VCALENDAR

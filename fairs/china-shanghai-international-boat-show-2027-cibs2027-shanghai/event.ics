@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-shanghai-international-boat-show-2027-cibs2027-shanghai@goexpoat
+ las.com
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+SUMMARY:China (Shanghai) International Boat Show 2027 (CIBS2027)
+LOCATION:Shanghai World Expo Exhibition & Convention Center\, Shanghai\, C
+ hina
+URL:https://goexpoatlas.com/fairs/china-shanghai-international-boat-show-2
+ 027-cibs2027-shanghai/
+DESCRIPTION:30th China (Shanghai) International Boat Show with the Shangha
+ i International Workboat Show\, China's main event for yachts\, leisure b
+ oats and marine equipment. — https://goexpoatlas.com/fairs/china-shangh
+ ai-international-boat-show-2027-cibs2027-shanghai/
+END:VEVENT
+END:VCALENDAR

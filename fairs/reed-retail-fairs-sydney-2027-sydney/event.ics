@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reed-retail-fairs-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+SUMMARY:Reed Retail Fairs Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/reed-retail-fairs-sydney-2027-sydney/
+DESCRIPTION:Trade-only retail sourcing fair (formerly Reed Gift Fairs) whe
+ re retail buyers meet hundreds of wholesale suppliers across seven catego
+ ries from gifts and homewares to fashion and pet lifestyle. — https://g
+ oexpoatlas.com/fairs/reed-retail-fairs-sydney-2027-sydney/
+END:VEVENT
+END:VCALENDAR

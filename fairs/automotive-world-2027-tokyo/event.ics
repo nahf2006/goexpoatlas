@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automotive-world-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:AUTOMOTIVE WORLD 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/automotive-world-2027-tokyo/
+DESCRIPTION:RX Japan's show for advanced automotive technology\, co-locate
+ d with NEPCON JAPAN\, covering EVs\, autonomous driving\, vehicle electro
+ nics and lightweighting. — https://goexpoatlas.com/fairs/automotive-wor
+ ld-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

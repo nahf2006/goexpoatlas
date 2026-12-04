@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:northland-field-days-2027-dargaville@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Northland Field Days 2027
+LOCATION:Northland Field Days Site\, Awakino Point\, Dargaville\, New Zeal
+ and
+URL:https://goexpoatlas.com/fairs/northland-field-days-2027-dargaville/
+DESCRIPTION:Northland's main annual agricultural field days near Dargavill
+ e\, showcasing machinery\, equipment and services for farmers. — https:
+ //goexpoatlas.com/fairs/northland-field-days-2027-dargaville/
+END:VEVENT
+END:VCALENDAR
