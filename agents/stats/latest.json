@@ -1,8 +1,103 @@
 {
- "for_day": "2026-12-03",
- "fetched_at_utc": "2026-12-03T23:43:26Z",
+ "for_day": "2026-12-04",
+ "fetched_at_utc": "2026-12-04T21:51:35Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-04",
+   "views": 152,
+   "visitors": 130,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 122,
+     "views": 126
+    },
+    {
+     "country": "IN",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "AE",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 17
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "ES",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "PK",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 8
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 4
+    },
+    {
+     "path": "/#c-sa",
+     "views": 3
+    },
+    {
+     "path": "/#f-saudi-stitch-and-tex-2026-riyadh",
+     "views": 3
+    },
+    {
+     "path": "/city/scl/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/woodtech-and-mebelexpo-uzbekistan-2027-tashkent/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/warsaw-food-expo-2027-warsaw/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/semicon-taiwan-2027-taipei/",
+     "views": 2
+    },
+    {
+     "path": "/city/kin/",
+     "views": 2
+    },
+    {
+     "path": "/country/iq/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 123
+    },
+    {
+     "source": "google.com",
+     "visitors": 8
+    }
+   ],
+   "total_all_time": 949
+  },
+  "day_before": {
    "day": "2026-12-03",
    "views": 46,
    "visitors": 29,
@@ -49,11 +144,11 @@
      "views": 9
     },
     {
-     "path": "/#f-saudi-stitch-and-tex-2026-riyadh",
+     "path": "/#c-uz",
      "views": 2
     },
     {
-     "path": "/#c-uz",
+     "path": "/#f-saudi-stitch-and-tex-2026-riyadh",
      "views": 2
     },
     {
@@ -61,11 +156,15 @@
      "views": 1
     },
     {
-     "path": "/#c-ma-cas",
+     "path": "/country/iq/",
      "views": 1
     },
     {
-     "path": "/fairs/artigiano-in-fiera-2026-milan/",
+     "path": "/fairs/expo-2027-belgrade-play-for-humanity-sport-and-music-for-all-belgrade/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/expo-revestir-2027-sao-paulo/",
      "views": 1
     },
     {
@@ -73,15 +172,11 @@
      "views": 1
     },
     {
-     "path": "/fairs/riyadh-international-book-fair-2026-riyadh/",
+     "path": "/fairs/morocco-medical-expo-2027-casablanca/",
      "views": 1
     },
     {
-     "path": "/#c-sa",
-     "views": 1
-    },
-    {
-     "path": "/country/hu/",
+     "path": "/city/maa/",
      "views": 1
     }
    ],
@@ -99,135 +194,56 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 823
-  },
-  "day_before": {
-   "day": "2026-12-02",
-   "views": 729,
-   "visitors": 713,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 711,
-     "views": 727
-    },
-    {
-     "country": "BR",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "TW",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/",
-     "views": 6
-    },
-    {
-     "path": "/country/kh/",
-     "views": 3
-    },
-    {
-     "path": "/country/sa/",
-     "views": 3
-    },
-    {
-     "path": "/guide/",
-     "views": 3
-    },
-    {
-     "path": "/fairs/indo-defence-2027-expo-and-forum-tangerang/",
-     "views": 3
-    },
-    {
-     "path": "/country/kr/",
-     "views": 3
-    },
-    {
-     "path": "/fairs/salone-internazionale-del-mobile-2027-milan/",
-     "views": 3
-    },
-    {
-     "path": "/industry/automotive/",
-     "views": 3
-    },
-    {
-     "path": "/country/ae/",
-     "views": 3
-    },
-    {
-     "path": "/country/gb/",
-     "views": 3
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 713
-    }
-   ],
-   "total_all_time": 823
+   "total_all_time": 949
   },
   "today_so_far": {
-   "day": "2026-12-04",
-   "views": 9,
-   "visitors": 9,
+   "day": "2026-12-05",
+   "views": 7,
+   "visitors": 7,
    "countries": [
     {
      "country": "US",
-     "visitors": 9,
-     "views": 9
+     "visitors": 7,
+     "views": 7
     }
    ],
    "pages": [
     {
-     "path": "/city/rak/",
+     "path": "/fairs/arabplast-2027-dubai/",
      "views": 1
     },
     {
-     "path": "/fairs/crufts-2027-birmingham/",
+     "path": "/fairs/warsaw-pack-2027-warsaw/",
      "views": 1
     },
     {
-     "path": "/fairs/semicon-taiwan-2027-taipei/",
+     "path": "/fairs/automatica-2027-munich/",
      "views": 1
     },
     {
-     "path": "/city/ebl/",
+     "path": "/fairs/eurasia-rail-2027-istanbul/",
      "views": 1
     },
     {
-     "path": "/country/gr/",
+     "path": "/fairs/lamiera-2027-milan/",
      "views": 1
     },
     {
-     "path": "/country/tz/",
+     "path": "/fairs/intersolar-europe-2027-munich/",
      "views": 1
     },
     {
-     "path": "/country/ma/",
-     "views": 1
-    },
-    {
-     "path": "/country/mo/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/fehova-2027-fishing-hunting-and-arms-international-exhibition-budapest/",
+     "path": "/fairs/fidak-2026-foire-internationale-de-dakar-dakar/",
      "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 9
+     "visitors": 7
     }
    ],
-   "total_all_time": 823
+   "total_all_time": 949
   }
  }
 }

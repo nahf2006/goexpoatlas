@@ -1,0 +1,249 @@
+{
+ "for_day": "2026-12-04",
+ "fetched_at_utc": "2026-12-04T21:51:35Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-04",
+   "views": 152,
+   "visitors": 130,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 122,
+     "views": 126
+    },
+    {
+     "country": "IN",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "AE",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 17
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "ES",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "PK",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 8
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 4
+    },
+    {
+     "path": "/#c-sa",
+     "views": 3
+    },
+    {
+     "path": "/#f-saudi-stitch-and-tex-2026-riyadh",
+     "views": 3
+    },
+    {
+     "path": "/city/scl/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/woodtech-and-mebelexpo-uzbekistan-2027-tashkent/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/warsaw-food-expo-2027-warsaw/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/semicon-taiwan-2027-taipei/",
+     "views": 2
+    },
+    {
+     "path": "/city/kin/",
+     "views": 2
+    },
+    {
+     "path": "/country/iq/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 123
+    },
+    {
+     "source": "google.com",
+     "visitors": 8
+    }
+   ],
+   "total_all_time": 949
+  },
+  "day_before": {
+   "day": "2026-12-03",
+   "views": 46,
+   "visitors": 29,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 24,
+     "views": 26
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 14
+    },
+    {
+     "country": "JP",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "CA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "IN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "HK",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 9
+    },
+    {
+     "path": "/#c-uz",
+     "views": 2
+    },
+    {
+     "path": "/#f-saudi-stitch-and-tex-2026-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/fairs/festival-du-livre-de-paris-2027-paris/",
+     "views": 1
+    },
+    {
+     "path": "/country/iq/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/expo-2027-belgrade-play-for-humanity-sport-and-music-for-all-belgrade/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/expo-revestir-2027-sao-paulo/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/semicon-southeast-asia-2027-kuala-lumpur/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/morocco-medical-expo-2027-casablanca/",
+     "views": 1
+    },
+    {
+     "path": "/city/maa/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 27
+    },
+    {
+     "source": "google.com",
+     "visitors": 2
+    },
+    {
+     "source": "google.com.hk",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 949
+  },
+  "today_so_far": {
+   "day": "2026-12-05",
+   "views": 7,
+   "visitors": 7,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 7,
+     "views": 7
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/arabplast-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/warsaw-pack-2027-warsaw/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/automatica-2027-munich/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/eurasia-rail-2027-istanbul/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/lamiera-2027-milan/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/intersolar-europe-2027-munich/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/fidak-2026-foire-internationale-de-dakar-dakar/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 7
+    }
+   ],
+   "total_all_time": 949
+  }
+ }
+}
