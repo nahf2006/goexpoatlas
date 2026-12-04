@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:umami-arena-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:UMAMI Arena 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/umami-arena-2027-lillestr-m/
+DESCRIPTION:Norwegian trade fair for the food and beverage industry aimed 
+ at hospitality\, retail and wholesale buyers — https://goexpoatlas.com/
+ fairs/umami-arena-2027-lillestr-m/
+END:VEVENT
+END:VCALENDAR

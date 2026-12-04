@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atrax-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:ATRAX 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/atrax-2027-istanbul/
+DESCRIPTION:International exhibition for the attractions\, parks\, sports 
+ and leisure industry in Istanbul. — https://goexpoatlas.com/fairs/atrax
+ -2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uganda-pharma-and-healthcare-2027-kampala@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Uganda Pharma & Healthcare 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/uganda-pharma-and-healthcare-2027-kampal
+ a/
+DESCRIPTION:Pharmaceutical\, medical equipment and healthcare exhibition i
+ n Kampala. — https://goexpoatlas.com/fairs/uganda-pharma-and-healthcare
+ -2027-kampala/
+END:VEVENT
+END:VCALENDAR

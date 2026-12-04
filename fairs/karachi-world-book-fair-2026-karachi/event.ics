@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:karachi-world-book-fair-2026-karachi@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261222
+SUMMARY:Karachi World Book Fair 2026
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/karachi-world-book-fair-2026-karachi/
+DESCRIPTION:Pakistan's largest book fair (formerly Karachi International B
+ ook Fair)\, a five-day gathering of local and foreign publishers at Karac
+ hi Expo Centre. — https://goexpoatlas.com/fairs/karachi-world-book-fair
+ -2026-karachi/
+END:VEVENT
+END:VCALENDAR

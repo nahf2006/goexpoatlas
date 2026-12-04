@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-energy-show-canada-2027-calgary@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Global Energy Show Canada 2027
+LOCATION:BMO Centre\, Calgary\, Calgary\, Canada
+URL:https://goexpoatlas.com/fairs/global-energy-show-canada-2027-calgary/
+DESCRIPTION:Canada's leading energy exhibition and conference on oil\, gas
+  and the energy transition. — https://goexpoatlas.com/fairs/global-ener
+ gy-show-canada-2027-calgary/
+END:VEVENT
+END:VCALENDAR

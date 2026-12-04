@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metal-and-steel-middle-east-2027-cairo@goexpoatlas.com
+DTSTAMP:20270904T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:Metal & Steel Middle East 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/metal-and-steel-middle-east-2027-cairo/
+DESCRIPTION:The 15th international metal and steel exhibition in Cairo\, c
+ o-located with FABEX\, GIFA\, METEC\, wire and Tube Middle East Africa. 
+ — https://goexpoatlas.com/fairs/metal-and-steel-middle-east-2027-cairo/
+END:VEVENT
+END:VCALENDAR

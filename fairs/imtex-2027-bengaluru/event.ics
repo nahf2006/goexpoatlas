@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:imtex-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270128
+SUMMARY:IMTEX 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/imtex-2027-bengaluru/
+DESCRIPTION:Major machine-tool and metal-cutting show with digital manufac
+ turing. — https://goexpoatlas.com/fairs/imtex-2027-bengaluru/
+END:VEVENT
+END:VCALENDAR

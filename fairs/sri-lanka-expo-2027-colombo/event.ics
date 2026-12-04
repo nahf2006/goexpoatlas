@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sri-lanka-expo-2027-colombo@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Sri Lanka Expo 2027
+LOCATION:Bandaranaike Memorial International Conference Hall (BMICH)\, Col
+ ombo\, Sri Lanka
+URL:https://goexpoatlas.com/fairs/sri-lanka-expo-2027-colombo/
+DESCRIPTION:Sri Lanka's national export exhibition connecting local export
+ ers with international buyers. — https://goexpoatlas.com/fairs/sri-lank
+ a-expo-2027-colombo/
+END:VEVENT
+END:VCALENDAR

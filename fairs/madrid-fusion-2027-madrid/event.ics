@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:madrid-fusion-2027-madrid@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:Madrid Fusión 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/madrid-fusion-2027-madrid/
+DESCRIPTION:International haute cuisine congress and exhibition\, in its 2
+ 5th edition. — https://goexpoatlas.com/fairs/madrid-fusion-2027-madrid/
+END:VEVENT
+END:VCALENDAR

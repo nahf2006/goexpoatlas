@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:141st-canton-fair-phase-1-guangzhou@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270420
+SUMMARY:141st Canton Fair – Phase 1
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/141st-canton-fair-phase-1-guangzhou/
+DESCRIPTION:Phase 1 of the spring Canton Fair\, China's largest import-exp
+ ort fair. — https://goexpoatlas.com/fairs/141st-canton-fair-phase-1-gua
+ ngzhou/
+END:VEVENT
+END:VCALENDAR

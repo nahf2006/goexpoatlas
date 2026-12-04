@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-robot-exhibition-irex-2027-tokyo@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:International Robot Exhibition (iREX) 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/international-robot-exhibition-irex-2027
+ -tokyo/
+DESCRIPTION:One of the world's largest robot exhibitions\, held every two 
+ years at Tokyo Big Sight. — https://goexpoatlas.com/fairs/international
+ -robot-exhibition-irex-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

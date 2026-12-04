@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:summer-fancy-food-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270725T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270728
+SUMMARY:Summer Fancy Food Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/summer-fancy-food-show-2027-new-york/
+DESCRIPTION:North America's largest specialty food and beverage trade even
+ t. — https://goexpoatlas.com/fairs/summer-fancy-food-show-2027-new-york
+ /
+END:VEVENT
+END:VCALENDAR

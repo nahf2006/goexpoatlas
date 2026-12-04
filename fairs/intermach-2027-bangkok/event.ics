@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intermach-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270516
+SUMMARY:INTERMACH 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/intermach-2027-bangkok/
+DESCRIPTION:International industrial machinery and manufacturing technolog
+ y show for Southeast Asia. — https://goexpoatlas.com/fairs/intermach-20
+ 27-bangkok/
+END:VEVENT
+END:VCALENDAR

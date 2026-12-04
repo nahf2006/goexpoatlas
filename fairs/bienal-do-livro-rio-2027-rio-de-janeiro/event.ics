@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bienal-do-livro-rio-2027-rio-de-janeiro@goexpoatlas.com
+DTSTAMP:20270903T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270913
+SUMMARY:Bienal do Livro Rio 2027
+LOCATION:Rio de Janeiro\, Brazil
+URL:https://goexpoatlas.com/fairs/bienal-do-livro-rio-2027-rio-de-janeiro/
+DESCRIPTION:Brazil's biggest book festival for publishers\, authors and re
+ aders. — https://goexpoatlas.com/fairs/bienal-do-livro-rio-2027-rio-de-
+ janeiro/
+END:VEVENT
+END:VCALENDAR

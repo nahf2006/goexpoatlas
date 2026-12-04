@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:divex-saudi-arabia-2027-jeddah@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:DiveX Saudi Arabia 2027
+LOCATION:Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/divex-saudi-arabia-2027-jeddah/
+DESCRIPTION:DiveX Saudi Arabia 2027 is a Sports & Fitness exhibition in Je
+ ddah\, Saudi Arabia\, from 12 October 2027 to 14 October 2027. — https:
+ //goexpoatlas.com/fairs/divex-saudi-arabia-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

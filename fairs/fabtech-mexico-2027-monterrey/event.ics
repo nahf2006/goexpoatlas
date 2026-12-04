@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fabtech-mexico-2027-monterrey@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:FABTECH Mexico 2027
+LOCATION:Cintermex\, Monterrey\, Monterrey\, Mexico
+URL:https://goexpoatlas.com/fairs/fabtech-mexico-2027-monterrey/
+DESCRIPTION:A leading Mexican trade show for metal forming\, welding and f
+ abrication. — https://goexpoatlas.com/fairs/fabtech-mexico-2027-monterr
+ ey/
+END:VEVENT
+END:VCALENDAR

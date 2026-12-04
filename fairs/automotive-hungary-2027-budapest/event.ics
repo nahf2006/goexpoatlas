@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automotive-hungary-2027-budapest@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:AUTOMOTIVE HUNGARY 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/automotive-hungary-2027-budapest/
+DESCRIPTION:International trade exhibition for automotive industry supplie
+ rs in Budapest\, co-located with Industry Days. — https://goexpoatlas.c
+ om/fairs/automotive-hungary-2027-budapest/
+END:VEVENT
+END:VCALENDAR

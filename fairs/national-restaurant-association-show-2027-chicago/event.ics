@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:national-restaurant-association-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270522T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270526
+SUMMARY:National Restaurant Association Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/national-restaurant-association-show-202
+ 7-chicago/
+DESCRIPTION:The largest US trade show for restaurants\, foodservice equipm
+ ent and hospitality. — https://goexpoatlas.com/fairs/national-restauran
+ t-association-show-2027-chicago/
+END:VEVENT
+END:VCALENDAR

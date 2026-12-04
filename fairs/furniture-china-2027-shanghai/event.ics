@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:furniture-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270912
+SUMMARY:Furniture China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/furniture-china-2027-shanghai/
+DESCRIPTION:China International Furniture Expo with Maison Shanghai\, held
+  across SNIEC and SWEECC in Pudong. — https://goexpoatlas.com/fairs/fur
+ niture-china-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

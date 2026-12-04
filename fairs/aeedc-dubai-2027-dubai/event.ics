@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aeedc-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:AEEDC Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/aeedc-dubai-2027-dubai/
+DESCRIPTION:UAE International Dental Conference & Arab Dental Exhibition\,
+  one of the world's largest annual dental scientific and trade events. 
+ — https://goexpoatlas.com/fairs/aeedc-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

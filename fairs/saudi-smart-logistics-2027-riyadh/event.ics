@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-smart-logistics-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Saudi Smart Logistics 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-smart-logistics-2027-riyadh/
+DESCRIPTION:Saudi Smart Logistics 2027 is an Industry & Trade exhibition i
+ n Riyadh\, Saudi Arabia\, from 26 April 2027 to 29 April 2027 at Riyadh I
+ nternational Convention & Exhibition Center. — https://goexpoatlas.com/
+ fairs/saudi-smart-logistics-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

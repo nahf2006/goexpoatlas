@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whx-nairobi-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:WHX Nairobi 2027
+LOCATION:Kenyatta International Convention Centre (KICC)\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/whx-nairobi-2027-nairobi/
+DESCRIPTION:East Africa's largest healthcare and laboratory exhibition\, f
+ ormerly Medic East Africa. — https://goexpoatlas.com/fairs/whx-nairobi-
+ 2027-nairobi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoagro-2027-san-nicolas-de-los-arroyos@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:Expoagro 2027
+LOCATION:Predio Ferial y Autódromo de San Nicolás\, San Nicolás de los 
+ Arroyos\, Argentina
+URL:https://goexpoatlas.com/fairs/expoagro-2027-san-nicolas-de-los-arroyos
+ /
+DESCRIPTION:Argentina's largest open-field agribusiness show\, featuring f
+ arm machinery\, agtech and international business rounds. — https://goe
+ xpoatlas.com/fairs/expoagro-2027-san-nicolas-de-los-arroyos/
+END:VEVENT
+END:VCALENDAR

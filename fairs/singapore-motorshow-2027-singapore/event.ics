@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:singapore-motorshow-2027-singapore@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:Singapore Motorshow 2027
+LOCATION:Suntec Singapore Convention & Exhibition Centre\, Singapore\, Sin
+ gapore
+URL:https://goexpoatlas.com/fairs/singapore-motorshow-2027-singapore/
+DESCRIPTION:Singapore's main consumer motor show\, featuring around 38 bra
+ nds in its 20th edition. — https://goexpoatlas.com/fairs/singapore-moto
+ rshow-2027-singapore/
+END:VEVENT
+END:VCALENDAR

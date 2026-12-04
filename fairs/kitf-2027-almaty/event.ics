@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kitf-2027-almaty@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:KITF 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kitf-2027-almaty/
+DESCRIPTION:Kazakhstan International Tourism & Travel Fair\, Central Asia'
+ s leading B2B meeting point for the travel industry. — https://goexpoat
+ las.com/fairs/kitf-2027-almaty/
+END:VEVENT
+END:VCALENDAR

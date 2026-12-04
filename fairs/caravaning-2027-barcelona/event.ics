@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caravaning-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271016T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271025
+SUMMARY:Caravaning 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/caravaning-2027-barcelona/
+DESCRIPTION:Barcelona's International Caravanning Show for motorhomes\, ca
+ mpervans and outdoor tourism. — https://goexpoatlas.com/fairs/caravanin
+ g-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

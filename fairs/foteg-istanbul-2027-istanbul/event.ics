@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foteg-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:FOTEG Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/foteg-istanbul-2027-istanbul/
+DESCRIPTION:FOTEG Istanbul 2027 is a Food & Beverage exhibition in Istanbu
+ l\, Türkiye\, from 9 June 2027 to 11 June 2027 at Istanbul Expo Center. 
+ — https://goexpoatlas.com/fairs/foteg-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

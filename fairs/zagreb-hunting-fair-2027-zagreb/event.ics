@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zagreb-hunting-fair-2027-zagreb@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Zagreb Hunting Fair 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/zagreb-hunting-fair-2027-zagreb/
+DESCRIPTION:Hunting and fishing fair at Zagreb Fair\, in its first edition
+  with its own dedicated dates. — https://goexpoatlas.com/fairs/zagreb-h
+ unting-fair-2027-zagreb/
+END:VEVENT
+END:VCALENDAR

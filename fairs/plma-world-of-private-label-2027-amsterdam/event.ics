@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plma-world-of-private-label-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:PLMA World of Private Label 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/plma-world-of-private-label-2027-amsterd
+ am/
+DESCRIPTION:The world's largest private label trade show\, connecting reta
+ ilers with manufacturers. — https://goexpoatlas.com/fairs/plma-world-of
+ -private-label-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

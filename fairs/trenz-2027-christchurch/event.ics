@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:trenz-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:TRENZ 2027
+LOCATION:Te Pae Christchurch Convention Centre\, Christchurch\, New Zealan
+ d
+URL:https://goexpoatlas.com/fairs/trenz-2027-christchurch/
+DESCRIPTION:New Zealand's largest international tourism business event\, m
+ atching overseas travel buyers with local operators in pre-scheduled meet
+ ings. — https://goexpoatlas.com/fairs/trenz-2027-christchurch/
+END:VEVENT
+END:VCALENDAR

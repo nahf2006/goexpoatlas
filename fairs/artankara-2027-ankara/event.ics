@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:artankara-2027-ankara@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:ARTANKARA 2027
+LOCATION:ATO Congresium Ankara\, Ankara\, Türkiye
+URL:https://goexpoatlas.com/fairs/artankara-2027-ankara/
+DESCRIPTION:International contemporary art fair in Ankara — https://goex
+ poatlas.com/fairs/artankara-2027-ankara/
+END:VEVENT
+END:VCALENDAR

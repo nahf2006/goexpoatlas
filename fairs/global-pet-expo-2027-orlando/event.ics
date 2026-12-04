@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-pet-expo-2027-orlando@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Global Pet Expo 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/global-pet-expo-2027-orlando/
+DESCRIPTION:America's largest annual pet products trade show\, open only t
+ o retailers\, distributors and industry buyers. — https://goexpoatlas.c
+ om/fairs/global-pet-expo-2027-orlando/
+END:VEVENT
+END:VCALENDAR

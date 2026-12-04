@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rax-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:RAX 2027
+LOCATION:Expo Tel Aviv (Israel Trade Fairs & Convention Center)\, Tel Aviv
+ \, Israel
+URL:https://goexpoatlas.com/fairs/rax-2027-tel-aviv/
+DESCRIPTION:Biennial trade fair for electrical engineering\, automation an
+ d energy efficiency. — https://goexpoatlas.com/fairs/rax-2027-tel-aviv/
+END:VEVENT
+END:VCALENDAR

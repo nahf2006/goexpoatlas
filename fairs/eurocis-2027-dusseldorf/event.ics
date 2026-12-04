@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eurocis-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:EuroCIS 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/eurocis-2027-dusseldorf/
+DESCRIPTION:The leading trade fair for retail technology. — https://goex
+ poatlas.com/fairs/eurocis-2027-dusseldorf/
+END:VEVENT
+END:VCALENDAR

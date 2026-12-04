@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kyrgyzbuild-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:KyrgyzBuild 2027
+LOCATION:Arena of KSAPES\, Bishkek\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/kyrgyzbuild-2027-bishkek/
+DESCRIPTION:Kyrgyzstan's main specialised construction exhibition — http
+ s://goexpoatlas.com/fairs/kyrgyzbuild-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

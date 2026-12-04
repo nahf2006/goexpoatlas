@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fiji-tourism-exchange-2027-nadi@goexpoatlas.com
+DTSTAMP:20270507T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270509
+SUMMARY:Fiji Tourism Exchange 2027
+LOCATION:Nadi\, Fiji
+URL:https://goexpoatlas.com/fairs/fiji-tourism-exchange-2027-nadi/
+DESCRIPTION:Tourism Fiji's trade exchange where Fijian tourism operators m
+ eet international buyers and media. — https://goexpoatlas.com/fairs/fij
+ i-tourism-exchange-2027-nadi/
+END:VEVENT
+END:VCALENDAR

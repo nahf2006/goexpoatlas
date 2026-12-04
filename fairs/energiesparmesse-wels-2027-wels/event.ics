@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:energiesparmesse-wels-2027-wels@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:Energiesparmesse Wels 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/energiesparmesse-wels-2027-wels/
+DESCRIPTION:One of Europe's largest energy-efficiency and building fairs\,
+  with two trade days followed by three public days. — https://goexpoatl
+ as.com/fairs/energiesparmesse-wels-2027-wels/
+END:VEVENT
+END:VCALENDAR

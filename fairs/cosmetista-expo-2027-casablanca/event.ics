@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmetista-expo-2027-casablanca@goexpoatlas.com
+DTSTAMP:20271016T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271020
+SUMMARY:Cosmetista Expo 2027
+LOCATION:Foire Internationale de Casablanca (OFEC)\, Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/cosmetista-expo-2027-casablanca/
+DESCRIPTION:Cosmetista Expo North & West Africa\, Casablanca's beauty trad
+ e show\, in its 10th edition. — https://goexpoatlas.com/fairs/cosmetist
+ a-expo-2027-casablanca/
+END:VEVENT
+END:VCALENDAR

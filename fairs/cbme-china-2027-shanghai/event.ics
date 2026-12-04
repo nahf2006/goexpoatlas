@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cbme-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:CBME China 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/cbme-china-2027-shanghai/
+DESCRIPTION:Shanghai international trade fair for children\, baby and mate
+ rnity products. — https://goexpoatlas.com/fairs/cbme-china-2027-shangha
+ i/
+END:VEVENT
+END:VCALENDAR

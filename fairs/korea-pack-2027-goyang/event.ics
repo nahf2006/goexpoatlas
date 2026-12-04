@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:korea-pack-2027-goyang@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:KOREA PACK 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-pack-2027-goyang/
+DESCRIPTION:Korea's international packaging exhibition at KINTEX\, held wi
+ thin a joint industry week alongside chemicals\, lab\, pharma and logisti
+ cs shows. — https://goexpoatlas.com/fairs/korea-pack-2027-goyang/
+END:VEVENT
+END:VCALENDAR

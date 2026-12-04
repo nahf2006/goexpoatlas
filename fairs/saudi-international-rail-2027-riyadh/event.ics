@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-international-rail-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271107T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271109
+SUMMARY:Saudi International Rail 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-international-rail-2027-riyadh/
+DESCRIPTION:Saudi International Rail 2027 is an Industry & Trade exhibitio
+ n in Riyadh\, Saudi Arabia\, from 7 November 2027 to 8 November 2027 at R
+ iyadh Front Exhibition & Conference Center. — https://goexpoatlas.com/f
+ airs/saudi-international-rail-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

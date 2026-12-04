@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-pack-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Warsaw Pack 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-pack-2027-warsaw/
+DESCRIPTION:Packaging technology trade fair in Warsaw — https://goexpoat
+ las.com/fairs/warsaw-pack-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

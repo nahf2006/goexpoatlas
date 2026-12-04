@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:magic-las-vegas-february-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:MAGIC Las Vegas February 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/magic-las-vegas-february-2027-las-vegas/
+DESCRIPTION:Fashion trade event in Las Vegas connecting apparel\, footwear
+  and accessories brands with retail buyers. — https://goexpoatlas.com/f
+ airs/magic-las-vegas-february-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

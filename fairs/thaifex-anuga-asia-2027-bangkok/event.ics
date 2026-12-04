@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:thaifex-anuga-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270530
+SUMMARY:THAIFEX – Anuga Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/thaifex-anuga-asia-2027-bangkok/
+DESCRIPTION:One of Asia's major food and beverage trade fairs. — https:/
+ /goexpoatlas.com/fairs/thaifex-anuga-asia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:myanmar-plas-print-pack-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar Plas Print Pack 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-plas-print-pack-2027-yangon/
+DESCRIPTION:Ninth edition of the international plastics\, rubber\, printin
+ g and packaging industry show in Yangon\, co-organised with the Myanmar P
+ lastic Industries Association. — https://goexpoatlas.com/fairs/myanmar-
+ plas-print-pack-2027-yangon/
+END:VEVENT
+END:VCALENDAR

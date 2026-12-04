@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hvac-r-egypt-expo-2027-cairo@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:HVAC-R Egypt Expo 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/hvac-r-egypt-expo-2027-cairo/
+DESCRIPTION:Cairo trade show for heating\, ventilation\, air conditioning 
+ and refrigeration at Egypt International Exhibition Center. — https://g
+ oexpoatlas.com/fairs/hvac-r-egypt-expo-2027-cairo/
+END:VEVENT
+END:VCALENDAR

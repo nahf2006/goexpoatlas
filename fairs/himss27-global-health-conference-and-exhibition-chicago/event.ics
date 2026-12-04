@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:himss27-global-health-conference-and-exhibition-chicago@goexpoatlas.co
+ m
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:HIMSS27 Global Health Conference & Exhibition
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/himss27-global-health-conference-and-exh
+ ibition-chicago/
+DESCRIPTION:Major health information technology conference and exhibition\
+ , held at McCormick Place\, Chicago. — https://goexpoatlas.com/fairs/hi
+ mss27-global-health-conference-and-exhibition-chicago/
+END:VEVENT
+END:VCALENDAR

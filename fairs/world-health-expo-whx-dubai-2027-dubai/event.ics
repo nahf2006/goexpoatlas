@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-health-expo-whx-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:World Health Expo (WHX) Dubai 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/world-health-expo-whx-dubai-2027-dubai/
+DESCRIPTION:The region's largest healthcare exhibition (formerly Arab Heal
+ th)\, held across Dubai Exhibition Centre at Expo City and Dubai World Tr
+ ade Centre\, which hosts the integrated Labs zone. — https://goexpoatla
+ s.com/fairs/world-health-expo-whx-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

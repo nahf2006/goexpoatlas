@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:semicon-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:SEMICON Korea 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/semicon-korea-2027-seoul/
+DESCRIPTION:Korea's main semiconductor manufacturing and supply-chain trad
+ e show. — https://goexpoatlas.com/fairs/semicon-korea-2027-seoul/
+END:VEVENT
+END:VCALENDAR

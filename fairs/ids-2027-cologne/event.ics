@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ids-2027-cologne@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270321
+SUMMARY:IDS 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/ids-2027-cologne/
+DESCRIPTION:The world's largest international trade fair for dentistry and
+  the dental industry\, held in Cologne every two years. — https://goexp
+ oatlas.com/fairs/ids-2027-cologne/
+END:VEVENT
+END:VCALENDAR

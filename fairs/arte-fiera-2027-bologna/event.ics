@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arte-fiera-2027-bologna@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Arte Fiera 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/arte-fiera-2027-bologna/
+DESCRIPTION:Italy longest-running modern and contemporary art fair\, celeb
+ rating its 50th edition in Bologna. — https://goexpoatlas.com/fairs/art
+ e-fiera-2027-bologna/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plastivision-india-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plastivision India 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/plastivision-india-2027-mumbai/
+DESCRIPTION:India's flagship international plastics exhibition covering ma
+ chinery\, raw materials and finished products. — https://goexpoatlas.co
+ m/fairs/plastivision-india-2027-mumbai/
+END:VEVENT
+END:VCALENDAR

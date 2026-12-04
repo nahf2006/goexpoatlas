@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:construction-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:Construction Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/construction-indonesia-2027-jakarta/
+DESCRIPTION:Construction machinery\, building materials and infrastructure
+  show. — https://goexpoatlas.com/fairs/construction-indonesia-2027-jaka
+ rta/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medical-fair-india-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Medical Fair India 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/medical-fair-india-2027-new-delhi/
+DESCRIPTION:India's leading trade fair for medical devices\, diagnostics a
+ nd hospital equipment. — https://goexpoatlas.com/fairs/medical-fair-ind
+ ia-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR

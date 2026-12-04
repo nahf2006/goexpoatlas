@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:embedded-world-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:embedded world 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/embedded-world-2027-nuremberg/
+DESCRIPTION:Leading international exhibition and conference for embedded s
+ ystems and electronics technology. — https://goexpoatlas.com/fairs/embe
+ dded-world-2027-nuremberg/
+END:VEVENT
+END:VCALENDAR

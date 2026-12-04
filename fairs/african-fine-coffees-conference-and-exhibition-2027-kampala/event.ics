@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:african-fine-coffees-conference-and-exhibition-2027-kampala@goexpoatla
+ s.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:African Fine Coffees Conference & Exhibition 2027
+LOCATION:Speke Resort Munyonyo\, Kampala\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/african-fine-coffees-conference-and-exhi
+ bition-2027-kampala/
+DESCRIPTION:Annual conference and exhibition of Africa's specialty coffee 
+ sector for growers\, roasters and buyers. — https://goexpoatlas.com/fai
+ rs/african-fine-coffees-conference-and-exhibition-2027-kampala/
+END:VEVENT
+END:VCALENDAR

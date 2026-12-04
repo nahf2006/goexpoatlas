@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jewellery-and-bride-arabia-2026-dubai@goexpoatlas.com
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261207
+SUMMARY:Jewellery & Bride Arabia 2026
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/jewellery-and-bride-arabia-2026-dubai/
+DESCRIPTION:Jewellery and bridal fashion show at Dubai World Trade Centre\
+ , bringing together jewellery houses and bridal couturiers. — https://g
+ oexpoatlas.com/fairs/jewellery-and-bride-arabia-2026-dubai/
+END:VEVENT
+END:VCALENDAR

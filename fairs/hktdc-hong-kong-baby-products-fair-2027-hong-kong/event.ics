@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-baby-products-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:HKTDC Hong Kong Baby Products Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-baby-products-fair-2027-
+ hong-kong/
+DESCRIPTION:Sourcing fair for baby and infant products\, held alongside th
+ e toys and stationery fairs. — https://goexpoatlas.com/fairs/hktdc-hong
+ -kong-baby-products-fair-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

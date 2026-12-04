@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-international-de-la-lingerie-2027-paris@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270119
+SUMMARY:Salon International de la Lingerie 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-international-de-la-lingerie-2027-
+ paris/
+DESCRIPTION:The leading international show for lingerie\, swimwear and lou
+ ngewear\, held alongside the Interfilière materials fair. — https://go
+ expoatlas.com/fairs/salon-international-de-la-lingerie-2027-paris/
+END:VEVENT
+END:VCALENDAR

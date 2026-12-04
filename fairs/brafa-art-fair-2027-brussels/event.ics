@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:brafa-art-fair-2027-brussels@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270201
+SUMMARY:BRAFA Art Fair 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/brafa-art-fair-2027-brussels/
+DESCRIPTION:One of Europe's oldest art and antiques fairs\, gathering inte
+ rnational galleries at Brussels Expo. — https://goexpoatlas.com/fairs/b
+ rafa-art-fair-2027-brussels/
+END:VEVENT
+END:VCALENDAR

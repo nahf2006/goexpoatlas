@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-fair-2027-ruokamessut-helsinki@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Food Fair 2027 (Ruokamessut)
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/food-fair-2027-ruokamessut-helsinki/
+DESCRIPTION:Helsinki's consumer food fair showcasing food products\, drink
+ s and cooking demonstrations. — https://goexpoatlas.com/fairs/food-fair
+ -2027-ruokamessut-helsinki/
+END:VEVENT
+END:VCALENDAR

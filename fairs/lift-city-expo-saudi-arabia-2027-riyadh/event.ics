@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lift-city-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Lift City Expo Saudi Arabia 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/lift-city-expo-saudi-arabia-2027-riyadh/
+DESCRIPTION:Lift City Expo Saudi Arabia 2027 is a Real Estate & Constructi
+ on exhibition in Riyadh\, Saudi Arabia\, from 7 September 2027 to 9 Septe
+ mber 2027 at The Arena Riyadh. — https://goexpoatlas.com/fairs/lift-cit
+ y-expo-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

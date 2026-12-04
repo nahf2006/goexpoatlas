@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interop-tokyo-2027-chiba@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Interop Tokyo 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/interop-tokyo-2027-chiba/
+DESCRIPTION:Japan's leading exhibition for networking\, internet and digit
+ al infrastructure technology. — https://goexpoatlas.com/fairs/interop-t
+ okyo-2027-chiba/
+END:VEVENT
+END:VCALENDAR

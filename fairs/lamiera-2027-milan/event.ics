@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lamiera-2027-milan@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:LAMIERA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/lamiera-2027-milan/
+DESCRIPTION:International exhibition of sheet metal forming and cutting ma
+ chinery and technologies. — https://goexpoatlas.com/fairs/lamiera-2027-
+ milan/
+END:VEVENT
+END:VCALENDAR

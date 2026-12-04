@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:royal-queensland-show-ekka-2027-brisbane@goexpoatlas.com
+DTSTAMP:20270807T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270816
+SUMMARY:Royal Queensland Show (Ekka) 2027
+LOCATION:Brisbane Showgrounds\, Brisbane\, Australia
+URL:https://goexpoatlas.com/fairs/royal-queensland-show-ekka-2027-brisbane
+ /
+DESCRIPTION:Queensland's largest annual agricultural and family show\; gat
+ es open 9am daily. — https://goexpoatlas.com/fairs/royal-queensland-sho
+ w-ekka-2027-brisbane/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:achema-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:ACHEMA 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/achema-2027-frankfurt/
+DESCRIPTION:The world's leading show for the process industries in Frankfu
+ rt\, covering chemical engineering\, process technology\, laboratory and 
+ biotech equipment. — https://goexpoatlas.com/fairs/achema-2027-frankfur
+ t/
+END:VEVENT
+END:VCALENDAR

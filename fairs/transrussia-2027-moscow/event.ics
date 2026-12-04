@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:transrussia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:TransRussia 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/transrussia-2027-moscow/
+DESCRIPTION:International exhibition of transport and logistics services i
+ n Moscow. — https://goexpoatlas.com/fairs/transrussia-2027-moscow/
+END:VEVENT
+END:VCALENDAR

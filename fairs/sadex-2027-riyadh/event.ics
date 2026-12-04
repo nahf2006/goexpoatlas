@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sadex-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270628T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:SADEX 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/sadex-2027-riyadh/
+DESCRIPTION:The Saudi Drone Exhibition\, showcasing drone and UAV technolo
+ gies for civil and defence applications. — https://goexpoatlas.com/fair
+ s/sadex-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

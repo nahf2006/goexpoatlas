@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dubai-derma-2027-dubai@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Dubai Derma 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-derma-2027-dubai/
+DESCRIPTION:Dubai World Dermatology & Laser Conference and Exhibition\, on
+ e of the region's leading dermatology and aesthetics events. — https://
+ goexpoatlas.com/fairs/dubai-derma-2027-dubai/
+END:VEVENT
+END:VCALENDAR

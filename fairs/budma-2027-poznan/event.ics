@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:budma-2027-poznan@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:BUDMA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/budma-2027-poznan/
+DESCRIPTION:International construction fair in Poznań — https://goexpoa
+ tlas.com/fairs/budma-2027-poznan/
+END:VEVENT
+END:VCALENDAR

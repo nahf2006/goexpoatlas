@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:power-and-energy-africa-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Power & Energy Africa Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/power-and-energy-africa-kenya-2027-nairo
+ bi/
+DESCRIPTION:Trade show for power generation\, transmission and renewable e
+ nergy in East Africa. — https://goexpoatlas.com/fairs/power-and-energy-
+ africa-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

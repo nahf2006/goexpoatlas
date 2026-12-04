@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kyrgyztranslogistic-2027-bishkek@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:KyrgyzTransLogistic 2027
+LOCATION:Bishkek Sports Palace\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/kyrgyztranslogistic-2027-bishkek/
+DESCRIPTION:Kyrgyzstan transport and logistics exhibition — https://goex
+ poatlas.com/fairs/kyrgyztranslogistic-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

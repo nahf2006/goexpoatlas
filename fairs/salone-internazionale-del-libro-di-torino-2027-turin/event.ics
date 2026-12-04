@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salone-internazionale-del-libro-di-torino-2027-turin@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270518
+SUMMARY:Salone Internazionale del Libro di Torino 2027
+LOCATION:Turin\, Italy
+URL:https://goexpoatlas.com/fairs/salone-internazionale-del-libro-di-torin
+ o-2027-turin/
+DESCRIPTION:Italy's largest book fair\, held every year in Turin. — http
+ s://goexpoatlas.com/fairs/salone-internazionale-del-libro-di-torino-2027-
+ turin/
+END:VEVENT
+END:VCALENDAR

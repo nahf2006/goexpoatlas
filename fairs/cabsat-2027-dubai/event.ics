@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cabsat-2027-dubai@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:CABSAT 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/cabsat-2027-dubai/
+DESCRIPTION:CABSAT\, the broadcast\, media and satellite show\, co-located
+  with SATEXPO at Dubai Exhibition Centre. — https://goexpoatlas.com/fai
+ rs/cabsat-2027-dubai/
+END:VEVENT
+END:VCALENDAR

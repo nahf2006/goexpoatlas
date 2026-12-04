@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aerospace-meetings-casablanca-2027-casablanca@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Aerospace Meetings Casablanca 2027
+LOCATION:Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/aerospace-meetings-casablanca-2027-casab
+ lanca/
+DESCRIPTION:Biennial B2B convention and exhibition for the aerospace\, spa
+ ce and defence industries. — https://goexpoatlas.com/fairs/aerospace-me
+ etings-casablanca-2027-casablanca/
+END:VEVENT
+END:VCALENDAR

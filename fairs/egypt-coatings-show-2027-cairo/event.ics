@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:egypt-coatings-show-2027-cairo@goexpoatlas.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:Egypt Coatings Show 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/egypt-coatings-show-2027-cairo/
+DESCRIPTION:Specialised exhibition for the paints\, coatings and raw-mater
+ ials industry in Egypt and North Africa. — https://goexpoatlas.com/fair
+ s/egypt-coatings-show-2027-cairo/
+END:VEVENT
+END:VCALENDAR

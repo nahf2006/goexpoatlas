@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horeca-kuwait-2027-kuwait-city@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:HORECA Kuwait 2027
+LOCATION:Kuwait International Fairground\, Mishref\, Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/horeca-kuwait-2027-kuwait-city/
+DESCRIPTION:Kuwait's hotel\, restaurant and catering show for food\, kitch
+ en-equipment and hospitality suppliers. — https://goexpoatlas.com/fairs
+ /horeca-kuwait-2027-kuwait-city/
+END:VEVENT
+END:VCALENDAR

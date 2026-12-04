@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kids-india-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Kids India 2027
+LOCATION:Jio World Convention Centre\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/kids-india-2027-mumbai/
+DESCRIPTION:B2B toy and kids-products fair run by the Indian arm of Spielw
+ arenmesse. — https://goexpoatlas.com/fairs/kids-india-2027-mumbai/
+END:VEVENT
+END:VCALENDAR

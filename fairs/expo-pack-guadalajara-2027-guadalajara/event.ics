@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-pack-guadalajara-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:EXPO PACK Guadalajara 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-pack-guadalajara-2027-guadalajara/
+DESCRIPTION:Latin America's leading packaging and processing show\, held i
+ n Guadalajara and alternating with the Mexico City edition. — https://g
+ oexpoatlas.com/fairs/expo-pack-guadalajara-2027-guadalajara/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:las-vegas-market-winter-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270129
+SUMMARY:Las Vegas Market Winter 2027
+LOCATION:World Market Center Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/las-vegas-market-winter-2027-las-vegas/
+DESCRIPTION:A comprehensive furniture\, home decor and gift trade market a
+ t World Market Center Las Vegas for professional buyers. — https://goex
+ poatlas.com/fairs/las-vegas-market-winter-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

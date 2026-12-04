@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jec-world-2027-paris@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:JEC World 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/jec-world-2027-paris/
+DESCRIPTION:The world's leading trade show for composite materials and the
+ ir applications in Paris. — https://goexpoatlas.com/fairs/jec-world-202
+ 7-paris/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-fair-ljubljana-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Home Fair Ljubljana 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/home-fair-ljubljana-2027-ljubljana/
+DESCRIPTION:Ljubljana fair for home goods and services — https://goexpoa
+ tlas.com/fairs/home-fair-ljubljana-2027-ljubljana/
+END:VEVENT
+END:VCALENDAR

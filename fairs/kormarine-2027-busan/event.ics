@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kormarine-2027-busan@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:KORMARINE 2027
+LOCATION:BEXCO Busan\, Busan\, South Korea
+URL:https://goexpoatlas.com/fairs/kormarine-2027-busan/
+DESCRIPTION:Biennial international shipbuilding and marine industry exhibi
+ tion in Busan\, one of Asia's largest in the sector. — https://goexpoat
+ las.com/fairs/kormarine-2027-busan/
+END:VEVENT
+END:VCALENDAR

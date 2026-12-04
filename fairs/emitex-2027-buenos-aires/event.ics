@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emitex-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Emitex 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/emitex-2027-buenos-aires/
+DESCRIPTION:Trade fair for embroidery\, printing\, fashion design and garm
+ ent technology\, marking its 30th edition in Buenos Aires. — https://go
+ expoatlas.com/fairs/emitex-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-exhibition-of-inventions-geneva-2027-geneva@goexpoatlas.
+ com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270503
+SUMMARY:International Exhibition of Inventions Geneva 2027
+LOCATION:Palexpo Geneva\, Geneva\, Switzerland
+URL:https://goexpoatlas.com/fairs/international-exhibition-of-inventions-g
+ eneva-2027-geneva/
+DESCRIPTION:International inventions fair in Geneva showcasing new innovat
+ ions from inventors\, universities and companies from many countries. —
+  https://goexpoatlas.com/fairs/international-exhibition-of-inventions-gen
+ eva-2027-geneva/
+END:VEVENT
+END:VCALENDAR

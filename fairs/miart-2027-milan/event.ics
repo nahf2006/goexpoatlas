@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:miart-2027-milan@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:miart 2027
+LOCATION:Allianz MiCo Milano\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/miart-2027-milan/
+DESCRIPTION:Milan international modern and contemporary art fair\, renamed
+  miart milano from 2027. — https://goexpoatlas.com/fairs/miart-2027-mil
+ an/
+END:VEVENT
+END:VCALENDAR

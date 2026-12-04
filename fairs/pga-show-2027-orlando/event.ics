@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pga-show-2027-orlando@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:PGA Show 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/pga-show-2027-orlando/
+DESCRIPTION:The golf industry's largest business gathering\, with a Demo D
+ ay. — https://goexpoatlas.com/fairs/pga-show-2027-orlando/
+END:VEVENT
+END:VCALENDAR

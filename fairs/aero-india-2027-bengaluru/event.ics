@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aero-india-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Aero India 2027
+LOCATION:Air Force Station Yelahanka\, Bengaluru\, India
+URL:https://goexpoatlas.com/fairs/aero-india-2027-bengaluru/
+DESCRIPTION:Asia's largest air show and aerospace-defence exhibition. — 
+ https://goexpoatlas.com/fairs/aero-india-2027-bengaluru/
+END:VEVENT
+END:VCALENDAR

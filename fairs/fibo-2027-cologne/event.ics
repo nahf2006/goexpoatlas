@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fibo-2027-cologne@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:FIBO 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/fibo-2027-cologne/
+DESCRIPTION:Leading international trade show for fitness\, wellness and he
+ alth\, held every year in Cologne. — https://goexpoatlas.com/fairs/fibo
+ -2027-cologne/
+END:VEVENT
+END:VCALENDAR

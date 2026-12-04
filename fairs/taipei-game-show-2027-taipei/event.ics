@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taipei-game-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Taipei Game Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-game-show-2027-taipei/
+DESCRIPTION:Taiwan's largest game show\; the B2B zone runs Jan 21–22 and
+  the public zone through Jan 24. — https://goexpoatlas.com/fairs/taipei
+ -game-show-2027-taipei/
+END:VEVENT
+END:VCALENDAR

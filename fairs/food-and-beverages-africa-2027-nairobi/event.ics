@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-and-beverages-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Food & Beverages Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/food-and-beverages-africa-2027-nairobi/
+DESCRIPTION:Trade show for food and beverage products\, processing and pac
+ kaging. — https://goexpoatlas.com/fairs/food-and-beverages-africa-2027-
+ nairobi/
+END:VEVENT
+END:VCALENDAR

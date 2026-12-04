@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automechanika-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:Automechanika Riyadh 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/automechanika-riyadh-2027-riyadh/
+DESCRIPTION:Automotive parts and aftermarket trade show in Riyadh\, part o
+ f the global Automechanika series. Postponed from January to June 2027. 
+ — https://goexpoatlas.com/fairs/automechanika-riyadh-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

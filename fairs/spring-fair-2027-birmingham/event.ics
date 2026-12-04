@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spring-fair-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270211
+SUMMARY:Spring Fair 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/spring-fair-2027-birmingham/
+DESCRIPTION:The UK's leading wholesale gift\, home and lifestyle trade fai
+ r for retail buyers. — https://goexpoatlas.com/fairs/spring-fair-2027-b
+ irmingham/
+END:VEVENT
+END:VCALENDAR

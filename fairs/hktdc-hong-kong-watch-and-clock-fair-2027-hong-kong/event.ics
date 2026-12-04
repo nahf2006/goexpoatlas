@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-watch-and-clock-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270912
+SUMMARY:HKTDC Hong Kong Watch & Clock Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-watch-and-clock-fair-202
+ 7-hong-kong/
+DESCRIPTION:Hong Kong watch and clock sourcing fair\, held alongside the p
+ ublic-facing Salon de TIME for premium brands. — https://goexpoatlas.co
+ m/fairs/hktdc-hong-kong-watch-and-clock-fair-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

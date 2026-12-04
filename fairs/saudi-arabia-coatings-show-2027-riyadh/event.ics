@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-arabia-coatings-show-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:Saudi Arabia Coatings Show 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-arabia-coatings-show-2027-riyadh/
+DESCRIPTION:Saudi Arabia Coatings Show 2027 is an Industry & Trade exhibit
+ ion in Riyadh\, Saudi Arabia\, from 31 May 2027 to 2 June 2027 at Riyadh 
+ International Convention & Exhibition Center. — https://goexpoatlas.com
+ /fairs/saudi-arabia-coatings-show-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

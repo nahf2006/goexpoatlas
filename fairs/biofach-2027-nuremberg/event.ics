@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:biofach-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:BIOFACH 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/biofach-2027-nuremberg/
+DESCRIPTION:The world leading trade fair for organic food\, with an accomp
+ anying congress. — https://goexpoatlas.com/fairs/biofach-2027-nuremberg
+ /
+END:VEVENT
+END:VCALENDAR

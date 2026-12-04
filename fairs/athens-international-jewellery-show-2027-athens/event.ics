@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:athens-international-jewellery-show-2027-athens@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270302
+SUMMARY:Athens International Jewellery Show 2027
+LOCATION:Athens\, Greece
+URL:https://goexpoatlas.com/fairs/athens-international-jewellery-show-2027
+ -athens/
+DESCRIPTION:An annual international trade show for jewellery\, watches\, p
+ recious stones and jewellery-making equipment\, organised by Helexpo in A
+ thens. — https://goexpoatlas.com/fairs/athens-international-jewellery-s
+ how-2027-athens/
+END:VEVENT
+END:VCALENDAR

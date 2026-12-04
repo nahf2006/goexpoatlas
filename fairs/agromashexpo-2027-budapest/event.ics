@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agromashexpo-2027-budapest@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:AGROmashEXPO 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/agromashexpo-2027-budapest/
+DESCRIPTION:Budapest's international agriculture and agricultural machiner
+ y exhibition\, a key professional platform for farming in Hungary and Cen
+ tral Europe. — https://goexpoatlas.com/fairs/agromashexpo-2027-budapest
+ /
+END:VEVENT
+END:VCALENDAR

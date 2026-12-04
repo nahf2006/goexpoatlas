@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:konya-agriculture-fair-2027-konya@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270411
+SUMMARY:Konya Agriculture Fair 2027
+LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
+URL:https://goexpoatlas.com/fairs/konya-agriculture-fair-2027-konya/
+DESCRIPTION:Konya agriculture and farm machinery fair — https://goexpoat
+ las.com/fairs/konya-agriculture-fair-2027-konya/
+END:VEVENT
+END:VCALENDAR

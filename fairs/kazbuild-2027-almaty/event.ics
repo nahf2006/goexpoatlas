@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kazbuild-2027-almaty@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:KazBuild 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazbuild-2027-almaty/
+DESCRIPTION:Kazakhstan's largest international construction and interiors 
+ exhibition\, held annually in Almaty. — https://goexpoatlas.com/fairs/k
+ azbuild-2027-almaty/
+END:VEVENT
+END:VCALENDAR

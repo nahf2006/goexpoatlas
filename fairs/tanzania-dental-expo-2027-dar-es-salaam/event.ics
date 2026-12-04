@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tanzania-dental-expo-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:Tanzania Dental Expo 2027
+LOCATION:Mlimani City Conference Centre\, Dar es Salaam\, Dar es Salaam\, 
+ Tanzania
+URL:https://goexpoatlas.com/fairs/tanzania-dental-expo-2027-dar-es-salaam/
+DESCRIPTION:Specialised dental equipment and practice exhibition in Dar es
+  Salaam. — https://goexpoatlas.com/fairs/tanzania-dental-expo-2027-dar-
+ es-salaam/
+END:VEVENT
+END:VCALENDAR

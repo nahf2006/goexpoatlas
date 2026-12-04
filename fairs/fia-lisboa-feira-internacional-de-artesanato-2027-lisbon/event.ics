@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fia-lisboa-feira-internacional-de-artesanato-2027-lisbon@goexpoatlas.c
+ om
+DTSTAMP:20270626T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270705
+SUMMARY:FIA Lisboa Feira Internacional de Artesanato 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/fia-lisboa-feira-internacional-de-artesa
+ nato-2027-lisbon/
+DESCRIPTION:Largest international crafts fair in the Iberian Peninsula wit
+ h artisans from many countries — https://goexpoatlas.com/fairs/fia-lisb
+ oa-feira-internacional-de-artesanato-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

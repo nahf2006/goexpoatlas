@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intermat-2027-paris@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270425
+SUMMARY:INTERMAT 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/intermat-2027-paris/
+DESCRIPTION:International exhibition for construction equipment and techno
+ logies in Paris. — https://goexpoatlas.com/fairs/intermat-2027-paris/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intersolar-india-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Intersolar India 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/intersolar-india-2027-gandhinagar/
+DESCRIPTION:Leading exhibition and conference for India's solar industry\,
+  part of The smarter E India. — https://goexpoatlas.com/fairs/intersola
+ r-india-2027-gandhinagar/
+END:VEVENT
+END:VCALENDAR

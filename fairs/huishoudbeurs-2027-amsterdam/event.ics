@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:huishoudbeurs-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270228
+SUMMARY:Huishoudbeurs 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/huishoudbeurs-2027-amsterdam/
+DESCRIPTION:The Netherlands' biggest consumer fair for home and lifestyle\
+ , holding its 80th edition in 2027. — https://goexpoatlas.com/fairs/hui
+ shoudbeurs-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

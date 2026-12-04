@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:computex-2027-taipei@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:COMPUTEX 2027
+LOCATION:Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/computex-2027-taipei/
+DESCRIPTION:One of the world's largest computer and tech trade shows\; the
+  2027 edition focuses on physical AI applications. — https://goexpoatla
+ s.com/fairs/computex-2027-taipei/
+END:VEVENT
+END:VCALENDAR

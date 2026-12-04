@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:middle-east-energy-2027-dubai@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Middle East Energy 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/middle-east-energy-2027-dubai/
+DESCRIPTION:The region's largest energy trade show (formerly Middle East E
+ lectricity)\, moving to Dubai Exhibition Centre at Expo City in 2027. —
+  https://goexpoatlas.com/fairs/middle-east-energy-2027-dubai/
+END:VEVENT
+END:VCALENDAR

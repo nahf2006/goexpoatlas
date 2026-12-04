@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tourism-fair-albania-tfa-2027-tirana@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Tourism Fair Albania (TFA) 2027
+LOCATION:Palace of Congresses Tirana\, Tirana\, Albania
+URL:https://goexpoatlas.com/fairs/tourism-fair-albania-tfa-2027-tirana/
+DESCRIPTION:Albania tourism fair in Tirana — https://goexpoatlas.com/fai
+ rs/tourism-fair-albania-tfa-2027-tirana/
+END:VEVENT
+END:VCALENDAR

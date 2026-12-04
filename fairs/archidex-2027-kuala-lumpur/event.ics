@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:archidex-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270704
+SUMMARY:ARCHIDEX 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/archidex-2027-kuala-lumpur/
+DESCRIPTION:Malaysia's international architecture\, interior design and bu
+ ilding show. — https://goexpoatlas.com/fairs/archidex-2027-kuala-lumpur
+ /
+END:VEVENT
+END:VCALENDAR

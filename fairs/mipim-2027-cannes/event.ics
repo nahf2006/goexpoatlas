@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mipim-2027-cannes@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:MIPIM 2027
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+URL:https://goexpoatlas.com/fairs/mipim-2027-cannes/
+DESCRIPTION:The leading global real estate and urban development event in 
+ Cannes. — https://goexpoatlas.com/fairs/mipim-2027-cannes/
+END:VEVENT
+END:VCALENDAR

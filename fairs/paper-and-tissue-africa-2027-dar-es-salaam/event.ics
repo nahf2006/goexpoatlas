@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paper-and-tissue-africa-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Paper & Tissue Africa 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/paper-and-tissue-africa-2027-dar-es-sala
+ am/
+DESCRIPTION:Paper\, tissue and packaging industry trade show for East Afri
+ ca. — https://goexpoatlas.com/fairs/paper-and-tissue-africa-2027-dar-es
+ -salaam/
+END:VEVENT
+END:VCALENDAR

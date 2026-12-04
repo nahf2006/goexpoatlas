@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iba-2027-munich@goexpoatlas.com
+DTSTAMP:20271024T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271029
+SUMMARY:iba 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/iba-2027-munich/
+DESCRIPTION:The world's leading trade fair for the bakery\, confectionery 
+ and snacks industry in Munich. — https://goexpoatlas.com/fairs/iba-2027
+ -munich/
+END:VEVENT
+END:VCALENDAR

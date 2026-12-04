@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:otm-mumbai-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:OTM Mumbai 2027
+LOCATION:Jio World Convention Centre\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/otm-mumbai-2027-mumbai/
+DESCRIPTION:Large travel trade show for India's outbound market. — https
+ ://goexpoatlas.com/fairs/otm-mumbai-2027-mumbai/
+END:VEVENT
+END:VCALENDAR

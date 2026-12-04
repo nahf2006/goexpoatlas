@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:architectural-building-week-2027-sofia@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:Architectural Building Week 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/architectural-building-week-2027-sofia/
+DESCRIPTION:International exhibition of energy-efficient\, eco-friendly co
+ nstruction in Sofia\, co-located with Green Energy. — https://goexpoatl
+ as.com/fairs/architectural-building-week-2027-sofia/
+END:VEVENT
+END:VCALENDAR

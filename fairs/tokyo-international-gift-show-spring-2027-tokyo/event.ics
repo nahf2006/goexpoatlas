@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tokyo-international-gift-show-spring-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Tokyo International Gift Show Spring 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-international-gift-show-spring-202
+ 7-tokyo/
+DESCRIPTION:Japan's largest trade fair for gifts\, lifestyle and household
+  goods. — https://goexpoatlas.com/fairs/tokyo-international-gift-show-s
+ pring-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

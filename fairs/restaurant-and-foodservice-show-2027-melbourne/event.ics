@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:restaurant-and-foodservice-show-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270505
+SUMMARY:Restaurant & Foodservice Show 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/restaurant-and-foodservice-show-2027-mel
+ bourne/
+DESCRIPTION:Melbourne trade show for the restaurant\, foodservice and hosp
+ itality sector (formerly Foodservice Australia). — https://goexpoatlas.
+ com/fairs/restaurant-and-foodservice-show-2027-melbourne/
+END:VEVENT
+END:VCALENDAR

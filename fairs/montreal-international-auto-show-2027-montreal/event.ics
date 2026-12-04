@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:montreal-international-auto-show-2027-montreal@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270125
+SUMMARY:Montreal International Auto Show 2027
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://goexpoatlas.com/fairs/montreal-international-auto-show-2027-mo
+ ntreal/
+DESCRIPTION:Montreal's international public auto show featuring the latest
+  vehicles. — https://goexpoatlas.com/fairs/montreal-international-auto-
+ show-2027-montreal/
+END:VEVENT
+END:VCALENDAR

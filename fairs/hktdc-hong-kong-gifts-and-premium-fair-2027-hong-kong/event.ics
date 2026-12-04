@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-gifts-and-premium-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:HKTDC Hong Kong Gifts & Premium Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-gifts-and-premium-fair-2
+ 027-hong-kong/
+DESCRIPTION:One of the world's largest gifts and promotional products sour
+ cing fairs. — https://goexpoatlas.com/fairs/hktdc-hong-kong-gifts-and-p
+ remium-fair-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

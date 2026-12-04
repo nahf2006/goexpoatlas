@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:biofach-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:BIOFACH China 2027
+LOCATION:Shanghai World Expo Exhibition & Convention Center\, Shanghai\, C
+ hina
+URL:https://goexpoatlas.com/fairs/biofach-china-2027-shanghai/
+DESCRIPTION:Shanghai organic products trade fair\, part of the global BIOF
+ ACH network. — https://goexpoatlas.com/fairs/biofach-china-2027-shangha
+ i/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-sg-2027-singapore@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ART SG 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/art-sg-2027-singapore/
+DESCRIPTION:Major international art fair during Singapore Art Week with re
+ gional and global galleries. — https://goexpoatlas.com/fairs/art-sg-202
+ 7-singapore/
+END:VEVENT
+END:VCALENDAR

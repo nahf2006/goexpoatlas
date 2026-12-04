@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:india-itme-2026-greater-noida@goexpoatlas.com
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261210
+SUMMARY:India ITME 2026
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/india-itme-2026-greater-noida/
+DESCRIPTION:India's quadrennial textile machinery exhibition\, from spinni
+ ng to finishing. — https://goexpoatlas.com/fairs/india-itme-2026-greate
+ r-noida/
+END:VEVENT
+END:VCALENDAR

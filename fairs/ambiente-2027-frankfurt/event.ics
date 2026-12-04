@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ambiente-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270203
+SUMMARY:Ambiente 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/ambiente-2027-frankfurt/
+DESCRIPTION:The leading international consumer goods fair for tableware\, 
+ living and gifts\, held alongside Christmasworld and Creativeworld. — h
+ ttps://goexpoatlas.com/fairs/ambiente-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

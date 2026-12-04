@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-mueble-internacional-2027-winter-guadalajara@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Expo Mueble Internacional 2027 (Winter)
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-mueble-internacional-2027-winter-gu
+ adalajara/
+DESCRIPTION:Mexico's key furniture fair\, linking manufacturers with profe
+ ssional buyers and international traders. — https://goexpoatlas.com/fai
+ rs/expo-mueble-internacional-2027-winter-guadalajara/
+END:VEVENT
+END:VCALENDAR

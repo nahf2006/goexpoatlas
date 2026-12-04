@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indo-defence-2027-expo-and-forum-tangerang@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270516
+SUMMARY:Indo Defence 2027 Expo & Forum
+LOCATION:Nusantara International Convention Exhibition (NICE)\, PIK 2\, Ta
+ ngerang\, Indonesia
+URL:https://goexpoatlas.com/fairs/indo-defence-2027-expo-and-forum-tangera
+ ng/
+DESCRIPTION:Indonesia's main defence show alongside Indo Aerospace and Ind
+ o Marine. — https://goexpoatlas.com/fairs/indo-defence-2027-expo-and-fo
+ rum-tangerang/
+END:VEVENT
+END:VCALENDAR

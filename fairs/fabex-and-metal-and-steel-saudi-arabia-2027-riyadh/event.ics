@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fabex-and-metal-and-steel-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271010T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271014
+SUMMARY:FABEX & Metal & Steel Saudi Arabia 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/fabex-and-metal-and-steel-saudi-arabia-2
+ 027-riyadh/
+DESCRIPTION:FABEX & Metal & Steel Saudi Arabia 2027 is an Industry & Trade
+  exhibition in Riyadh\, Saudi Arabia\, from 10 October 2027 to 13 October
+  2027 at Riyadh International Convention & Exhibition Center. — https:/
+ /goexpoatlas.com/fairs/fabex-and-metal-and-steel-saudi-arabia-2027-riyadh
+ /
+END:VEVENT
+END:VCALENDAR

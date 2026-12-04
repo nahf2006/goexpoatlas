@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:catex-2027-dublin@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:CATEX 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/catex-2027-dublin/
+DESCRIPTION:Ireland's foodservice\, hospitality and catering exhibition co
+ nnecting suppliers with operators and professionals. — https://goexpoat
+ las.com/fairs/catex-2027-dublin/
+END:VEVENT
+END:VCALENDAR

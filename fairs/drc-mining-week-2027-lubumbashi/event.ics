@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:drc-mining-week-2027-lubumbashi@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:DRC Mining Week 2027
+LOCATION:Pullman Lubumbashi Grand Karavia Hotel\, Lubumbashi\, Congo - Kin
+ shasa
+URL:https://goexpoatlas.com/fairs/drc-mining-week-2027-lubumbashi/
+DESCRIPTION:DR Congo's leading mining exhibition and conference in the cop
+ per-cobalt hub. — https://goexpoatlas.com/fairs/drc-mining-week-2027-lu
+ bumbashi/
+END:VEVENT
+END:VCALENDAR

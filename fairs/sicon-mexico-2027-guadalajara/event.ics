@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sicon-mexico-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:SICON México 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/sicon-mexico-2027-guadalajara/
+DESCRIPTION:Construction trade show for Latin American professionals\, co-
+ organised by IFEMA Madrid and Expo Guadalajara. — https://goexpoatlas.c
+ om/fairs/sicon-mexico-2027-guadalajara/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-products-fair-2026-dubai@goexpoatlas.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261218
+SUMMARY:China Products Fair 2026
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/china-products-fair-2026-dubai/
+DESCRIPTION:China Products Fair 2026 is an Industry & Trade exhibition in 
+ Dubai\, United Arab Emirates\, from 15 December 2026 to 17 December 2026 
+ at Dubai World Trade Centre. — https://goexpoatlas.com/fairs/china-prod
+ ucts-fair-2026-dubai/
+END:VEVENT
+END:VCALENDAR

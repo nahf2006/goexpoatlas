@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:icfe-international-carpet-and-flooring-expo-2027-istanbul@goexpoatlas.
+ com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:ICFE International Carpet and Flooring Expo 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/icfe-international-carpet-and-flooring-e
+ xpo-2027-istanbul/
+DESCRIPTION:International trade fair for carpets and floor coverings — h
+ ttps://goexpoatlas.com/fairs/icfe-international-carpet-and-flooring-expo-
+ 2027-istanbul/
+END:VEVENT
+END:VCALENDAR

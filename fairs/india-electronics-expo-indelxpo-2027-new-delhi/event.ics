@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:india-electronics-expo-indelxpo-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:India Electronics Expo (INDELXPO) 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/india-electronics-expo-indelxpo-2027-new
+ -delhi/
+DESCRIPTION:International electronics trade show organised by India's ESC 
+ export council. — https://goexpoatlas.com/fairs/india-electronics-expo-
+ indelxpo-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR

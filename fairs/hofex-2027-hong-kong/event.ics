@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hofex-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:HOFEX 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hofex-2027-hong-kong/
+DESCRIPTION:Biennial food\, beverage and hospitality trade show\, held wit
+ h ProWine Hong Kong. — https://goexpoatlas.com/fairs/hofex-2027-hong-ko
+ ng/
+END:VEVENT
+END:VCALENDAR

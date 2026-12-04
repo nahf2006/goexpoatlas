@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nepcon-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:NEPCON JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/nepcon-japan-2027-tokyo/
+DESCRIPTION:One of Asia's leading shows for electronics manufacturing\, pa
+ ckaging and R&D. — https://goexpoatlas.com/fairs/nepcon-japan-2027-toky
+ o/
+END:VEVENT
+END:VCALENDAR

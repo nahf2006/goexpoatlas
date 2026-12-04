@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:supermarket-trade-show-2027-chiba@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Supermarket Trade Show 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/supermarket-trade-show-2027-chiba/
+DESCRIPTION:One of Japan's largest food-retail trade shows\, linking suppl
+ iers with supermarket buyers. — https://goexpoatlas.com/fairs/supermark
+ et-trade-show-2027-chiba/
+END:VEVENT
+END:VCALENDAR

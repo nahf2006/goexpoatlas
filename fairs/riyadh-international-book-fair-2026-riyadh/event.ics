@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:riyadh-international-book-fair-2026-riyadh@goexpoatlas.com
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261220
+SUMMARY:Riyadh International Book Fair 2026
+LOCATION:King Saud University\, Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/riyadh-international-book-fair-2026-riya
+ dh/
+DESCRIPTION:Saudi Arabia's largest book fair\, organised by the Literature
+ \, Publishing and Translation Commission with local and international pub
+ lishers\; Syria is guest of honour in 2026. — https://goexpoatlas.com/f
+ airs/riyadh-international-book-fair-2026-riyadh/
+END:VEVENT
+END:VCALENDAR

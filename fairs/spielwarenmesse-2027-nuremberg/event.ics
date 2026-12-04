@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spielwarenmesse-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270207
+SUMMARY:Spielwarenmesse 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/spielwarenmesse-2027-nuremberg/
+DESCRIPTION:The world leading international toy trade fair\, bringing manu
+ facturers and retailers together in Nuremberg. — https://goexpoatlas.co
+ m/fairs/spielwarenmesse-2027-nuremberg/
+END:VEVENT
+END:VCALENDAR

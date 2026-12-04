@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55th-national-book-fair-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270405
+SUMMARY:55th National Book Fair 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/55th-national-book-fair-2027-bangkok/
+DESCRIPTION:Thailand's biggest book fair\, running for 12 days. — https:
+ //goexpoatlas.com/fairs/55th-national-book-fair-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

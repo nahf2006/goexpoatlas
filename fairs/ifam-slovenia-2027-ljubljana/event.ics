@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifam-slovenia-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:IFAM Slovenia 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/ifam-slovenia-2027-ljubljana/
+DESCRIPTION:Fair for industrial automation and manufacturing technologies 
+ — https://goexpoatlas.com/fairs/ifam-slovenia-2027-ljubljana/
+END:VEVENT
+END:VCALENDAR

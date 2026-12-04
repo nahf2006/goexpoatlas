@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:russian-elevator-week-2027-moscow@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:Russian Elevator Week 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/russian-elevator-week-2027-moscow/
+DESCRIPTION:International elevators and lifting equipment fair — https:/
+ /goexpoatlas.com/fairs/russian-elevator-week-2027-moscow/
+END:VEVENT
+END:VCALENDAR

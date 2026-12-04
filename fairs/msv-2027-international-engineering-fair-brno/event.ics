@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:msv-2027-international-engineering-fair-brno@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:MSV 2027 - International Engineering Fair
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/msv-2027-international-engineering-fair-
+ brno/
+DESCRIPTION:Central Europe's leading engineering and industrial trade fair
+ \, held every year at the Brno Exhibition Centre. — https://goexpoatlas
+ .com/fairs/msv-2027-international-engineering-fair-brno/
+END:VEVENT
+END:VCALENDAR

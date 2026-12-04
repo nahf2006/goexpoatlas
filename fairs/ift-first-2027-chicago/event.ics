@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ift-first-2027-chicago@goexpoatlas.com
+DTSTAMP:20270711T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270715
+SUMMARY:IFT FIRST 2027
+LOCATION:Chicago\, United States
+URL:https://goexpoatlas.com/fairs/ift-first-2027-chicago/
+DESCRIPTION:Annual event and expo for food science\, ingredients and food 
+ technology. — https://goexpoatlas.com/fairs/ift-first-2027-chicago/
+END:VEVENT
+END:VCALENDAR

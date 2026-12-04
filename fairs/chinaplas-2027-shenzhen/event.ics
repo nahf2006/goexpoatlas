@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chinaplas-2027-shenzhen@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:CHINAPLAS 2027
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/chinaplas-2027-shenzhen/
+DESCRIPTION:Asia's leading plastics and rubber industry trade show. — ht
+ tps://goexpoatlas.com/fairs/chinaplas-2027-shenzhen/
+END:VEVENT
+END:VCALENDAR

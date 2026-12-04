@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:micam-milano-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:MICAM Milano February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/micam-milano-february-2027-milan/
+DESCRIPTION:Leading international footwear exhibition in Milan\, held twic
+ e a year. — https://goexpoatlas.com/fairs/micam-milano-february-2027-mi
+ lan/
+END:VEVENT
+END:VCALENDAR

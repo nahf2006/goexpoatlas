@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-gold-and-jewellery-exhibition-2026-kuwait-city@goexpoatl
+ as.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261223
+SUMMARY:International Gold & Jewellery Exhibition 2026
+LOCATION:Kuwait International Fairground\, Mishref\, Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/international-gold-and-jewellery-exhibit
+ ion-2026-kuwait-city/
+DESCRIPTION:Annual gold and jewellery show at the Mishref fairground bring
+ ing together local and international jewellers. — https://goexpoatlas.c
+ om/fairs/international-gold-and-jewellery-exhibition-2026-kuwait-city/
+END:VEVENT
+END:VCALENDAR

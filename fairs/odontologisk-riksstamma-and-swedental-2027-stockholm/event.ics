@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:odontologisk-riksstamma-and-swedental-2027-stockholm@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Odontologisk Riksstämma & Swedental 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/odontologisk-riksstamma-and-swedental-20
+ 27-stockholm/
+DESCRIPTION:Sweden's annual dental congress combined with the Swedental ex
+ hibition of dental equipment and materials. — https://goexpoatlas.com/f
+ airs/odontologisk-riksstamma-and-swedental-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

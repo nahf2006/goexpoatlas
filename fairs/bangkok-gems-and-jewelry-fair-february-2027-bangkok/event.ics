@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bangkok-gems-and-jewelry-fair-february-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bangkok Gems & Jewelry Fair (February 2027)
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/bangkok-gems-and-jewelry-fair-february-2
+ 027-bangkok/
+DESCRIPTION:One of Asia's leading gem and jewelry fairs\, held twice a yea
+ r in Bangkok. — https://goexpoatlas.com/fairs/bangkok-gems-and-jewelry-
+ fair-february-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

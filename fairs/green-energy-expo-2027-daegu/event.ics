@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:green-energy-expo-2027-daegu@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Green Energy Expo 2027
+LOCATION:EXCO Daegu\, Daegu\, South Korea
+URL:https://goexpoatlas.com/fairs/green-energy-expo-2027-daegu/
+DESCRIPTION:Annual renewable-energy show in Daegu focused on solar PV\, hy
+ drogen and other clean-energy technologies. — https://goexpoatlas.com/f
+ airs/green-energy-expo-2027-daegu/
+END:VEVENT
+END:VCALENDAR

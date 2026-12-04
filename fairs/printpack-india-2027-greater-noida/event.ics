@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:printpack-india-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270204
+SUMMARY:PRINTPACK INDIA 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/printpack-india-2027-greater-noida/
+DESCRIPTION:India's largest printing and packaging machinery exhibition. 
+ — https://goexpoatlas.com/fairs/printpack-india-2027-greater-noida/
+END:VEVENT
+END:VCALENDAR

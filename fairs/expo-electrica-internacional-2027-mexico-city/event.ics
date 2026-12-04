@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-electrica-internacional-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Expo Eléctrica Internacional 2027
+LOCATION:Expo Santa Fe México\, Mexico City\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-electrica-internacional-2027-mexico
+ -city/
+DESCRIPTION:International show for the electrical and solar energy industr
+ y in Mexico City. — https://goexpoatlas.com/fairs/expo-electrica-intern
+ acional-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

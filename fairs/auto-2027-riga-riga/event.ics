@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:auto-2027-riga-riga@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:AUTO 2027 Riga
+LOCATION:Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/auto-2027-riga-riga/
+DESCRIPTION:Riga International Motor Show — https://goexpoatlas.com/fair
+ s/auto-2027-riga-riga/
+END:VEVENT
+END:VCALENDAR

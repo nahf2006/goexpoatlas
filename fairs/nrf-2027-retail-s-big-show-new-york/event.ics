@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nrf-2027-retail-s-big-show-new-york@goexpoatlas.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/nrf-2027-retail-s-big-show-new-york/
+DESCRIPTION:The leading global retail industry event\, showcasing retail t
+ echnology and solutions. — https://goexpoatlas.com/fairs/nrf-2027-retai
+ l-s-big-show-new-york/
+END:VEVENT
+END:VCALENDAR

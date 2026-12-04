@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fm-and-clean-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270919T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:FM & Clean Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/fm-and-clean-saudi-arabia-2027-riyadh/
+DESCRIPTION:FM & Clean Saudi Arabia 2027 is a Real Estate & Construction e
+ xhibition in Riyadh\, Saudi Arabia\, from 19 September 2027 to 22 Septemb
+ er 2027 at Riyadh Front Exhibition & Conference Center. — https://goexp
+ oatlas.com/fairs/fm-and-clean-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

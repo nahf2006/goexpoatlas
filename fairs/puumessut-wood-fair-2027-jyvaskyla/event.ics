@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:puumessut-wood-fair-2027-jyvaskyla@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Puumessut – Wood Fair 2027
+LOCATION:Jyväskylä Paviljonki\, Jyväskylä\, Finland
+URL:https://goexpoatlas.com/fairs/puumessut-wood-fair-2027-jyvaskyla/
+DESCRIPTION:Finland's leading wood-industry fair for sawmilling\, furnitur
+ e and woodworking professionals. — https://goexpoatlas.com/fairs/puumes
+ sut-wood-fair-2027-jyvaskyla/
+END:VEVENT
+END:VCALENDAR

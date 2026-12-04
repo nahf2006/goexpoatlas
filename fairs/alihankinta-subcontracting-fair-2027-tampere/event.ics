@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alihankinta-subcontracting-fair-2027-tampere@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Alihankinta – Subcontracting Fair 2027
+LOCATION:Tampere Exhibition and Sports Centre\, Tampere\, Finland
+URL:https://goexpoatlas.com/fairs/alihankinta-subcontracting-fair-2027-tam
+ pere/
+DESCRIPTION:Northern Europe's largest industrial subcontracting event\, he
+ ld annually in Tampere. — https://goexpoatlas.com/fairs/alihankinta-sub
+ contracting-fair-2027-tampere/
+END:VEVENT
+END:VCALENDAR

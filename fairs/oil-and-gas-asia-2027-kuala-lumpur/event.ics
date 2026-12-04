@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oil-and-gas-asia-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Oil & Gas Asia 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/oil-and-gas-asia-2027-kuala-lumpur/
+DESCRIPTION:Kuala Lumpur regional exhibition for oil\, gas and energy equi
+ pment and services\, organised by Informa Markets. — https://goexpoatla
+ s.com/fairs/oil-and-gas-asia-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

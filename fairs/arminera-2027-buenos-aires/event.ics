@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arminera-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Arminera 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/arminera-2027-buenos-aires/
+DESCRIPTION:Argentina's international mining exhibition\, organised by Mes
+ se Frankfurt with the mining entrepreneurs' chamber\, for trade visitors 
+ only. — https://goexpoatlas.com/fairs/arminera-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

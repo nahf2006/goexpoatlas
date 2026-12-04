@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:qatar-medicare-2026-doha@goexpoatlas.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:Qatar Medicare 2026
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-medicare-2026-doha/
+DESCRIPTION:Doha's international healthcare exhibition in its second editi
+ on\, co-located with Qatar Beauty & Wellcare. — https://goexpoatlas.com
+ /fairs/qatar-medicare-2026-doha/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hospitalar-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:Hospitalar 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/hospitalar-2027-sao-paulo/
+DESCRIPTION:Latin America's leading healthcare fair for hospital equipment
+  and medical devices. — https://goexpoatlas.com/fairs/hospitalar-2027-s
+ ao-paulo/
+END:VEVENT
+END:VCALENDAR

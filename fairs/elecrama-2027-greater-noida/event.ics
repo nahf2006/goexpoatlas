@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elecrama-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270225
+SUMMARY:ELECRAMA 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/elecrama-2027-greater-noida/
+DESCRIPTION:One of the world's largest electrical industry shows\, with Ge
+ rmany as 2027 partner country. — https://goexpoatlas.com/fairs/elecrama
+ -2027-greater-noida/
+END:VEVENT
+END:VCALENDAR

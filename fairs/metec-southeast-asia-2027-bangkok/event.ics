@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metec-southeast-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:METEC Southeast Asia 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/metec-southeast-asia-2027-bangkok/
+DESCRIPTION:Biennial metallurgy trade fair for Southeast Asia\, co-located
+  with GIFA\, wire and Tube Southeast Asia. — https://goexpoatlas.com/fa
+ irs/metec-southeast-asia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meetings-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:Meetings Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/meetings-africa-2027-johannesburg/
+DESCRIPTION:Africa's premier business-events (MICE) trade show linking sup
+ pliers with global buyers. — https://goexpoatlas.com/fairs/meetings-afr
+ ica-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

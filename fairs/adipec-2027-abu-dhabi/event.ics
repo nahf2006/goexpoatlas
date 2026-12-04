@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adipec-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/adipec-2027-abu-dhabi/
+DESCRIPTION:Abu Dhabi International Petroleum Exhibition & Conference\, on
+ e of the world's largest energy gatherings\, hosted by ADNOC. — https:/
+ /goexpoatlas.com/fairs/adipec-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

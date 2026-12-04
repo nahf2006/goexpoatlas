@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:21st-lome-international-fair-2026-lome@goexpoatlas.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261214
+SUMMARY:21st Lomé International Fair 2026
+LOCATION:Centre Togolais des Expositions et Foires (CETEF)\, Lomé\, Lomé
+ \, Togo
+URL:https://goexpoatlas.com/fairs/21st-lome-international-fair-2026-lome/
+DESCRIPTION:Togo's main general trade fair with international exhibitors a
+ nd consumer sales. — https://goexpoatlas.com/fairs/21st-lome-internatio
+ nal-fair-2026-lome/
+END:VEVENT
+END:VCALENDAR

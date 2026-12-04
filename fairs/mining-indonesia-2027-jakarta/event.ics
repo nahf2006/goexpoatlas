@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mining-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:Mining Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/mining-indonesia-2027-jakarta/
+DESCRIPTION:Indonesia's main international mining and mineral recovery exh
+ ibition\, held annually in Jakarta. — https://goexpoatlas.com/fairs/min
+ ing-indonesia-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

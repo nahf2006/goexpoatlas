@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baltic-days-of-dentistry-2027-vilnius@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271024
+SUMMARY:Baltic Days of Dentistry 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/baltic-days-of-dentistry-2027-vilnius/
+DESCRIPTION:The Baltics' only specialised dentistry B2B exhibition and con
+ ference — https://goexpoatlas.com/fairs/baltic-days-of-dentistry-2027-v
+ ilnius/
+END:VEVENT
+END:VCALENDAR

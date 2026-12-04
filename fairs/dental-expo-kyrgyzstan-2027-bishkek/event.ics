@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dental-expo-kyrgyzstan-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:DENTAL-EXPO Kyrgyzstan 2027
+LOCATION:Arena of KSAPES\, Bishkek\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/dental-expo-kyrgyzstan-2027-bishkek/
+DESCRIPTION:International dental equipment and materials exhibition in Bis
+ hkek — https://goexpoatlas.com/fairs/dental-expo-kyrgyzstan-2027-bishke
+ k/
+END:VEVENT
+END:VCALENDAR

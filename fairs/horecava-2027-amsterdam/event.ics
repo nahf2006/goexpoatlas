@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horecava-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:Horecava 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/horecava-2027-amsterdam/
+DESCRIPTION:The leading Dutch trade show for the hospitality\, restaurant 
+ and hotel sector\, marking its 70th anniversary in 2027. — https://goex
+ poatlas.com/fairs/horecava-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

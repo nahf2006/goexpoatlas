@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:siam-2027-meknes@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270428
+SUMMARY:SIAM 2027
+LOCATION:Bassin de l'Agdal (Sahrij Souani)\, Meknes\, Meknes\, Morocco
+URL:https://goexpoatlas.com/fairs/siam-2027-meknes/
+DESCRIPTION:Morocco's and Africa's largest agriculture show\; the 2027 the
+ me is investing in youth for tomorrow's agriculture. — https://goexpoat
+ las.com/fairs/siam-2027-meknes/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:thaifex-horec-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:THAIFEX – HOREC Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/thaifex-horec-asia-2027-bangkok/
+DESCRIPTION:Trade fair for hotel\, restaurant and catering suppliers. — 
+ https://goexpoatlas.com/fairs/thaifex-horec-asia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

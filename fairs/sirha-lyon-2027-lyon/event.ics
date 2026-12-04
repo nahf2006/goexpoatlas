@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sirha-lyon-2027-lyon@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270126
+SUMMARY:Sirha Lyon 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/sirha-lyon-2027-lyon/
+DESCRIPTION:The world's leading foodservice and hospitality show\, gatheri
+ ng chefs\, suppliers and restaurant and hotel operators at Eurexpo Lyon. 
+ — https://goexpoatlas.com/fairs/sirha-lyon-2027-lyon/
+END:VEVENT
+END:VCALENDAR

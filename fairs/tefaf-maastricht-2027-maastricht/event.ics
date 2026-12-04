@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tefaf-maastricht-2027-maastricht@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270319
+SUMMARY:TEFAF Maastricht 2027
+LOCATION:MECC Maastricht\, Maastricht\, Netherlands
+URL:https://goexpoatlas.com/fairs/tefaf-maastricht-2027-maastricht/
+DESCRIPTION:One of the world's premier fairs for fine art\, antiques and d
+ esign\, gathering leading international dealers and galleries. — https:
+ //goexpoatlas.com/fairs/tefaf-maastricht-2027-maastricht/
+END:VEVENT
+END:VCALENDAR

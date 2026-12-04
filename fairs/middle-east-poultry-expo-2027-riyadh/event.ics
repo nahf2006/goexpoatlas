@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:middle-east-poultry-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270613T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270616
+SUMMARY:Middle East Poultry Expo 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/middle-east-poultry-expo-2027-riyadh/
+DESCRIPTION:Middle East Poultry Expo 2027 is a Food & Beverage exhibition 
+ in Riyadh\, Saudi Arabia\, from 13 June 2027 to 15 June 2027 at Riyadh In
+ ternational Convention & Exhibition Center. — https://goexpoatlas.com/f
+ airs/middle-east-poultry-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

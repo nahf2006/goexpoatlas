@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iran-agrofood-2027-tehran@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Iran Agrofood 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-agrofood-2027-tehran/
+DESCRIPTION:Iran's largest food\, agriculture and food-processing trade fa
+ ir\, held at the Tehran International Fairground. — https://goexpoatlas
+ .com/fairs/iran-agrofood-2027-tehran/
+END:VEVENT
+END:VCALENDAR

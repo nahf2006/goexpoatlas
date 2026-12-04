@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mido-2027-milan@goexpoatlas.com
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
+SUMMARY:MIDO 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/mido-2027-milan/
+DESCRIPTION:The leading international eyewear and optics trade show\, in M
+ ilan. — https://goexpoatlas.com/fairs/mido-2027-milan/
+END:VEVENT
+END:VCALENDAR

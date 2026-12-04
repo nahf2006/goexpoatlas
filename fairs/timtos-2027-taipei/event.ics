@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:timtos-2027-taipei@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270307
+SUMMARY:TIMTOS 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/timtos-2027-taipei/
+DESCRIPTION:Taipei International Machine Tool Show\, one of Asia's largest
+  machine-tool fairs. — https://goexpoatlas.com/fairs/timtos-2027-taipei
+ /
+END:VEVENT
+END:VCALENDAR

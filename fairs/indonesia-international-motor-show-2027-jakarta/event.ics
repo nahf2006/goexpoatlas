@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indonesia-international-motor-show-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270429T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270510
+SUMMARY:Indonesia International Motor Show 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/indonesia-international-motor-show-2027-
+ jakarta/
+DESCRIPTION:Jakarta's consumer motor show with launches and test drives. 
+ — https://goexpoatlas.com/fairs/indonesia-international-motor-show-2027
+ -jakarta/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-future-of-refit-2027-monaco@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:The Future of Refit 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/the-future-of-refit-2027-monaco/
+DESCRIPTION:New professional event on superyacht refit combining an exhibi
+ tion\, conference and on-water display at the Yacht Club de Monaco marina
+  — https://goexpoatlas.com/fairs/the-future-of-refit-2027-monaco/
+END:VEVENT
+END:VCALENDAR

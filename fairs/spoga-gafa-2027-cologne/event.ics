@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spoga-gafa-2027-cologne@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:spoga+gafa 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/spoga-gafa-2027-cologne/
+DESCRIPTION:The leading international garden and outdoor-living trade fair
+  in Cologne\, bringing together outdoor furniture\, barbecue and gardenin
+ g suppliers. — https://goexpoatlas.com/fairs/spoga-gafa-2027-cologne/
+END:VEVENT
+END:VCALENDAR

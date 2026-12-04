@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:istanbul-book-fair-2026-istanbul@goexpoatlas.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261221
+SUMMARY:Istanbul Book Fair 2026
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-book-fair-2026-istanbul/
+DESCRIPTION:Istanbul International Book Fair with Turkish and internationa
+ l publishers — https://goexpoatlas.com/fairs/istanbul-book-fair-2026-is
+ tanbul/
+END:VEVENT
+END:VCALENDAR

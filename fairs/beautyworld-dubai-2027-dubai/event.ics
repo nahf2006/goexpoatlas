@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beautyworld-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Beautyworld Dubai 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/beautyworld-dubai-2027-dubai/
+DESCRIPTION:Beautyworld Dubai (formerly Beautyworld Middle East)\, the reg
+ ion's trade fair for beauty\, fragrance and personal care. — https://go
+ expoatlas.com/fairs/beautyworld-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

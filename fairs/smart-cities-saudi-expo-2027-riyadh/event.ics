@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smart-cities-saudi-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Smart Cities Saudi Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/smart-cities-saudi-expo-2027-riyadh/
+DESCRIPTION:Smart Cities Saudi Expo 2027 is a Technology & AI exhibition i
+ n Riyadh\, Saudi Arabia\, from 8 June 2027 to 10 June 2027 at Riyadh Fron
+ t Exhibition & Conference Center. — https://goexpoatlas.com/fairs/smart
+ -cities-saudi-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

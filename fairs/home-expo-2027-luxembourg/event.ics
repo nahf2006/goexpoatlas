@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-expo-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+SUMMARY:Home Expo 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/home-expo-2027-luxembourg/
+DESCRIPTION:Luxembourg's national fair for housing\, real estate\, constru
+ ction and renovation. — https://goexpoatlas.com/fairs/home-expo-2027-lu
+ xembourg/
+END:VEVENT
+END:VCALENDAR

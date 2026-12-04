@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:decorex-joburg-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270729T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Decorex Joburg 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/decorex-joburg-2027-johannesburg/
+DESCRIPTION:South Africa's leading interior design\, décor and lifestyle 
+ exhibition. — https://goexpoatlas.com/fairs/decorex-joburg-2027-johanne
+ sburg/
+END:VEVENT
+END:VCALENDAR

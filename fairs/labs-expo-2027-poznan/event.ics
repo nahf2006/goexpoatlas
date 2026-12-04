@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:labs-expo-2027-poznan@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:LABS EXPO 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/labs-expo-2027-poznan/
+DESCRIPTION:Laboratory equipment and technology fair — https://goexpoatl
+ as.com/fairs/labs-expo-2027-poznan/
+END:VEVENT
+END:VCALENDAR

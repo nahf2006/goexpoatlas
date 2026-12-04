@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:transport-logistic-2027-munich@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:transport logistic 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/transport-logistic-2027-munich/
+DESCRIPTION:Leading international fair for logistics\, mobility\, IT and s
+ upply-chain management\, held in Munich every two years together with air
+  cargo Europe. — https://goexpoatlas.com/fairs/transport-logistic-2027-
+ munich/
+END:VEVENT
+END:VCALENDAR

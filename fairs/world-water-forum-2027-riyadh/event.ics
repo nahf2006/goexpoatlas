@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-water-forum-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270326
+SUMMARY:World Water Forum 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/world-water-forum-2027-riyadh/
+DESCRIPTION:The 11th World Water Forum\, the largest international gatheri
+ ng on water issues\, hosted by Riyadh. — https://goexpoatlas.com/fairs/
+ world-water-forum-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

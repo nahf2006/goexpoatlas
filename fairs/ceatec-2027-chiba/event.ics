@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ceatec-2027-chiba@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:CEATEC 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/ceatec-2027-chiba/
+DESCRIPTION:Japan's major exhibition of advanced technology\, electronics 
+ and digital society solutions. — https://goexpoatlas.com/fairs/ceatec-2
+ 027-chiba/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:snec-pv-and-es-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:SNEC PV & ES 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/snec-pv-and-es-2027-shanghai/
+DESCRIPTION:SNEC solar PV and energy storage exhibition and conference in 
+ Shanghai\, one of the world's largest solar shows. — https://goexpoatla
+ s.com/fairs/snec-pv-and-es-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

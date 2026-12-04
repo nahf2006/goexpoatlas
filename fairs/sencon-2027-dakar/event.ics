@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sencon-2027-dakar@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:SENCON 2027
+LOCATION:Centre des Expositions de Diamniadio\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/sencon-2027-dakar/
+DESCRIPTION:International building materials and construction exhibition i
+ n Dakar. — https://goexpoatlas.com/fairs/sencon-2027-dakar/
+END:VEVENT
+END:VCALENDAR

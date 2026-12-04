@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acetech-new-delhi-2026-new-delhi@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY:ACETECH New Delhi 2026
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/acetech-new-delhi-2026-new-delhi/
+DESCRIPTION:Architecture\, building materials and interiors show\, Delhi e
+ dition. — https://goexpoatlas.com/fairs/acetech-new-delhi-2026-new-delh
+ i/
+END:VEVENT
+END:VCALENDAR

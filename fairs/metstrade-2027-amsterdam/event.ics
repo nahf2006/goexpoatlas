@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metstrade-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:METSTRADE 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/metstrade-2027-amsterdam/
+DESCRIPTION:The world's largest B2B trade show for leisure marine equipmen
+ t\, materials and systems. — https://goexpoatlas.com/fairs/metstrade-20
+ 27-amsterdam/
+END:VEVENT
+END:VCALENDAR

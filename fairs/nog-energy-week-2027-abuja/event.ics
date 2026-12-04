@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nog-energy-week-2027-abuja@goexpoatlas.com
+DTSTAMP:20270629T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:NOG Energy Week 2027
+LOCATION:Bola Ahmed Tinubu International Conference Centre\, Abuja\, Abuja
+ \, Nigeria
+URL:https://goexpoatlas.com/fairs/nog-energy-week-2027-abuja/
+DESCRIPTION:Nigeria's flagship oil\, gas and energy exhibition\; the confe
+ rence starts on 27 June. — https://goexpoatlas.com/fairs/nog-energy-wee
+ k-2027-abuja/
+END:VEVENT
+END:VCALENDAR

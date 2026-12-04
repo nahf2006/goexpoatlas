@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:equipotel-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Equipotel 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/equipotel-2027-sao-paulo/
+DESCRIPTION:Brazil's main trade show for hotel and hospitality equipment a
+ nd services. — https://goexpoatlas.com/fairs/equipotel-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

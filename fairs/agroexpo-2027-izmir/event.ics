@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agroexpo-2027-izmir@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270207
+SUMMARY:AGROEXPO 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/agroexpo-2027-izmir/
+DESCRIPTION:International agriculture and livestock exhibition — https:/
+ /goexpoatlas.com/fairs/agroexpo-2027-izmir/
+END:VEVENT
+END:VCALENDAR

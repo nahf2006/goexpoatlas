@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sigma-europe-2027-ta-qali@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:SiGMA Europe 2027
+LOCATION:MFCC - Malta Fairs and Conventions Centre\, Ta' Qali\, Malta
+URL:https://goexpoatlas.com/fairs/sigma-europe-2027-ta-qali/
+DESCRIPTION:SiGMA Europe igaming summit returns to Malta with around 12000
+  expected delegates and 400+ exhibitors — https://goexpoatlas.com/fairs
+ /sigma-europe-2027-ta-qali/
+END:VEVENT
+END:VCALENDAR

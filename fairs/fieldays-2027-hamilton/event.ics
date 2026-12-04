@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fieldays-2027-hamilton@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:Fieldays 2027
+LOCATION:Mystery Creek Events Centre\, Hamilton\, New Zealand
+URL:https://goexpoatlas.com/fairs/fieldays-2027-hamilton/
+DESCRIPTION:The Southern Hemisphere's largest agricultural show\, held eac
+ h June at Mystery Creek near Hamilton for farmers\, manufacturers and agr
+ ibusiness. — https://goexpoatlas.com/fairs/fieldays-2027-hamilton/
+END:VEVENT
+END:VCALENDAR

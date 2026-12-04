@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seafood-expo-global-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Seafood Expo Global 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/seafood-expo-global-2027-barcelona/
+DESCRIPTION:The world's largest seafood trade exhibition\, with a co-locat
+ ed processing equipment show\, held annually in Barcelona. — https://go
+ expoatlas.com/fairs/seafood-expo-global-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

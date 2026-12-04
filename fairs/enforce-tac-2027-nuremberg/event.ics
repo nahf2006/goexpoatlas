@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:enforce-tac-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Enforce Tac 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/enforce-tac-2027-nuremberg/
+DESCRIPTION:International security and defence fair restricted to governme
+ nt\, police and military professionals. — https://goexpoatlas.com/fairs
+ /enforce-tac-2027-nuremberg/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:egypes-2027-egypt-energy-show-cairo@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:EGYPES 2027 – Egypt Energy Show
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/egypes-2027-egypt-energy-show-cairo/
+DESCRIPTION:Egypt and North Africa's leading energy exhibition and confere
+ nce under presidential patronage\, gathering oil\, gas and energy compani
+ es. — https://goexpoatlas.com/fairs/egypes-2027-egypt-energy-show-cairo
+ /
+END:VEVENT
+END:VCALENDAR

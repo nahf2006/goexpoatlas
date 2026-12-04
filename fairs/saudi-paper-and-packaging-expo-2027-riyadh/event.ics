@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-paper-and-packaging-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Saudi Paper & Packaging Expo 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-paper-and-packaging-expo-2027-riya
+ dh/
+DESCRIPTION:Saudi Paper & Packaging Expo 2027 is an Industry & Trade exhib
+ ition in Riyadh\, Saudi Arabia\, from 1 June 2027 to 3 June 2027 at Riyad
+ h International Convention & Exhibition Center. — https://goexpoatlas.c
+ om/fairs/saudi-paper-and-packaging-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

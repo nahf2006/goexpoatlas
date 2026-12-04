@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sial-canada-2027-toronto@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:SIAL Canada 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/sial-canada-2027-toronto/
+DESCRIPTION:International food and beverage trade fair for North American 
+ food professionals. — https://goexpoatlas.com/fairs/sial-canada-2027-to
+ ronto/
+END:VEVENT
+END:VCALENDAR

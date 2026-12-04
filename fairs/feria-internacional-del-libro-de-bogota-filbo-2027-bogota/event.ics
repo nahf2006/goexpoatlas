@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feria-internacional-del-libro-de-bogota-filbo-2027-bogota@goexpoatlas.
+ com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270504
+SUMMARY:Feria Internacional del Libro de Bogotá FILBo 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/feria-internacional-del-libro-de-bogota-
+ filbo-2027-bogota/
+DESCRIPTION:One of the largest book fairs in the Spanish-speaking world\; 
+ Sharjah is guest of honour in 2027\, the first Arab guest in the fair's h
+ istory. — https://goexpoatlas.com/fairs/feria-internacional-del-libro-d
+ e-bogota-filbo-2027-bogota/
+END:VEVENT
+END:VCALENDAR

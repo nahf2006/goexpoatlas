@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asia-baby-children-maternity-exhibition-2026-dubai@goexpoatlas.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261218
+SUMMARY:Asia Baby Children Maternity Exhibition 2026
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/asia-baby-children-maternity-exhibition-
+ 2026-dubai/
+DESCRIPTION:Trade show for baby\, children's and maternity products\, held
+  at Dubai World Trade Centre. — https://goexpoatlas.com/fairs/asia-baby
+ -children-maternity-exhibition-2026-dubai/
+END:VEVENT
+END:VCALENDAR

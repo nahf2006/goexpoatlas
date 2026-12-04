@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hyperscale-live-ksa-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271010
+SUMMARY:Hyperscale Live KSA 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/hyperscale-live-ksa-2027-riyadh/
+DESCRIPTION:Hyperscale Live KSA 2027 is a Technology & AI exhibition in Ri
+ yadh\, Saudi Arabia\, from 8 October 2027 to 9 October 2027 at Riyadh Fro
+ nt Exhibition & Conference Center. — https://goexpoatlas.com/fairs/hype
+ rscale-live-ksa-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

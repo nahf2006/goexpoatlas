@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bokmassan-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:Bokmässan 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/bokmassan-2027-gothenburg/
+DESCRIPTION:The Gothenburg Book Fair\, the Nordic region's largest literar
+ y event\; Flanders and the Netherlands are guests of honour in 2027. — 
+ https://goexpoatlas.com/fairs/bokmassan-2027-gothenburg/
+END:VEVENT
+END:VCALENDAR

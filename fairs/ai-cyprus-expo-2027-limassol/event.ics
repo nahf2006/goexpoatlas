@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ai-cyprus-expo-2027-limassol@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:AI Cyprus Expo 2027
+LOCATION:Limassol\, Cyprus
+URL:https://goexpoatlas.com/fairs/ai-cyprus-expo-2027-limassol/
+DESCRIPTION:An artificial intelligence expo in Limassol focused on practic
+ al business use\, with exhibitors and panel sessions. — https://goexpoa
+ tlas.com/fairs/ai-cyprus-expo-2027-limassol/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:windows-doors-and-facades-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Windows Doors & Facades Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/windows-doors-and-facades-saudi-arabia-2
+ 027-riyadh/
+DESCRIPTION:Windows Doors & Facades Saudi Arabia 2027 is a Real Estate & C
+ onstruction exhibition in Riyadh\, Saudi Arabia\, from 24 May 2027 to 27 
+ May 2027 at Riyadh Front Exhibition & Conference Center. — https://goex
+ poatlas.com/fairs/windows-doors-and-facades-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foire-de-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270511
+SUMMARY:Foire de Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/foire-de-paris-2027-paris/
+DESCRIPTION:France's largest consumer fair\, held annually in Paris\, feat
+ uring home\, decor\, food\, leisure and lifestyle products. — https://g
+ oexpoatlas.com/fairs/foire-de-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR

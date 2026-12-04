@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:didacta-2027-hanover@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:didacta 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/didacta-2027-hanover/
+DESCRIPTION:Europe largest education fair\, returning to Hannover. — htt
+ ps://goexpoatlas.com/fairs/didacta-2027-hanover/
+END:VEVENT
+END:VCALENDAR

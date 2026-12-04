@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:christmas-days-2026-bratislava@goexpoatlas.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261214
+SUMMARY:Christmas Days 2026
+LOCATION:Incheba Expo Bratislava\, Bratislava\, Slovakia
+URL:https://goexpoatlas.com/fairs/christmas-days-2026-bratislava/
+DESCRIPTION:Consumer goods and Christmas gifts fair — https://goexpoatla
+ s.com/fairs/christmas-days-2026-bratislava/
+END:VEVENT
+END:VCALENDAR

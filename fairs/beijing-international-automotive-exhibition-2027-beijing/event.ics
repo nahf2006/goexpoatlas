@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beijing-international-automotive-exhibition-2027-beijing@goexpoatlas.c
+ om
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270406
+SUMMARY:Beijing International Automotive Exhibition 2027
+LOCATION:Beijing\, China
+URL:https://goexpoatlas.com/fairs/beijing-international-automotive-exhibit
+ ion-2027-beijing/
+DESCRIPTION:Beijing auto and smart mobility show\; public days from 31 Mar
+ ch. — https://goexpoatlas.com/fairs/beijing-international-automotive-ex
+ hibition-2027-beijing/
+END:VEVENT
+END:VCALENDAR

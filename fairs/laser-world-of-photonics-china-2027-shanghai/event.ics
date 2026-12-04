@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:laser-world-of-photonics-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:LASER World of PHOTONICS CHINA 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/laser-world-of-photonics-china-2027-shan
+ ghai/
+DESCRIPTION:Leading Asian trade fair for laser\, optics and photonics tech
+ nologies at SNIEC Shanghai. — https://goexpoatlas.com/fairs/laser-world
+ -of-photonics-china-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

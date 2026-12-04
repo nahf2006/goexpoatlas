@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sourcing-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270913T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Sourcing Expo Saudi Arabia 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/sourcing-expo-saudi-arabia-2027-riyadh/
+DESCRIPTION:Sourcing Expo Saudi Arabia 2027 is an Industry & Trade exhibit
+ ion in Riyadh\, Saudi Arabia\, from 13 September 2027 to 15 September 202
+ 7 at Riyadh International Convention & Exhibition Center. — https://goe
+ xpoatlas.com/fairs/sourcing-expo-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

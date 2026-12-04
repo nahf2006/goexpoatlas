@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:idex-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:IDEX 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/idex-2027-abu-dhabi/
+DESCRIPTION:Abu Dhabi's biennial International Defence Exhibition\, co-loc
+ ated with NAVDEX naval defence show and one of the world's largest defenc
+ e exhibitions. — https://goexpoatlas.com/fairs/idex-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

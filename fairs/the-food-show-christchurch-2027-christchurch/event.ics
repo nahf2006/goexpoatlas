@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-food-show-christchurch-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:The Food Show Christchurch 2027
+LOCATION:Wolfbrook Arena (formerly Horncastle Arena)\, Christchurch\, New 
+ Zealand
+URL:https://goexpoatlas.com/fairs/the-food-show-christchurch-2027-christch
+ urch/
+DESCRIPTION:Christchurch edition of the popular consumer food show\, with 
+ tastings\, local producers and cooking demos. — https://goexpoatlas.com
+ /fairs/the-food-show-christchurch-2027-christchurch/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agritechnica-asia-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:AGRITECHNICA ASIA Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/agritechnica-asia-vietnam-2027-ho-chi-mi
+ nh-city/
+DESCRIPTION:Asian edition of Agritechnica for agricultural machinery and t
+ echnology\, co-located with HortEx Vietnam. — https://goexpoatlas.com/f
+ airs/agritechnica-asia-vietnam-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bea-2027-bern@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270510
+SUMMARY:BEA 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/bea-2027-bern/
+DESCRIPTION:Bern's large public fair for trade\, crafts\, agriculture and 
+ industry\, including the Suisse Toy and equestrian sections. — https://
+ goexpoatlas.com/fairs/bea-2027-bern/
+END:VEVENT
+END:VCALENDAR

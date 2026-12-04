@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:auckland-home-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Auckland Home Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/auckland-home-show-2027-auckland/
+DESCRIPTION:Billed as Australasia's largest home and renovation show\, fil
+ ling Auckland Showgrounds with brands and experts. — https://goexpoatla
+ s.com/fairs/auckland-home-show-2027-auckland/
+END:VEVENT
+END:VCALENDAR

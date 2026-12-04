@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paris-air-show-2027-paris@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+SUMMARY:Paris Air Show 2027
+LOCATION:Paris Le Bourget Exhibition Centre\, Paris\, France
+URL:https://goexpoatlas.com/fairs/paris-air-show-2027-paris/
+DESCRIPTION:The world's oldest and largest aerospace show\, held at Le Bou
+ rget every two years. The first days are for trade visitors and the weeke
+ nd is open to the public. — https://goexpoatlas.com/fairs/paris-air-sho
+ w-2027-paris/
+END:VEVENT
+END:VCALENDAR

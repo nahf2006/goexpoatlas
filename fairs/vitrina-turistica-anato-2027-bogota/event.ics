@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vitrina-turistica-anato-2027-bogota@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Vitrina Turística ANATO 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/vitrina-turistica-anato-2027-bogota/
+DESCRIPTION:Colombia's main travel-trade show\, where destinations\, trave
+ l agencies\, airlines and hotels present their products to tourism profes
+ sionals. — https://goexpoatlas.com/fairs/vitrina-turistica-anato-2027-b
+ ogota/
+END:VEVENT
+END:VCALENDAR

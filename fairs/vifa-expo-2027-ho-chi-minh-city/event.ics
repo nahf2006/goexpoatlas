@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vifa-expo-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270302
+SUMMARY:VIFA EXPO 2027
+LOCATION:WTC EXPO & SKY EXPO Center\, Ho Chi Minh City\, Vietnam
+URL:https://goexpoatlas.com/fairs/vifa-expo-2027-ho-chi-minh-city/
+DESCRIPTION:Vietnam's international furniture and home accessories sourcin
+ g fair. — https://goexpoatlas.com/fairs/vifa-expo-2027-ho-chi-minh-city
+ /
+END:VEVENT
+END:VCALENDAR

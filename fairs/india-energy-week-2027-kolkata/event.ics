@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:india-energy-week-2027-kolkata@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:India Energy Week 2027
+LOCATION:New Town Convention Centre\, Kolkata\, Kolkata\, India
+URL:https://goexpoatlas.com/fairs/india-energy-week-2027-kolkata/
+DESCRIPTION:India's flagship energy exhibition and conference\, held in Ko
+ lkata for the first time. — https://goexpoatlas.com/fairs/india-energy-
+ week-2027-kolkata/
+END:VEVENT
+END:VCALENDAR

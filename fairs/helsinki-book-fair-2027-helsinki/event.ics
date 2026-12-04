@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:helsinki-book-fair-2027-helsinki@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:Helsinki Book Fair 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/helsinki-book-fair-2027-helsinki/
+DESCRIPTION:Finland's largest book fair\, held together with the Wine & Fo
+ od fair on a shared ticket. — https://goexpoatlas.com/fairs/helsinki-bo
+ ok-fair-2027-helsinki/
+END:VEVENT
+END:VCALENDAR

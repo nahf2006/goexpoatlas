@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ice-europe-2027-munich@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:ICE Europe 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/ice-europe-2027-munich/
+DESCRIPTION:The world's leading biennial exhibition for converting and pro
+ cessing flexible\, web-based materials such as paper\, film\, foil and no
+ nwovens. — https://goexpoatlas.com/fairs/ice-europe-2027-munich/
+END:VEVENT
+END:VCALENDAR

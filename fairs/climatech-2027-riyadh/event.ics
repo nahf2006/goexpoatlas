@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:climatech-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271107T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271110
+SUMMARY:Climatech 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/climatech-2027-riyadh/
+DESCRIPTION:Climatech 2027 is an Energy exhibition in Riyadh\, Saudi Arabi
+ a\, from 7 November 2027 to 9 November 2027 at Riyadh Front Exhibition & 
+ Conference Center. — https://goexpoatlas.com/fairs/climatech-2027-riyad
+ h/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feria-internacional-del-libro-santo-domingo-2027-santo-domingo@goexpoa
+ tlas.com
+DTSTAMP:20270912T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270927
+SUMMARY:Feria Internacional del Libro Santo Domingo 2027
+LOCATION:Santo Domingo\, Dominican Republic
+URL:https://goexpoatlas.com/fairs/feria-internacional-del-libro-santo-domi
+ ngo-2027-santo-domingo/
+DESCRIPTION:Santo Domingo's international book fair\, running two weeks in
+  its 29th edition. — https://goexpoatlas.com/fairs/feria-internacional-
+ del-libro-santo-domingo-2027-santo-domingo/
+END:VEVENT
+END:VCALENDAR

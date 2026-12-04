@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-arabia-smart-grid-sasg-2026-riyadh@goexpoatlas.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:Saudi Arabia Smart Grid (SASG) 2026
+LOCATION:Sofitel Riyadh Hotel & Convention Centre\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-arabia-smart-grid-sasg-2026-riyadh
+ /
+DESCRIPTION:14th Saudi Arabia Smart Grid conference and exhibition\, run u
+ nder IEEE Power & Energy Society. — https://goexpoatlas.com/fairs/saudi
+ -arabia-smart-grid-sasg-2026-riyadh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sil-salao-imobiliario-de-portugal-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:SIL Salão Imobiliário de Portugal 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/sil-salao-imobiliario-de-portugal-2027-l
+ isbon/
+DESCRIPTION:Portugal main real estate fair for investors\, developers and 
+ buyers — https://goexpoatlas.com/fairs/sil-salao-imobiliario-de-portuga
+ l-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

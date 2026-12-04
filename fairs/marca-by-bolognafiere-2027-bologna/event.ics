@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:marca-by-bolognafiere-2027-bologna@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270115
+SUMMARY:Marca by BolognaFiere 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/marca-by-bolognafiere-2027-bologna/
+DESCRIPTION:Italy leading trade show for retailer private label products. 
+ — https://goexpoatlas.com/fairs/marca-by-bolognafiere-2027-bologna/
+END:VEVENT
+END:VCALENDAR

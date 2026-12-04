@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:big-5-construct-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:Big 5 Construct Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/big-5-construct-egypt-2027-cairo/
+DESCRIPTION:Egypt's main construction trade show\, presenting building mat
+ erials\, equipment and infrastructure solutions for the country's major p
+ rojects. — https://goexpoatlas.com/fairs/big-5-construct-egypt-2027-cai
+ ro/
+END:VEVENT
+END:VCALENDAR

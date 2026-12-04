@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ogu-2027-oil-and-gas-uzbekistan-tashkent@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:OGU 2027 – Oil & Gas Uzbekistan
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/ogu-2027-oil-and-gas-uzbekistan-tashkent
+ /
+DESCRIPTION:International Oil & Gas Uzbekistan exhibition and conference\,
+  held within Uzbekistan Energy Week in Tashkent. — https://goexpoatlas.
+ com/fairs/ogu-2027-oil-and-gas-uzbekistan-tashkent/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dubai-international-boat-show-2027-dubai@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271108
+SUMMARY:Dubai International Boat Show 2027
+LOCATION:Dubai Harbour\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-international-boat-show-2027-dubai
+ /
+DESCRIPTION:Dubai International Boat Show at Dubai Harbour\, the region's 
+ largest yacht and boat show\, now permanently held in November. — https
+ ://goexpoatlas.com/fairs/dubai-international-boat-show-2027-dubai/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metaltech-and-automex-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270509
+SUMMARY:METALTECH & AUTOMEX 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/metaltech-and-automex-2027-kuala-lumpur/
+DESCRIPTION:Malaysia's leading metalworking machinery and industrial autom
+ ation show. — https://goexpoatlas.com/fairs/metaltech-and-automex-2027-
+ kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

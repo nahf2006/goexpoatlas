@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hortiflora-expo-2027-addis-ababa@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:HortiFlora Expo 2027
+LOCATION:Addis International Convention Centre\, Addis Ababa\, Ethiopia
+URL:https://goexpoatlas.com/fairs/hortiflora-expo-2027-addis-ababa/
+DESCRIPTION:Horticulture and floriculture trade exhibition for Ethiopia. 
+ — https://goexpoatlas.com/fairs/hortiflora-expo-2027-addis-ababa/
+END:VEVENT
+END:VCALENDAR

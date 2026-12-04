@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:east-african-petroleum-conference-and-exhibition-eapce-27-kigali@goexp
+ oatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:East African Petroleum Conference & Exhibition EAPCE'27
+LOCATION:Kigali Convention Centre\, Kigali\, Rwanda
+URL:https://goexpoatlas.com/fairs/east-african-petroleum-conference-and-ex
+ hibition-eapce-27-kigali/
+DESCRIPTION:The East African Community's regional petroleum conference and
+  exhibition showcasing oil and gas exploration and investment. — https:
+ //goexpoatlas.com/fairs/east-african-petroleum-conference-and-exhibition-
+ eapce-27-kigali/
+END:VEVENT
+END:VCALENDAR

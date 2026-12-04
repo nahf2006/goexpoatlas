@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sidc-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:SIDC Riyadh 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/sidc-riyadh-2027-riyadh/
+DESCRIPTION:SIDC Riyadh 2027 is a Health & Medicine exhibition in Riyadh\,
+  Saudi Arabia\, from 8 April 2027 to 10 April 2027. — https://goexpoatl
+ as.com/fairs/sidc-riyadh-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

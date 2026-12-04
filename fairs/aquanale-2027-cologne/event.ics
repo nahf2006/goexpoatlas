@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquanale-2027-cologne@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:aquanale 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/aquanale-2027-cologne/
+DESCRIPTION:The leading international trade fair for sauna\, pool and well
+ ness ambience in Cologne. — https://goexpoatlas.com/fairs/aquanale-2027
+ -cologne/
+END:VEVENT
+END:VCALENDAR

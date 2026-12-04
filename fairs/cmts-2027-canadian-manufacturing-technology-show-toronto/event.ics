@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cmts-2027-canadian-manufacturing-technology-show-toronto@goexpoatlas.c
+ om
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:CMTS 2027 – Canadian Manufacturing Technology Show
+LOCATION:Toronto Congress Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/cmts-2027-canadian-manufacturing-technol
+ ogy-show-toronto/
+DESCRIPTION:Canada's largest manufacturing technology show. — https://go
+ expoatlas.com/fairs/cmts-2027-canadian-manufacturing-technology-show-toro
+ nto/
+END:VEVENT
+END:VCALENDAR

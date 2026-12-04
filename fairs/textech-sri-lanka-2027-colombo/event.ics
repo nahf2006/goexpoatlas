@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:textech-sri-lanka-2027-colombo@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Textech Sri Lanka 2027
+LOCATION:Sri Lanka Exhibition & Convention Centre (SLECC)\, Colombo\, Sri 
+ Lanka
+URL:https://goexpoatlas.com/fairs/textech-sri-lanka-2027-colombo/
+DESCRIPTION:International textile and apparel technology and machinery sho
+ w in Sri Lanka. — https://goexpoatlas.com/fairs/textech-sri-lanka-2027-
+ colombo/
+END:VEVENT
+END:VCALENDAR

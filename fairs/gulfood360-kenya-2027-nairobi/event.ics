@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gulfood360-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Gulfood360 Kenya 2027
+LOCATION:Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/gulfood360-kenya-2027-nairobi/
+DESCRIPTION:First African edition of the Gulfood food\, beverage and agri-
+ tech trade platform\, in Nairobi. — https://goexpoatlas.com/fairs/gulfo
+ od360-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:perumin-38-convencion-minera-2027-arequipa@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:PERUMIN 38 Convención Minera 2027
+LOCATION:Campo Ferial Cerro Juli\, Arequipa\, Arequipa\, Peru
+URL:https://goexpoatlas.com/fairs/perumin-38-convencion-minera-2027-arequi
+ pa/
+DESCRIPTION:Peru's biggest mining convention and exhibition\, held in Areq
+ uipa with mining companies and equipment and service suppliers. — https
+ ://goexpoatlas.com/fairs/perumin-38-convencion-minera-2027-arequipa/
+END:VEVENT
+END:VCALENDAR

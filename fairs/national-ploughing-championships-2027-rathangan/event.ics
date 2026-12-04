@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:national-ploughing-championships-2027-rathangan@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:National Ploughing Championships 2027
+LOCATION:Rathangan\, Ireland
+URL:https://goexpoatlas.com/fairs/national-ploughing-championships-2027-ra
+ thangan/
+DESCRIPTION:Ireland's largest outdoor agricultural show with ploughing con
+ tests and trade exhibitors\, held in 2027 at Boherkill Farm\, Rathangan\,
+  Co. Kildare. — https://goexpoatlas.com/fairs/national-ploughing-champi
+ onships-2027-rathangan/
+END:VEVENT
+END:VCALENDAR

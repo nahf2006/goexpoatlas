@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:congo-energy-and-investment-forum-2027-brazzaville@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Congo Energy & Investment Forum 2027
+LOCATION:Kintélé International Conference Center\, Brazzaville\, Congo -
+  Brazzaville
+URL:https://goexpoatlas.com/fairs/congo-energy-and-investment-forum-2027-b
+ razzaville/
+DESCRIPTION:Brazzaville energy forum and exhibition bringing operators\, i
+ nvestors and technology and service firms together. — https://goexpoatl
+ as.com/fairs/congo-energy-and-investment-forum-2027-brazzaville/
+END:VEVENT
+END:VCALENDAR

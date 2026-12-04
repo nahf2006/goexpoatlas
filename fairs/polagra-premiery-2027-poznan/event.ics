@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:polagra-premiery-2027-poznan@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:POLAGRA PREMIERY 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/polagra-premiery-2027-poznan/
+DESCRIPTION:International agricultural machinery fair — https://goexpoat
+ las.com/fairs/polagra-premiery-2027-poznan/
+END:VEVENT
+END:VCALENDAR

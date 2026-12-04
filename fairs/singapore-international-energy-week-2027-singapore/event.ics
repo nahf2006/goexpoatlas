@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:singapore-international-energy-week-2027-singapore@goexpoatlas.com
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:Singapore International Energy Week 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/singapore-international-energy-week-2027
+ -singapore/
+DESCRIPTION:Annual energy conference and exhibition on the energy transiti
+ on. — https://goexpoatlas.com/fairs/singapore-international-energy-week
+ -2027-singapore/
+END:VEVENT
+END:VCALENDAR

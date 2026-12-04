@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agriteq-2027-doha@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270119
+SUMMARY:AgriteQ 2027
+LOCATION:Katara Cultural Village\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/agriteq-2027-doha/
+DESCRIPTION:Qatar International Agricultural Exhibition\, the annual platf
+ orm for agritech and food security run by the Ministry of Municipality. 
+ — https://goexpoatlas.com/fairs/agriteq-2027-doha/
+END:VEVENT
+END:VCALENDAR

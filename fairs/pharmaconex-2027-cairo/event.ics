@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pharmaconex-2027-cairo@goexpoatlas.com
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270909
+SUMMARY:Pharmaconex 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/pharmaconex-2027-cairo/
+DESCRIPTION:Pharmaconex\, Egypt's pharmaceutical manufacturing exhibition\
+ , hosted with the Egyptian Drug Authority. — https://goexpoatlas.com/fa
+ irs/pharmaconex-2027-cairo/
+END:VEVENT
+END:VCALENDAR

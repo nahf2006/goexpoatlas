@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:electric-and-power-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Electric & Power Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/electric-and-power-indonesia-2027-jakart
+ a/
+DESCRIPTION:Indonesia's leading international electricity and power exhibi
+ tion. — https://goexpoatlas.com/fairs/electric-and-power-indonesia-2027
+ -jakarta/
+END:VEVENT
+END:VCALENDAR

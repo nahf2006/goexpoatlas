@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-basel-2027-basel@goexpoatlas.com
+DTSTAMP:20270617T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:Art Basel 2027
+LOCATION:Messe Basel\, Basel\, Switzerland
+URL:https://goexpoatlas.com/fairs/art-basel-2027-basel/
+DESCRIPTION:The world's premier modern and contemporary art fair with arou
+ nd 290 galleries in Basel\, preceded by preview days on 15–16 June. —
+  https://goexpoatlas.com/fairs/art-basel-2027-basel/
+END:VEVENT
+END:VCALENDAR

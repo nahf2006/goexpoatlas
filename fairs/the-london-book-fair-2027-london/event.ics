@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-london-book-fair-2027-london@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:The London Book Fair 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-london-book-fair-2027-london/
+DESCRIPTION:Major international publishing and rights marketplace\, moving
+  to ExCeL London for 2027. — https://goexpoatlas.com/fairs/the-london-b
+ ook-fair-2027-london/
+END:VEVENT
+END:VCALENDAR

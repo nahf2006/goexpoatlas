@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fine-food-new-zealand-2027-auckland@goexpoatlas.com
+DTSTAMP:20270620T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270623
+SUMMARY:Fine Food New Zealand 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/fine-food-new-zealand-2027-auckland/
+DESCRIPTION:New Zealand's biggest trade show for food\, foodservice and ho
+ spitality\, held every two years in Auckland for trade buyers. — https:
+ //goexpoatlas.com/fairs/fine-food-new-zealand-2027-auckland/
+END:VEVENT
+END:VCALENDAR

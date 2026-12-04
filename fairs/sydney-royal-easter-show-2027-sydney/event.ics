@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sydney-royal-easter-show-2027-sydney@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270331
+SUMMARY:Sydney Royal Easter Show 2027
+LOCATION:Sydney Olympic Park\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-royal-easter-show-2027-sydney/
+DESCRIPTION:Australia's biggest annual agricultural and family show. — h
+ ttps://goexpoatlas.com/fairs/sydney-royal-easter-show-2027-sydney/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:styl-and-kabo-2027-february-brno@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:STYL & KABO 2027 (February)
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/styl-and-kabo-2027-february-brno/
+DESCRIPTION:B2B fashion\, footwear and leather goods fair held twice a yea
+ r in Brno\, alongside Beauty Days Pro. — https://goexpoatlas.com/fairs/
+ styl-and-kabo-2027-february-brno/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:piscina-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:Piscina Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/piscina-barcelona-2027-barcelona/
+DESCRIPTION:International trade show for swimming pools\, spa\, wellness a
+ nd outdoor living in Barcelona. — https://goexpoatlas.com/fairs/piscina
+ -barcelona-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

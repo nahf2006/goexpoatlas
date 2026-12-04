@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expomin-2027-santiago@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270425
+SUMMARY:Expomin 2027
+LOCATION:Espacio Riesco Convention Center\, Santiago\, Santiago\, Chile
+URL:https://goexpoatlas.com/fairs/expomin-2027-santiago/
+DESCRIPTION:Latin America's largest mining exhibition and congress\, held 
+ in Santiago every two years\, with the European Union as special guest in
+  2027. — https://goexpoatlas.com/fairs/expomin-2027-santiago/
+END:VEVENT
+END:VCALENDAR

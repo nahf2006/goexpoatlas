@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:belgrade-international-motor-show-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270324
+SUMMARY:Belgrade International Motor Show 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/belgrade-international-motor-show-2027-b
+ elgrade/
+DESCRIPTION:Belgrade's international motor show presenting the latest mode
+ ls from global brands\, alongside the Motopassion motorcycle show. — ht
+ tps://goexpoatlas.com/fairs/belgrade-international-motor-show-2027-belgra
+ de/
+END:VEVENT
+END:VCALENDAR

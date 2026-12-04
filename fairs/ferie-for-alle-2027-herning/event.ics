@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ferie-for-alle-2027-herning@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ferie for Alle 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/ferie-for-alle-2027-herning/
+DESCRIPTION:The Nordic region's largest travel and holiday fair\, with are
+ as for camping\, golf\, outdoor life and international destinations. — 
+ https://goexpoatlas.com/fairs/ferie-for-alle-2027-herning/
+END:VEVENT
+END:VCALENDAR

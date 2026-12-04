@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmoprof-worldwide-bologna-2027-bologna@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Cosmoprof Worldwide Bologna 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/cosmoprof-worldwide-bologna-2027-bologna
+ /
+DESCRIPTION:The world leading B2B event for all sectors of the beauty indu
+ stry\, in Bologna. — https://goexpoatlas.com/fairs/cosmoprof-worldwide-
+ bologna-2027-bologna/
+END:VEVENT
+END:VCALENDAR

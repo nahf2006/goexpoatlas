@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:productronica-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:productronica China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/productronica-china-2027-shanghai/
+DESCRIPTION:Trade fair for electronics manufacturing technologies and serv
+ ices in Shanghai. — https://goexpoatlas.com/fairs/productronica-china-2
+ 027-shanghai/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bakubuild-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:BakuBuild 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/bakubuild-2027-baku/
+DESCRIPTION:Azerbaijan International Construction Exhibition\, part of Cas
+ pian Construction Week\, with co-located heating\, water and plastics sho
+ ws. — https://goexpoatlas.com/fairs/bakubuild-2027-baku/
+END:VEVENT
+END:VCALENDAR

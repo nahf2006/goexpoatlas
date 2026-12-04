@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:monaco-yacht-show-2027-monaco@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270926
+SUMMARY:Monaco Yacht Show 2027
+LOCATION:Port Hercule\, Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/monaco-yacht-show-2027-monaco/
+DESCRIPTION:The leading superyacht show\, displaying yachts for sale and c
+ harter along Port Hercule in Monaco — https://goexpoatlas.com/fairs/mon
+ aco-yacht-show-2027-monaco/
+END:VEVENT
+END:VCALENDAR

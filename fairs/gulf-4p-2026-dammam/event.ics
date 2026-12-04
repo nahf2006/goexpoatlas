@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gulf-4p-2026-dammam@goexpoatlas.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261218
+SUMMARY:Gulf 4P 2026
+LOCATION:Dhahran International Exhibitions Center\, Dammam\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/gulf-4p-2026-dammam/
+DESCRIPTION:International exhibition for plastics\, printing\, packaging a
+ nd petrochemicals in the Eastern Province. — https://goexpoatlas.com/fa
+ irs/gulf-4p-2026-dammam/
+END:VEVENT
+END:VCALENDAR

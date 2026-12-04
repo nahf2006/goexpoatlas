@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wofex-manila-2027-manila@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:WOFEX Manila 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/wofex-manila-2027-manila/
+DESCRIPTION:The Philippines' leading food and hospitality show for over 20
+  years\, spread across SMX and World Trade Center venues in Pasay. — ht
+ tps://goexpoatlas.com/fairs/wofex-manila-2027-manila/
+END:VEVENT
+END:VCALENDAR

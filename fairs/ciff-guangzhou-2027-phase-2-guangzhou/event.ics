@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ciff-guangzhou-2027-phase-2-guangzhou@goexpoatlas.com
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270401
+SUMMARY:CIFF Guangzhou 2027 – Phase 2
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/ciff-guangzhou-2027-phase-2-guangzhou/
+DESCRIPTION:Phase 2 of the China International Furniture Fair\, covering o
+ ffice and commercial spaces plus interzum guangzhou. — https://goexpoat
+ las.com/fairs/ciff-guangzhou-2027-phase-2-guangzhou/
+END:VEVENT
+END:VCALENDAR

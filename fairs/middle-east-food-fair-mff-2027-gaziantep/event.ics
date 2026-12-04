@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:middle-east-food-fair-mff-2027-gaziantep@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Middle East Food Fair (MFF) 2027
+LOCATION:Gaziantep Middle East Exhibition Center\, Gaziantep\, Türkiye
+URL:https://goexpoatlas.com/fairs/middle-east-food-fair-mff-2027-gaziantep
+ /
+DESCRIPTION:Middle East food and food technologies fair — https://goexpo
+ atlas.com/fairs/middle-east-food-fair-mff-2027-gaziantep/
+END:VEVENT
+END:VCALENDAR

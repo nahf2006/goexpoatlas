@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atlanta-market-january-2027-winter-atlanta-market-atlanta@goexpoatlas.
+ com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270118
+SUMMARY:Atlanta Market January 2027 (Winter Atlanta Market)
+LOCATION:AmericasMart Atlanta\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/atlanta-market-january-2027-winter-atlan
+ ta-market-atlanta/
+DESCRIPTION:AmericasMart's winter market connects retailers with thousands
+  of gift and home decor brands across permanent showrooms and temporary e
+ xhibits. — https://goexpoatlas.com/fairs/atlanta-market-january-2027-wi
+ nter-atlanta-market-atlanta/
+END:VEVENT
+END:VCALENDAR

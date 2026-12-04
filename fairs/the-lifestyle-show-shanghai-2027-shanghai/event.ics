@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-lifestyle-show-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+SUMMARY:The Lifestyle Show Shanghai 2027
+LOCATION:Shanghai World Expo Exhibition & Convention Center\, Shanghai\, C
+ hina
+URL:https://goexpoatlas.com/fairs/the-lifestyle-show-shanghai-2027-shangha
+ i/
+DESCRIPTION:Shanghai lifestyle show for yachts\, luxury goods\, outdoor le
+ isure and premium living. — https://goexpoatlas.com/fairs/the-lifestyle
+ -show-shanghai-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

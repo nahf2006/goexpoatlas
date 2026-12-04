@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cybertech-global-tlv-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Cybertech Global TLV 2027
+LOCATION:Expo Tel Aviv (Israel Trade Fairs & Convention Center)\, Tel Aviv
+ \, Israel
+URL:https://goexpoatlas.com/fairs/cybertech-global-tlv-2027-tel-aviv/
+DESCRIPTION:International cybersecurity conference and exhibition at Expo 
+ Tel Aviv featuring startups\, governments and investors. — https://goex
+ poatlas.com/fairs/cybertech-global-tlv-2027-tel-aviv/
+END:VEVENT
+END:VCALENDAR

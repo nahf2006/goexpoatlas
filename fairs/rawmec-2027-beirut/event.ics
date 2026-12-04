@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rawmec-2027-beirut@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:RAWMEC 2027
+LOCATION:Seaside Arena Beirut\, Beirut\, Lebanon
+URL:https://goexpoatlas.com/fairs/rawmec-2027-beirut/
+DESCRIPTION:Lebanon's recycling and waste-management exhibition and confer
+ ence. — https://goexpoatlas.com/fairs/rawmec-2027-beirut/
+END:VEVENT
+END:VCALENDAR

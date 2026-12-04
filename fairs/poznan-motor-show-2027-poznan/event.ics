@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:poznan-motor-show-2027-poznan@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Poznań Motor Show 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/poznan-motor-show-2027-poznan/
+DESCRIPTION:Poland's largest motor show\, held at Poznań International Fa
+ ir. — https://goexpoatlas.com/fairs/poznan-motor-show-2027-poznan/
+END:VEVENT
+END:VCALENDAR

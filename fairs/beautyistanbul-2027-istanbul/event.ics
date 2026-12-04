@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beautyistanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:BEAUTYISTANBUL 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/beautyistanbul-2027-istanbul/
+DESCRIPTION:International exhibition for cosmetics\, hair care\, private l
+ abel\, packaging and ingredients in Istanbul. — https://goexpoatlas.com
+ /fairs/beautyistanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

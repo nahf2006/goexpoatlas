@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:big-5-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Big 5 Global 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/big-5-global-2027-dubai/
+DESCRIPTION:The Middle East's largest construction event\, moving to Dubai
+  Exhibition Centre at Expo City for its 48th edition. — https://goexpoa
+ tlas.com/fairs/big-5-global-2027-dubai/
+END:VEVENT
+END:VCALENDAR

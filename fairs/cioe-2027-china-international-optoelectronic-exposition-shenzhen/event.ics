@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cioe-2027-china-international-optoelectronic-exposition-shenzhen@goexp
+ oatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:CIOE 2027 – China International Optoelectronic Exposition
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/cioe-2027-china-international-optoelectr
+ onic-exposition-shenzhen/
+DESCRIPTION:Optoelectronics show covering optical communications\, lasers\
+ , precision optics and displays. — https://goexpoatlas.com/fairs/cioe-2
+ 027-china-international-optoelectronic-exposition-shenzhen/
+END:VEVENT
+END:VCALENDAR

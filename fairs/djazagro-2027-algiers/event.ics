@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:djazagro-2027-algiers@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:Djazagro 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/djazagro-2027-algiers/
+DESCRIPTION:Algeria's leading trade show for the food and beverage industr
+ y. — https://goexpoatlas.com/fairs/djazagro-2027-algiers/
+END:VEVENT
+END:VCALENDAR

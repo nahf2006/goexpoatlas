@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wtm-london-2027-london@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:WTM London 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/wtm-london-2027-london/
+DESCRIPTION:World Travel Market\, a leading global event for the travel an
+ d tourism industry. — https://goexpoatlas.com/fairs/wtm-london-2027-lon
+ don/
+END:VEVENT
+END:VCALENDAR

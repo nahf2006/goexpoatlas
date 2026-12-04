@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-plasticos-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:Expo Plásticos 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-plasticos-2027-guadalajara/
+DESCRIPTION:Trade show for the plastics industry\, its machinery and mater
+ ials in Guadalajara. — https://goexpoatlas.com/fairs/expo-plasticos-202
+ 7-guadalajara/
+END:VEVENT
+END:VCALENDAR

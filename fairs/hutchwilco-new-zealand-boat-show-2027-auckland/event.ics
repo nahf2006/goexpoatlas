@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hutchwilco-new-zealand-boat-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Hutchwilco New Zealand Boat Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/hutchwilco-new-zealand-boat-show-2027-au
+ ckland/
+DESCRIPTION:New Zealand's longest-running boat show\, held indoors at Auck
+ land Showgrounds with boats\, fishing and marine gear. — https://goexpo
+ atlas.com/fairs/hutchwilco-new-zealand-boat-show-2027-auckland/
+END:VEVENT
+END:VCALENDAR

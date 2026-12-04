@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solarex-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:SolarEX Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/solarex-istanbul-2027-istanbul/
+DESCRIPTION:International solar and photovoltaic technologies exhibition 
+ — https://goexpoatlas.com/fairs/solarex-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:top-marques-monaco-2027-monaco@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Top Marques Monaco 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/top-marques-monaco-2027-monaco/
+DESCRIPTION:Monaco's annual supercar and luxury show at the Grimaldi Forum
+ \, opening with a preview evening — https://goexpoatlas.com/fairs/top-m
+ arques-monaco-2027-monaco/
+END:VEVENT
+END:VCALENDAR

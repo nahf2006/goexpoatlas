@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expointer-2027-esteio@goexpoatlas.com
+DTSTAMP:20270828T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270906
+SUMMARY:Expointer 2027
+LOCATION:Esteio\, Brazil
+URL:https://goexpoatlas.com/fairs/expointer-2027-esteio/
+DESCRIPTION:Major livestock and agribusiness fair in Rio Grande do Sul\, 5
+ 0th edition. — https://goexpoatlas.com/fairs/expointer-2027-esteio/
+END:VEVENT
+END:VCALENDAR

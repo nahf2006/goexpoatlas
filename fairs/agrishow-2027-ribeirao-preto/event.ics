@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agrishow-2027-ribeirao-preto@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:Agrishow 2027
+LOCATION:Ribeirão Preto\, Brazil
+URL:https://goexpoatlas.com/fairs/agrishow-2027-ribeirao-preto/
+DESCRIPTION:Brazil's largest agricultural technology fair for farm machine
+ ry and agribusiness solutions. — https://goexpoatlas.com/fairs/agrishow
+ -2027-ribeirao-preto/
+END:VEVENT
+END:VCALENDAR

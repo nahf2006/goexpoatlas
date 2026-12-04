@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toy-fair-new-york-2027-new-york@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+SUMMARY:Toy Fair New York 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/toy-fair-new-york-2027-new-york/
+DESCRIPTION:The Western Hemisphere's largest trade-only toy show\, held at
+  the Javits Center in New York. — https://goexpoatlas.com/fairs/toy-fai
+ r-new-york-2027-new-york/
+END:VEVENT
+END:VCALENDAR

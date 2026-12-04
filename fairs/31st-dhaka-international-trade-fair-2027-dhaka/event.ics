@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:31st-dhaka-international-trade-fair-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:31st Dhaka International Trade Fair 2027
+LOCATION:Dhaka\, Bangladesh
+URL:https://goexpoatlas.com/fairs/31st-dhaka-international-trade-fair-2027
+ -dhaka/
+DESCRIPTION:Month-long national trade fair with local and foreign pavilion
+ s. — https://goexpoatlas.com/fairs/31st-dhaka-international-trade-fair-
+ 2027-dhaka/
+END:VEVENT
+END:VCALENDAR

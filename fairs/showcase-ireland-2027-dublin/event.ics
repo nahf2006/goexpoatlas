@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:showcase-ireland-2027-dublin@goexpoatlas.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270120
+SUMMARY:Showcase Ireland 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/showcase-ireland-2027-dublin/
+DESCRIPTION:Ireland's creative expo where Irish craft and design makers me
+ et national and international retail buyers. — https://goexpoatlas.com/
+ fairs/showcase-ireland-2027-dublin/
+END:VEVENT
+END:VCALENDAR

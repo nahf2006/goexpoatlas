@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gitex-africa-2027-marrakech@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:GITEX Africa 2027
+LOCATION:Place Bab Jdid\, Marrakech\, Marrakech\, Morocco
+URL:https://goexpoatlas.com/fairs/gitex-africa-2027-marrakech/
+DESCRIPTION:Africa's largest tech and startup show\, held under Morocco's 
+ Ministry of Digital Transition. — https://goexpoatlas.com/fairs/gitex-a
+ frica-2027-marrakech/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hotelga-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Hotelga 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/hotelga-2027-buenos-aires/
+DESCRIPTION:Argentina's main trade fair for the hotel and restaurant indus
+ try\, for professionals only\, held at La Rural. — https://goexpoatlas.
+ com/fairs/hotelga-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

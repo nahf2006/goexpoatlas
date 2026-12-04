@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tadte-2027-taipei@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:TADTE 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/tadte-2027-taipei/
+DESCRIPTION:Taipei Aerospace & Defense Technology Exhibition. — https://
+ goexpoatlas.com/fairs/tadte-2027-taipei/
+END:VEVENT
+END:VCALENDAR

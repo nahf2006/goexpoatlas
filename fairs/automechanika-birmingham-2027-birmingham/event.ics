@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automechanika-birmingham-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Automechanika Birmingham 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/automechanika-birmingham-2027-birmingham
+ /
+DESCRIPTION:The UK's largest trade show for the automotive aftermarket\, p
+ arts and workshop equipment. — https://goexpoatlas.com/fairs/automechan
+ ika-birmingham-2027-birmingham/
+END:VEVENT
+END:VCALENDAR

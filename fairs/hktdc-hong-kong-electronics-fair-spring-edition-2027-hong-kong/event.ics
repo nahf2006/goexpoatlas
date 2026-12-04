@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-electronics-fair-spring-edition-2027-hong-kong@goexpoa
+ tlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:HKTDC Hong Kong Electronics Fair (Spring Edition) 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-electronics-fair-spring-
+ edition-2027-hong-kong/
+DESCRIPTION:Large spring sourcing fair for consumer electronics and smart 
+ tech. — https://goexpoatlas.com/fairs/hktdc-hong-kong-electronics-fair-
+ spring-edition-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

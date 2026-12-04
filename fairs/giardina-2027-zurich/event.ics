@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:giardina-2027-zurich@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Giardina 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/giardina-2027-zurich/
+DESCRIPTION:Switzerland's leading garden and outdoor-living show\, featuri
+ ng show gardens and ideas for outdoor spaces. — https://goexpoatlas.com
+ /fairs/giardina-2027-zurich/
+END:VEVENT
+END:VCALENDAR

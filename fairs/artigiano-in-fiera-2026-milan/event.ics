@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:artigiano-in-fiera-2026-milan@goexpoatlas.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261214
+SUMMARY:Artigiano in Fiera 2026
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/artigiano-in-fiera-2026-milan/
+DESCRIPTION:Italy largest international handicraft market before Christmas
+ \, free entry with a pass. — https://goexpoatlas.com/fairs/artigiano-in
+ -fiera-2026-milan/
+END:VEVENT
+END:VCALENDAR

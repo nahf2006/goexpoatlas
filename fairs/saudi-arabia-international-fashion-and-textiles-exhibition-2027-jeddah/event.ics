@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-arabia-international-fashion-and-textiles-exhibition-2027-jeddah
+ @goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Saudi Arabia International Fashion and Textiles Exhibition 2027
+LOCATION:Jeddah Center for Exhibitions & Events\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-arabia-international-fashion-and-t
+ extiles-exhibition-2027-jeddah/
+DESCRIPTION:Saudi Arabia International Fashion and Textiles Exhibition 202
+ 7 is a Fashion exhibition in Jeddah\, Saudi Arabia\, from 27 September 20
+ 27 to 30 September 2027 at Jeddah Center for Exhibitions & Events. — ht
+ tps://goexpoatlas.com/fairs/saudi-arabia-international-fashion-and-textil
+ es-exhibition-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

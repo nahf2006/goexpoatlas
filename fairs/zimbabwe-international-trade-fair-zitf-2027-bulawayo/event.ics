@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zimbabwe-international-trade-fair-zitf-2027-bulawayo@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270502
+SUMMARY:Zimbabwe International Trade Fair (ZITF) 2027
+LOCATION:Zimbabwe International Conference & Exhibition Smart City (ZICES)
+ \, Bulawayo\, Zimbabwe
+URL:https://goexpoatlas.com/fairs/zimbabwe-international-trade-fair-zitf-2
+ 027-bulawayo/
+DESCRIPTION:Zimbabwe's flagship multi-sector international trade fair brin
+ ging local and foreign exhibitors together with business and public visit
+ ors. — https://goexpoatlas.com/fairs/zimbabwe-international-trade-fair-
+ zitf-2027-bulawayo/
+END:VEVENT
+END:VCALENDAR

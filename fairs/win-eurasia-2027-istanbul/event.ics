@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:win-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:WIN EURASIA 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/win-eurasia-2027-istanbul/
+DESCRIPTION:WIN EURASIA 2027 is an Industry & Trade exhibition in Istanbul
+ \, Türkiye\, from 2 June 2027 to 5 June 2027 at Istanbul Expo Center. 
+ — https://goexpoatlas.com/fairs/win-eurasia-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asia-tech-x-singapore-2027-singapore@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Asia Tech x Singapore 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/asia-tech-x-singapore-2027-singapore/
+DESCRIPTION:Flagship Asian tech event on AI and digital infrastructure. 
+ — https://goexpoatlas.com/fairs/asia-tech-x-singapore-2027-singapore/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:filgua-2027-feria-internacional-del-libro-de-guatemala-guatemala-city@
+ goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270719
+SUMMARY:FILGUA 2027 – Feria Internacional del Libro de Guatemala
+LOCATION:Guatemala City\, Guatemala
+URL:https://goexpoatlas.com/fairs/filgua-2027-feria-internacional-del-libr
+ o-de-guatemala-guatemala-city/
+DESCRIPTION:Guatemala International Book Fair\, with Italy as guest countr
+ y in 2027. — https://goexpoatlas.com/fairs/filgua-2027-feria-internacio
+ nal-del-libro-de-guatemala-guatemala-city/
+END:VEVENT
+END:VCALENDAR

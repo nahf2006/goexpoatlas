@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-health-exhibition-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271029
+SUMMARY:Global Health Exhibition 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/global-health-exhibition-2027-riyadh/
+DESCRIPTION:Saudi Arabia's largest healthcare exhibition under Ministry of
+  Health patronage\, showcasing medical technology and health investment. 
+ — https://goexpoatlas.com/fairs/global-health-exhibition-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

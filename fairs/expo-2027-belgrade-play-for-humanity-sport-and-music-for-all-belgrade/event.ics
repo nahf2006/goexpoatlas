@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-2027-belgrade-play-for-humanity-sport-and-music-for-all-belgrade@
+ goexpoatlas.com
+DTSTAMP:20270515T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270816
+SUMMARY:Expo 2027 Belgrade – Play for Humanity: Sport and Music for All
+LOCATION:Expo 2027 Site\, Surčin\, Belgrade\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/expo-2027-belgrade-play-for-humanity-spo
+ rt-and-music-for-all-belgrade/
+DESCRIPTION:Specialised World Expo in Belgrade themed "Play for Humanity: 
+ Sport and Music for All"\, with national pavilions from around the world.
+  — https://goexpoatlas.com/fairs/expo-2027-belgrade-play-for-humanity-s
+ port-and-music-for-all-belgrade/
+END:VEVENT
+END:VCALENDAR

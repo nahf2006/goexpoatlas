@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:die-hohe-jagd-and-fischerei-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Die Hohe Jagd & Fischerei 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/die-hohe-jagd-and-fischerei-2027-salzbur
+ g/
+DESCRIPTION:International fair for hunting\, fishing\, outdoor and nature 
+ in Salzburg. — https://goexpoatlas.com/fairs/die-hohe-jagd-and-fischere
+ i-2027-salzburg/
+END:VEVENT
+END:VCALENDAR

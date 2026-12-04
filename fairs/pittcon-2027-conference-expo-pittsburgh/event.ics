@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pittcon-2027-conference-expo-pittsburgh@goexpoatlas.com
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270429
+SUMMARY:Pittcon 2027 Conference + Expo
+LOCATION:David L. Lawrence Convention Center\, Pittsburgh\, United States
+URL:https://goexpoatlas.com/fairs/pittcon-2027-conference-expo-pittsburgh/
+DESCRIPTION:A leading conference and exposition for laboratory science and
+  analytical chemistry\, returning to Pittsburgh in 2027. — https://goex
+ poatlas.com/fairs/pittcon-2027-conference-expo-pittsburgh/
+END:VEVENT
+END:VCALENDAR

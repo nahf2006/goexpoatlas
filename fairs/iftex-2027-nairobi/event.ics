@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iftex-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:IFTEX 2027
+LOCATION:Visa Oshwal Centre\, Parklands\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/iftex-2027-nairobi/
+DESCRIPTION:Africa's leading floriculture trade fair linking growers with 
+ international buyers. — https://goexpoatlas.com/fairs/iftex-2027-nairob
+ i/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automation-thailand-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Automation Thailand 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/automation-thailand-2027-bangkok/
+DESCRIPTION:Industrial automation and smart-factory show held alongside PC
+ B Thailand under the Intelligent Asia banner. — https://goexpoatlas.com
+ /fairs/automation-thailand-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:coverings-2027-orlando@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Coverings 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/coverings-2027-orlando/
+DESCRIPTION:North America's major tile and stone show\, held at the Orange
+  County Convention Center. — https://goexpoatlas.com/fairs/coverings-20
+ 27-orlando/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:astanabuild-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:AstanaBuild 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/astanabuild-2027-astana/
+DESCRIPTION:Kazakhstan International Building & Interior Exhibition in the
+  capital Astana. — https://goexpoatlas.com/fairs/astanabuild-2027-astan
+ a/
+END:VEVENT
+END:VCALENDAR

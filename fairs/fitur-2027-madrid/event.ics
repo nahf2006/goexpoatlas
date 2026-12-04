@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fitur-2027-madrid@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270125
+SUMMARY:FITUR 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/fitur-2027-madrid/
+DESCRIPTION:Madrid's International Tourism Trade Fair\, one of the world's
+  leading meeting points for the travel and tourism industry. — https://
+ goexpoatlas.com/fairs/fitur-2027-madrid/
+END:VEVENT
+END:VCALENDAR

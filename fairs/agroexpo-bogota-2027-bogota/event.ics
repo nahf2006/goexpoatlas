@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agroexpo-bogota-2027-bogota@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270726
+SUMMARY:Agroexpo Bogotá 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/agroexpo-bogota-2027-bogota/
+DESCRIPTION:Colombia's largest agriculture and livestock fair\, bringing t
+ ogether cattle breeders and suppliers of machinery and farm inputs in Bog
+ otá. — https://goexpoatlas.com/fairs/agroexpo-bogota-2027-bogota/
+END:VEVENT
+END:VCALENDAR

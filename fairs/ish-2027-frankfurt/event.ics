@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ish-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:ISH 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/ish-2027-frankfurt/
+DESCRIPTION:The world's leading biennial fair for water\, heating and air-
+ conditioning in buildings. The first four days are for trade visitors and
+  the last day is also open to the public. — https://goexpoatlas.com/fai
+ rs/ish-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

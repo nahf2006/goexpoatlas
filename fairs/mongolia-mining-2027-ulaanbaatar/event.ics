@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mongolia-mining-2027-ulaanbaatar@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Mongolia Mining 2027
+LOCATION:Buyant Ukhaa Sport Palace\, Ulaanbaatar\, Mongolia
+URL:https://goexpoatlas.com/fairs/mongolia-mining-2027-ulaanbaatar/
+DESCRIPTION:International mining and oil expo in Ulaanbaatar\, Mongolia's 
+ main industrial trade show. — https://goexpoatlas.com/fairs/mongolia-mi
+ ning-2027-ulaanbaatar/
+END:VEVENT
+END:VCALENDAR

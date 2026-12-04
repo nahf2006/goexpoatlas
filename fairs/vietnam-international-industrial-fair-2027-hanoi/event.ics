@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vietnam-international-industrial-fair-2027-hanoi@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Vietnam International Industrial Fair 2027
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-international-industrial-fair-20
+ 27-hanoi/
+DESCRIPTION:International industrial fair for manufacturers and tech suppl
+ iers. — https://goexpoatlas.com/fairs/vietnam-international-industrial-
+ fair-2027-hanoi/
+END:VEVENT
+END:VCALENDAR

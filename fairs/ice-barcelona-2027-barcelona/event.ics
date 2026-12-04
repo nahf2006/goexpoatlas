@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ice-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:ICE Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/ice-barcelona-2027-barcelona/
+DESCRIPTION:The world's leading B2B gaming and betting trade show\, bringi
+ ng together operators\, suppliers and regulators in Barcelona. — https:
+ //goexpoatlas.com/fairs/ice-barcelona-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

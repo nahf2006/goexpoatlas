@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fha-food-and-hospitality-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:FHA – Food & Hospitality Asia 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/fha-food-and-hospitality-asia-2027-singa
+ pore/
+DESCRIPTION:One of Asia's leading food\, beverage and hospitality trade sh
+ ows. — https://goexpoatlas.com/fairs/fha-food-and-hospitality-asia-2027
+ -singapore/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:national-home-show-2027-toronto@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270315
+SUMMARY:National Home Show 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/national-home-show-2027-toronto/
+DESCRIPTION:Toronto's national home show for renovation\, design and decor
+ . — https://goexpoatlas.com/fairs/national-home-show-2027-toronto/
+END:VEVENT
+END:VCALENDAR

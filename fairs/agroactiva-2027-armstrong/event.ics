@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agroactiva-2027-armstrong@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:Agroactiva 2027
+LOCATION:Armstrong\, Argentina
+URL:https://goexpoatlas.com/fairs/agroactiva-2027-armstrong/
+DESCRIPTION:Major open-field agribusiness show in Santa Fe province showca
+ sing farm machinery\, livestock and agtech. — https://goexpoatlas.com/f
+ airs/agroactiva-2027-armstrong/
+END:VEVENT
+END:VCALENDAR

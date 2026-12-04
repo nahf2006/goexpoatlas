@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:erbil-build-expo-2027-erbil@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Erbil Build Expo 2027
+LOCATION:Erbil International Fairground\, Erbil\, Iraq
+URL:https://goexpoatlas.com/fairs/erbil-build-expo-2027-erbil/
+DESCRIPTION:Erbil's international building\, construction and machinery ex
+ hibition in the Kurdistan Region of Iraq. — https://goexpoatlas.com/fai
+ rs/erbil-build-expo-2027-erbil/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:semicon-southeast-asia-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:SEMICON Southeast Asia 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/semicon-southeast-asia-2027-kuala-lumpur
+ /
+DESCRIPTION:SEMI's flagship Southeast Asia exhibition for the semiconducto
+ r and electronics supply chain. — https://goexpoatlas.com/fairs/semicon
+ -southeast-asia-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

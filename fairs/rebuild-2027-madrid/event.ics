@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rebuild-2027-madrid@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:REBUILD 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/rebuild-2027-madrid/
+DESCRIPTION:Leading European event for industrialised construction and inn
+ ovation in architecture and building. — https://goexpoatlas.com/fairs/r
+ ebuild-2027-madrid/
+END:VEVENT
+END:VCALENDAR

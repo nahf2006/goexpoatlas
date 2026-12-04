@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-halieutis-2027-agadir@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:Salon Halieutis 2027
+LOCATION:Agadir\, Morocco
+URL:https://goexpoatlas.com/fairs/salon-halieutis-2027-agadir/
+DESCRIPTION:Halieutis\, Morocco's international fisheries fair in Agadir\;
+  the 8th edition focuses on food sovereignty and sustainable marine resou
+ rces. — https://goexpoatlas.com/fairs/salon-halieutis-2027-agadir/
+END:VEVENT
+END:VCALENDAR

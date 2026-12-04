@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:melbourne-royal-show-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20271004
+SUMMARY:Melbourne Royal Show 2027
+LOCATION:Melbourne Showgrounds\, Melbourne\, Australia
+URL:https://goexpoatlas.com/fairs/melbourne-royal-show-2027-melbourne/
+DESCRIPTION:Victoria's large annual agricultural show with family entertai
+ nment. — https://goexpoatlas.com/fairs/melbourne-royal-show-2027-melbou
+ rne/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:host-arabia-2026-riyadh@goexpoatlas.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261210
+SUMMARY:Host Arabia 2026
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/host-arabia-2026-riyadh/
+DESCRIPTION:Hospitality and foodservice trade show in Riyadh\, linked to H
+ OST Milano\, covering equipment for hotels\, restaurants and cafés. — 
+ https://goexpoatlas.com/fairs/host-arabia-2026-riyadh/
+END:VEVENT
+END:VCALENDAR

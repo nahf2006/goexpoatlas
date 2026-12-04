@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rhs-chelsea-flower-show-2027-london@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270523
+SUMMARY:RHS Chelsea Flower Show 2027
+LOCATION:Royal Hospital Chelsea\, London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/rhs-chelsea-flower-show-2027-london/
+DESCRIPTION:The world's most famous flower and garden design show\; the fi
+ rst two days are for RHS members. — https://goexpoatlas.com/fairs/rhs-c
+ helsea-flower-show-2027-london/
+END:VEVENT
+END:VCALENDAR

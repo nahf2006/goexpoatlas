@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:miff-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MIFF 2027
+LOCATION:Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/miff-2027-kuala-lumpur/
+DESCRIPTION:Malaysian International Furniture Fair\, export-focused\, acro
+ ss MITEC and WTC KL. — https://goexpoatlas.com/fairs/miff-2027-kuala-lu
+ mpur/
+END:VEVENT
+END:VCALENDAR

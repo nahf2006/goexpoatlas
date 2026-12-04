@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iijs-bharat-signature-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270112
+SUMMARY:IIJS Bharat Signature 2027
+LOCATION:Mumbai\, India
+URL:https://goexpoatlas.com/fairs/iijs-bharat-signature-2027-mumbai/
+DESCRIPTION:GJEPC's winter B2B jewellery show across two Mumbai venues. 
+ — https://goexpoatlas.com/fairs/iijs-bharat-signature-2027-mumbai/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sanctuary-cove-international-boat-show-2027-gold-coast@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:Sanctuary Cove International Boat Show 2027
+LOCATION:Sanctuary Cove Marine Village\, Gold Coast\, Australia
+URL:https://goexpoatlas.com/fairs/sanctuary-cove-international-boat-show-2
+ 027-gold-coast/
+DESCRIPTION:The Southern Hemisphere's largest boat show\, held on the wate
+ r at Sanctuary Cove\, Gold Coast. — https://goexpoatlas.com/fairs/sanct
+ uary-cove-international-boat-show-2027-gold-coast/
+END:VEVENT
+END:VCALENDAR

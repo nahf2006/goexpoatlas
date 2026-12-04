@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wtm-spotlight-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:WTM Spotlight Riyadh 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/wtm-spotlight-riyadh-2027-riyadh/
+DESCRIPTION:WTM Spotlight Riyadh 2027 is a Travel & Tourism exhibition in 
+ Riyadh\, Saudi Arabia\, from 5 October 2027 to 7 October 2027 at Riyadh F
+ ront Exhibition & Conference Center. — https://goexpoatlas.com/fairs/wt
+ m-spotlight-riyadh-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

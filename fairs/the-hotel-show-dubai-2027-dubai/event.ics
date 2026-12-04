@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-hotel-show-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:The Hotel Show Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/the-hotel-show-dubai-2027-dubai/
+DESCRIPTION:The Hotel Show Dubai for hospitality suppliers\, co-located wi
+ th INDEX and Workspace. — https://goexpoatlas.com/fairs/the-hotel-show-
+ dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

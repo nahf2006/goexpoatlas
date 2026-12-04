@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifat-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270904T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:IFAT Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/ifat-saudi-arabia-2027-riyadh/
+DESCRIPTION:Saudi edition of IFAT\, the global trade fair for water\, sewa
+ ge\, waste management and recycling technologies. Rescheduled from Januar
+ y to September 2027. — https://goexpoatlas.com/fairs/ifat-saudi-arabia-
+ 2027-riyadh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tourism-fair-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Tourism Fair Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/tourism-fair-belgrade-2027-belgrade/
+DESCRIPTION:Belgrade's international tourism fair\, the leading travel eve
+ nt in Serbia and the region\, held alongside the HORECA equipment fair. 
+ — https://goexpoatlas.com/fairs/tourism-fair-belgrade-2027-belgrade/
+END:VEVENT
+END:VCALENDAR

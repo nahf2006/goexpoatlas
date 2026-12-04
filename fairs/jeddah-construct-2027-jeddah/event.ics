@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jeddah-construct-2027-jeddah@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Jeddah Construct 2027
+LOCATION:Jeddah Centre for Forums & Events\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/jeddah-construct-2027-jeddah/
+DESCRIPTION:Jeddah Construct 2027 is a Real Estate & Construction exhibiti
+ on in Jeddah\, Saudi Arabia\, from 22 March 2027 to 24 March 2027 at Jedd
+ ah Centre for Forums & Events. — https://goexpoatlas.com/fairs/jeddah-c
+ onstruct-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

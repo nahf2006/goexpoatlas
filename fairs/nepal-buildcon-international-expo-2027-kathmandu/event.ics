@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nepal-buildcon-international-expo-2027-kathmandu@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nepal Buildcon International Expo 2027
+LOCATION:Bhrikuti Mandap Exhibition Hall\, Kathmandu\, Nepal
+URL:https://goexpoatlas.com/fairs/nepal-buildcon-international-expo-2027-k
+ athmandu/
+DESCRIPTION:Annual international building and construction expo in Kathman
+ du for suppliers\, contractors and architects. — https://goexpoatlas.co
+ m/fairs/nepal-buildcon-international-expo-2027-kathmandu/
+END:VEVENT
+END:VCALENDAR

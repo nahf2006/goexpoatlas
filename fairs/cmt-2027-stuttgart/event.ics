@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cmt-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:CMT 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/cmt-2027-stuttgart/
+DESCRIPTION:One of the largest public holiday\, travel and caravanning exh
+ ibitions in Europe. — https://goexpoatlas.com/fairs/cmt-2027-stuttgart/
+END:VEVENT
+END:VCALENDAR

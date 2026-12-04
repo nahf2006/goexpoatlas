@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:biel-light-building-buenos-aires-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:BIEL Light + Building Buenos Aires 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/biel-light-building-buenos-aires-2027-bu
+ enos-aires/
+DESCRIPTION:International exhibition for lighting\, electrical engineering
+  and building automation\, held together with ExpoFerretera. — https://
+ goexpoatlas.com/fairs/biel-light-building-buenos-aires-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

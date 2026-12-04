@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:architect-27-architect-expo-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+SUMMARY:Architect'27 – Architect Expo 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/architect-27-architect-expo-2027-bangkok
+ /
+DESCRIPTION:Thailand's large architecture and building materials expo\, fr
+ ee to the public. — https://goexpoatlas.com/fairs/architect-27-architec
+ t-expo-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

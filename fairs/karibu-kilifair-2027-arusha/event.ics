@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:karibu-kilifair-2027-arusha@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Karibu-KiliFair 2027
+LOCATION:Magereza Ground\, Arusha\, Arusha\, Tanzania
+URL:https://goexpoatlas.com/fairs/karibu-kilifair-2027-arusha/
+DESCRIPTION:East Africa's largest tourism and safari trade fair in Arusha\
+ ; the first day is for exhibitors and media. — https://goexpoatlas.com/
+ fairs/karibu-kilifair-2027-arusha/
+END:VEVENT
+END:VCALENDAR

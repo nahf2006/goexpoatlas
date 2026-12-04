@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expomafe-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270509
+SUMMARY:EXPOMAFE 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/expomafe-2027-sao-paulo/
+DESCRIPTION:Biennial international fair for machine tools and industrial a
+ utomation. — https://goexpoatlas.com/fairs/expomafe-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

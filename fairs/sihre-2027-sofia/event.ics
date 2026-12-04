@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sihre-2027-sofia@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:SIHRE 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/sihre-2027-sofia/
+DESCRIPTION:International exhibition of hotel\, restaurant and catering eq
+ uipment\, co-located with Wine & Spirits Show and #Retail Show. — https
+ ://goexpoatlas.com/fairs/sihre-2027-sofia/
+END:VEVENT
+END:VCALENDAR

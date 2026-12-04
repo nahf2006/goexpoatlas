@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:restatex-riyadh-real-estate-exhibition-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:Restatex Riyadh Real Estate Exhibition 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/restatex-riyadh-real-estate-exhibition-2
+ 027-riyadh/
+DESCRIPTION:36th Restatex Riyadh real estate exhibition\, showcasing devel
+ oper projects and housing finance solutions. — https://goexpoatlas.com/
+ fairs/restatex-riyadh-real-estate-exhibition-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

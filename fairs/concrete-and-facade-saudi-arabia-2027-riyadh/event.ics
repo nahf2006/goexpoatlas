@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concrete-and-facade-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:Concrete and Facade Saudi Arabia 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/concrete-and-facade-saudi-arabia-2027-ri
+ yadh/
+DESCRIPTION:Concrete and Facade Saudi Arabia 2027 is a Real Estate & Const
+ ruction exhibition in Riyadh\, Saudi Arabia\, from 1 November 2027 to 4 N
+ ovember 2027 at Riyadh International Convention & Exhibition Center. — 
+ https://goexpoatlas.com/fairs/concrete-and-facade-saudi-arabia-2027-riyad
+ h/
+END:VEVENT
+END:VCALENDAR

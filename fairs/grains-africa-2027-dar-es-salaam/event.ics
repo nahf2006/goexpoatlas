@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:grains-africa-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Grains Africa 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/grains-africa-2027-dar-es-salaam/
+DESCRIPTION:Trade show for grain production\, storage and milling in Tanza
+ nia. — https://goexpoatlas.com/fairs/grains-africa-2027-dar-es-salaam/
+END:VEVENT
+END:VCALENDAR

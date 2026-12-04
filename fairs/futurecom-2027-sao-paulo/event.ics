@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:futurecom-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Futurecom 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/futurecom-2027-sao-paulo/
+DESCRIPTION:Latin America's largest telecom and technology event. — http
+ s://goexpoatlas.com/fairs/futurecom-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

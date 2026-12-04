@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hvac-r-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270919T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:HVAC R Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/hvac-r-saudi-arabia-2027-riyadh/
+DESCRIPTION:HVAC R Saudi Arabia 2027 is a Real Estate & Construction exhib
+ ition in Riyadh\, Saudi Arabia\, from 19 September 2027 to 22 September 2
+ 027 at Riyadh Front Exhibition & Conference Center. — https://goexpoatl
+ as.com/fairs/hvac-r-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

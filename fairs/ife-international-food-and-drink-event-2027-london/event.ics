@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ife-international-food-and-drink-event-2027-london@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:IFE – International Food & Drink Event 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/ife-international-food-and-drink-event-2
+ 027-london/
+DESCRIPTION:The UK's major food and drink trade event connecting producers
+  with retail and foodservice buyers. — https://goexpoatlas.com/fairs/if
+ e-international-food-and-drink-event-2027-london/
+END:VEVENT
+END:VCALENDAR

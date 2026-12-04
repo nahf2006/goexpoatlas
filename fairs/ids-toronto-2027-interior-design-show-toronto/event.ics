@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ids-toronto-2027-interior-design-show-toronto@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:IDS Toronto 2027 (Interior Design Show)
+LOCATION:Metro Toronto Convention Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/ids-toronto-2027-interior-design-show-to
+ ronto/
+DESCRIPTION:Canada's leading interior design show for professionals and co
+ nsumers. — https://goexpoatlas.com/fairs/ids-toronto-2027-interior-desi
+ gn-show-toronto/
+END:VEVENT
+END:VCALENDAR

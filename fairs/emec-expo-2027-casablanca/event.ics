@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emec-expo-2027-casablanca@goexpoatlas.com
+DTSTAMP:20271202T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271205
+SUMMARY:EMEC Expo 2027
+LOCATION:Foire Internationale de Casablanca (OFEC)\, Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/emec-expo-2027-casablanca/
+DESCRIPTION:Casablanca trade show for e-commerce and digital marketing at 
+ the Casablanca International Fair. — https://goexpoatlas.com/fairs/emec
+ -expo-2027-casablanca/
+END:VEVENT
+END:VCALENDAR

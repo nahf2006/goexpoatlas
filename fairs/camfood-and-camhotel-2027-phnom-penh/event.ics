@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:camfood-and-camhotel-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:CAMFOOD & CAMHOTEL 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/camfood-and-camhotel-2027-phnom-penh/
+DESCRIPTION:Cambodia's leading trade show for food\, beverages and hotel a
+ nd hospitality supplies\, held on Diamond Island in Phnom Penh with culin
+ ary competitions. — https://goexpoatlas.com/fairs/camfood-and-camhotel-
+ 2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

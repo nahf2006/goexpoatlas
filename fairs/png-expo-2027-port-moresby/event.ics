@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:png-expo-2027-port-moresby@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:PNG Expo 2027
+LOCATION:Sheraton Port Moresby Stanley Hotel & Suites\, Port Moresby\, Pap
+ ua New Guinea
+URL:https://goexpoatlas.com/fairs/png-expo-2027-port-moresby/
+DESCRIPTION:Resources-sector expo and conference in Papua New Guinea bring
+ ing together mining\, energy companies and suppliers. — https://goexpoa
+ tlas.com/fairs/png-expo-2027-port-moresby/
+END:VEVENT
+END:VCALENDAR

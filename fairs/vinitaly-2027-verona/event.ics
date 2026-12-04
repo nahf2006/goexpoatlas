@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vinitaly-2027-verona@goexpoatlas.com
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270415
+SUMMARY:Vinitaly 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/vinitaly-2027-verona/
+DESCRIPTION:The largest international fair for Italian wine and spirits\, 
+ bringing producers and buyers from around the world to Verona. — https:
+ //goexpoatlas.com/fairs/vinitaly-2027-verona/
+END:VEVENT
+END:VCALENDAR

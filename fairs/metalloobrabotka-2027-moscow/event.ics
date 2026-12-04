@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metalloobrabotka-2027-moscow@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Metalloobrabotka 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/metalloobrabotka-2027-moscow/
+DESCRIPTION:International metalworking technology exhibition — https://g
+ oexpoatlas.com/fairs/metalloobrabotka-2027-moscow/
+END:VEVENT
+END:VCALENDAR

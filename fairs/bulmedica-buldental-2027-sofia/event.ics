@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bulmedica-buldental-2027-sofia@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:Bulmedica / Buldental 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/bulmedica-buldental-2027-sofia/
+DESCRIPTION:International medical and dental equipment exhibition in Sofia
+ \, held together with Derma & Aesthetics. — https://goexpoatlas.com/fai
+ rs/bulmedica-buldental-2027-sofia/
+END:VEVENT
+END:VCALENDAR

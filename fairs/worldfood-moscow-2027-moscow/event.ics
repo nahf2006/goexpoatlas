@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:worldfood-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:WorldFood Moscow 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/worldfood-moscow-2027-moscow/
+DESCRIPTION:International food and drink exhibition in Moscow — https://
+ goexpoatlas.com/fairs/worldfood-moscow-2027-moscow/
+END:VEVENT
+END:VCALENDAR

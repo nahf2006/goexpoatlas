@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:croagro-2026-zagreb@goexpoatlas.com
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261207
+SUMMARY:CroAGRO 2026
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/croagro-2026-zagreb/
+DESCRIPTION:International fair of agriculture\, agricultural equipment and
+  machinery at Zagreb Fair. — https://goexpoatlas.com/fairs/croagro-2026
+ -zagreb/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:otc-2027-offshore-technology-conference-houston@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:OTC 2027 – Offshore Technology Conference
+LOCATION:NRG Park\, Houston\, Houston\, United States
+URL:https://goexpoatlas.com/fairs/otc-2027-offshore-technology-conference-
+ houston/
+DESCRIPTION:The premier global conference and exhibition for offshore ener
+ gy technology\, held in Houston. — https://goexpoatlas.com/fairs/otc-20
+ 27-offshore-technology-conference-houston/
+END:VEVENT
+END:VCALENDAR

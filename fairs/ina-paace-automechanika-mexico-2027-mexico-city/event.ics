@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ina-paace-automechanika-mexico-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:INA PAACE Automechanika Mexico 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/ina-paace-automechanika-mexico-2027-mexi
+ co-city/
+DESCRIPTION:Mexico's largest trade fair for automotive parts and aftermark
+ et services. — https://goexpoatlas.com/fairs/ina-paace-automechanika-me
+ xico-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

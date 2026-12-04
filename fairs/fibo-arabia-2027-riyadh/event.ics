@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fibo-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271006T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+SUMMARY:FIBO Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/fibo-arabia-2027-riyadh/
+DESCRIPTION:FIBO Arabia 2027 is a Sports & Fitness exhibition in Riyadh\, 
+ Saudi Arabia\, from 6 October 2027 to 8 October 2027 at Riyadh Front Exhi
+ bition & Conference Center. — https://goexpoatlas.com/fairs/fibo-arabia
+ -2027-riyadh/
+END:VEVENT
+END:VCALENDAR

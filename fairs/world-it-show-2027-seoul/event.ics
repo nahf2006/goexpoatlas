@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-it-show-2027-seoul@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:World IT Show 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/world-it-show-2027-seoul/
+DESCRIPTION:Korea's flagship ICT exhibition hosted by the Ministry of Scie
+ nce and ICT at COEX\, featuring the country's major tech companies. — h
+ ttps://goexpoatlas.com/fairs/world-it-show-2027-seoul/
+END:VEVENT
+END:VCALENDAR

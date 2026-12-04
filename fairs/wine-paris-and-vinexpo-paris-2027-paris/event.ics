@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wine-paris-and-vinexpo-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:Wine Paris & Vinexpo Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/wine-paris-and-vinexpo-paris-2027-paris/
+DESCRIPTION:The leading international gathering for wine and spirits profe
+ ssionals\, with thousands of exhibitors from over 160 countries. — http
+ s://goexpoatlas.com/fairs/wine-paris-and-vinexpo-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR

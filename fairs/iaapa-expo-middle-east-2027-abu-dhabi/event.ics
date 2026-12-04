@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iaapa-expo-middle-east-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:IAAPA Expo Middle East 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/iaapa-expo-middle-east-2027-abu-dhabi/
+DESCRIPTION:Regional trade show for the amusement park\, attractions and l
+ eisure industry\, organised by IAAPA. — https://goexpoatlas.com/fairs/i
+ aapa-expo-middle-east-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR
