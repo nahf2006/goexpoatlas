@@ -155,7 +155,44 @@ const related = f => {
     (ind.length ? `<div class="card"><h2>معارض ${esc(tAr)} في مدن أخرى · ${esc(tEn)} exhibitions elsewhere</h2><ul class="l">${ind.map(g => li2(g, g => `${ar(CITY[g.ci])}، ${ctryAr(g.cc)}`)).join('')}</ul></div>` : '');
 };
 
-const baseN = n => n.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/, '').trim().toLowerCase();
+// ---- FAQ for each fair: answers built only from confirmed data fields (also emitted as FAQPage schema for Google / AI answer engines) ----
+const faq = (f, o) => {
+  const { cityAr, cityEn, cAr, cEn, venAr, venEn, addr, days, tAr, tEn, eds, url } = o, x = f.x, Q = [];
+  const dAr = days >= 3 && days <= 10 ? 'أيام' : 'يوم', dEn = `${days} day${days > 1 ? 's' : ''}`;
+  const pastAr = f.past ? 'أقيم' : 'يقام', pastEn = f.past ? 'was held' : 'takes place';
+  Q.push([`متى ${pastAr} ${f.name}؟`, `When is ${f.name}?`,
+    `${pastAr} ${f.name} من ${fmtAr(f.s)} إلى ${fmtAr(f.e)} (${days} ${dAr})${x.st === 2 ? '، وقد أُعلن إلغاؤه' : x.st === 1 ? '، وقد أُعلن تأجيله' : ''}.`,
+    `${f.name} ${pastEn} from ${fmtEn(f.s)} to ${fmtEn(f.e)} (${dEn})${x.st === 2 ? '; it has been cancelled' : x.st === 1 ? '; it has been postponed' : ''}.`]);
+  Q.push([`أين ${pastAr} ${f.name}؟`, `Where ${f.past ? 'was' : 'is'} ${f.name} held?`,
+    `${venAr ? `في ${venAr}، ` : 'في '}${cityAr}، ${cAr}${addr && addr[0] ? ` — العنوان: ${addr[0]}` : ''}.`,
+    `${venEn ? `At ${venEn}, ` : 'In '}${cityEn}, ${cEn}${addr && addr[1] ? ` — address: ${addr[1]}` : ''}.`]);
+  if ([0, 1, 2].includes(x.aud) || [0, 1, 2].includes(x.fee)) Q.push([`من يمكنه حضور ${f.name}، وهل الدخول مجاني؟`, `Who can attend ${f.name}, and is entry free?`,
+    [[0, 1, 2].includes(x.aud) ? `المعرض ${audAr[x.aud]}` : '', [0, 1, 2].includes(x.fee) ? `الدخول ${feeAr[x.fee]}` : '', x.tix ? `التذاكر: ${ar(x.tix)}` : ''].filter(Boolean).join('، ') + '.',
+    [[0, 1, 2].includes(x.aud) ? `Audience: ${audEn[x.aud].toLowerCase()}` : '', [0, 1, 2].includes(x.fee) ? `entry: ${feeEn[x.fee].toLowerCase()}` : '', x.tix ? `tickets: ${en(x.tix)}` : ''].filter(Boolean).join('; ').replace(/^./, c => c.toUpperCase()) + '.']);
+  if (x.hrs || f.h != null) Q.push([`ما هي ساعات عمل ${f.name}؟`, `What are the opening hours of ${f.name}?`,
+    `ساعات العمل: ${x.hrs || f.h + ':00'}. تأكد من موقع المنظّم لأن الساعات قد تختلف بين الأيام.`,
+    `Opening hours: ${x.hrs || f.h + ':00'}. Check the organiser's website, as hours may differ by day.`]);
+  if (x.exh != null || x.vis != null || x.cty != null) {
+    const pa = [x.exh != null ? `${num(x.exh)} عارض` : '', x.vis != null ? `${num(x.vis)} زائر` : '', x.cty != null ? `مشاركة من ${num(x.cty)} دولة` : ''].filter(Boolean);
+    const pe = [x.exh != null ? `${num(x.exh)} exhibitors` : '', x.vis != null ? `${num(x.vis)} visitors` : '', x.cty != null ? `participants from ${num(x.cty)} countries` : ''].filter(Boolean);
+    Q.push([`كم حجم ${f.name}؟`, `How big is ${f.name}?`, `حسب آخر أرقام منشورة: ${pa.join('، ')}${x.area != null ? ` على مساحة ${num(x.area)} م²` : ''}.`,
+      `According to the latest published figures: ${pe.join(', ')}${x.area != null ? ` across ${num(x.area)} m²` : ''}.`]);
+  }
+  if (x.org) Q.push([`من ينظّم ${f.name}؟`, `Who organises ${f.name}?`, `الجهة المنظمة: ${x.org}.`, `Organised by ${x.org}.`]);
+  const nm0 = f.name.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/, '');
+  const nxt = eds.find(g => g.s > f.s && !g.past);
+  if (nxt) Q.push([`متى الدورة القادمة من ${nm0}؟`, `When is the next edition?`,
+    `الدورة القادمة: ${nxt.name} من ${fmtAr(nxt.s)} إلى ${fmtAr(nxt.e)}.`, `The next edition, ${nxt.name}, runs from ${fmtEn(nxt.s)} to ${fmtEn(nxt.e)}.`, `/fairs/${nxt.slug}/`]);
+  else if (x.cyc && cycAr[x.cyc] && x.cyc !== 'o') Q.push([`كم مرة يقام ${nm0}؟`, `How often is ${nm0} held?`, `دورية المعرض: ${cycAr[x.cyc]}.`, `Frequency: ${cycEn[x.cyc].toLowerCase()}.`]);
+  if (!f.past && x.st !== 2 && x.book !== 0) Q.push([`كيف أخطط لزيارة ${f.name}؟`, `How do I plan my visit to ${f.name}?`,
+    `يمكنك حجز زيارتك مجاناً عبر أطلس المعارض، وإضافة المعرض إلى تقويمك، والاطلاع على معارض ${tAr} الأخرى في ${cityAr} في الفترة نفسها.`,
+    `You can book your visit for free on Expo Atlas, add the fair to your calendar, and see other ${tEn} exhibitions in ${cityEn} around the same dates.`]);
+  const html2 = `<div class="card faq"><h2>أسئلة شائعة · FAQ</h2>${Q.map(([qa, qe, aa, ae, link]) => `<h3 style="font-size:16px;line-height:1.5;margin:16px 0 4px">${esc(qa)}<span class="en" style="display:block">${esc(qe)}</span></h3><p>${esc(aa)}${link ? ` <a href="${link}">←</a>` : ''}</p><p class="en">${esc(ae)}</p>`).join('')}</div>`;
+  const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', url: SITE + url, mainEntity: Q.map(([qa, qe, aa, ae]) => ({ '@type': 'Question', name: `${qa} · ${qe}`, acceptedAnswer: { '@type': 'Answer', text: `${aa} ${ae}` } })) };
+  return [html2, ld];
+};
+
+const baseN = n =>n.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/, '').trim().toLowerCase();
 const urls = ['/'];
 
 for (const f of fairs) {
@@ -170,6 +207,7 @@ for (const f of fairs) {
   const descEn = x.desc ? en(x.desc) : `${f.name} is ${/^[aeiou]/i.test(tEn) ? 'an' : 'a'} ${tEn} exhibition in ${cityEn}, ${cEn}, from ${fmtEn(f.s)} to ${fmtEn(f.e)}${venEn ? ' at ' + venEn : ''}.`;
   const row = (a, b, v) => v == null || v === '' ? '' : `<dt>${a} · <span class="en">${b}</span></dt><dd>${v}</dd>`;
   const eds = fairs.filter(g => g.ci === f.ci && g !== f && baseN(g.name) === baseN(f.name)).sort((a, b) => a.s - b.s);
+  const [faqHtml, faqLD] = faq(f, { cityAr, cityEn, cAr, cEn, venAr, venEn, addr, days, tAr, tEn, eds, url });
   const body = `<p class="mut"><a href="/">الرئيسية</a> › <a href="/country/${f.cc}/">${esc(cAr)}</a> › <a href="/city/${f.ci}/">${esc(cityAr)}</a></p>
 <div class="card"><span class="tag ${sc}">${esc(sAr)} · ${esc(sEn)}</span>
 <h1>${esc(f.name)}</h1><p>${esc(descAr)}</p><p class="en">${esc(descEn)}</p>
@@ -205,6 +243,7 @@ ${f.past || x.st === 2 ? '' : `<p>📅 أضف للتقويم · Add to calendar:
 ${eds.length ? `<div class="card"><h2>دورات هذا المعرض · Other editions</h2><ul class="l">${eds.map(g => `<li><a href="/fairs/${g.slug}/">${esc(g.name)}</a> <small>— ${esc(fmtEn(g.s))}</small></li>`).join('')}</ul></div>` : ''}
 ${quick(f, tAr, tEn, cityAr, cityEn, cAr, cEn, days)}
 ${related(f)}
+${faqHtml}
 <div class="card"><a href="/city/${f.ci}/">كل معارض ${esc(cityAr)} · All exhibitions in ${esc(cityEn)}</a> · <a href="/industry/${slugify(tEn)}/">كل معارض ${esc(tAr)} · All ${esc(tEn)} exhibitions</a></div>`;
   const ev = {
     '@context': 'https://schema.org', '@type': 'ExhibitionEvent', name: f.name, startDate: iso(f.s), endDate: iso(f.e),
@@ -217,7 +256,7 @@ ${related(f)}
   if ([0, 2].includes(x.fee)) ev.isAccessibleForFree = true;
   ev.image = [SITE + '/og.jpg'];
   const bc = crumbsLD([['أطلس المعارض', '/'], [cAr, `/country/${f.cc}/`], [cityAr, `/city/${f.ci}/`], [f.name, url]]);
-  out(url, page({ title: `${f.name} — ${cityEn}, ${cEn} | ${fmtEn(f.s)} | أطلس المعارض`, desc: `${descAr} ${descEn}`.slice(0, 300), url, body, jsonld: [ev, bc] }));
+  out(url, page({ title: `${f.name} — ${cityEn}, ${cEn} | ${fmtEn(f.s)} | أطلس المعارض`, desc: `${descAr} ${descEn}`.slice(0, 300), url, body, jsonld: [ev, bc, faqLD] }));
   if (!f.past && x.st !== 2) outFile(url + 'event.ics', ics(f, venEn, cityEn, cEn, url, descEn));
   urls.push(url);
 }
