@@ -204,3 +204,17 @@
 - 2026-12-04 | الشرق الأوسط وشمال أفريقيا | sd | لا يوجد موثّق.
 - 2026-12-04 | الشرق الأوسط وشمال أفريقيا | sy | لا يوجد موثّق: معارض مدينة المعارض بدمشق (SOG، HiTech، Buildex) بمجمّعات متعارضة فقط.
 - 2026-12-04 | الشرق الأوسط وشمال أفريقيا | ps | لا يوجد موثّق.
+- 2026-12-04 | الأمريكتان | us | دُقّق 14 معرضاً قادماً (CES، NRF، SHOT، AHR، KBIS…): التواريخ صحيحة، صُحّحت أرقام AHR وKBIS وSHOT وساعات SHOT وSurf Expo ومكان AHR؛ أُضيف 11 معرضاً (NAMM، Seafood Expo NA، Global Pet Expo، Las Vegas Market، Atlanta Market، Photonics West، World Ag Expo، High Point، Pittcon، Sweets & Snacks، FancyFaire). رُفض ISC West لتعذّر فتح المصدر الرسمي.
+- 2026-12-04 | الأمريكتان | ca | دُقّقت 4 معارض (AutoShow تورونتو، مونتريال، IDS، معرض القوارب): حُذف رقم زوار غير مؤكد، صُحّح منظم IDS وساعات معرض القوارب، واستُبدلت مصادر المجمّعات برسمية. Vancouver Auto Show رُفض (مجمّعات فقط).
+- 2026-12-04 | الأمريكتان | mx | دُقّقت 5 معارض (FIL، Intermoda، Expo Mueble، Expo Manufactura، EECE)؛ صُحّح عدد زوار Intermoda وأُضيف Expo ANTAD وEXPO PACK Guadalajara.
+- 2026-12-04 | الأمريكتان | br | دُقّق Expo Revestir (حُذف رقم دورة غير مثبت)؛ أُضيف Show Rural Coopavel (مصدران إخباريان مستقلان).
+- 2026-12-04 | الأمريكتان | ve | دُقّق Venezuela Energy Week (مؤكد، مصدر رسمي)؛ Expo Wedding Caracas مصدره ضعيف ويحتاج متابعة.
+- 2026-12-04 | الأمريكتان | ag | Antigua Charter Yacht Show 2026 مؤكد وأُثري.
+- 2026-12-04 | الأمريكتان | cl | لا صفوف سابقة؛ أُضيف Expomin 2027. Exponor وFIDAE في 2028، وMotortec Chile رُفض (مصدر واحد)، وEspacio Food & Service وFILSA بلا تواريخ 2027.
+- 2026-12-04 | الأمريكتان | ar | لا صفوف سابقة؛ أُضيف 9 (Expoagro، Feria del Libro، Emitex، Arminera، Agroactiva، Hotelga، AOG Expo، BIEL، ExpoFerretera). La Rural وFIT وBatimat بلا تواريخ 2027.
+- 2026-12-04 | الأمريكتان | co | لا صفوف سابقة؛ أُضيف 8 من تقويم Corferias وPlaza Mayor (Colombiatex، ANATO، FILBo، Expoconstrucción، Feria del Hogar، Agroexpo، Belleza y Salud، Andina Pack). Proflora رُفض لتعارض التواريخ.
+- 2026-12-04 | الأمريكتان | pe | لا صفوف سابقة؛ أُضيف 3 (PERUMIN 38، Tecnosalud، Expo Pesca). Expo Perú Industrial رُفض (مصدر واحد)، Expoalimentaria بلا تواريخ 2027.
+- 2026-12-04 | الأمريكتان | py | لا صفوف سابقة؛ أُضيف Innovar 2027. Expo MRA وExpo Santa Rita بلا تواريخ 2027.
+- 2026-12-04 | الأمريكتان | jm | لا صفوف سابقة؛ أُضيف Expo Jamaica 2027. Caribbean Tech Expo رُفض (مصدر واحد)، Denbigh بلا تواريخ.
+- 2026-12-04 | الأمريكتان | ni | لا يوجد موثّق (Expica أُغلق؛ معرض المنح الدراسية ليس معرضاً تجارياً).
+- 2026-12-04 | الأمريكتان | lc | لا يوجد موثّق (National Business Expo 2027 لم يُعلن بعد؛ يُعاد الفحص في يناير).
