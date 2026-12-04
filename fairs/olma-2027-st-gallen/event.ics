@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:olma-2027-st-gallen@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271025
+SUMMARY:OLMA 2027
+LOCATION:Olma Messen Areal\, St. Gallen\, Switzerland
+URL:https://goexpoatlas.com/fairs/olma-2027-st-gallen/
+DESCRIPTION:Switzerland's major agriculture and food fair in St. Gallen\, 
+ running eleven days and drawing very large crowds. — https://goexpoatla
+ s.com/fairs/olma-2027-st-gallen/
+END:VEVENT
+END:VCALENDAR

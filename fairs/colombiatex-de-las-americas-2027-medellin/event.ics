@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:colombiatex-de-las-americas-2027-medellin@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Colombiatex de las Américas 2027
+LOCATION:Plaza Mayor Medellín Convention & Exhibition Center\, Medellín\
+ , Colombia
+URL:https://goexpoatlas.com/fairs/colombiatex-de-las-americas-2027-medelli
+ n/
+DESCRIPTION:Latin America's leading textile\, raw-materials and fashion-so
+ urcing fair\, held every year in Medellín and connecting manufacturers w
+ ith domestic and international buyers. — https://goexpoatlas.com/fairs/
+ colombiatex-de-las-americas-2027-medellin/
+END:VEVENT
+END:VCALENDAR

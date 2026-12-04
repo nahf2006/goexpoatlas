@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-utilities-congress-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:World Utilities Congress 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-utilities-congress-2027-abu-dhabi/
+DESCRIPTION:Global power and water utilities congress and exhibition in Ab
+ u Dhabi focused on energy transition and utility infrastructure. — http
+ s://goexpoatlas.com/fairs/world-utilities-congress-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bett-uk-2027-london@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Bett UK 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/bett-uk-2027-london/
+DESCRIPTION:The UK's flagship education technology show bringing educators
+  together with 700+ EdTech providers. — https://goexpoatlas.com/fairs/b
+ ett-uk-2027-london/
+END:VEVENT
+END:VCALENDAR

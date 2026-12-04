@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-food-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Warsaw Food Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-food-expo-2027-warsaw/
+DESCRIPTION:Food and beverage trade fair in Warsaw — https://goexpoatlas
+ .com/fairs/warsaw-food-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

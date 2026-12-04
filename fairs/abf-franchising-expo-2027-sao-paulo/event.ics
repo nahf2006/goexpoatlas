@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abf-franchising-expo-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270704
+SUMMARY:ABF Franchising Expo 2027
+LOCATION:São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/abf-franchising-expo-2027-sao-paulo/
+DESCRIPTION:Brazil's largest franchising expo\, bringing franchisors and i
+ nvestors together. — https://goexpoatlas.com/fairs/abf-franchising-expo
+ -2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

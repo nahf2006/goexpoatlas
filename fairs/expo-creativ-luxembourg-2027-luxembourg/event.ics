@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-creativ-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Expo Creativ Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/expo-creativ-luxembourg-2027-luxembourg/
+DESCRIPTION:Luxembourg's creative crafts and DIY fair with workshops and e
+ xhibitors from several countries. — https://goexpoatlas.com/fairs/expo-
+ creativ-luxembourg-2027-luxembourg/
+END:VEVENT
+END:VCALENDAR

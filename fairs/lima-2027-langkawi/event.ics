@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lima-2027-langkawi@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270425
+SUMMARY:LIMA 2027
+LOCATION:Langkawi\, Malaysia
+URL:https://goexpoatlas.com/fairs/lima-2027-langkawi/
+DESCRIPTION:Biennial Langkawi maritime and aerospace defence exhibition. 
+ — https://goexpoatlas.com/fairs/lima-2027-langkawi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meos-geo-2027-manama@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:MEOS GEO 2027
+LOCATION:Exhibition World Bahrain\, Sakhir\, Manama\, Bahrain
+URL:https://goexpoatlas.com/fairs/meos-geo-2027-manama/
+DESCRIPTION:Middle East oil\, gas and geosciences show and conference for 
+ upstream professionals. — https://goexpoatlas.com/fairs/meos-geo-2027-m
+ anama/
+END:VEVENT
+END:VCALENDAR

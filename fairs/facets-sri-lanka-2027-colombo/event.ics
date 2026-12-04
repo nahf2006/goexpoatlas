@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:facets-sri-lanka-2027-colombo@goexpoatlas.com
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270107
+SUMMARY:FACETS Sri Lanka 2027
+LOCATION:Cinnamon Life at City of Dreams Sri Lanka\, Colombo\, Sri Lanka
+URL:https://goexpoatlas.com/fairs/facets-sri-lanka-2027-colombo/
+DESCRIPTION:Sri Lanka's international gem and jewellery show featuring Cey
+ lon sapphires. — https://goexpoatlas.com/fairs/facets-sri-lanka-2027-co
+ lombo/
+END:VEVENT
+END:VCALENDAR

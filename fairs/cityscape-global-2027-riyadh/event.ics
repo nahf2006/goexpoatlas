@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cityscape-global-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Cityscape Global 2027
+LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi A
+ rabia
+URL:https://goexpoatlas.com/fairs/cityscape-global-2027-riyadh/
+DESCRIPTION:Saudi Arabia's largest real estate investment show\, bringing 
+ together developers\, investors and government bodies. Moved from Novembe
+ r 2026 to February 2027. — https://goexpoatlas.com/fairs/cityscape-glob
+ al-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-food-show-wellington-2027-wellington@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:The Food Show Wellington 2027
+LOCATION:Hnry Stadium (formerly Sky Stadium)\, Wellington\, Wellington\, N
+ ew Zealand
+URL:https://goexpoatlas.com/fairs/the-food-show-wellington-2027-wellington
+ /
+DESCRIPTION:Wellington's consumer food and drink show bringing together lo
+ cal producers and food brands over three days. — https://goexpoatlas.co
+ m/fairs/the-food-show-wellington-2027-wellington/
+END:VEVENT
+END:VCALENDAR

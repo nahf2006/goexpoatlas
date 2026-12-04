@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uzfood-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:UzFood 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/uzfood-2027-tashkent/
+DESCRIPTION:International food\, ingredients and food technology exhibitio
+ n in Tashkent (formerly WorldFood Uzbekistan). — https://goexpoatlas.co
+ m/fairs/uzfood-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

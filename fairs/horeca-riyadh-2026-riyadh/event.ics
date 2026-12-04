@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horeca-riyadh-2026-riyadh@goexpoatlas.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261210
+SUMMARY:HORECA Riyadh 2026
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/horeca-riyadh-2026-riyadh/
+DESCRIPTION:Riyadh's annual hospitality and foodservice trade show\, co-lo
+ cated with Host Arabia and Salon du Chocolat et de la Pâtisserie. — ht
+ tps://goexpoatlas.com/fairs/horeca-riyadh-2026-riyadh/
+END:VEVENT
+END:VCALENDAR

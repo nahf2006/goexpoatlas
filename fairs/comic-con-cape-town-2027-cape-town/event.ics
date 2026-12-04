@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:comic-con-cape-town-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270428
+SUMMARY:Comic Con Cape Town 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/comic-con-cape-town-2027-cape-town/
+DESCRIPTION:Pop-culture convention for comics\, gaming\, cosplay and film.
+  — https://goexpoatlas.com/fairs/comic-con-cape-town-2027-cape-town/
+END:VEVENT
+END:VCALENDAR

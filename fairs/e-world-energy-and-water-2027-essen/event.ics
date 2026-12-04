@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e-world-energy-and-water-2027-essen@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:E-world energy & water 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/e-world-energy-and-water-2027-essen/
+DESCRIPTION:Europe's largest trade fair for the energy sector\, bringing t
+ ogether energy\, water and technology companies in Essen. — https://goe
+ xpoatlas.com/fairs/e-world-energy-and-water-2027-essen/
+END:VEVENT
+END:VCALENDAR

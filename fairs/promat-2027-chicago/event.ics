@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:promat-2027-chicago@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:ProMat 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/promat-2027-chicago/
+DESCRIPTION:A leading show for material handling\, warehouse and supply ch
+ ain automation. — https://goexpoatlas.com/fairs/promat-2027-chicago/
+END:VEVENT
+END:VCALENDAR

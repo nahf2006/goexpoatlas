@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:host-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271027
+SUMMARY:HOST Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/host-milano-2027-milan/
+DESCRIPTION:International hospitality exhibition for foodservice equipment
+ \, coffee\, bakery and hotel furnishing in Milan. — https://goexpoatlas
+ .com/fairs/host-milano-2027-milan/
+END:VEVENT
+END:VCALENDAR

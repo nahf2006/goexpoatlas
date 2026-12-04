@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:winter-fancyfaire-2027-san-francisco@goexpoatlas.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270120
+SUMMARY:Winter FancyFaire 2027
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/winter-fancyfaire-2027-san-francisco/
+DESCRIPTION:The Specialty Food Association's winter event\, successor to t
+ he Winter Fancy Food Show\, showcasing gourmet and specialty foods to tra
+ de buyers. — https://goexpoatlas.com/fairs/winter-fancyfaire-2027-san-f
+ rancisco/
+END:VEVENT
+END:VCALENDAR

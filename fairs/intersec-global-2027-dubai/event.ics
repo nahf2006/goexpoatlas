@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intersec-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Intersec Global 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/intersec-global-2027-dubai/
+DESCRIPTION:The region's largest security\, safety and fire protection tra
+ de show\, held annually at Dubai World Trade Centre with a new five-domai
+ n structure. — https://goexpoatlas.com/fairs/intersec-global-2027-dubai
+ /
+END:VEVENT
+END:VCALENDAR

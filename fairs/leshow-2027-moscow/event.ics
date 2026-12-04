@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:leshow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:LeShow 2027
+LOCATION:Expocentre Fairgrounds\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/leshow-2027-moscow/
+DESCRIPTION:International winter fashion\, leather and fur fair — https:
+ //goexpoatlas.com/fairs/leshow-2027-moscow/
+END:VEVENT
+END:VCALENDAR

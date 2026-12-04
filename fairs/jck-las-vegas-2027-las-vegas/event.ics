@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jck-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270604T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270608
+SUMMARY:JCK Las Vegas 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/jck-las-vegas-2027-las-vegas/
+DESCRIPTION:North America's leading jewelry trade show\, open only to the 
+ qualified jewelry trade. — https://goexpoatlas.com/fairs/jck-las-vegas-
+ 2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

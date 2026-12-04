@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hispack-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:Hispack 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/hispack-2027-barcelona/
+DESCRIPTION:Spain's packaging\, labelling and point-of-sale display show\,
+  held this year alongside the Graphispag printing fair. — https://goexp
+ oatlas.com/fairs/hispack-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

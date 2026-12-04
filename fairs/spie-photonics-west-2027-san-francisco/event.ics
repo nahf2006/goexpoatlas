@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spie-photonics-west-2027-san-francisco@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270205
+SUMMARY:SPIE Photonics West 2027
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/spie-photonics-west-2027-san-francisco/
+DESCRIPTION:The world's largest optics\, photonics and laser event\, combi
+ ning scientific conferences with the Photonics West and BiOS exhibitions.
+  — https://goexpoatlas.com/fairs/spie-photonics-west-2027-san-francisco
+ /
+END:VEVENT
+END:VCALENDAR

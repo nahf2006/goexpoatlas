@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pitti-uomo-june-2027-florence@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:Pitti Uomo June 2027
+LOCATION:Florence\, Italy
+URL:https://goexpoatlas.com/fairs/pitti-uomo-june-2027-florence/
+DESCRIPTION:The leading international menswear fair in Florence\, June edi
+ tion. — https://goexpoatlas.com/fairs/pitti-uomo-june-2027-florence/
+END:VEVENT
+END:VCALENDAR

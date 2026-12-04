@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fispal-food-service-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:Fispal Food Service 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fispal-food-service-2027-sao-paulo/
+DESCRIPTION:Leading fair for the food service sector\, covering restaurant
+  equipment and products. — https://goexpoatlas.com/fairs/fispal-food-se
+ rvice-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

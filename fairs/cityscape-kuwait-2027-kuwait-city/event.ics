@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cityscape-kuwait-2027-kuwait-city@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Cityscape Kuwait 2027
+LOCATION:Kuwait International Fairground\, Mishref\, Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/cityscape-kuwait-2027-kuwait-city/
+DESCRIPTION:Cityscape's Kuwait property show bringing together developers\
+ , investors and buyers. — https://goexpoatlas.com/fairs/cityscape-kuwai
+ t-2027-kuwait-city/
+END:VEVENT
+END:VCALENDAR

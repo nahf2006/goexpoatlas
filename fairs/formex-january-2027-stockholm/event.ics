@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:formex-january-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Formex January 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/formex-january-2027-stockholm/
+DESCRIPTION:The Nordic region's key marketplace for interior design\, brin
+ ging suppliers together with buyers\, designers and retailers. — https:
+ //goexpoatlas.com/fairs/formex-january-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

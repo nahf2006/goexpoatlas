@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:brussels-motor-show-2027-brussels@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270118
+SUMMARY:Brussels Motor Show 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/brussels-motor-show-2027-brussels/
+DESCRIPTION:Brussels' international motor show\, one of Europe's largest\,
+  where carmakers present their latest models to the public. — https://g
+ oexpoatlas.com/fairs/brussels-motor-show-2027-brussels/
+END:VEVENT
+END:VCALENDAR

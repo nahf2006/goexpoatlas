@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:australian-international-boat-show-2027-sydney@goexpoatlas.com
+DTSTAMP:20270729T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Australian International Boat Show 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/australian-international-boat-show-2027-
+ sydney/
+DESCRIPTION:New international boat show at Sydney's Darling Harbour\, indo
+ ors at ICC Sydney and on the water at Cockle Bay. — https://goexpoatlas
+ .com/fairs/australian-international-boat-show-2027-sydney/
+END:VEVENT
+END:VCALENDAR

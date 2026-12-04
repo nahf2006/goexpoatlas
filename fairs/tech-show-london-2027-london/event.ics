@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tech-show-london-2027-london@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Tech Show London 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/tech-show-london-2027-london/
+DESCRIPTION:A major London technology gathering of co-located shows coveri
+ ng cloud\, data centres\, cybersecurity and AI. — https://goexpoatlas.c
+ om/fairs/tech-show-london-2027-london/
+END:VEVENT
+END:VCALENDAR

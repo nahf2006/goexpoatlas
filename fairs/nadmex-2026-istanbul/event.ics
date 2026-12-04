@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nadmex-2026-istanbul@goexpoatlas.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261205
+SUMMARY:NADMEX 2026
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/nadmex-2026-istanbul/
+DESCRIPTION:Natural disaster management and emergency response exhibition 
+ and summit at Istanbul Expo Center. — https://goexpoatlas.com/fairs/nad
+ mex-2026-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:worldfood-istanbul-2026-istanbul@goexpoatlas.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261219
+SUMMARY:WorldFood Istanbul 2026
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/worldfood-istanbul-2026-istanbul/
+DESCRIPTION:Türkiye's largest international food and beverage fair\, conn
+ ecting exporters with buyers from Eurasia\, the Middle East and Africa. 
+ — https://goexpoatlas.com/fairs/worldfood-istanbul-2026-istanbul/
+END:VEVENT
+END:VCALENDAR

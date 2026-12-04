@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:enlit-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Enlit Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/enlit-africa-2027-cape-town/
+DESCRIPTION:Power\, energy and water conference and exhibition\, formerly 
+ African Utility Week. — https://goexpoatlas.com/fairs/enlit-africa-2027
+ -cape-town/
+END:VEVENT
+END:VCALENDAR

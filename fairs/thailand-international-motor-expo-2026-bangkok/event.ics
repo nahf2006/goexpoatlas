@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:thailand-international-motor-expo-2026-bangkok@goexpoatlas.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261214
+SUMMARY:Thailand International Motor Expo 2026
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/thailand-international-motor-expo-2026-b
+ angkok/
+DESCRIPTION:Bangkok's year-end consumer car and motorcycle show. — https
+ ://goexpoatlas.com/fairs/thailand-international-motor-expo-2026-bangkok/
+END:VEVENT
+END:VCALENDAR

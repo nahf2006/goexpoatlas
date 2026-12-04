@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Medexpo Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/medexpo-kenya-2027-nairobi/
+DESCRIPTION:East Africa's medical and healthcare trade show. — https://g
+ oexpoatlas.com/fairs/medexpo-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

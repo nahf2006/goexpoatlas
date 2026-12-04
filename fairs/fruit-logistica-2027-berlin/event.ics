@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fruit-logistica-2027-berlin@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270206
+SUMMARY:FRUIT LOGISTICA 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/fruit-logistica-2027-berlin/
+DESCRIPTION:The world's leading trade fair for the fresh fruit and vegetab
+ le business\, covering the whole supply chain from farm to retail. — ht
+ tps://goexpoatlas.com/fairs/fruit-logistica-2027-berlin/
+END:VEVENT
+END:VCALENDAR

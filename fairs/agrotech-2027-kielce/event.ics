@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agrotech-2027-kielce@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:AGROTECH 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/agrotech-2027-kielce/
+DESCRIPTION:International fair of agricultural techniques\, Poland's large
+ st indoor agricultural fair. — https://goexpoatlas.com/fairs/agrotech-2
+ 027-kielce/
+END:VEVENT
+END:VCALENDAR

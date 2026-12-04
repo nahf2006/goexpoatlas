@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solar-and-storage-live-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271107T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271110
+SUMMARY:Solar & Storage Live Riyadh 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-riyadh-2027-riyad
+ h/
+DESCRIPTION:Solar & Storage Live Riyadh 2027 is an Energy exhibition in Ri
+ yadh\, Saudi Arabia\, from 7 November 2027 to 9 November 2027 at Riyadh F
+ ront Exhibition & Conference Center. — https://goexpoatlas.com/fairs/so
+ lar-and-storage-live-riyadh-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

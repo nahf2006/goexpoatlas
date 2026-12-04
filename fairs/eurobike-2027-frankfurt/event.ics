@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eurobike-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:EUROBIKE 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/eurobike-2027-frankfurt/
+DESCRIPTION:The world's leading cycling and future-mobility trade show in 
+ Frankfurt\, bringing together manufacturers\, dealers and cycling fans. 
+ — https://goexpoatlas.com/fairs/eurobike-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

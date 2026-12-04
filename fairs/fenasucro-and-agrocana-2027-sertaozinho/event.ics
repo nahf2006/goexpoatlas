@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fenasucro-and-agrocana-2027-sertaozinho@goexpoatlas.com
+DTSTAMP:20270810T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270814
+SUMMARY:Fenasucro & Agrocana 2027
+LOCATION:Centro de Eventos Zanini\, Sertãozinho\, Sertãozinho\, Brazil
+URL:https://goexpoatlas.com/fairs/fenasucro-and-agrocana-2027-sertaozinho/
+DESCRIPTION:Leading international show for the sugarcane and bioenergy ind
+ ustry\, held in Sertãozinho. — https://goexpoatlas.com/fairs/fenasucro
+ -and-agrocana-2027-sertaozinho/
+END:VEVENT
+END:VCALENDAR

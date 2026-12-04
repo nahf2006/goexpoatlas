@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elektro-2027-moscow@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:ELEKTRO 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/elektro-2027-moscow/
+DESCRIPTION:International electrical engineering and electronics fair — 
+ https://goexpoatlas.com/fairs/elektro-2027-moscow/
+END:VEVENT
+END:VCALENDAR

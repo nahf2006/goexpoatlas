@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iplas-2027-chennai@goexpoatlas.com
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270615
+SUMMARY:IPLAS 2027
+LOCATION:Chennai Trade Centre\, Chennai\, India
+URL:https://goexpoatlas.com/fairs/iplas-2027-chennai/
+DESCRIPTION:Chennai's international plastics exhibition focused on South I
+ ndia's plastics industry. — https://goexpoatlas.com/fairs/iplas-2027-ch
+ ennai/
+END:VEVENT
+END:VCALENDAR

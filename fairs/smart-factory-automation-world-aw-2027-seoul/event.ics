@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smart-factory-automation-world-aw-2027-seoul@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Smart Factory + Automation World (AW) 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/smart-factory-automation-world-aw-2027-s
+ eoul/
+DESCRIPTION:Korea's largest factory-automation and smart-manufacturing sho
+ w\, filling all of COEX with robotics\, vision and AI for production. —
+  https://goexpoatlas.com/fairs/smart-factory-automation-world-aw-2027-seo
+ ul/
+END:VEVENT
+END:VCALENDAR

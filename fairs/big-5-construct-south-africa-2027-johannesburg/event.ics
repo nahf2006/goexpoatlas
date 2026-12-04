@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:big-5-construct-south-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Big 5 Construct South Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/big-5-construct-south-africa-2027-johann
+ esburg/
+DESCRIPTION:The region's leading construction and infrastructure trade exh
+ ibition. — https://goexpoatlas.com/fairs/big-5-construct-south-africa-2
+ 027-johannesburg/
+END:VEVENT
+END:VCALENDAR

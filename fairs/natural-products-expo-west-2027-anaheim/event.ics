@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:natural-products-expo-west-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Natural Products Expo West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/natural-products-expo-west-2027-anaheim/
+DESCRIPTION:The leading trade show for natural\, organic and healthy produ
+ cts. — https://goexpoatlas.com/fairs/natural-products-expo-west-2027-an
+ aheim/
+END:VEVENT
+END:VCALENDAR

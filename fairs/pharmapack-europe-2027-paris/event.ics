@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pharmapack-europe-2027-paris@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Pharmapack Europe 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/pharmapack-europe-2027-paris/
+DESCRIPTION:Europe's leading event for pharmaceutical packaging and drug d
+ elivery systems\, held in Hall 4 at Paris Expo. — https://goexpoatlas.c
+ om/fairs/pharmapack-europe-2027-paris/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:logismed-2027-casablanca@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Logismed 2027
+LOCATION:Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/logismed-2027-casablanca/
+DESCRIPTION:Logismed\, the logistics and transport trade show in Casablanc
+ a. — https://goexpoatlas.com/fairs/logismed-2027-casablanca/
+END:VEVENT
+END:VCALENDAR

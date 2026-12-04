@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquaflame-2027-moscow@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Aquaflame 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/aquaflame-2027-moscow/
+DESCRIPTION:Heating\, ventilation\, air-conditioning and water fair — ht
+ tps://goexpoatlas.com/fairs/aquaflame-2027-moscow/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interfood-azerbaijan-2027-baku@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270523
+SUMMARY:InterFood Azerbaijan 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/interfood-azerbaijan-2027-baku/
+DESCRIPTION:Azerbaijan International Food Industry Exhibition\, the Caucas
+ us region's main platform for food and beverage suppliers and processing 
+ technology. — https://goexpoatlas.com/fairs/interfood-azerbaijan-2027-b
+ aku/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-rand-show-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270330
+SUMMARY:The Rand Show 2027
+LOCATION:Johannesburg Expo Centre\, Nasrec\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/the-rand-show-2027-johannesburg/
+DESCRIPTION:Johannesburg's long-running family consumer expo of entertainm
+ ent\, gaming and shopping. — https://goexpoatlas.com/fairs/the-rand-sho
+ w-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

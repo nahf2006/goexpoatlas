@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automechanika-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:Automechanika Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/automechanika-istanbul-2027-istanbul/
+DESCRIPTION:International automotive parts and aftermarket fair in Istanbu
+ l\, one of the largest Automechanika shows worldwide. — https://goexpoa
+ tlas.com/fairs/automechanika-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

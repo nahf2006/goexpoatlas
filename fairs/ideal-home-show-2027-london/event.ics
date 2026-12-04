@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ideal-home-show-2027-london@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270412
+SUMMARY:Ideal Home Show 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/ideal-home-show-2027-london/
+DESCRIPTION:Long-running consumer show for home improvement\, interiors\, 
+ gardens and household ideas. — https://goexpoatlas.com/fairs/ideal-home
+ -show-2027-london/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:istanbul-jewelry-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:Istanbul Jewelry Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-jewelry-show-2027-istanbul/
+DESCRIPTION:International jewellery trade show at Istanbul Expo Center\, c
+ onnecting manufacturers and buyers of gold\, diamonds and gemstones. — 
+ https://goexpoatlas.com/fairs/istanbul-jewelry-show-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:evs-saudi-arabia-2027-jeddah@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:EVS Saudi Arabia 2027
+LOCATION:Jeddah Center for Exhibitions & Events\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/evs-saudi-arabia-2027-jeddah/
+DESCRIPTION:International exhibition for EV components and accessories\, h
+ eld in Jeddah alongside CTW Saudi Arabia. — https://goexpoatlas.com/fai
+ rs/evs-saudi-arabia-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

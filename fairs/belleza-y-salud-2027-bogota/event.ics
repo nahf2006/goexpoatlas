@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:belleza-y-salud-2027-bogota@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270809
+SUMMARY:Belleza y Salud 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/belleza-y-salud-2027-bogota/
+DESCRIPTION:Bogotá's beauty\, personal care and wellness show\, open to b
+ oth professionals and consumers. — https://goexpoatlas.com/fairs/bellez
+ a-y-salud-2027-bogota/
+END:VEVENT
+END:VCALENDAR

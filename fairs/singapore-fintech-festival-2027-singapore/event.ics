@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:singapore-fintech-festival-2027-singapore@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/singapore-fintech-festival-2027-singapor
+ e/
+DESCRIPTION:Global fintech festival combining conference and exhibition. 
+ — https://goexpoatlas.com/fairs/singapore-fintech-festival-2027-singapo
+ re/
+END:VEVENT
+END:VCALENDAR

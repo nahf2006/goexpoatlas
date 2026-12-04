@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hotelex-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:HOTELEX Shanghai 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/hotelex-shanghai-2027-shanghai/
+DESCRIPTION:Major Chinese show for hospitality equipment and foodservice s
+ upplies. — https://goexpoatlas.com/fairs/hotelex-shanghai-2027-shanghai
+ /
+END:VEVENT
+END:VCALENDAR

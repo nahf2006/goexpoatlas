@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:voyager-2027-jeddah@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:VOYAGER 2027
+LOCATION:Jeddah Superdome\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/voyager-2027-jeddah/
+DESCRIPTION:VOYAGER 2027 is a Travel & Tourism exhibition in Jeddah\, Saud
+ i Arabia\, from 19 October 2027 to 21 October 2027 at Jeddah Superdome. 
+ — https://goexpoatlas.com/fairs/voyager-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

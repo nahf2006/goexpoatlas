@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-signage-and-labelling-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Saudi Signage & Labelling Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-signage-and-labelling-expo-2027-ri
+ yadh/
+DESCRIPTION:Saudi Signage & Labelling Expo 2027 is an Industry & Trade exh
+ ibition in Riyadh\, Saudi Arabia\, from 1 June 2027 to 3 June 2027 at Riy
+ adh Front Exhibition & Conference Center. — https://goexpoatlas.com/fai
+ rs/saudi-signage-and-labelling-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

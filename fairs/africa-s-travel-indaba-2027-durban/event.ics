@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:africa-s-travel-indaba-2027-durban@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Africa's Travel Indaba 2027
+LOCATION:Durban International Convention Centre (Durban ICC)\, Durban\, So
+ uth Africa
+URL:https://goexpoatlas.com/fairs/africa-s-travel-indaba-2027-durban/
+DESCRIPTION:Africa's largest leisure-tourism trade show. — https://goexp
+ oatlas.com/fairs/africa-s-travel-indaba-2027-durban/
+END:VEVENT
+END:VCALENDAR

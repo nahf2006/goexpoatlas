@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eurasia-rail-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Eurasia Rail 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/eurasia-rail-2027-istanbul/
+DESCRIPTION:International railway\, infrastructure and urban transit exhib
+ ition in Istanbul. — https://goexpoatlas.com/fairs/eurasia-rail-2027-is
+ tanbul/
+END:VEVENT
+END:VCALENDAR

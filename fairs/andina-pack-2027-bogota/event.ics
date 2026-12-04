@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:andina-pack-2027-bogota@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Andina Pack 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/andina-pack-2027-bogota/
+DESCRIPTION:Biennial Andean-region show for packaging and food and beverag
+ e processing technology\, organised with Koelnmesse. — https://goexpoat
+ las.com/fairs/andina-pack-2027-bogota/
+END:VEVENT
+END:VCALENDAR

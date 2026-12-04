@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chicago-auto-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270222
+SUMMARY:Chicago Auto Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/chicago-auto-show-2027-chicago/
+DESCRIPTION:One of North America's largest and longest-running consumer au
+ to shows. — https://goexpoatlas.com/fairs/chicago-auto-show-2027-chicag
+ o/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automatica-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:automatica Shanghai 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/automatica-shanghai-2027-shanghai/
+DESCRIPTION:First edition of automatica for robotics and automation in Sha
+ nghai\, alongside LASER World of PHOTONICS CHINA. — https://goexpoatlas
+ .com/fairs/automatica-shanghai-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

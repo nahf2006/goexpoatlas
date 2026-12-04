@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-auto-show-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:EV Auto Show Riyadh 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/ev-auto-show-riyadh-2027-riyadh/
+DESCRIPTION:Fifth edition of Riyadh's electric vehicle and smart mobility 
+ show. — https://goexpoatlas.com/fairs/ev-auto-show-riyadh-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

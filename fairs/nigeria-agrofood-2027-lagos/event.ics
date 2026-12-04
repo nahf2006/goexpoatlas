@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nigeria-agrofood-2027-lagos@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Nigeria Agrofood 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-agrofood-2027-lagos/
+DESCRIPTION:International food\, beverage\, packaging and hospitality trad
+ e show in Nigeria. — https://goexpoatlas.com/fairs/nigeria-agrofood-202
+ 7-lagos/
+END:VEVENT
+END:VCALENDAR

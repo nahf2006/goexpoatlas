@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:63rd-ihgf-delhi-fair-spring-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:63rd IHGF Delhi Fair (Spring) 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/63rd-ihgf-delhi-fair-spring-2027-greater
+ -noida/
+DESCRIPTION:One of Asia's largest B2B fairs for handicrafts\, gifts and ho
+ me décor\, aimed at importers. — https://goexpoatlas.com/fairs/63rd-ih
+ gf-delhi-fair-spring-2027-greater-noida/
+END:VEVENT
+END:VCALENDAR

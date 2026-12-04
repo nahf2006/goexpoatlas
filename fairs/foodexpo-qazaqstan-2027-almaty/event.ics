@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodexpo-qazaqstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:FoodExpo Qazaqstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/foodexpo-qazaqstan-2027-almaty/
+DESCRIPTION:Central Asian International Food Industry Exhibition (formerly
+  WorldFood Kazakhstan) in Almaty. — https://goexpoatlas.com/fairs/foode
+ xpo-qazaqstan-2027-almaty/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dsei-uk-2027-london@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270911
+SUMMARY:DSEI UK 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/dsei-uk-2027-london/
+DESCRIPTION:One of the world's largest defence and security exhibitions\, 
+ with dockside and warship displays. — https://goexpoatlas.com/fairs/dse
+ i-uk-2027-london/
+END:VEVENT
+END:VCALENDAR

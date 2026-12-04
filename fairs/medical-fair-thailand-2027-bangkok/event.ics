@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medical-fair-thailand-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Medical Fair Thailand 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/medical-fair-thailand-2027-bangkok/
+DESCRIPTION:International hospital\, diagnostic and rehabilitation equipme
+ nt show\, a key Southeast Asian healthcare event. — https://goexpoatlas
+ .com/fairs/medical-fair-thailand-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

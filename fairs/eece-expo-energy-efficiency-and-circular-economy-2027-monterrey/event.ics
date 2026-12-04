@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eece-expo-energy-efficiency-and-circular-economy-2027-monterrey@goexpo
+ atlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:EECE Expo – Energy Efficiency & Circular Economy 2027
+LOCATION:Cintermex\, Monterrey\, Monterrey\, Mexico
+URL:https://goexpoatlas.com/fairs/eece-expo-energy-efficiency-and-circular
+ -economy-2027-monterrey/
+DESCRIPTION:Show for energy-efficiency and circular-economy solutions for 
+ industry\, held alongside Expo Manufactura. — https://goexpoatlas.com/f
+ airs/eece-expo-energy-efficiency-and-circular-economy-2027-monterrey/
+END:VEVENT
+END:VCALENDAR

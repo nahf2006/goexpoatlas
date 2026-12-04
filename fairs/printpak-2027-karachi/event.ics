@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:printpak-2027-karachi@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:PrintPak 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/printpak-2027-karachi/
+DESCRIPTION:Printing and packaging industry exhibition and conference in K
+ arachi showcasing machinery\, materials and digital solutions. — https:
+ //goexpoatlas.com/fairs/printpak-2027-karachi/
+END:VEVENT
+END:VCALENDAR

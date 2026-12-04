@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medtech-saudi-2026-riyadh@goexpoatlas.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:MedTech Saudi 2026
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/medtech-saudi-2026-riyadh/
+DESCRIPTION:Saudi International Medical Technology & Services Expo in Riya
+ dh. — https://goexpoatlas.com/fairs/medtech-saudi-2026-riyadh/
+END:VEVENT
+END:VCALENDAR

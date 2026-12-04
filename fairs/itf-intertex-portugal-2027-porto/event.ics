@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:itf-intertex-portugal-2027-porto@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:ITF Intertex Portugal 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/itf-intertex-portugal-2027-porto/
+DESCRIPTION:Porto textile industry fair held alongside Interleather and Sh
+ oes Portugal — https://goexpoatlas.com/fairs/itf-intertex-portugal-2027
+ -porto/
+END:VEVENT
+END:VCALENDAR

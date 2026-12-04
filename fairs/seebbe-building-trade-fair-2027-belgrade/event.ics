@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seebbe-building-trade-fair-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:SEEBBE Building Trade Fair 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/seebbe-building-trade-fair-2027-belgrade
+ /
+DESCRIPTION:Southeast Europe's international building trade fair in Belgra
+ de\, held alongside the Beoplantfair horticulture show. — https://goexp
+ oatlas.com/fairs/seebbe-building-trade-fair-2027-belgrade/
+END:VEVENT
+END:VCALENDAR

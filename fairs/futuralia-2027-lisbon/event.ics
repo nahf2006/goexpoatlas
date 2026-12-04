@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:futuralia-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:Futurália 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/futuralia-2027-lisbon/
+DESCRIPTION:Lisbon fair for education\, training and employment aimed at y
+ oung people — https://goexpoatlas.com/fairs/futuralia-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

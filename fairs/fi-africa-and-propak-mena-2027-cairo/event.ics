@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fi-africa-and-propak-mena-2027-cairo@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Fi Africa & ProPak MENA 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/fi-africa-and-propak-mena-2027-cairo/
+DESCRIPTION:Fi Africa for food ingredients\, co-located with ProPak MENA f
+ or processing and packaging\, at Egypt International Exhibition Center. 
+ — https://goexpoatlas.com/fairs/fi-africa-and-propak-mena-2027-cairo/
+END:VEVENT
+END:VCALENDAR

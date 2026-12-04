@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asia-fruit-logistica-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:ASIA FRUIT LOGISTICA 2027
+LOCATION:AsiaWorld-Expo\, Hong Kong\, Hong Kong SAR China
+URL:https://goexpoatlas.com/fairs/asia-fruit-logistica-2027-hong-kong/
+DESCRIPTION:Asia's leading trade show for fresh fruit and vegetables and t
+ heir supply chain. — https://goexpoatlas.com/fairs/asia-fruit-logistica
+ -2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

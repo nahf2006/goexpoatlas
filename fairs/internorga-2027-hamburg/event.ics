@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:internorga-2027-hamburg@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270317
+SUMMARY:INTERNORGA 2027
+LOCATION:Hamburg Messe\, Hamburg\, Germany
+URL:https://goexpoatlas.com/fairs/internorga-2027-hamburg/
+DESCRIPTION:Leading trade fair for hospitality and foodservice\, in its 10
+ 0th edition. — https://goexpoatlas.com/fairs/internorga-2027-hamburg/
+END:VEVENT
+END:VCALENDAR

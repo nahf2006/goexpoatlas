@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:securex-2027-poznan@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:Securex 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/securex-2027-poznan/
+DESCRIPTION:International security exhibition — https://goexpoatlas.com/
+ fairs/securex-2027-poznan/
+END:VEVENT
+END:VCALENDAR

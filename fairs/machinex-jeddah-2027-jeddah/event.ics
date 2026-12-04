@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:machinex-jeddah-2027-jeddah@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:Machinex Jeddah 2027
+LOCATION:Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/machinex-jeddah-2027-jeddah/
+DESCRIPTION:Machinex Jeddah 2027 is an Industry & Trade exhibition in Jedd
+ ah\, Saudi Arabia\, from 31 May 2027 to 2 June 2027. — https://goexpoat
+ las.com/fairs/machinex-jeddah-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

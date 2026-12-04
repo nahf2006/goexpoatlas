@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alpe-adria-fair-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Alpe-Adria Fair 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/alpe-adria-fair-2027-ljubljana/
+DESCRIPTION:Slovenia's tourism and leisure fair for trade and public — h
+ ttps://goexpoatlas.com/fairs/alpe-adria-fair-2027-ljubljana/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:labtech-saudi-2026-riyadh@goexpoatlas.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:LabTech Saudi 2026
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/labtech-saudi-2026-riyadh/
+DESCRIPTION:Riyadh exhibition for laboratory technology and equipment\, co
+ -located with MedTech Saudi. — https://goexpoatlas.com/fairs/labtech-sa
+ udi-2026-riyadh/
+END:VEVENT
+END:VCALENDAR

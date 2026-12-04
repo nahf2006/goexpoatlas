@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metec-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:METEC 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/metec-2027-dusseldorf/
+DESCRIPTION:International metallurgy trade fair for iron\, steel and non-f
+ errous metals production in Düsseldorf\, part of The Bright World of Met
+ als. — https://goexpoatlas.com/fairs/metec-2027-dusseldorf/
+END:VEVENT
+END:VCALENDAR

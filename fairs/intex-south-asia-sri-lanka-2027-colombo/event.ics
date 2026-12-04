@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intex-south-asia-sri-lanka-2027-colombo@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270807
+SUMMARY:Intex South Asia – Sri Lanka 2027
+LOCATION:Bandaranaike Memorial International Conference Hall (BMICH)\, Col
+ ombo\, Sri Lanka
+URL:https://goexpoatlas.com/fairs/intex-south-asia-sri-lanka-2027-colombo/
+DESCRIPTION:International sourcing show for fabrics\, yarns and trims serv
+ ing Sri Lanka's apparel industry. — https://goexpoatlas.com/fairs/intex
+ -south-asia-sri-lanka-2027-colombo/
+END:VEVENT
+END:VCALENDAR

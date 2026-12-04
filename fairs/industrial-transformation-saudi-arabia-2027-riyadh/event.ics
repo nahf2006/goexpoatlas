@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:industrial-transformation-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271129T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271202
+SUMMARY:Industrial Transformation Saudi Arabia 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/industrial-transformation-saudi-arabia-2
+ 027-riyadh/
+DESCRIPTION:Industrial Transformation Saudi Arabia 2027 is an Industry & T
+ rade exhibition in Riyadh\, Saudi Arabia\, from 29 November 2027 to 1 Dec
+ ember 2027 at Riyadh International Convention & Exhibition Center. — ht
+ tps://goexpoatlas.com/fairs/industrial-transformation-saudi-arabia-2027-r
+ iyadh/
+END:VEVENT
+END:VCALENDAR

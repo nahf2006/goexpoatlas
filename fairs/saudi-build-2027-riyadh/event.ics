@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-build-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:Saudi Build 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-build-2027-riyadh/
+DESCRIPTION:Saudi Build 2027 is a Real Estate & Construction exhibition in
+  Riyadh\, Saudi Arabia\, from 1 November 2027 to 4 November 2027 at Riyad
+ h International Convention & Exhibition Center. — https://goexpoatlas.c
+ om/fairs/saudi-build-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

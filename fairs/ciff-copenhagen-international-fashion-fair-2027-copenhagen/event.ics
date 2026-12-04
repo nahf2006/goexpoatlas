@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ciff-copenhagen-international-fashion-fair-2027-copenhagen@goexpoatlas
+ .com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:CIFF – Copenhagen International Fashion Fair 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/ciff-copenhagen-international-fashion-fa
+ ir-2027-copenhagen/
+DESCRIPTION:Copenhagen's twice-yearly international fashion fair held duri
+ ng Copenhagen Fashion Week\, connecting brands with buyers and retailers.
+  — https://goexpoatlas.com/fairs/ciff-copenhagen-international-fashion-
+ fair-2027-copenhagen/
+END:VEVENT
+END:VCALENDAR

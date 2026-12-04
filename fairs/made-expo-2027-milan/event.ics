@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:made-expo-2027-milan@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271121
+SUMMARY:MADE Expo 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/made-expo-2027-milan/
+DESCRIPTION:Milan business platform for construction and architecture\, wi
+ th Construction and Building Envelope sections. — https://goexpoatlas.c
+ om/fairs/made-expo-2027-milan/
+END:VEVENT
+END:VCALENDAR

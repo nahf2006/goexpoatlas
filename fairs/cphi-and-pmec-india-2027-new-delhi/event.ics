@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cphi-and-pmec-india-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271127
+SUMMARY:CPHI & PMEC India 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/cphi-and-pmec-india-2027-new-delhi/
+DESCRIPTION:South Asia's main pharma ingredients and machinery exhibition.
+  — https://goexpoatlas.com/fairs/cphi-and-pmec-india-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR

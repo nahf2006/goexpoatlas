@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kbis-and-ibs-2027-design-and-construction-week-las-vegas@goexpoatlas.c
+ om
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:KBIS & IBS 2027 (Design & Construction Week)
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/kbis-and-ibs-2027-design-and-constructio
+ n-week-las-vegas/
+DESCRIPTION:Design & Construction Week co-locating the International Build
+ ers Show and the Kitchen & Bath Industry Show. — https://goexpoatlas.co
+ m/fairs/kbis-and-ibs-2027-design-and-construction-week-las-vegas/
+END:VEVENT
+END:VCALENDAR

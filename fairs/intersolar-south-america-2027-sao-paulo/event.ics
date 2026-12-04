@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intersolar-south-america-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Intersolar South America 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/intersolar-south-america-2027-sao-paulo/
+DESCRIPTION:Latin America's largest solar energy exhibition\, part of The 
+ smarter E South America. — https://goexpoatlas.com/fairs/intersolar-sou
+ th-america-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

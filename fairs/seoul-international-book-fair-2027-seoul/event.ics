@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seoul-international-book-fair-2027-seoul@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270621
+SUMMARY:Seoul International Book Fair 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/seoul-international-book-fair-2027-seoul
+ /
+DESCRIPTION:Korea's largest international book fair for publishers and rea
+ ders. — https://goexpoatlas.com/fairs/seoul-international-book-fair-202
+ 7-seoul/
+END:VEVENT
+END:VCALENDAR

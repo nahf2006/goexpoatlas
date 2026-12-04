@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intra-african-trade-fair-2027-iatf2027-lagos@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271112
+SUMMARY:Intra-African Trade Fair 2027 (IATF2027)
+LOCATION:Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/intra-african-trade-fair-2027-iatf2027-l
+ agos/
+DESCRIPTION:Africa's continental trade fair under the AfCFTA. — https://
+ goexpoatlas.com/fairs/intra-african-trade-fair-2027-iatf2027-lagos/
+END:VEVENT
+END:VCALENDAR

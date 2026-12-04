@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:futurebuild-2027-london@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Futurebuild 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/futurebuild-2027-london/
+DESCRIPTION:The UK's leading sustainable built-environment event\, held as
+  part of UK Construction Week London. — https://goexpoatlas.com/fairs/f
+ uturebuild-2027-london/
+END:VEVENT
+END:VCALENDAR

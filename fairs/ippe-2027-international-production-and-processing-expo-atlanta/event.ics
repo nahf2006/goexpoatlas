@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ippe-2027-international-production-and-processing-expo-atlanta@goexpoa
+ tlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:IPPE 2027 – International Production & Processing Expo
+LOCATION:Georgia World Congress Center\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/ippe-2027-international-production-and-p
+ rocessing-expo-atlanta/
+DESCRIPTION:Major annual expo for the poultry\, egg\, meat and animal food
+  industries at the Georgia World Congress Center. — https://goexpoatlas
+ .com/fairs/ippe-2027-international-production-and-processing-expo-atlanta
+ /
+END:VEVENT
+END:VCALENDAR

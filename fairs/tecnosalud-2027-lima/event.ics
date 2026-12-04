@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tecnosalud-2027-lima@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Tecnosalud 2027
+LOCATION:Centro de Exposiciones Jockey\, Lima\, Lima\, Peru
+URL:https://goexpoatlas.com/fairs/tecnosalud-2027-lima/
+DESCRIPTION:The Lima Chamber of Commerce's fair for healthcare and medical
+  equipment\, presented as Peru's leading show for the sector. — https:/
+ /goexpoatlas.com/fairs/tecnosalud-2027-lima/
+END:VEVENT
+END:VCALENDAR

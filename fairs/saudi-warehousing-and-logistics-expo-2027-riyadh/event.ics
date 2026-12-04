@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-warehousing-and-logistics-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Saudi Warehousing & Logistics Expo 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-warehousing-and-logistics-expo-202
+ 7-riyadh/
+DESCRIPTION:Saudi Warehousing & Logistics Expo 2027 is an Industry & Trade
+  exhibition in Riyadh\, Saudi Arabia\, from 8 June 2027 to 10 June 2027 a
+ t Riyadh International Convention & Exhibition Center. — https://goexpo
+ atlas.com/fairs/saudi-warehousing-and-logistics-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

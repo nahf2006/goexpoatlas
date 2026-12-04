@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bimp-eaga-ports-and-logistics-2027-bandar-seri-begawan@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:BIMP-EAGA Ports & Logistics 2027
+LOCATION:The Rizqun International Hotel\, Bandar Seri Begawan\, Brunei
+URL:https://goexpoatlas.com/fairs/bimp-eaga-ports-and-logistics-2027-banda
+ r-seri-begawan/
+DESCRIPTION:Conference and exhibition on ports\, shipping and logistics fo
+ r the BIMP-EAGA growth area. — https://goexpoatlas.com/fairs/bimp-eaga-
+ ports-and-logistics-2027-bandar-seri-begawan/
+END:VEVENT
+END:VCALENDAR

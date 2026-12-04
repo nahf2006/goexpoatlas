@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dubai-airshow-2027-dubai@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:Dubai Airshow 2027
+LOCATION:Dubai Airshow Site\, Dubai World Central (DWC)\, Dubai\, United A
+ rab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-airshow-2027-dubai/
+DESCRIPTION:The biennial Dubai Airshow at Dubai World Central\, one of the
+  world's largest aerospace events. — https://goexpoatlas.com/fairs/duba
+ i-airshow-2027-dubai/
+END:VEVENT
+END:VCALENDAR

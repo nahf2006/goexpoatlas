@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zootechnia-2027-thessaloniki@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Zootechnia 2027
+LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
+ ece
+URL:https://goexpoatlas.com/fairs/zootechnia-2027-thessaloniki/
+DESCRIPTION:International livestock and poultry fair in Thessaloniki\, cov
+ ering feed\, farm equipment and veterinary solutions. — https://goexpoa
+ tlas.com/fairs/zootechnia-2027-thessaloniki/
+END:VEVENT
+END:VCALENDAR

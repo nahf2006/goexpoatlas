@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solaire-expo-maroc-2027-casablanca@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Solaire Expo Maroc 2027
+LOCATION:Foire Internationale de Casablanca (OFEC)\, Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/solaire-expo-maroc-2027-casablanca/
+DESCRIPTION:Trade show for solar and renewable energy in Morocco and Afric
+ a. — https://goexpoatlas.com/fairs/solaire-expo-maroc-2027-casablanca/
+END:VEVENT
+END:VCALENDAR

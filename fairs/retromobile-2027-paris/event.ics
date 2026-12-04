@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:retromobile-2027-paris@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Rétromobile 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/retromobile-2027-paris/
+DESCRIPTION:Paris's best-known classic and vintage car show\, with exhibit
+ ions\, auctions\, dealers and clubs. — https://goexpoatlas.com/fairs/re
+ tromobile-2027-paris/
+END:VEVENT
+END:VCALENDAR

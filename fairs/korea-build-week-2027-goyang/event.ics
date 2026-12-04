@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:korea-build-week-2027-goyang@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Korea Build Week 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-build-week-2027-goyang/
+DESCRIPTION:Large building\, construction materials and interiors exhibiti
+ on. — https://goexpoatlas.com/fairs/korea-build-week-2027-goyang/
+END:VEVENT
+END:VCALENDAR

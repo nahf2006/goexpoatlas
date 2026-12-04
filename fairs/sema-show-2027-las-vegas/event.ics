@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sema-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:SEMA Show 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/sema-show-2027-las-vegas/
+DESCRIPTION:The premier trade show for automotive specialty products and t
+ he aftermarket. — https://goexpoatlas.com/fairs/sema-show-2027-las-vega
+ s/
+END:VEVENT
+END:VCALENDAR

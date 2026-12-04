@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:education-fair-prishtina-2027-pristina@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:Education Fair Prishtina 2027
+LOCATION:Palace of Youth and Sports\, Pristina\, Pristina\, Kosovo
+URL:https://goexpoatlas.com/fairs/education-fair-prishtina-2027-pristina/
+DESCRIPTION:International education fair for students and institutions —
+  https://goexpoatlas.com/fairs/education-fair-prishtina-2027-pristina/
+END:VEVENT
+END:VCALENDAR

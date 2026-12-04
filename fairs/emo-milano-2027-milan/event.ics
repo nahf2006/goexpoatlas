@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emo-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:EMO Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/emo-milano-2027-milan/
+DESCRIPTION:The world metalworking and machine tool exhibition\, returning
+  to Milan in 2027. — https://goexpoatlas.com/fairs/emo-milano-2027-mila
+ n/
+END:VEVENT
+END:VCALENDAR

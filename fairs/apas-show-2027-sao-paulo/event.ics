@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apas-show-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:APAS Show 2027
+LOCATION:São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/apas-show-2027-sao-paulo/
+DESCRIPTION:Brazil's largest supermarket and food retail trade fair. — h
+ ttps://goexpoatlas.com/fairs/apas-show-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:auckland-boat-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Auckland Boat Show 2027
+LOCATION:Viaduct Events Centre\, Auckland\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/auckland-boat-show-2027-auckland/
+DESCRIPTION:In-water boat show at Auckland's Viaduct Harbour and Wynyard W
+ harf\, run by the NZ Marine Industry Association. — https://goexpoatlas
+ .com/fairs/auckland-boat-show-2027-auckland/
+END:VEVENT
+END:VCALENDAR

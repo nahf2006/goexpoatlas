@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:holiday-world-and-region-world-2027-prague@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Holiday World & Region World 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/holiday-world-and-region-world-2027-prag
+ ue/
+DESCRIPTION:The Czech Republic's main tourism and regional travel fair\, h
+ eld at PVA EXPO PRAHA. — https://goexpoatlas.com/fairs/holiday-world-an
+ d-region-world-2027-prague/
+END:VEVENT
+END:VCALENDAR

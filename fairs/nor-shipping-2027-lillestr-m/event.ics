@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nor-shipping-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Nor-Shipping 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/nor-shipping-2027-lillestr-m/
+DESCRIPTION:One of the world's leading maritime events\, held every two ye
+ ars with an exhibition in Lillestrøm and conferences in Oslo — https:/
+ /goexpoatlas.com/fairs/nor-shipping-2027-lillestr-m/
+END:VEVENT
+END:VCALENDAR

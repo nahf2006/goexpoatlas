@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoconstruccion-y-expodiseno-2027-bogota@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270517
+SUMMARY:Expoconstrucción y Expodiseño 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/expoconstruccion-y-expodiseno-2027-bogot
+ a/
+DESCRIPTION:Colombia's largest show for construction\, architecture and in
+ terior design\, organised by Corferias with the Colombian Construction Ch
+ amber (Camacol). — https://goexpoatlas.com/fairs/expoconstruccion-y-exp
+ odiseno-2027-bogota/
+END:VEVENT
+END:VCALENDAR

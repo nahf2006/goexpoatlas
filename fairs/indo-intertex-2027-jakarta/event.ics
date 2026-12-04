@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indo-intertex-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270418
+SUMMARY:Indo Intertex 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/indo-intertex-2027-jakarta/
+DESCRIPTION:Indonesia's international textile and garment machinery exhibi
+ tion. — https://goexpoatlas.com/fairs/indo-intertex-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

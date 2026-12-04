@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:propak-east-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Propak East Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/propak-east-africa-2027-nairobi/
+DESCRIPTION:Packaging\, processing\, printing and plastics trade show for 
+ East Africa. — https://goexpoatlas.com/fairs/propak-east-africa-2027-na
+ irobi/
+END:VEVENT
+END:VCALENDAR

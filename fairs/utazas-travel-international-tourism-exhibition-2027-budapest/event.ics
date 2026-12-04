@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:utazas-travel-international-tourism-exhibition-2027-budapest@goexpoatl
+ as.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Utazás – Travel+ International Tourism Exhibition 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/utazas-travel-international-tourism-exhi
+ bition-2027-budapest/
+DESCRIPTION:Hungary's largest tourism and travel show\, presenting destina
+ tions and holiday offers to the public and trade professionals. — https
+ ://goexpoatlas.com/fairs/utazas-travel-international-tourism-exhibition-2
+ 027-budapest/
+END:VEVENT
+END:VCALENDAR

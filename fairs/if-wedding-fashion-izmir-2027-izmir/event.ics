@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:if-wedding-fashion-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:IF Wedding Fashion İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/if-wedding-fashion-izmir-2027-izmir/
+DESCRIPTION:One of Europe's largest wedding dress and eveningwear fairs\, 
+ held annually in İzmir. — https://goexpoatlas.com/fairs/if-wedding-fas
+ hion-izmir-2027-izmir/
+END:VEVENT
+END:VCALENDAR

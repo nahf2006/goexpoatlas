@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:avalon-australian-international-airshow-2027-avalon@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270301
+SUMMARY:Avalon Australian International Airshow 2027
+LOCATION:Avalon Airport\, Avalon\, Australia
+URL:https://goexpoatlas.com/fairs/avalon-australian-international-airshow-
+ 2027-avalon/
+DESCRIPTION:Australia's major aerospace and defence show: trade days\, the
+ n a public airshow. — https://goexpoatlas.com/fairs/avalon-australian-i
+ nternational-airshow-2027-avalon/
+END:VEVENT
+END:VCALENDAR

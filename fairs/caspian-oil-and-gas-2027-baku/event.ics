@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caspian-oil-and-gas-2027-baku@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Caspian Oil & Gas 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/caspian-oil-and-gas-2027-baku/
+DESCRIPTION:The International Caspian Oil & Gas Exhibition\, flagship of B
+ aku Energy Week\, held alongside the Caspian renewable energy exhibition.
+  — https://goexpoatlas.com/fairs/caspian-oil-and-gas-2027-baku/
+END:VEVENT
+END:VCALENDAR

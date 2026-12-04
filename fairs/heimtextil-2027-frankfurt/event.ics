@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:heimtextil-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Heimtextil 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/heimtextil-2027-frankfurt/
+DESCRIPTION:The largest international trade fair for home and contract tex
+ tiles and textile interior design\, open to trade visitors only. — http
+ s://goexpoatlas.com/fairs/heimtextil-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

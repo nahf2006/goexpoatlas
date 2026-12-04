@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ism-snacks-and-sweets-2027-cologne@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270204
+SUMMARY:ISM Snacks & Sweets 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/ism-snacks-and-sweets-2027-cologne/
+DESCRIPTION:The world's largest trade fair for sweets and snacks\, renamed
+  ISM Snacks & Sweets from 2027 under the unified ISM brand. — https://g
+ oexpoatlas.com/fairs/ism-snacks-and-sweets-2027-cologne/
+END:VEVENT
+END:VCALENDAR

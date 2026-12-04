@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nab-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270408
+SUMMARY:NAB Show 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/nab-show-2027-las-vegas/
+DESCRIPTION:The premier event for broadcast\, media and entertainment tech
+ nology. — https://goexpoatlas.com/fairs/nab-show-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

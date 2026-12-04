@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import crypto from 'node:crypto';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SITE = 'https://goexpoatlas.com';
@@ -75,7 +76,7 @@ const page = ({ title, desc, url, body, jsonld }) => `<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}">
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:site_name" content="أطلس المعارض · Expo Atlas">
-<meta property="og:image" content="${SITE}/og.jpg"><link rel="alternate" type="application/rss+xml" title="Expo Atlas" href="/feed.xml"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@goexpoatlas"><meta name="twitter:image" content="${SITE}/og.jpg">${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
+<meta property="og:image" content="${SITE}/og.jpg"><link rel="alternate" type="application/rss+xml" title="Expo Atlas" href="/feed.xml"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@goexpoatlas"><meta name="twitter:image" content="${SITE}/og.jpg">${[].concat(jsonld || []).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>${CSS}</style></head><body><header><a href="/" style="display:inline-flex;align-items:center;gap:8px"><img src="/logo.svg" alt="" width="34" height="34"> أطلس المعارض · Expo Atlas</a></header><main>${body}</main>
 <script>(function(){try{var s=localStorage,q=location.search;if(/[?&]me=1/.test(q))s.setItem('expoMe','1');if(/[?&]me=0/.test(q))s.removeItem('expoMe');if(s.getItem('expoMe')||navigator.webdriver)return;var v=s.getItem('expoVid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);s.setItem('expoVid',v)}var d=0,t=0,i,go=function(){if(d)return;d=1;clearInterval(i);fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname,r:document.referrer,v:v})}).catch(function(){})};['pointerdown','scroll','keydown','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});i=setInterval(function(){if(document.visibilityState==='visible'&&++t>=5)go()},1000)}catch(e){}})()</script>
 <footer>أطلس المعارض · Expo Atlas — <a href="/">goexpoatlas.com</a> · <a href="/#explore">استكشف كل المعارض</a> · <a href="/guide/">دليل المعارض</a> · <a href="/#add">أضف معرضك</a> · <a href="https://x.com/goexpoatlas" rel="noopener me">𝕏 @goexpoatlas</a> · <a href="https://www.linkedin.com/company/goexpoatlas" rel="noopener me">in LinkedIn</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer></body></html>`;
@@ -88,14 +89,45 @@ const cycEn = { y: 'Annual', '2y': 'Every 2 years', '3y': 'Every 3 years', '4y':
 const num = n => typeof n === 'number' ? n.toLocaleString('en-US') + (n >= 1000 ? '+' : '') : esc(n);
 const httpsOk = u => /^https:\/\//.test(u || '');
 
+// Page fingerprint (ignores the tracking script) so sitemap <lastmod> only moves when a page really changes.
+const fp = s => crypto.createHash('sha1').update(s.replace(/<script>\(function\(\)\{try\{var s=localStorage[\s\S]*?<\/script>/, '')).digest('hex');
+const newHash = {};
 const out = (rel, content) => {
   const p = path.join(ROOT, rel, 'index.html');
   fs.mkdirSync(path.dirname(p), { recursive: true });
   fs.writeFileSync(p, content);
+  newHash[rel] = fp(content);
 };
+const outFile = (rel, content) => { const p = path.join(ROOT, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, content); };
+
+// Remember the previous lastmod + fingerprint of every page before wiping.
+const oldMod = {}, oldHash = {};
+try {
+  for (const m of fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) {
+    const u = m[1].replace(SITE, ''); oldMod[u] = m[2];
+    const f = u === '/' ? null : path.join(ROOT, u, 'index.html');
+    if (f && fs.existsSync(f)) oldHash[u] = fp(fs.readFileSync(f, 'utf8'));
+  }
+} catch {}
+const oldHomeSeo = (html.match(/<!--SEO:BODY-->[\s\S]*?<!--\/SEO:BODY-->/) || [''])[0];
 
 // Wipe old generated folders so removed fairs disappear
 for (const d of ['fairs', 'city', 'country', 'industry', 'month', 'guide', 'guides']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
+
+// ---- calendar + breadcrumb helpers ----
+const ymd = d => iso(d).replace(/-/g, '');
+const nextDay = d => new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+const gcal = (f, venEn, cityEn, cEn, url) => 'https://calendar.google.com/calendar/render?' + new URLSearchParams({
+  action: 'TEMPLATE', text: f.name, dates: `${ymd(f.s)}/${ymd(nextDay(f.e))}`,
+  location: [venEn, cityEn, cEn].filter(Boolean).join(', '), details: `${SITE}${url}`,
+}).toString();
+const icsEsc = s => String(s || '').replace(/\\/g, '\\\\').replace(/[,;]/g, m => '\\' + m).replace(/\r?\n/g, '\\n');
+const fold = l => { const b = Buffer.from(l, 'utf8'); if (b.length <= 74) return l; const o = []; let cur = ''; for (const ch of l) { if (Buffer.byteLength(cur + ch) > (o.length ? 73 : 74)) { o.push(cur); cur = ''; } cur += ch; } o.push(cur); return o.join('\r\n '); };
+const ics = (f, venEn, cityEn, cEn, url, desc) => ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Expo Atlas//goexpoatlas.com//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+  `UID:${f.slug}@goexpoatlas.com`, `DTSTAMP:${ymd(f.s)}T000000Z`, `DTSTART;VALUE=DATE:${ymd(f.s)}`, `DTEND;VALUE=DATE:${ymd(nextDay(f.e))}`,
+  `SUMMARY:${icsEsc(f.name)}`, `LOCATION:${icsEsc([venEn, cityEn, cEn].filter(Boolean).join(', '))}`, `URL:${SITE}${url}`,
+  `DESCRIPTION:${icsEsc(desc + ' — ' + SITE + url)}`, 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+const crumbsLD = L => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: L.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) });
 
 const baseN = n => n.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/, '').trim().toLowerCase();
 const urls = ['/'];
@@ -109,7 +141,7 @@ for (const f of fairs) {
   const url = `/fairs/${f.slug}/`;
   const days = Math.round((f.e - f.s) / 864e5) + 1;
   const descAr = x.desc ? ar(x.desc) : `${f.name} معرض ${tAr} في ${cityAr}، ${cAr} من ${fmtAr(f.s)} إلى ${fmtAr(f.e)}${venAr ? ' في ' + venAr : ''}.`;
-  const descEn = x.desc ? en(x.desc) : `${f.name} is a ${tEn} exhibition in ${cityEn}, ${cEn}, from ${fmtEn(f.s)} to ${fmtEn(f.e)}${venEn ? ' at ' + venEn : ''}.`;
+  const descEn = x.desc ? en(x.desc) : `${f.name} is ${/^[aeiou]/i.test(tEn) ? 'an' : 'a'} ${tEn} exhibition in ${cityEn}, ${cEn}, from ${fmtEn(f.s)} to ${fmtEn(f.e)}${venEn ? ' at ' + venEn : ''}.`;
   const row = (a, b, v) => v == null || v === '' ? '' : `<dt>${a} · <span class="en">${b}</span></dt><dd>${v}</dd>`;
   const eds = fairs.filter(g => g.ci === f.ci && g !== f && baseN(g.name) === baseN(f.name)).sort((a, b) => a.s - b.s);
   const body = `<p class="mut"><a href="/">الرئيسية</a> › <a href="/country/${f.cc}/">${esc(cAr)}</a> › <a href="/city/${f.ci}/">${esc(cityAr)}</a></p>
@@ -142,7 +174,8 @@ ${row('الموقع الرسمي', 'Website', httpsOk(x.web) ? `<a href="${esc(x
 ${row('تسجيل الزوار', 'Registration', httpsOk(x.reg) ? `<a href="${esc(x.reg)}" rel="noopener">${esc(new URL(x.reg).hostname.replace('www.', ''))}</a>` : null)}
 ${row('المصدر', 'Source', httpsOk(f.src) ? `<a href="${esc(f.src)}" rel="noopener nofollow">${esc(new URL(f.src).hostname.replace('www.', ''))}</a>` : null)}
 </dl><p><small>التواريخ من مصادر منشورة وقد تتغير، تأكد من موقع المنظّم قبل الحضور. · Dates come from published sources and may change.</small></p>
-<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((venEn ? venEn + ', ' : '') + cityEn)}" rel="noopener">الخريطة والاتجاهات · Map &amp; directions ↗</a></p></div>
+<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((venEn ? venEn + ', ' : '') + cityEn)}" rel="noopener">الخريطة والاتجاهات · Map &amp; directions ↗</a></p>
+${f.past || x.st === 2 ? '' : `<p>📅 أضف للتقويم · Add to calendar: <a href="${esc(gcal(f, venEn, cityEn, cEn, url))}" rel="noopener nofollow" target="_blank">Google</a> · <a href="${url}event.ics" download>Apple / Outlook (.ics)</a></p>`}</div>
 ${eds.length ? `<div class="card"><h2>دورات هذا المعرض · Other editions</h2><ul class="l">${eds.map(g => `<li><a href="/fairs/${g.slug}/">${esc(g.name)}</a> <small>— ${esc(fmtEn(g.s))}</small></li>`).join('')}</ul></div>` : ''}
 <div class="card"><a href="/city/${f.ci}/">كل معارض ${esc(cityAr)} · All exhibitions in ${esc(cityEn)}</a></div>`;
   const ev = {
@@ -154,7 +187,10 @@ ${eds.length ? `<div class="card"><h2>دورات هذا المعرض · Other ed
   };
   if (x.org) ev.organizer = { '@type': 'Organization', name: x.org, url: httpsOk(x.web) ? x.web : undefined };
   if ([0, 2].includes(x.fee)) ev.isAccessibleForFree = true;
-  out(url, page({ title: `${f.name} — ${cityEn}, ${cEn} | ${fmtEn(f.s)} | أطلس المعارض`, desc: `${descAr} ${descEn}`.slice(0, 300), url, body, jsonld: ev }));
+  ev.image = [SITE + '/og.jpg'];
+  const bc = crumbsLD([['أطلس المعارض', '/'], [cAr, `/country/${f.cc}/`], [cityAr, `/city/${f.ci}/`], [f.name, url]]);
+  out(url, page({ title: `${f.name} — ${cityEn}, ${cEn} | ${fmtEn(f.s)} | أطلس المعارض`, desc: `${descAr} ${descEn}`.slice(0, 300), url, body, jsonld: [ev, bc] }));
+  if (!f.past && x.st !== 2) outFile(url + 'event.ics', ics(f, venEn, cityEn, cEn, url, descEn));
   urls.push(url);
 }
 
@@ -174,7 +210,8 @@ for (const w of W) {
       url,
       body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="/country/${w.k}/">${esc(cAr)}</a></p><div class="card"><h1>معارض ${esc(cityAr)} القادمة<br><span class="en" style="font-size:20px">Upcoming exhibitions in ${esc(cityEn)}</span></h1><p>${up.length} معرض قادم · ${up.length} upcoming</p><a class="cta" href="/#c-${w.k}-${ci}">افتح في الموقع · Open in Expo Atlas</a></div>
 <div class="card">${up.length ? list(up) : '<p>لا توجد معارض قادمة مسجّلة حالياً.</p>'}</div>${past.length ? `<div class="card"><h2>معارض منتهية · Past exhibitions</h2>${list(past.slice(0, 30))}</div>` : ''}`,
-      jsonld: { '@context': 'https://schema.org', '@type': 'ItemList', name: `Exhibitions in ${cityEn}`, itemListElement: up.slice(0, 50).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/fairs/${f.slug}/`, name: f.name })) },
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: `Exhibitions in ${cityEn}`, itemListElement: up.slice(0, 50).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/fairs/${f.slug}/`, name: f.name })) },
+        crumbsLD([['أطلس المعارض', '/'], [cAr, `/country/${w.k}/`], [cityAr, url]])],
     }));
     urls.push(url);
   }
@@ -189,6 +226,7 @@ for (const w of W) {
     body: `<p class="mut"><a href="/">الرئيسية</a></p><div class="card"><h1>معارض ${esc(cAr)}<br><span class="en" style="font-size:20px">Exhibitions in ${esc(cEn)}</span></h1><p>${total} معرض قادم في ${cities.length} مدن · ${total} upcoming</p><a class="cta" href="/#c-${w.k}">افتح في الموقع · Open in Expo Atlas</a></div>
 <div class="card"><h2>المدن · Cities</h2><ul class="l">${cities.map(c => `<li><a href="/city/${c.ci}/"><b>${esc(ar(CITY[c.ci]))}</b> · ${esc(en(CITY[c.ci]))}</a> <small>— ${c.n} قادم</small></li>`).join('')}</ul></div>
 <div class="card"><h2>أقرب المعارض · Next exhibitions</h2>${list(up.slice(0, 40))}</div>`,
+    jsonld: crumbsLD([['أطلس المعارض', '/'], [cAr, url]]),
   }));
   urls.push(url);
 }
@@ -282,9 +320,33 @@ ${up.slice(0, 60).map(f => `<item><title>${esc(f.name)} — ${esc(en(CITY[f.ci])
 `);
 
 const today = iso(now);
+
+// ---------- Home page: crawlable static block (the app itself renders with JavaScript) ----------
+const cRank = W.map(w => ({ k: w.k, n: up.filter(f => f.cc === w.k).length })).filter(c => c.n).sort((a, b) => b.n - a.n);
+const homeBody = `<!--SEO:BODY--><section class="band" id="browse"><div class="wrap"><style>#browse{background:#f2f8f8}#browse h2{font-size:22px;margin:0 0 6px}#browse h3{font-size:17px;margin:22px 0 8px}#browse .ch{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}#browse .ch a{display:inline-block;padding:6px 12px;border-radius:20px;background:#fff;border:1px solid #d7e5e7;color:#0e5560;text-decoration:none;font-size:14px}#browse .ch a:hover{border-color:var(--coral,#ff6b3d)}#browse .nx{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}#browse .nx a{display:block;background:#fff;border:1px solid #d7e5e7;border-radius:12px;padding:10px 12px;color:#13262b;text-decoration:none}#browse .nx small{color:#5b7378}#browse summary{cursor:pointer;margin:12px 0 8px;color:#0e5560;font-weight:700}</style>
+<h2>تصفّح المعارض · Browse exhibitions</h2><p>${up.length} معرض قادم في ${cRank.length} دولة · ${up.length} upcoming exhibitions in ${cRank.length} countries. <a href="/guide/">دليل المعارض · Guide</a></p>
+<h3>أقرب المعارض · Next exhibitions</h3><ul class="nx">${up.slice(0, 12).map(f => `<li><a href="/fairs/${f.slug}/"><b>${esc(f.name)}</b><br><small>${esc(fmtAr(f.s))} · ${esc(where(f))}</small></a></li>`).join('')}</ul>
+<h3>حسب الدولة · By country</h3>${(() => { const li = c => `<li><a href="/country/${c.k}/">${esc(ctryAr(c.k))} · ${esc(ctryEn(c.k))} (${c.n})</a></li>`; return `<ul class="ch">${cRank.slice(0, 24).map(li).join('')}</ul>${cRank.length > 24 ? `<details><summary>كل الدول (${cRank.length}) · All countries</summary><ul class="ch">${cRank.slice(24).map(li).join('')}</ul></details>` : ''}`; })()}
+<h3>حسب القطاع · By industry</h3><ul class="ch">${indLinks.map(l => l.replace(/<\/?b>/g, '').replace(/ <small>— (\d+)<\/small>/, ' ($1)')).join('')}</ul>
+<h3>حسب الشهر · By month</h3><ul class="ch">${monLinks.map(l => l.replace(/<\/?b>/g, '').replace(/ <small>— (\d+)<\/small>/, ' ($1)')).join('')}</ul>
+</div></section><!--/SEO:BODY-->`;
+const homeHead = `<!--SEO:HEAD--><script type="application/ld+json">${JSON.stringify([
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'أطلس المعارض · Expo Atlas', alternateName: 'Expo Atlas', url: SITE + '/', inLanguage: ['ar', 'en'] },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: 'Expo Atlas', url: SITE + '/', logo: SITE + '/icon-512.png', email: 'hello@goexpoatlas.com', sameAs: ['https://x.com/goexpoatlas', 'https://www.linkedin.com/company/goexpoatlas'] },
+]).replace(/</g, '\\u003c')}</script><!--/SEO:HEAD-->`;
+let home = html;
+const put = (h, re, blk, anchor) => re.test(h) ? h.replace(re, () => blk) : h.replace(anchor, m => blk + '\n' + m);
+home = put(home, /<!--SEO:HEAD-->[\s\S]*?<!--\/SEO:HEAD-->/, homeHead, '</head>');
+home = put(home, /<!--SEO:BODY-->[\s\S]*?<!--\/SEO:BODY-->/, homeBody, /<footer class="band">/);
+// Pre-fill the empty Arabic hero text so crawlers see a heading (the app overwrites it per language).
+home = home.replace('<h1 data-t="h1"></h1>', '<h1 data-t="h1">كل معارض العالم في مكان واحد</h1>');
+if (home !== html) fs.writeFileSync(path.join(ROOT, 'index.html'), home);
+newHash['/'] = fp(homeBody);
+oldHash['/'] = oldHomeSeo ? fp(oldHomeSeo) : undefined;
+const lastmod = u => (oldMod[u] && oldHash[u] && oldHash[u] === newHash[u]) ? oldMod[u] : today;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod><changefreq>${u === '/' || /^\/(city|country|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><changefreq>${u === '/' || /^\/(city|country|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
 </urlset>
 `);
 console.log(`generated ${fairs.length} fair pages, ${urls.length} urls`);

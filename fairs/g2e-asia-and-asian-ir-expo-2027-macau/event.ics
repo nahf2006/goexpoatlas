@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:g2e-asia-and-asian-ir-expo-2027-macau@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:G2E Asia & Asian IR Expo 2027
+LOCATION:The Venetian Macao Cotai Expo\, Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/g2e-asia-and-asian-ir-expo-2027-macau/
+DESCRIPTION:G2E Asia and the co-located Asian IR Expo at The Venetian Maca
+ o Cotai Expo. — https://goexpoatlas.com/fairs/g2e-asia-and-asian-ir-exp
+ o-2027-macau/
+END:VEVENT
+END:VCALENDAR

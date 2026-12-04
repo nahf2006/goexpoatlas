@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:project-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:Project Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/project-qatar-2027-doha/
+DESCRIPTION:Qatar's main international construction and building-materials
+  exhibition\, organised by IFP Qatar. — https://goexpoatlas.com/fairs/p
+ roject-qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

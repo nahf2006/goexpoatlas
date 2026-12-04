@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fidak-2026-foire-internationale-de-dakar-dakar@goexpoatlas.com
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270101
+SUMMARY:FIDAK 2026 – Foire Internationale de Dakar
+LOCATION:CICES – Centre International du Commerce Extérieur du Sénéga
+ l\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/fidak-2026-foire-internationale-de-dakar
+ -dakar/
+DESCRIPTION:Senegal's main general international trade fair with local and
+  foreign exhibitors and consumer sales. — https://goexpoatlas.com/fairs
+ /fidak-2026-foire-internationale-de-dakar-dakar/
+END:VEVENT
+END:VCALENDAR

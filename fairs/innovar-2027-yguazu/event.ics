@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:innovar-2027-yguazu@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Innovar 2027
+LOCATION:Cetapar Agricultural Technology Centre\, Yguazú\, Paraguay
+URL:https://goexpoatlas.com/fairs/innovar-2027-yguazu/
+DESCRIPTION:Large field-based agribusiness fair in Alto Paraná showcasing
+  the latest farm machinery\, agtech and livestock solutions. — https://
+ goexpoatlas.com/fairs/innovar-2027-yguazu/
+END:VEVENT
+END:VCALENDAR

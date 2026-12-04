@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arabplast-2027-dubai@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:ArabPlast 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/arabplast-2027-dubai/
+DESCRIPTION:ArabPlast\, the international plastics\, petrochemicals and ru
+ bber trade show at Dubai World Trade Centre. — https://goexpoatlas.com/
+ fairs/arabplast-2027-dubai/
+END:VEVENT
+END:VCALENDAR

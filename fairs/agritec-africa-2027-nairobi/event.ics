@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agritec-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Agritec Africa 2027
+LOCATION:Kenyatta International Convention Centre (KICC)\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/agritec-africa-2027-nairobi/
+DESCRIPTION:International agri-tech exhibition covering machinery\, irriga
+ tion and seeds. — https://goexpoatlas.com/fairs/agritec-africa-2027-nai
+ robi/
+END:VEVENT
+END:VCALENDAR

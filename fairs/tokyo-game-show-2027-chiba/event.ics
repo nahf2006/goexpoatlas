@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tokyo-game-show-2027-chiba@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270921
+SUMMARY:TOKYO GAME SHOW 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-game-show-2027-chiba/
+DESCRIPTION:One of the world's biggest video game expos\, with business an
+ d public days. — https://goexpoatlas.com/fairs/tokyo-game-show-2027-chi
+ ba/
+END:VEVENT
+END:VCALENDAR

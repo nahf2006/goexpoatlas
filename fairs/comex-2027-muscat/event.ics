@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:comex-2027-muscat@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:COMEX 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/comex-2027-muscat/
+DESCRIPTION:Oman's flagship ICT exhibition showcasing digital-transformati
+ on solutions for government and business. — https://goexpoatlas.com/fai
+ rs/comex-2027-muscat/
+END:VEVENT
+END:VCALENDAR

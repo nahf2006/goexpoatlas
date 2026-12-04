@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anfas-hotel-equipment-2027-antalya@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Anfaş Hotel Equipment 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-hotel-equipment-2027-antalya/
+DESCRIPTION:Hotel and hospitality equipment fair in Antalya\, held alongsi
+ de Anfaş Food Product. — https://goexpoatlas.com/fairs/anfas-hotel-equ
+ ipment-2027-antalya/
+END:VEVENT
+END:VCALENDAR

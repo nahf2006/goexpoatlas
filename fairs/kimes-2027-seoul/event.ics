@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kimes-2027-seoul@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:KIMES 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/kimes-2027-seoul/
+DESCRIPTION:Korea's flagship medical and hospital equipment exhibition. 
+ — https://goexpoatlas.com/fairs/kimes-2027-seoul/
+END:VEVENT
+END:VCALENDAR

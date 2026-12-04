@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metalex-2027-bangkok@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271121
+SUMMARY:METALEX 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/metalex-2027-bangkok/
+DESCRIPTION:Southeast Asia's largest machine tools and metalworking techno
+ logy show. — https://goexpoatlas.com/fairs/metalex-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

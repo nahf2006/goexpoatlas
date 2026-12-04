@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aluminium-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:ALUMINIUM Arabia 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/aluminium-arabia-2027-riyadh/
+DESCRIPTION:ALUMINIUM Arabia 2027 is an Industry & Trade exhibition in Riy
+ adh\, Saudi Arabia\, from 19 April 2027 to 21 April 2027 at The Arena Riy
+ adh. — https://goexpoatlas.com/fairs/aluminium-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

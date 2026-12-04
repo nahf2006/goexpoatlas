@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-ferretera-dominicana-2027-santo-domingo@goexpoatlas.com
+DTSTAMP:20270625T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Expo Ferretera Dominicana 2027
+LOCATION:Dominican Fiesta Hotel Convention Center\, Santo Domingo\, Domini
+ can Republic
+URL:https://goexpoatlas.com/fairs/expo-ferretera-dominicana-2027-santo-dom
+ ingo/
+DESCRIPTION:Hardware and building-materials fair for retailers\, importers
+  and contractors in Santo Domingo. — https://goexpoatlas.com/fairs/expo
+ -ferretera-dominicana-2027-santo-domingo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:advanced-factories-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Advanced Factories 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/advanced-factories-2027-barcelona/
+DESCRIPTION:Barcelona exhibition and congress on industrial automation\, r
+ obotics and Industry 4.0. — https://goexpoatlas.com/fairs/advanced-fact
+ ories-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

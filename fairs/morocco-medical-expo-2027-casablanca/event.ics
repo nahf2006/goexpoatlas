@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:morocco-medical-expo-2027-casablanca@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Morocco Medical Expo 2027
+LOCATION:ICEC International Corporate Events Center\, Casablanca\, Casabla
+ nca\, Morocco
+URL:https://goexpoatlas.com/fairs/morocco-medical-expo-2027-casablanca/
+DESCRIPTION:Morocco's healthcare and medical equipment show with a scienti
+ fic programme. — https://goexpoatlas.com/fairs/morocco-medical-expo-202
+ 7-casablanca/
+END:VEVENT
+END:VCALENDAR

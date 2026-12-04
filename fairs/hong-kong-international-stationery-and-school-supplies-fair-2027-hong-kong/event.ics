@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hong-kong-international-stationery-and-school-supplies-fair-2027-hong-
+ kong@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:Hong Kong International Stationery & School Supplies Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hong-kong-international-stationery-and-s
+ chool-supplies-fair-2027-hong-kong/
+DESCRIPTION:Sourcing fair for stationery\, school and office supplies\, he
+ ld with the toys and baby products fairs. — https://goexpoatlas.com/fai
+ rs/hong-kong-international-stationery-and-school-supplies-fair-2027-hong-
+ kong/
+END:VEVENT
+END:VCALENDAR

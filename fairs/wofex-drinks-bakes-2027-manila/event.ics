@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wofex-drinks-bakes-2027-manila@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:WOFEX Drinks + Bakes 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/wofex-drinks-bakes-2027-manila/
+DESCRIPTION:Coffee\, drinks and bakery trade show from the WOFEX organiser
+ s\, moving to the larger SMX venue. — https://goexpoatlas.com/fairs/wof
+ ex-drinks-bakes-2027-manila/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:propak-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:ProPak Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/propak-asia-2027-bangkok/
+DESCRIPTION:Processing and packaging technology fair for food\, drink and 
+ pharma. — https://goexpoatlas.com/fairs/propak-asia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:btl-better-tourism-lisbon-travel-market-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:BTL Better Tourism Lisbon Travel Market 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/btl-better-tourism-lisbon-travel-market-
+ 2027-lisbon/
+DESCRIPTION:Portugal's largest tourism and travel market at FIL Lisbon\, w
+ ith Macao as international guest destination in 2027 — https://goexpoat
+ las.com/fairs/btl-better-tourism-lisbon-travel-market-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:festival-of-motoring-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festival of Motoring 2027
+LOCATION:Kyalami Grand Prix Circuit\, Midrand\, Johannesburg\, South Afric
+ a
+URL:https://goexpoatlas.com/fairs/festival-of-motoring-2027-johannesburg/
+DESCRIPTION:South Africa's biggest motoring festival where brands show new
+  vehicles\, with track drive experiences. — https://goexpoatlas.com/fai
+ rs/festival-of-motoring-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

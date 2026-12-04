@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:balttour-2027-riga@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:BALTTOUR 2027
+LOCATION:Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/balttour-2027-riga/
+DESCRIPTION:International travel trade fair in Riga — https://goexpoatla
+ s.com/fairs/balttour-2027-riga/
+END:VEVENT
+END:VCALENDAR

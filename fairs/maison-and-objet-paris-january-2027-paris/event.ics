@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:maison-and-objet-paris-january-2027-paris@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270119
+SUMMARY:MAISON&OBJET Paris January 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/maison-and-objet-paris-january-2027-pari
+ s/
+DESCRIPTION:The leading international design\, decor and lifestyle show\, 
+ reserved for professionals such as retailers and interior designers. — 
+ https://goexpoatlas.com/fairs/maison-and-objet-paris-january-2027-paris/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-rehab-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271129T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271202
+SUMMARY:Saudi Rehab Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-rehab-expo-2027-riyadh/
+DESCRIPTION:Saudi Rehab Expo 2027 is a Health & Medicine exhibition in Riy
+ adh\, Saudi Arabia\, from 29 November 2027 to 1 December 2027 at Riyadh F
+ ront Exhibition & Conference Center. — https://goexpoatlas.com/fairs/sa
+ udi-rehab-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

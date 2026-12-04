@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anfas-foodproduct-2027-antalya@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Anfaş FoodProduct 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-foodproduct-2027-antalya/
+DESCRIPTION:International Mediterranean food and beverage exhibition — h
+ ttps://goexpoatlas.com/fairs/anfas-foodproduct-2027-antalya/
+END:VEVENT
+END:VCALENDAR

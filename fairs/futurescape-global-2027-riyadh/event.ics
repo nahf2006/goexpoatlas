@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:futurescape-global-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:FutureScape Global 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/futurescape-global-2027-riyadh/
+DESCRIPTION:FutureScape Global 2027 is a Real Estate & Construction exhibi
+ tion in Riyadh\, Saudi Arabia\, from 7 June 2027 to 8 June 2027 at Riyadh
+  International Convention & Exhibition Center. — https://goexpoatlas.co
+ m/fairs/futurescape-global-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

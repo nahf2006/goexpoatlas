@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bygg-reis-deg-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Bygg Reis Deg 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/bygg-reis-deg-2027-lillestr-m/
+DESCRIPTION:Norway's most important meeting place for the construction ind
+ ustry\, showcasing building materials\, tools and solutions. — https://
+ goexpoatlas.com/fairs/bygg-reis-deg-2027-lillestr-m/
+END:VEVENT
+END:VCALENDAR

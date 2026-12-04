@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:africa-ceo-forum-2027-abidjan@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270505
+SUMMARY:Africa CEO Forum 2027
+LOCATION:Abidjan\, Côte d’Ivoire
+URL:https://goexpoatlas.com/fairs/africa-ceo-forum-2027-abidjan/
+DESCRIPTION:Africa's largest private-sector leaders' forum with heads of s
+ tate and investors. — https://goexpoatlas.com/fairs/africa-ceo-forum-20
+ 27-abidjan/
+END:VEVENT
+END:VCALENDAR

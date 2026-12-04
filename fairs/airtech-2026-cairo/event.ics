@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:airtech-2026-cairo@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY:AIRTECH 2026
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/airtech-2026-cairo/
+DESCRIPTION:International compressed-air technology exhibition in Cairo\, 
+ held annually since 2002 alongside MacTech and Handling Expo. — https:/
+ /goexpoatlas.com/fairs/airtech-2026-cairo/
+END:VEVENT
+END:VCALENDAR

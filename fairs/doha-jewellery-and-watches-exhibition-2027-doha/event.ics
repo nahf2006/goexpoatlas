@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:doha-jewellery-and-watches-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270502
+SUMMARY:Doha Jewellery & Watches Exhibition 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/doha-jewellery-and-watches-exhibition-20
+ 27-doha/
+DESCRIPTION:Qatar's leading luxury jewellery and watches show\, organised 
+ by Qatar Tourism with hundreds of international and local brands. — htt
+ ps://goexpoatlas.com/fairs/doha-jewellery-and-watches-exhibition-2027-doh
+ a/
+END:VEVENT
+END:VCALENDAR

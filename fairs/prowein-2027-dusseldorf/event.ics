@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prowein-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:ProWein 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/prowein-2027-dusseldorf/
+DESCRIPTION:The leading international trade fair for wines and spirits\, o
+ pen only to trade visitors from retail\, hospitality and import. — http
+ s://goexpoatlas.com/fairs/prowein-2027-dusseldorf/
+END:VEVENT
+END:VCALENDAR

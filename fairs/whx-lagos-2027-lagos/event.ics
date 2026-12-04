@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whx-lagos-2027-lagos@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:WHX Lagos 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/whx-lagos-2027-lagos/
+DESCRIPTION:West Africa's main healthcare and medical equipment exhibition
+ . — https://goexpoatlas.com/fairs/whx-lagos-2027-lagos/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-appliance-and-electronics-show-2026-dubai@goexpoatlas.co
+ m
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261218
+SUMMARY:International Appliance and Electronics Show 2026
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/international-appliance-and-electronics-
+ show-2026-dubai/
+DESCRIPTION:International Appliance and Electronics Show 2026 is a Technol
+ ogy & AI exhibition in Dubai\, United Arab Emirates\, from 15 December 20
+ 26 to 17 December 2026 at Dubai World Trade Centre. — https://goexpoatl
+ as.com/fairs/international-appliance-and-electronics-show-2026-dubai/
+END:VEVENT
+END:VCALENDAR

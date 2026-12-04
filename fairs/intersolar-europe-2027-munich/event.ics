@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intersolar-europe-2027-munich@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Intersolar Europe 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/intersolar-europe-2027-munich/
+DESCRIPTION:Europe's leading exhibition for the solar industry\, held as p
+ art of The smarter E Europe in Munich\, showcasing photovoltaics\, solar 
+ thermal and related technologies. — https://goexpoatlas.com/fairs/inter
+ solar-europe-2027-munich/
+END:VEVENT
+END:VCALENDAR

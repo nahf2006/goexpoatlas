@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vitafoods-europe-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Vitafoods Europe 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/vitafoods-europe-2027-barcelona/
+DESCRIPTION:Europe's leading event for nutraceuticals\, dietary supplement
+ s\, functional foods and health ingredients. — https://goexpoatlas.com/
+ fairs/vitafoods-europe-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

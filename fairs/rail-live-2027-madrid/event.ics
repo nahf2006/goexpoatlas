@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rail-live-2027-madrid@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:RAIL Live 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/rail-live-2027-madrid/
+DESCRIPTION:RAIL Live 2027 is an Industry & Trade exhibition in Madrid\, S
+ pain\, from 24 November 2027 to 26 November 2027 at IFEMA Madrid. — htt
+ ps://goexpoatlas.com/fairs/rail-live-2027-madrid/
+END:VEVENT
+END:VCALENDAR

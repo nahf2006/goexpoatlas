@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taipei-ampa-and-e-mobility-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:TAIPEI AMPA & E-Mobility Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-ampa-and-e-mobility-taiwan-2027-t
+ aipei/
+DESCRIPTION:Taipei auto parts and accessories show\, held together with E-
+ Mobility Taiwan. — https://goexpoatlas.com/fairs/taipei-ampa-and-e-mobi
+ lity-taiwan-2027-taipei/
+END:VEVENT
+END:VCALENDAR

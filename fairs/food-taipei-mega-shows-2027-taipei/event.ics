@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-taipei-mega-shows-2027-taipei@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Food Taipei Mega Shows 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/food-taipei-mega-shows-2027-taipei/
+DESCRIPTION:Five concurrent shows: Food Taipei\, FoodTech Taipei\, Bio/Pha
+ rmatech Taiwan\, Taipei Pack and Taiwan HORECA. — https://goexpoatlas.c
+ om/fairs/food-taipei-mega-shows-2027-taipei/
+END:VEVENT
+END:VCALENDAR

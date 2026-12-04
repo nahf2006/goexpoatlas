@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bangkok-international-motor-show-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270405
+SUMMARY:Bangkok International Motor Show 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/bangkok-international-motor-show-2027-ba
+ ngkok/
+DESCRIPTION:Thailand's long-running international motor show. — https://
+ goexpoatlas.com/fairs/bangkok-international-motor-show-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

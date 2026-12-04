@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bharat-mobility-global-expo-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270210
+SUMMARY:Bharat Mobility Global Expo 2027
+LOCATION:New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-mobility-global-expo-2027-new-del
+ hi/
+DESCRIPTION:India's biggest mobility show covering vehicles\, components a
+ nd EVs\, held across Bharat Mandapam and Yashobhoomi. — https://goexpoa
+ tlas.com/fairs/bharat-mobility-global-expo-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bologna-children-s-book-fair-2027-bologna@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:Bologna Children's Book Fair 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/bologna-children-s-book-fair-2027-bologn
+ a/
+DESCRIPTION:The leading international trade fair for children's publishing
+  and rights trading\, open to trade professionals only. — https://goexp
+ oatlas.com/fairs/bologna-children-s-book-fair-2027-bologna/
+END:VEVENT
+END:VCALENDAR

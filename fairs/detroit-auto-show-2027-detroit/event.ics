@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:detroit-auto-show-2027-detroit@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270125
+SUMMARY:Detroit Auto Show 2027
+LOCATION:Huntington Place\, Detroit\, Detroit\, United States
+URL:https://goexpoatlas.com/fairs/detroit-auto-show-2027-detroit/
+DESCRIPTION:Detroit's flagship auto show: Media & Industry Day Jan 14\, Ch
+ arity Preview Jan 15\, then public days Jan 16–24. — https://goexpoat
+ las.com/fairs/detroit-auto-show-2027-detroit/
+END:VEVENT
+END:VCALENDAR

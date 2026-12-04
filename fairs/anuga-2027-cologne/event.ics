@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anuga-2027-cologne@goexpoatlas.com
+DTSTAMP:20271009T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:Anuga 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/anuga-2027-cologne/
+DESCRIPTION:The world's largest food and beverage trade fair in Cologne\, 
+ with ten specialised shows covering every segment of the food industry. 
+ — https://goexpoatlas.com/fairs/anuga-2027-cologne/
+END:VEVENT
+END:VCALENDAR

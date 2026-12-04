@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toy-fair-2027-london@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Toy Fair 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/toy-fair-2027-london/
+DESCRIPTION:The UK dedicated trade show for toys\, games and hobbies. — 
+ https://goexpoatlas.com/fairs/toy-fair-2027-london/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:decorex-cape-town-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Decorex Cape Town 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/decorex-cape-town-2027-cape-town/
+DESCRIPTION:Cape Town edition of Decorex\, showcasing interior design\, d
+ écor and lifestyle brands. — https://goexpoatlas.com/fairs/decorex-cap
+ e-town-2027-cape-town/
+END:VEVENT
+END:VCALENDAR

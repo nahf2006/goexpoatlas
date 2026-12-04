@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wampex-west-african-mining-and-power-exhibition-2027-accra@goexpoatlas
+ .com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:WAMPEX West African Mining & Power Exhibition 2027
+LOCATION:La Palm Royal Beach Hotel\, Accra\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/wampex-west-african-mining-and-power-exh
+ ibition-2027-accra/
+DESCRIPTION:West African mining and power exhibition for suppliers\, equip
+ ment and services. — https://goexpoatlas.com/fairs/wampex-west-african-
+ mining-and-power-exhibition-2027-accra/
+END:VEVENT
+END:VCALENDAR

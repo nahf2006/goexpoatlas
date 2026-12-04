@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seoul-international-invention-fair-2026-seoul@goexpoatlas.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261206
+SUMMARY:Seoul International Invention Fair 2026
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/seoul-international-invention-fair-2026-
+ seoul/
+DESCRIPTION:International invention show run by KIPA at COEX where invento
+ rs from many countries display new ideas and compete for awards. — http
+ s://goexpoatlas.com/fairs/seoul-international-invention-fair-2026-seoul/
+END:VEVENT
+END:VCALENDAR

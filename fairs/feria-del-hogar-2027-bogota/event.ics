@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feria-del-hogar-2027-bogota@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270621
+SUMMARY:Feria del Hogar 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/feria-del-hogar-2027-bogota/
+DESCRIPTION:A large family fair for home\, furniture and decor that runs f
+ or about three weeks at Corferias and draws very large crowds. — https:
+ //goexpoatlas.com/fairs/feria-del-hogar-2027-bogota/
+END:VEVENT
+END:VCALENDAR

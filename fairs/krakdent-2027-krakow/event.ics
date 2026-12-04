@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:krakdent-2027-krakow@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:KRAKDENT 2027
+LOCATION:EXPO Kraków\, Kraków\, Poland
+URL:https://goexpoatlas.com/fairs/krakdent-2027-krakow/
+DESCRIPTION:International dental trade fair in Kraków. — https://goexpo
+ atlas.com/fairs/krakdent-2027-krakow/
+END:VEVENT
+END:VCALENDAR

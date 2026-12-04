@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmofarma-2027-bologna@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Cosmofarma 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/cosmofarma-2027-bologna/
+DESCRIPTION:Leading European event for pharmacy\, health care and beauty c
+ are\, held in Bologna. — https://goexpoatlas.com/fairs/cosmofarma-2027-
+ bologna/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automechanika-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271112
+SUMMARY:Automechanika Dubai 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/automechanika-dubai-2027-dubai/
+DESCRIPTION:The Middle East's largest automotive aftermarket trade show\, 
+ at Dubai Exhibition Centre. — https://goexpoatlas.com/fairs/automechani
+ ka-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

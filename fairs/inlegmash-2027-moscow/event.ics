@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inlegmash-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:INLEGMASH 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/inlegmash-2027-moscow/
+DESCRIPTION:International exhibition for textile manufacturing and process
+ ing — https://goexpoatlas.com/fairs/inlegmash-2027-moscow/
+END:VEVENT
+END:VCALENDAR

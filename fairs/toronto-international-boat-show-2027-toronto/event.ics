@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toronto-international-boat-show-2027-toronto@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:Toronto International Boat Show 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/toronto-international-boat-show-2027-tor
+ onto/
+DESCRIPTION:Canada's largest indoor boat show\, held since 1959. — https
+ ://goexpoatlas.com/fairs/toronto-international-boat-show-2027-toronto/
+END:VEVENT
+END:VCALENDAR

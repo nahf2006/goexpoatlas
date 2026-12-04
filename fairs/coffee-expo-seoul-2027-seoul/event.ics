@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:coffee-expo-seoul-2027-seoul@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270502
+SUMMARY:Coffee Expo Seoul 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/coffee-expo-seoul-2027-seoul/
+DESCRIPTION:Seoul coffee and cafe trade fair by COEX and the Korea Coffee 
+ Association\, bringing together roasters\, equipment suppliers and coffee
+  lovers. — https://goexpoatlas.com/fairs/coffee-expo-seoul-2027-seoul/
+END:VEVENT
+END:VCALENDAR

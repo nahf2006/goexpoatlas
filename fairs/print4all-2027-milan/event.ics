@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:print4all-2027-milan@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:Print4All 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/print4all-2027-milan/
+DESCRIPTION:Milan exhibition of industrial printing\, packaging and label 
+ technologies\, biennial from 2027. — https://goexpoatlas.com/fairs/prin
+ t4all-2027-milan/
+END:VEVENT
+END:VCALENDAR

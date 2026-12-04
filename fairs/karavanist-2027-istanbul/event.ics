@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:karavanist-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:KaravanIst 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/karavanist-2027-istanbul/
+DESCRIPTION:Istanbul's fair for caravans\, tiny houses\, camping and outdo
+ or equipment. — https://goexpoatlas.com/fairs/karavanist-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

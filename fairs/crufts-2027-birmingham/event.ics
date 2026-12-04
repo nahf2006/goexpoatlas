@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:crufts-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Crufts 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/crufts-2027-birmingham/
+DESCRIPTION:The world's largest dog show\, run by The Royal Kennel Club\, 
+ with competitions\, Discover Dogs and extensive pet-product trade stands.
+  — https://goexpoatlas.com/fairs/crufts-2027-birmingham/
+END:VEVENT
+END:VCALENDAR

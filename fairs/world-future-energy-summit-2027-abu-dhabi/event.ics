@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-future-energy-summit-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:World Future Energy Summit 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-future-energy-summit-2027-abu-dhab
+ i/
+DESCRIPTION:Abu Dhabi's World Future Energy Summit\, held during Abu Dhabi
+  Sustainability Week\, showcasing clean energy\, water and sustainability
+  solutions. — https://goexpoatlas.com/fairs/world-future-energy-summit-
+ 2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

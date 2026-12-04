@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-big-5-construct-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:The Big 5 Construct Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/the-big-5-construct-nigeria-2027-lagos/
+DESCRIPTION:Nigeria's largest construction trade show. — https://goexpoa
+ tlas.com/fairs/the-big-5-construct-nigeria-2027-lagos/
+END:VEVENT
+END:VCALENDAR

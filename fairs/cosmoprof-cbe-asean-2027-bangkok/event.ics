@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmoprof-cbe-asean-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:Cosmoprof CBE ASEAN 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/cosmoprof-cbe-asean-2027-bangkok/
+DESCRIPTION:International ASEAN beauty trade show covering the full supply
+  chain. — https://goexpoatlas.com/fairs/cosmoprof-cbe-asean-2027-bangko
+ k/
+END:VEVENT
+END:VCALENDAR

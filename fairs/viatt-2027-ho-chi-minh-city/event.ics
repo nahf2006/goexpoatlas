@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:viatt-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:VIATT 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/viatt-2027-ho-chi-minh-city/
+DESCRIPTION:Vietnam's international apparel and textile fair covering fibr
+ es to garments. — https://goexpoatlas.com/fairs/viatt-2027-ho-chi-minh-
+ city/
+END:VEVENT
+END:VCALENDAR

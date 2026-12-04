@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:central-districts-field-days-2027-feilding@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Central Districts Field Days 2027
+LOCATION:Manfeild Park\, Feilding\, Feilding\, New Zealand
+URL:https://goexpoatlas.com/fairs/central-districts-field-days-2027-feildi
+ ng/
+DESCRIPTION:Annual regional field days at Manfeild Park\, Feilding\, showc
+ asing farm machinery and rural services for central North Island farmers.
+  — https://goexpoatlas.com/fairs/central-districts-field-days-2027-feil
+ ding/
+END:VEVENT
+END:VCALENDAR

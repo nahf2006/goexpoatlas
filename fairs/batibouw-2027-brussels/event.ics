@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:batibouw-2027-brussels@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270222
+SUMMARY:Batibouw 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/batibouw-2027-brussels/
+DESCRIPTION:Belgium's largest fair for building\, renovation and home impr
+ ovement\, with an opening day reserved for professionals. — https://goe
+ xpoatlas.com/fairs/batibouw-2027-brussels/
+END:VEVENT
+END:VCALENDAR

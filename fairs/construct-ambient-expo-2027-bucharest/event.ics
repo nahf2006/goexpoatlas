@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:construct-ambient-expo-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Construct Ambient Expo 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/construct-ambient-expo-2027-bucharest/
+DESCRIPTION:Romania's main building materials and finishes fair at Romexpo
+ \, held alongside Romtherm and Mobila Expo. — https://goexpoatlas.com/f
+ airs/construct-ambient-expo-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

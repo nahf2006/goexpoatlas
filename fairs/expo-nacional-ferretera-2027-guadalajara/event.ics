@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-nacional-ferretera-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270902T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+SUMMARY:Expo Nacional Ferretera 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-nacional-ferretera-2027-guadalajara
+ /
+DESCRIPTION:A major Mexican trade show for hardware\, tools\, construction
+  and electrical products. — https://goexpoatlas.com/fairs/expo-nacional
+ -ferretera-2027-guadalajara/
+END:VEVENT
+END:VCALENDAR

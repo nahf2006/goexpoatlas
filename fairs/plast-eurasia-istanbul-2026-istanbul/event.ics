@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plast-eurasia-istanbul-2026-istanbul@goexpoatlas.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261206
+SUMMARY:Plast Eurasia Istanbul 2026
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/plast-eurasia-istanbul-2026-istanbul/
+DESCRIPTION:One of the world's largest plastics industry fairs\, held annu
+ ally in Istanbul\, featuring machinery\, raw materials and recycling tech
+ nology. — https://goexpoatlas.com/fairs/plast-eurasia-istanbul-2026-ist
+ anbul/
+END:VEVENT
+END:VCALENDAR

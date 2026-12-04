@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rc-show-2027-mississauga@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:RC Show 2027
+LOCATION:The International Centre\, Mississauga\, Mississauga\, Canada
+URL:https://goexpoatlas.com/fairs/rc-show-2027-mississauga/
+DESCRIPTION:Canada's largest foodservice and hospitality trade show. — h
+ ttps://goexpoatlas.com/fairs/rc-show-2027-mississauga/
+END:VEVENT
+END:VCALENDAR

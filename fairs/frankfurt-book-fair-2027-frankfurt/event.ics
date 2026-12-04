@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:frankfurt-book-fair-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20271006T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271011
+SUMMARY:Frankfurt Book Fair 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/frankfurt-book-fair-2027-frankfurt/
+DESCRIPTION:The world's largest trade fair for books\, gathering publisher
+ s\, literary agents and content creators from around the globe in Frankfu
+ rt. — https://goexpoatlas.com/fairs/frankfurt-book-fair-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

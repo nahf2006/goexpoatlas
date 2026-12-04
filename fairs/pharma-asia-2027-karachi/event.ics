@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pharma-asia-2027-karachi@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:Pharma Asia 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/pharma-asia-2027-karachi/
+DESCRIPTION:International pharmaceutical industry exhibition in Karachi\, 
+ held alongside Pharma Toll Manufacturing Asia. — https://goexpoatlas.co
+ m/fairs/pharma-asia-2027-karachi/
+END:VEVENT
+END:VCALENDAR

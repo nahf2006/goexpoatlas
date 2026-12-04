@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fsb-2027-cologne@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:FSB 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/fsb-2027-cologne/
+DESCRIPTION:International trade fair for amenity areas\, sports and pool f
+ acilities in Cologne\, held alongside aquanale. — https://goexpoatlas.c
+ om/fairs/fsb-2027-cologne/
+END:VEVENT
+END:VCALENDAR

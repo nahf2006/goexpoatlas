@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:shot-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:SHOT Show 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/shot-show-2027-las-vegas/
+DESCRIPTION:The leading trade-only show for the shooting\, hunting\, outdo
+ or and tactical/law-enforcement industries. — https://goexpoatlas.com/f
+ airs/shot-show-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

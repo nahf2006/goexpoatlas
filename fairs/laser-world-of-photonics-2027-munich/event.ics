@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:laser-world-of-photonics-2027-munich@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:LASER World of PHOTONICS 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/laser-world-of-photonics-2027-munich/
+DESCRIPTION:The world's leading trade fair for photonics and laser compone
+ nts\, systems and applications\, with an accompanying congress in Munich.
+  — https://goexpoatlas.com/fairs/laser-world-of-photonics-2027-munich/
+END:VEVENT
+END:VCALENDAR

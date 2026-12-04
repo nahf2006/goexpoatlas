@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquatech-amsterdam-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:Aquatech Amsterdam 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/aquatech-amsterdam-2027-amsterdam/
+DESCRIPTION:Leading international biennial trade show for water technology
+ \, treatment and management. — https://goexpoatlas.com/fairs/aquatech-a
+ msterdam-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

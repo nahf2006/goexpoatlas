@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-entra-2027-bulawayo@goexpoatlas.com
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270731
+SUMMARY:Mine Entra 2027
+LOCATION:Zimbabwe International Conference & Exhibition Smart City (ZICES)
+ \, Bulawayo\, Zimbabwe
+URL:https://goexpoatlas.com/fairs/mine-entra-2027-bulawayo/
+DESCRIPTION:Zimbabwe's specialist exhibition for mining\, equipment and en
+ gineering services. — https://goexpoatlas.com/fairs/mine-entra-2027-bul
+ awayo/
+END:VEVENT
+END:VCALENDAR

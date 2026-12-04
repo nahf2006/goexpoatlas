@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ipm-essen-2027-essen@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:IPM Essen 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/ipm-essen-2027-essen/
+DESCRIPTION:The world leading trade fair for horticulture\, plants\, techn
+ ology and floristry. — https://goexpoatlas.com/fairs/ipm-essen-2027-ess
+ en/
+END:VEVENT
+END:VCALENDAR

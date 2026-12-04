@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gitex-global-summit-2026-dubai@goexpoatlas.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:GITEX Global Summit 2026
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/gitex-global-summit-2026-dubai/
+DESCRIPTION:The opening summit day of GITEX Global at Dubai World Trade Ce
+ ntre\, ahead of the expo at Expo City. — https://goexpoatlas.com/fairs/
+ gitex-global-summit-2026-dubai/
+END:VEVENT
+END:VCALENDAR

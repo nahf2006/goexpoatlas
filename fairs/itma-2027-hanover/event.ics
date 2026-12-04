@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:itma-2027-hanover@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270923
+SUMMARY:ITMA 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/itma-2027-hanover/
+DESCRIPTION:The world's largest textile and garment technology exhibition\
+ , held in Hanover in 2027 for the first time in three decades. — https:
+ //goexpoatlas.com/fairs/itma-2027-hanover/
+END:VEVENT
+END:VCALENDAR

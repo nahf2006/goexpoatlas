@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:canadian-international-autoshow-2027-toronto@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270222
+SUMMARY:Canadian International AutoShow 2027
+LOCATION:Metro Toronto Convention Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/canadian-international-autoshow-2027-tor
+ onto/
+DESCRIPTION:Canada's largest auto show\, with new models\, EVs and exotic 
+ cars. — https://goexpoatlas.com/fairs/canadian-international-autoshow-2
+ 027-toronto/
+END:VEVENT
+END:VCALENDAR

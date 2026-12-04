@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bio-international-convention-2027-philadelphia@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:BIO International Convention 2027
+LOCATION:Philadelphia\, United States
+URL:https://goexpoatlas.com/fairs/bio-international-convention-2027-philad
+ elphia/
+DESCRIPTION:The world's largest biotechnology industry gathering\, focused
+  on partnering and innovation\, returning to Philadelphia in 2027. — ht
+ tps://goexpoatlas.com/fairs/bio-international-convention-2027-philadelphi
+ a/
+END:VEVENT
+END:VCALENDAR

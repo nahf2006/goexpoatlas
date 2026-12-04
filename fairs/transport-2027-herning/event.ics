@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:transport-2027-herning@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:Transport 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/transport-2027-herning/
+DESCRIPTION:Scandinavia's leading transport fair showcasing new trucks\, v
+ ans\, trailers\, logistics and fleet-management solutions. — https://go
+ expoatlas.com/fairs/transport-2027-herning/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boot-dusseldorf-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270201
+SUMMARY:boot Düsseldorf 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/boot-dusseldorf-2027-dusseldorf/
+DESCRIPTION:The world's largest boat and water sports show\, running nine 
+ days across 17 halls and drawing visitors from over 100 countries. — ht
+ tps://goexpoatlas.com/fairs/boot-dusseldorf-2027-dusseldorf/
+END:VEVENT
+END:VCALENDAR

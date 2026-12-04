@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:building-fair-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:Building Fair Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/building-fair-brno-2027-brno/
+DESCRIPTION:The Czech Republic's main construction fair\, giving a cross-s
+ ection of the building industry ahead of the building season. — https:/
+ /goexpoatlas.com/fairs/building-fair-brno-2027-brno/
+END:VEVENT
+END:VCALENDAR

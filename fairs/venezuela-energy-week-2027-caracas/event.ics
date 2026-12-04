@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:venezuela-energy-week-2027-caracas@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270226
+SUMMARY:Venezuela Energy Week 2027
+LOCATION:Simón Bolívar Convention Center (La Carlota)\, Caracas\, Venezu
+ ela
+URL:https://goexpoatlas.com/fairs/venezuela-energy-week-2027-caracas/
+DESCRIPTION:Venezuela's main international oil and gas conference and exhi
+ bition\, backed by the Ministry of Hydrocarbons and PDVSA. — https://go
+ expoatlas.com/fairs/venezuela-energy-week-2027-caracas/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:itb-berlin-2027-berlin@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:ITB Berlin 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/itb-berlin-2027-berlin/
+DESCRIPTION:The world's leading B2B travel trade show\, moved this year as
+  a one-off so it does not clash with Eid al-Fitr. Tickets are online only
+ \, with no box office on site. — https://goexpoatlas.com/fairs/itb-berl
+ in-2027-berlin/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horeca-2027-athens@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270216
+SUMMARY:HORECA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/horeca-2027-athens/
+DESCRIPTION:Greece's leading international exhibition for hotels\, restaur
+ ants and cafés\, covering equipment\, food\, beverages and hospitality s
+ olutions. — https://goexpoatlas.com/fairs/horeca-2027-athens/
+END:VEVENT
+END:VCALENDAR

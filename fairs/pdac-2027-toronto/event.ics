@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pdac-2027-toronto@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270311
+SUMMARY:PDAC 2027
+LOCATION:Metro Toronto Convention Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/pdac-2027-toronto/
+DESCRIPTION:The world's premier mineral exploration and mining convention 
+ and trade show. — https://goexpoatlas.com/fairs/pdac-2027-toronto/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:woodtech-and-mebelexpo-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:WoodTech & MebelExpo Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/woodtech-and-mebelexpo-uzbekistan-2027-t
+ ashkent/
+DESCRIPTION:International exhibition of woodworking\, furniture components
+ \, furniture and interior design in Tashkent. — https://goexpoatlas.com
+ /fairs/woodtech-and-mebelexpo-uzbekistan-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

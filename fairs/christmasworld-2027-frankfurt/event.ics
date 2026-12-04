@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:christmasworld-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270203
+SUMMARY:Christmasworld 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/christmasworld-2027-frankfurt/
+DESCRIPTION:International trade fair for seasonal and festive decorations\
+ , held alongside Ambiente. — https://goexpoatlas.com/fairs/christmaswor
+ ld-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bauen-wohnen-salzburg-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Bauen+Wohnen Salzburg 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/bauen-wohnen-salzburg-2027-salzburg/
+DESCRIPTION:Salzburg's building\, living and energy fair presenting constr
+ uction\, renovation and interior solutions for homeowners. — https://go
+ expoatlas.com/fairs/bauen-wohnen-salzburg-2027-salzburg/
+END:VEVENT
+END:VCALENDAR

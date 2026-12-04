@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expomed-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:expoMED Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/expomed-eurasia-2027-istanbul/
+DESCRIPTION:Trade fair for medical technology and supplies — https://goe
+ xpoatlas.com/fairs/expomed-eurasia-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

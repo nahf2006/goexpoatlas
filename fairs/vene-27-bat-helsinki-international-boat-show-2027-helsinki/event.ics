@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vene-27-bat-helsinki-international-boat-show-2027-helsinki@goexpoatlas
+ .com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270222
+SUMMARY:Vene 27 Båt – Helsinki International Boat Show 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/vene-27-bat-helsinki-international-boat-
+ show-2027-helsinki/
+DESCRIPTION:Helsinki's ten-day international boat show\, displaying hundre
+ ds of boats and boating equipment. — https://goexpoatlas.com/fairs/vene
+ -27-bat-helsinki-international-boat-show-2027-helsinki/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:febraban-tech-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Febraban Tech 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/febraban-tech-2027-sao-paulo/
+DESCRIPTION:Latin America's biggest banking-technology conference and exhi
+ bition. — https://goexpoatlas.com/fairs/febraban-tech-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

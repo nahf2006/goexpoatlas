@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:infosecurity-europe-2027-london@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Infosecurity Europe 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/infosecurity-europe-2027-london/
+DESCRIPTION:Europe's leading cybersecurity exhibition and conference progr
+ amme. — https://goexpoatlas.com/fairs/infosecurity-europe-2027-london/
+END:VEVENT
+END:VCALENDAR

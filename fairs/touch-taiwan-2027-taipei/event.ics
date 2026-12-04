@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:touch-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Touch Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/touch-taiwan-2027-taipei/
+DESCRIPTION:Touch Taiwan series of shows for smart display and smart manuf
+ acturing technologies. — https://goexpoatlas.com/fairs/touch-taiwan-202
+ 7-taipei/
+END:VEVENT
+END:VCALENDAR

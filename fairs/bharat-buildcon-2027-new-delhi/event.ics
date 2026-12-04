@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bharat-buildcon-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Bharat Buildcon 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-buildcon-2027-new-delhi/
+DESCRIPTION:International building-materials expo\, from tiles and sanitar
+ yware to plumbing\, backed by India's commerce ministry. — https://goex
+ poatlas.com/fairs/bharat-buildcon-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-photography-and-video-show-2027-london@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270317
+SUMMARY:The Photography & Video Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-photography-and-video-show-2027-lond
+ on/
+DESCRIPTION:The UK's leading photography and video show\, where visitors c
+ an try the latest cameras and kit. — https://goexpoatlas.com/fairs/the-
+ photography-and-video-show-2027-london/
+END:VEVENT
+END:VCALENDAR

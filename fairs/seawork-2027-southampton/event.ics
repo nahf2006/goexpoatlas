@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seawork-2027-southampton@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:Seawork 2027
+LOCATION:Mayflower Park\, Southampton\, Southampton\, United Kingdom
+URL:https://goexpoatlas.com/fairs/seawork-2027-southampton/
+DESCRIPTION:Europe's largest commercial marine exhibition\, with vessels o
+ n the water in Southampton. — https://goexpoatlas.com/fairs/seawork-202
+ 7-southampton/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:australian-manufacturing-week-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Australian Manufacturing Week 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/australian-manufacturing-week-2027-melbo
+ urne/
+DESCRIPTION:Australia's main manufacturing technology and machinery exhibi
+ tion. — https://goexpoatlas.com/fairs/australian-manufacturing-week-202
+ 7-melbourne/
+END:VEVENT
+END:VCALENDAR

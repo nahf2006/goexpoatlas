@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:excon-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271212
+SUMMARY:EXCON 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/excon-2027-bengaluru/
+DESCRIPTION:South Asia's largest construction equipment show\, held bienni
+ ally by CII. — https://goexpoatlas.com/fairs/excon-2027-bengaluru/
+END:VEVENT
+END:VCALENDAR

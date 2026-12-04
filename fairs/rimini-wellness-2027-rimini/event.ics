@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rimini-wellness-2027-rimini@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Rimini Wellness 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/rimini-wellness-2027-rimini/
+DESCRIPTION:Italy biggest fitness\, wellness and sport event\, on the Rimi
+ ni coast. — https://goexpoatlas.com/fairs/rimini-wellness-2027-rimini/
+END:VEVENT
+END:VCALENDAR

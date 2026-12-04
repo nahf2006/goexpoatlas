@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:power-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Power Uzbekistan 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/power-uzbekistan-2027-tashkent/
+DESCRIPTION:International energy\, energy-saving and alternative energy ex
+ hibition in Tashkent\, alongside OGU during Uzbekistan Energy Week. — h
+ ttps://goexpoatlas.com/fairs/power-uzbekistan-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ahr-expo-2027-chicago@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:AHR Expo 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/ahr-expo-2027-chicago/
+DESCRIPTION:North America's largest HVACR trade show. — https://goexpoat
+ las.com/fairs/ahr-expo-2027-chicago/
+END:VEVENT
+END:VCALENDAR

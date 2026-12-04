@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-namm-show-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270131
+SUMMARY:The NAMM Show 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/the-namm-show-2027-anaheim/
+DESCRIPTION:The music products and pro audio industry's largest global gat
+ hering\, five days long with three exhibit days. — https://goexpoatlas.
+ com/fairs/the-namm-show-2027-anaheim/
+END:VEVENT
+END:VCALENDAR

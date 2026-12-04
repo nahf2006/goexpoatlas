@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Beauty West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/beauty-west-africa-2027-lagos/
+DESCRIPTION:Trade show for cosmetics\, hair and personal-care products. 
+ — https://goexpoatlas.com/fairs/beauty-west-africa-2027-lagos/
+END:VEVENT
+END:VCALENDAR

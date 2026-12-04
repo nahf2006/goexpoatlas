@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-industrie-2027-lyon@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Global Industrie 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/global-industrie-2027-lyon/
+DESCRIPTION:France largest industrial trade fair covering the full manufac
+ turing value chain. — https://goexpoatlas.com/fairs/global-industrie-20
+ 27-lyon/
+END:VEVENT
+END:VCALENDAR

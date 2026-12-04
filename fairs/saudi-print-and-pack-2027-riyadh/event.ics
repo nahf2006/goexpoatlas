@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-print-and-pack-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Saudi Print & Pack 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-print-and-pack-2027-riyadh/
+DESCRIPTION:Saudi Print & Pack 2027 is an Industry & Trade exhibition in R
+ iyadh\, Saudi Arabia\, from 26 April 2027 to 29 April 2027 at Riyadh Inte
+ rnational Convention & Exhibition Center. — https://goexpoatlas.com/fai
+ rs/saudi-print-and-pack-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

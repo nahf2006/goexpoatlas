@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aqua-nor-2027-trondheim@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Aqua Nor 2027
+LOCATION:Trondheim Spektrum\, Trondheim\, Norway
+URL:https://goexpoatlas.com/fairs/aqua-nor-2027-trondheim/
+DESCRIPTION:The world's largest aquaculture technology exhibition\, held e
+ very two years in Trondheim. — https://goexpoatlas.com/fairs/aqua-nor-2
+ 027-trondheim/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intermodal-africa-2027-swakopmund@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Intermodal Africa 2027
+LOCATION:Swakopmund Hotel and Entertainment Centre\, Swakopmund\, Namibia
+URL:https://goexpoatlas.com/fairs/intermodal-africa-2027-swakopmund/
+DESCRIPTION:Ports\, shipping and logistics exhibition and conference for A
+ frica. — https://goexpoatlas.com/fairs/intermodal-africa-2027-swakopmun
+ d/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:autosalon-autoshow-nitra-2027-nitra@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271012
+SUMMARY:Autosalon Autoshow Nitra 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/autosalon-autoshow-nitra-2027-nitra/
+DESCRIPTION:Motor vehicles\, accessories and garage equipment show — htt
+ ps://goexpoatlas.com/fairs/autosalon-autoshow-nitra-2027-nitra/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sim-senegal-2027-senegal-international-mining-conference-and-exhibitio
+ n-dakar@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:SIM Senegal 2027 – Senegal International Mining Conference & Exh
+ ibition
+LOCATION:Centre des Expositions de Diamniadio\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/sim-senegal-2027-senegal-international-m
+ ining-conference-and-exhibition-dakar/
+DESCRIPTION:Senegal's international mining conference and exhibition held 
+ under the energy\, petroleum and mines ministry. — https://goexpoatlas.
+ com/fairs/sim-senegal-2027-senegal-international-mining-conference-and-ex
+ hibition-dakar/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:new-york-international-auto-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270405
+SUMMARY:New York International Auto Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/new-york-international-auto-show-2027-ne
+ w-york/
+DESCRIPTION:New York's major public auto show presenting the latest models
+  and debuts. — https://goexpoatlas.com/fairs/new-york-international-aut
+ o-show-2027-new-york/
+END:VEVENT
+END:VCALENDAR

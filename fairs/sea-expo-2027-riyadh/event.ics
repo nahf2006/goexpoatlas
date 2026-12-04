@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sea-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:SEA Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/sea-expo-2027-riyadh/
+DESCRIPTION:SEA Expo 2027 is a Culture & Heritage exhibition in Riyadh\, S
+ audi Arabia\, from 1 June 2027 to 3 June 2027 at Riyadh Front Exhibition 
+ & Conference Center. — https://goexpoatlas.com/fairs/sea-expo-2027-riya
+ dh/
+END:VEVENT
+END:VCALENDAR

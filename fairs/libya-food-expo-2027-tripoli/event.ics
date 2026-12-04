@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:libya-food-expo-2027-tripoli@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Libya Food Expo 2027
+LOCATION:Tripoli International Fairground\, Tripoli\, Libya
+URL:https://goexpoatlas.com/fairs/libya-food-expo-2027-tripoli/
+DESCRIPTION:International food and food processing exhibition in Tripoli. 
+ — https://goexpoatlas.com/fairs/libya-food-expo-2027-tripoli/
+END:VEVENT
+END:VCALENDAR

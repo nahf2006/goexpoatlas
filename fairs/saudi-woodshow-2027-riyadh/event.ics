@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-woodshow-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:Saudi WoodShow 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-woodshow-2027-riyadh/
+DESCRIPTION:Saudi WoodShow 2027 is a Furniture & Interiors exhibition in R
+ iyadh\, Saudi Arabia\, from 20 September 2027 to 22 September 2027 at The
+  Arena Riyadh. — https://goexpoatlas.com/fairs/saudi-woodshow-2027-riya
+ dh/
+END:VEVENT
+END:VCALENDAR

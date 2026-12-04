@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elmia-subcontractor-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Elmia Subcontractor 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-subcontractor-2027-jonkoping/
+DESCRIPTION:Northern Europe's leading trade fair for subcontracting and su
+ ppliers to the manufacturing industry. — https://goexpoatlas.com/fairs/
+ elmia-subcontractor-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

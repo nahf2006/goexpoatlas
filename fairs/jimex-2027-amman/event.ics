@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jimex-2027-amman@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:JIMEX 2027
+LOCATION:Jordan International Exhibition Center (JIEC)\, Amman\, Jordan
+URL:https://goexpoatlas.com/fairs/jimex-2027-amman/
+DESCRIPTION:Jordan's international machinery\, electrical and energy exhib
+ ition in Amman. — https://goexpoatlas.com/fairs/jimex-2027-amman/
+END:VEVENT
+END:VCALENDAR

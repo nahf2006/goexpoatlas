@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:formland-spring-2027-herning@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270203
+SUMMARY:Formland Spring 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/formland-spring-2027-herning/
+DESCRIPTION:Scandinavian trade fair for interior design and lifestyle prod
+ ucts where suppliers meet professional buyers twice a year. — https://g
+ oexpoatlas.com/fairs/formland-spring-2027-herning/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ligna-2027-hanover@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270515
+SUMMARY:LIGNA 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/ligna-2027-hanover/
+DESCRIPTION:The world's leading trade fair for woodworking and wood-proces
+ sing machinery\, tools and forestry\, now on its new May dates. — https
+ ://goexpoatlas.com/fairs/ligna-2027-hanover/
+END:VEVENT
+END:VCALENDAR

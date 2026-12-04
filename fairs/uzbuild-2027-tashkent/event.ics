@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uzbuild-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:UzBuild 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/uzbuild-2027-tashkent/
+DESCRIPTION:Uzbekistan International Construction Exhibition in Tashkent\,
+  the country's main building-industry event. — https://goexpoatlas.com/
+ fairs/uzbuild-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

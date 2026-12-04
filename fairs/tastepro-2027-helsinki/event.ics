@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tastepro-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:TastePro 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/tastepro-2027-helsinki/
+DESCRIPTION:A new HoReCa sales event in Helsinki for food\, hotel and rest
+ aurant professionals\, alternating years with Gastro Helsinki. — https:
+ //goexpoatlas.com/fairs/tastepro-2027-helsinki/
+END:VEVENT
+END:VCALENDAR

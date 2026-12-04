@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ces-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/ces-2027-las-vegas/
+DESCRIPTION:The world's largest consumer technology show\, covering AI\, m
+ obility\, smart home and startups. — https://goexpoatlas.com/fairs/ces-
+ 2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

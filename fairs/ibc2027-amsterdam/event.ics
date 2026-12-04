@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ibc2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270914
+SUMMARY:IBC2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/ibc2027-amsterdam/
+DESCRIPTION:Europe's largest show for broadcast\, media and entertainment 
+ technology\, celebrating its 60th anniversary in 2027. — https://goexpo
+ atlas.com/fairs/ibc2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

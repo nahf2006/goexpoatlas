@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paperworld-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Paperworld Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/paperworld-middle-east-2027-dubai/
+DESCRIPTION:Dubai trade fair for stationery\, office and paper products\; 
+ the October 2026 edition was moved to September 2027. — https://goexpoa
+ tlas.com/fairs/paperworld-middle-east-2027-dubai/
+END:VEVENT
+END:VCALENDAR

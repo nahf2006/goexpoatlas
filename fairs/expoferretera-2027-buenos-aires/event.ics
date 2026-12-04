@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoferretera-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:ExpoFerretera 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/expoferretera-2027-buenos-aires/
+DESCRIPTION:Argentina's international hardware\, tools and building-materi
+ als fair\, held alongside BIEL Light + Building. — https://goexpoatlas.
+ com/fairs/expoferretera-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

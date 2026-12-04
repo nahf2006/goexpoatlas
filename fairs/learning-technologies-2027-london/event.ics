@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:learning-technologies-2027-london@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:Learning Technologies 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/learning-technologies-2027-london/
+DESCRIPTION:Europe's leading exhibition for workplace learning\, training 
+ and L&D technology. — https://goexpoatlas.com/fairs/learning-technologi
+ es-2027-london/
+END:VEVENT
+END:VCALENDAR

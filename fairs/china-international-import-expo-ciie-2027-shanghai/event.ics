@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-international-import-expo-ciie-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271111
+SUMMARY:China International Import Expo (CIIE) 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/china-international-import-expo-ciie-202
+ 7-shanghai/
+DESCRIPTION:China's state-level import expo showcasing foreign goods and s
+ ervices to Chinese buyers. — https://goexpoatlas.com/fairs/china-intern
+ ational-import-expo-ciie-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

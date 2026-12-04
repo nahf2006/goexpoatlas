@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bau-2027-munich@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:BAU 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/bau-2027-munich/
+DESCRIPTION:The world's leading trade fair for architecture\, materials an
+ d systems\, with over 2\,000 exhibitors across 18 halls at Messe München
+ . — https://goexpoatlas.com/fairs/bau-2027-munich/
+END:VEVENT
+END:VCALENDAR

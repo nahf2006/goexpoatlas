@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salone-internazionale-del-mobile-2027-milan@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270419
+SUMMARY:Salone Internazionale del Mobile 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/salone-internazionale-del-mobile-2027-mi
+ lan/
+DESCRIPTION:The world leading furniture and design fair\, held yearly in M
+ ilan and open to the public on its final two days. — https://goexpoatla
+ s.com/fairs/salone-internazionale-del-mobile-2027-milan/
+END:VEVENT
+END:VCALENDAR

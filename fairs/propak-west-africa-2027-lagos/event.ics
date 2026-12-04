@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:propak-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Propak West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/propak-west-africa-2027-lagos/
+DESCRIPTION:Packaging\, processing\, labelling and plastics exhibition. 
+ — https://goexpoatlas.com/fairs/propak-west-africa-2027-lagos/
+END:VEVENT
+END:VCALENDAR

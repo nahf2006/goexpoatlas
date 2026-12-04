@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-manufactura-2027-monterrey@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Expo Manufactura 2027
+LOCATION:Cintermex\, Monterrey\, Monterrey\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-manufactura-2027-monterrey/
+DESCRIPTION:Northern Mexico's leading industrial show for manufacturing\, 
+ automation and machining technologies. — https://goexpoatlas.com/fairs/
+ expo-manufactura-2027-monterrey/
+END:VEVENT
+END:VCALENDAR

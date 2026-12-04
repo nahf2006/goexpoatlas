@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nano-tech-2026-26th-international-nanotechnology-exhibition-tokyo@goex
+ poatlas.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261219
+SUMMARY:nano tech 2026 – 26th International Nanotechnology Exhibition
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/nano-tech-2026-26th-international-nanote
+ chnology-exhibition-tokyo/
+DESCRIPTION:International nanotechnology and advanced-materials expo\, now
+  held in December. — https://goexpoatlas.com/fairs/nano-tech-2026-26th-
+ international-nanotechnology-exhibition-tokyo/
+END:VEVENT
+END:VCALENDAR

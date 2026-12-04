@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:powerexpo-almaty-2027-almaty@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:Powerexpo Almaty 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/powerexpo-almaty-2027-almaty/
+DESCRIPTION:Kazakhstan International Energy\, Electrical Equipment and Mac
+ hine Building Exhibition in Almaty. — https://goexpoatlas.com/fairs/pow
+ erexpo-almaty-2027-almaty/
+END:VEVENT
+END:VCALENDAR

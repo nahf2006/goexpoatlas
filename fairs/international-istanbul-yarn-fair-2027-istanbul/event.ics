@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-istanbul-yarn-fair-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:International Istanbul Yarn Fair 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/international-istanbul-yarn-fair-2027-is
+ tanbul/
+DESCRIPTION:International trade fair for yarns\, fibres and textile raw ma
+ terials in Istanbul. — https://goexpoatlas.com/fairs/international-ista
+ nbul-yarn-fair-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

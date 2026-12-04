@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sydney-build-expo-2027-sydney@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:Sydney Build Expo 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-build-expo-2027-sydney/
+DESCRIPTION:Major Australian construction\, architecture and infrastructur
+ e expo. — https://goexpoatlas.com/fairs/sydney-build-expo-2027-sydney/
+END:VEVENT
+END:VCALENDAR

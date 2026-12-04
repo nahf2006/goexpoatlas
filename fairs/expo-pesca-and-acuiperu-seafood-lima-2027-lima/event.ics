@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-pesca-and-acuiperu-seafood-lima-2027-lima@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Expo Pesca & AcuiPerú – Seafood Lima 2027
+LOCATION:Centro de Exposiciones Jockey\, Lima\, Lima\, Peru
+URL:https://goexpoatlas.com/fairs/expo-pesca-and-acuiperu-seafood-lima-202
+ 7-lima/
+DESCRIPTION:Lima's international fisheries\, aquaculture and seafood show\
+ , bringing together equipment suppliers\, producers and buyers. — https
+ ://goexpoatlas.com/fairs/expo-pesca-and-acuiperu-seafood-lima-2027-lima/
+END:VEVENT
+END:VCALENDAR

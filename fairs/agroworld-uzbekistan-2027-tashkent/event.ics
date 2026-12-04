@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agroworld-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:AgroWorld Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/agroworld-uzbekistan-2027-tashkent/
+DESCRIPTION:International agriculture exhibition in Tashkent featuring far
+ m machinery\, irrigation\, greenhouse and livestock technologies. — htt
+ ps://goexpoatlas.com/fairs/agroworld-uzbekistan-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

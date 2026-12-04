@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-fair-of-technics-and-technical-achievements-2027-belgrad
+ e@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:International Fair of Technics and Technical Achievements 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/international-fair-of-technics-and-techn
+ ical-achievements-2027-belgrade/
+DESCRIPTION:Serbia's oldest industrial and technical fair\, showcasing mac
+ hinery\, industrial technology and innovation. — https://goexpoatlas.co
+ m/fairs/international-fair-of-technics-and-technical-achievements-2027-be
+ lgrade/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:digital-metal-and-tib-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Digital Metal & TIB 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/digital-metal-and-tib-2027-bucharest/
+DESCRIPTION:The Bucharest International Technical Fair (TIB)\, relaunched 
+ as Digital Metal & TIB\, showcasing metalworking\, industrial machinery a
+ nd digital manufacturing. — https://goexpoatlas.com/fairs/digital-metal
+ -and-tib-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

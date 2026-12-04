@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cukurova-book-fair-2027-adana@goexpoatlas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+SUMMARY:Çukurova Book Fair 2027
+LOCATION:Tüyap Adana International Exhibition and Congress Center\, Adana
+ \, Türkiye
+URL:https://goexpoatlas.com/fairs/cukurova-book-fair-2027-adana/
+DESCRIPTION:Çukurova International Book Fair in Adana — https://goexpoa
+ tlas.com/fairs/cukurova-book-fair-2027-adana/
+END:VEVENT
+END:VCALENDAR

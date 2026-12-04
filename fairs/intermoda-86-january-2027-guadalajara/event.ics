@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intermoda-86-january-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Intermoda 86 (January 2027)
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/intermoda-86-january-2027-guadalajara/
+DESCRIPTION:Mexico's leading fashion business platform\, bringing manufact
+ urers and specialised buyers together twice a year in Guadalajara. — ht
+ tps://goexpoatlas.com/fairs/intermoda-86-january-2027-guadalajara/
+END:VEVENT
+END:VCALENDAR

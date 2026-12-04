@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:black-hat-middle-east-and-africa-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:Black Hat Middle East & Africa 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/black-hat-middle-east-and-africa-2027-ri
+ yadh/
+DESCRIPTION:The region's largest cybersecurity gathering\, with an exhibit
+ ion\, technical briefings and training for information-security professio
+ nals. — https://goexpoatlas.com/fairs/black-hat-middle-east-and-africa-
+ 2027-riyadh/
+END:VEVENT
+END:VCALENDAR

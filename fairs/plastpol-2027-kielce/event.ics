@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plastpol-2027-kielce@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:PLASTPOL 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/plastpol-2027-kielce/
+DESCRIPTION:International fair of plastics and rubber processing in Kielce
+ . — https://goexpoatlas.com/fairs/plastpol-2027-kielce/
+END:VEVENT
+END:VCALENDAR

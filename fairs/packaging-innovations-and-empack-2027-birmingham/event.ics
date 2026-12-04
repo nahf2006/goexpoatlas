@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:packaging-innovations-and-empack-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+SUMMARY:Packaging Innovations & Empack 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/packaging-innovations-and-empack-2027-bi
+ rmingham/
+DESCRIPTION:The UK's largest packaging event\, bringing brands together wi
+ th packaging and machinery suppliers in Birmingham. — https://goexpoatl
+ as.com/fairs/packaging-innovations-and-empack-2027-birmingham/
+END:VEVENT
+END:VCALENDAR

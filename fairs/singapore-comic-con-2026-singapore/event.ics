@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:singapore-comic-con-2026-singapore@goexpoatlas.com
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Singapore Comic Con 2026
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/singapore-comic-con-2026-singapore/
+DESCRIPTION:Singapore's pop-culture convention for comics\, anime and game
+ s\, with a preview night on 4 December. — https://goexpoatlas.com/fairs
+ /singapore-comic-con-2026-singapore/
+END:VEVENT
+END:VCALENDAR

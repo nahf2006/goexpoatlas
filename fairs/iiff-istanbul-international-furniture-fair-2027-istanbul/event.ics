@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iiff-istanbul-international-furniture-fair-2027-istanbul@goexpoatlas.c
+ om
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270124
+SUMMARY:IIFF Istanbul International Furniture Fair 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/iiff-istanbul-international-furniture-fa
+ ir-2027-istanbul/
+DESCRIPTION:Istanbul International Furniture Fair — https://goexpoatlas.
+ com/fairs/iiff-istanbul-international-furniture-fair-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

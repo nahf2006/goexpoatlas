@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lineapelle-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Lineapelle February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/lineapelle-february-2027-milan/
+DESCRIPTION:International exhibition of leathers\, accessories and compone
+ nts for fashion and footwear. — https://goexpoatlas.com/fairs/lineapell
+ e-february-2027-milan/
+END:VEVENT
+END:VCALENDAR

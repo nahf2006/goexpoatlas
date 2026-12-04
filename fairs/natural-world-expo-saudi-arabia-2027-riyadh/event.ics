@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:natural-world-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270407
+SUMMARY:Natural World Expo Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/natural-world-expo-saudi-arabia-2027-riy
+ adh/
+DESCRIPTION:Natural World Expo Saudi Arabia 2027 is a Food & Beverage exhi
+ bition in Riyadh\, Saudi Arabia\, from 4 April 2027 to 6 April 2027 at Ri
+ yadh Front Exhibition & Conference Center. — https://goexpoatlas.com/fa
+ irs/natural-world-expo-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mwc-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/mwc-barcelona-2027-barcelona/
+DESCRIPTION:The world's largest mobile and connectivity technology event\,
+  organised by the GSMA in Barcelona. — https://goexpoatlas.com/fairs/mw
+ c-barcelona-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

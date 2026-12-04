@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fehova-2027-fishing-hunting-and-arms-international-exhibition-budapest
+ @goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:FeHoVa 2027 – Fishing\, Hunting and Arms International Exhibitio
+ n
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/fehova-2027-fishing-hunting-and-arms-int
+ ernational-exhibition-budapest/
+DESCRIPTION:International fishing\, hunting and arms exhibition at HUNGEXP
+ O\, bringing together enthusiasts and hunting\, angling and outdoor brand
+ s. — https://goexpoatlas.com/fairs/fehova-2027-fishing-hunting-and-arms
+ -international-exhibition-budapest/
+END:VEVENT
+END:VCALENDAR

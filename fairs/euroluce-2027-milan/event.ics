@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:euroluce-2027-milan@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270419
+SUMMARY:Euroluce 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/euroluce-2027-milan/
+DESCRIPTION:Biennial international lighting exhibition held within Salone 
+ del Mobile.Milano. — https://goexpoatlas.com/fairs/euroluce-2027-milan/
+END:VEVENT
+END:VCALENDAR

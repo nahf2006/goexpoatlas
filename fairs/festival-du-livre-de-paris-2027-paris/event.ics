@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:festival-du-livre-de-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:Festival du Livre de Paris 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/festival-du-livre-de-paris-2027-paris/
+DESCRIPTION:France's biggest book event\, held at the Grand Palais in Pari
+ s and bringing together hundreds of publishers and thousands of authors a
+ nd readers. — https://goexpoatlas.com/fairs/festival-du-livre-de-paris-
+ 2027-paris/
+END:VEVENT
+END:VCALENDAR

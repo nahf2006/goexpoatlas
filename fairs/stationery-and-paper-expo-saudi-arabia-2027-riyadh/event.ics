@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stationery-and-paper-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270913T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Stationery & Paper Expo Saudi Arabia 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/stationery-and-paper-expo-saudi-arabia-2
+ 027-riyadh/
+DESCRIPTION:Stationery & Paper Expo Saudi Arabia 2027 is an Industry & Tra
+ de exhibition in Riyadh\, Saudi Arabia\, from 13 September 2027 to 15 Sep
+ tember 2027 at Riyadh International Convention & Exhibition Center. — h
+ ttps://goexpoatlas.com/fairs/stationery-and-paper-expo-saudi-arabia-2027-
+ riyadh/
+END:VEVENT
+END:VCALENDAR

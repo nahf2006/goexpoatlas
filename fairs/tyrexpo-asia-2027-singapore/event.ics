@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tyrexpo-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:TyreXpo Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/tyrexpo-asia-2027-singapore/
+DESCRIPTION:Tyre\, wheel and aftermarket trade show returning to Singapore
+  in 2027 alongside AutoMROtive. — https://goexpoatlas.com/fairs/tyrexpo
+ -asia-2027-singapore/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vicenzaoro-january-2027-vicenza@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270120
+SUMMARY:Vicenzaoro January 2027
+LOCATION:Vicenza Expo Centre\, Vicenza\, Italy
+URL:https://goexpoatlas.com/fairs/vicenzaoro-january-2027-vicenza/
+DESCRIPTION:International jewellery show in Vicenza\, held alongside T.Gol
+ d for jewellery machinery. — https://goexpoatlas.com/fairs/vicenzaoro-j
+ anuary-2027-vicenza/
+END:VEVENT
+END:VCALENDAR

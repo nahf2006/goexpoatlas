@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taipei-cycle-2027-taipei@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:Taipei Cycle 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-cycle-2027-taipei/
+DESCRIPTION:Taipei International Cycle Show\, a leading Asian bicycle-indu
+ stry fair\; trade-only first two days\, public also admitted on the last 
+ two. — https://goexpoatlas.com/fairs/taipei-cycle-2027-taipei/
+END:VEVENT
+END:VCALENDAR

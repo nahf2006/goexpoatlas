@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:autumn-fair-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270905T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270909
+SUMMARY:Autumn Fair 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/autumn-fair-2027-birmingham/
+DESCRIPTION:Wholesale home\, gift and lifestyle trade show\, co-located wi
+ th Glee garden retail show. — https://goexpoatlas.com/fairs/autumn-fair
+ -2027-birmingham/
+END:VEVENT
+END:VCALENDAR

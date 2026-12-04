@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:buildexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Buildexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/buildexpo-kenya-2027-nairobi/
+DESCRIPTION:Long-running East African building\, construction and mining m
+ achinery fair. — https://goexpoatlas.com/fairs/buildexpo-kenya-2027-nai
+ robi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cidex-2026-dammam@goexpoatlas.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261218
+SUMMARY:CIDEX 2026
+LOCATION:Dhahran International Exhibitions Center\, Dammam\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/cidex-2026-dammam/
+DESCRIPTION:International Construction & Interior Design Expo at Dhahran E
+ xpo\, showcasing building materials and interior solutions. — https://g
+ oexpoatlas.com/fairs/cidex-2026-dammam/
+END:VEVENT
+END:VCALENDAR

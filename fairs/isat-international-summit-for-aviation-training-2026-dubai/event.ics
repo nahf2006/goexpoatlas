@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isat-international-summit-for-aviation-training-2026-dubai@goexpoatlas
+ .com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261216
+SUMMARY:ISAT – International Summit for Aviation Training 2026
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/isat-international-summit-for-aviation-t
+ raining-2026-dubai/
+DESCRIPTION:International summit and exhibition on aviation training\, pil
+ ot training and workforce development\, in Sheikh Maktoum Hall at Dubai W
+ orld Trade Centre. — https://goexpoatlas.com/fairs/isat-international-s
+ ummit-for-aviation-training-2026-dubai/
+END:VEVENT
+END:VCALENDAR

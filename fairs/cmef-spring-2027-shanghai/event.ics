@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cmef-spring-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:CMEF Spring 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/cmef-spring-2027-shanghai/
+DESCRIPTION:China International Medical Equipment Fair\, one of the world'
+ s largest medical device shows. — https://goexpoatlas.com/fairs/cmef-sp
+ ring-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

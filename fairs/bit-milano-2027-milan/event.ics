@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bit-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:BIT Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/bit-milano-2027-milan/
+DESCRIPTION:Milan International Tourism Exchange\, a leading Italian trave
+ l industry marketplace bringing together destinations\, tour operators an
+ d buyers. — https://goexpoatlas.com/fairs/bit-milano-2027-milan/
+END:VEVENT
+END:VCALENDAR

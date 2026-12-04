@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tct-plus-middle-east-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270902T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+SUMMARY:TCT Plus Middle East 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/tct-plus-middle-east-2027-riyadh/
+DESCRIPTION:TCT Plus Middle East 2027 is an Industry & Trade exhibition in
+  Riyadh\, Saudi Arabia\, from 2 September 2027 to 4 September 2027. — h
+ ttps://goexpoatlas.com/fairs/tct-plus-middle-east-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

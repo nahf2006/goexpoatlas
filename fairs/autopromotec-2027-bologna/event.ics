@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:autopromotec-2027-bologna@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:Autopromotec 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/autopromotec-2027-bologna/
+DESCRIPTION:Biennial international exhibition of automotive equipment and 
+ aftermarket products in Bologna. — https://goexpoatlas.com/fairs/autopr
+ omotec-2027-bologna/
+END:VEVENT
+END:VCALENDAR

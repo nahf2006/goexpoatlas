@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:milano-home-january-2027-milan@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Milano Home January 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/milano-home-january-2027-milan/
+DESCRIPTION:Milan home\, lifestyle and giftware show\, formerly known as H
+ OMI. — https://goexpoatlas.com/fairs/milano-home-january-2027-milan/
+END:VEVENT
+END:VCALENDAR

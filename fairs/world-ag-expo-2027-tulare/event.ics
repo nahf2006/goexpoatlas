@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-ag-expo-2027-tulare@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:World Ag Expo 2027
+LOCATION:Tulare\, United States
+URL:https://goexpoatlas.com/fairs/world-ag-expo-2027-tulare/
+DESCRIPTION:The world's largest annual outdoor agricultural exposition\, h
+ eld in Tulare\, California\, featuring farm machinery and agtech. — htt
+ ps://goexpoatlas.com/fairs/world-ag-expo-2027-tulare/
+END:VEVENT
+END:VCALENDAR

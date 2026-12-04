@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cphi-middle-east-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:CPhI Middle East 2027
+LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi A
+ rabia
+URL:https://goexpoatlas.com/fairs/cphi-middle-east-2027-riyadh/
+DESCRIPTION:International pharmaceutical ingredients and manufacturing exh
+ ibition in Riyadh\, bringing together manufacturers\, suppliers and biote
+ ch firms. — https://goexpoatlas.com/fairs/cphi-middle-east-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

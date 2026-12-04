@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-autumn-fair-2027-manama@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Autumn Fair 2027
+LOCATION:Exhibition World Bahrain\, Sakhir\, Manama\, Bahrain
+URL:https://goexpoatlas.com/fairs/the-autumn-fair-2027-manama/
+DESCRIPTION:Bahrain's long-running ten-day consumer fair with hundreds of 
+ local and international brands. — https://goexpoatlas.com/fairs/the-aut
+ umn-fair-2027-manama/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beautyworld-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:Beautyworld Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/beautyworld-saudi-arabia-2027-riyadh/
+DESCRIPTION:Beauty\, fragrance and personal-care trade show in Riyadh\, pa
+ rt of the Beautyworld series. — https://goexpoatlas.com/fairs/beautywor
+ ld-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

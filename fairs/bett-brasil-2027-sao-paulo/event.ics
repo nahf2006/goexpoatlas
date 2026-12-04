@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bett-brasil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:Bett Brasil 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/bett-brasil-2027-sao-paulo/
+DESCRIPTION:Latin America's largest education-technology and innovation ev
+ ent\, with an exhibition and a congress. — https://goexpoatlas.com/fair
+ s/bett-brasil-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

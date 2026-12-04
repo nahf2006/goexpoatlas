@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dunes-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270124
+SUMMARY:DUNES Expo 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/dunes-expo-2027-riyadh/
+DESCRIPTION:Exhibition for outdoor recreation\, adventure sports and adven
+ ture tourism\, rescheduled to January 2027. — https://goexpoatlas.com/f
+ airs/dunes-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

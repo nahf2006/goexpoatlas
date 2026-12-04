@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wohnen-and-interieur-x-bauen-and-exterieur-2027-vienna@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Wohnen & Interieur x Bauen & Exterieur 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/wohnen-and-interieur-x-bauen-and-exterie
+ ur-2027-vienna/
+DESCRIPTION:For the first time combines Vienna's furniture and interior de
+ sign fair with its building\, energy and outdoor living show. — https:/
+ /goexpoatlas.com/fairs/wohnen-and-interieur-x-bauen-and-exterieur-2027-vi
+ enna/
+END:VEVENT
+END:VCALENDAR

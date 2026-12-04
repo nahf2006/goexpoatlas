@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whx-world-health-expo-johannesburg-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20271006T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+SUMMARY:WHX World Health Expo Johannesburg 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/whx-world-health-expo-johannesburg-2027-
+ johannesburg/
+DESCRIPTION:Africa's largest healthcare and laboratory trade exhibition\, 
+ formerly Africa Health. — https://goexpoatlas.com/fairs/whx-world-healt
+ h-expo-johannesburg-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

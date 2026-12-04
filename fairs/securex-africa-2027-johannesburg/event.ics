@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:securex-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Securex Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/securex-africa-2027-johannesburg/
+DESCRIPTION:Southern Africa's main security\, fire\, safety and facilities
+  trade show. — https://goexpoatlas.com/fairs/securex-africa-2027-johann
+ esburg/
+END:VEVENT
+END:VCALENDAR

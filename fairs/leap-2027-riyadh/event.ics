@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:leap-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:LEAP 2027
+LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi A
+ rabia
+URL:https://goexpoatlas.com/fairs/leap-2027-riyadh/
+DESCRIPTION:The region's largest annual tech conference and exhibition in 
+ Riyadh\, gathering AI and tech companies\, investors and startups. — ht
+ tps://goexpoatlas.com/fairs/leap-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

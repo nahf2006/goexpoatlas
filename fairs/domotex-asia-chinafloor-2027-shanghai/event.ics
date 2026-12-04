@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:domotex-asia-chinafloor-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:DOMOTEX asia/CHINAFLOOR 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/domotex-asia-chinafloor-2027-shanghai/
+DESCRIPTION:Asia-Pacific's largest trade fair for carpets and floor coveri
+ ngs. — https://goexpoatlas.com/fairs/domotex-asia-chinafloor-2027-shang
+ hai/
+END:VEVENT
+END:VCALENDAR

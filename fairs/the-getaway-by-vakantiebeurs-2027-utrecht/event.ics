@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-getaway-by-vakantiebeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:The GetAway by Vakantiebeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/the-getaway-by-vakantiebeurs-2027-utrech
+ t/
+DESCRIPTION:The Netherlands' largest holiday and travel fair in a new expe
+ rience format\, showcasing destinations and trips for consumers. — http
+ s://goexpoatlas.com/fairs/the-getaway-by-vakantiebeurs-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:venezuela-gaming-expo-2027-caracas@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Venezuela Gaming Expo 2027
+LOCATION:Eurobuilding Hotel & Suites Caracas\, Caracas\, Venezuela
+URL:https://goexpoatlas.com/fairs/venezuela-gaming-expo-2027-caracas/
+DESCRIPTION:Gaming and betting industry expo in Caracas for operators\, re
+ gulators and investors. — https://goexpoatlas.com/fairs/venezuela-gamin
+ g-expo-2027-caracas/
+END:VEVENT
+END:VCALENDAR

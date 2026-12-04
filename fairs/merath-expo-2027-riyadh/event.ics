@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:merath-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Merath Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/merath-expo-2027-riyadh/
+DESCRIPTION:Merath Expo 2027 is a Culture & Heritage exhibition in Riyadh\
+ , Saudi Arabia\, from 1 June 2027 to 3 June 2027 at Riyadh Front Exhibiti
+ on & Conference Center. — https://goexpoatlas.com/fairs/merath-expo-202
+ 7-riyadh/
+END:VEVENT
+END:VCALENDAR

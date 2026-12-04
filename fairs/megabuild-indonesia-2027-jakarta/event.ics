@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:megabuild-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:Megabuild Indonesia 2027
+LOCATION:Nusantara International Convention Exhibition (NICE)\, PIK 2\, Ja
+ karta\, Indonesia
+URL:https://goexpoatlas.com/fairs/megabuild-indonesia-2027-jakarta/
+DESCRIPTION:Indonesia's major building materials fair\, co-located with ce
+ ramics\, furniture and property shows. — https://goexpoatlas.com/fairs/
+ megabuild-indonesia-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

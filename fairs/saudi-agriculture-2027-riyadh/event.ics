@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-agriculture-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271018T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Saudi Agriculture 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-agriculture-2027-riyadh/
+DESCRIPTION:Saudi Agriculture 2027 is a Food & Beverage exhibition in Riya
+ dh\, Saudi Arabia\, from 18 October 2027 to 21 October 2027 at Riyadh Int
+ ernational Convention & Exhibition Center. — https://goexpoatlas.com/fa
+ irs/saudi-agriculture-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

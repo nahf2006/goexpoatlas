@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:qualifica-2027-porto@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:Qualifica 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/qualifica-2027-porto/
+DESCRIPTION:One of the largest education\, training and youth events in Po
+ rtugal — https://goexpoatlas.com/fairs/qualifica-2027-porto/
+END:VEVENT
+END:VCALENDAR

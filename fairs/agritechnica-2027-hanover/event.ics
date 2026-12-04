@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agritechnica-2027-hanover@goexpoatlas.com
+DTSTAMP:20271114T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271121
+SUMMARY:Agritechnica 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/agritechnica-2027-hanover/
+DESCRIPTION:The world's leading trade fair for agricultural machinery and 
+ technology in Hanover. — https://goexpoatlas.com/fairs/agritechnica-202
+ 7-hanover/
+END:VEVENT
+END:VCALENDAR

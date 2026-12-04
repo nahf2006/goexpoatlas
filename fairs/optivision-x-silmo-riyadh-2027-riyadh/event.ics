@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:optivision-x-silmo-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:OptiVision x SILMO Riyadh 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/optivision-x-silmo-riyadh-2027-riyadh/
+DESCRIPTION:OptiVision x SILMO Riyadh 2027 is a Health & Medicine exhibiti
+ on in Riyadh\, Saudi Arabia\, from 2 April 2027 to 4 April 2027 at Riyadh
+  International Convention & Exhibition Center. — https://goexpoatlas.co
+ m/fairs/optivision-x-silmo-riyadh-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

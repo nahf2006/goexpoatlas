@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tokyo-auto-salon-2027-chiba@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:Tokyo Auto Salon 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-auto-salon-2027-chiba/
+DESCRIPTION:Japan's biggest custom-car and aftermarket show\, with a busin
+ ess day followed by public days. — https://goexpoatlas.com/fairs/tokyo-
+ auto-salon-2027-chiba/
+END:VEVENT
+END:VCALENDAR

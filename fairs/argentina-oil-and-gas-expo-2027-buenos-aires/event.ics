@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:argentina-oil-and-gas-expo-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:Argentina Oil & Gas Expo 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/argentina-oil-and-gas-expo-2027-buenos-a
+ ires/
+DESCRIPTION:Argentina's largest oil and gas exhibition\, bringing together
+  energy companies and their suppliers in Buenos Aires. — https://goexpo
+ atlas.com/fairs/argentina-oil-and-gas-expo-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

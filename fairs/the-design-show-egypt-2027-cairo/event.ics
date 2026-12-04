@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-design-show-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:The Design Show Egypt 2027
+LOCATION:Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/the-design-show-egypt-2027-cairo/
+DESCRIPTION:International architecture\, interior design\, furniture and f
+ it-out exhibition in Cairo. — https://goexpoatlas.com/fairs/the-design-
+ show-egypt-2027-cairo/
+END:VEVENT
+END:VCALENDAR

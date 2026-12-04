@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:engimach-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271206
+SUMMARY:Engimach 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/engimach-2027-gandhinagar/
+DESCRIPTION:Biennial international engineering and machine tools exhibitio
+ n in Gujarat. — https://goexpoatlas.com/fairs/engimach-2027-gandhinagar
+ /
+END:VEVENT
+END:VCALENDAR

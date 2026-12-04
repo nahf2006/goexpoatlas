@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seoul-mobility-show-2027-goyang@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270412
+SUMMARY:Seoul Mobility Show 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/seoul-mobility-show-2027-goyang/
+DESCRIPTION:Korea's major motor and mobility show\, running 11 days. — h
+ ttps://goexpoatlas.com/fairs/seoul-mobility-show-2027-goyang/
+END:VEVENT
+END:VCALENDAR

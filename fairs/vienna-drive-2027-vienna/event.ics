@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vienna-drive-2027-vienna@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Vienna Drive 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/vienna-drive-2027-vienna/
+DESCRIPTION:Vienna's mobility and car show with over 100 vehicle brands\, 
+ held alongside the Ferien-Messe on a shared ticket. — https://goexpoatl
+ as.com/fairs/vienna-drive-2027-vienna/
+END:VEVENT
+END:VCALENDAR

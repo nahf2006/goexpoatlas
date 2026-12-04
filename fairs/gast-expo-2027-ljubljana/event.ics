@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gast-expo-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:GAST EXPO 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/gast-expo-2027-ljubljana/
+DESCRIPTION:Slovenia's international gastronomy\, beverage and hospitality
+  fair — https://goexpoatlas.com/fairs/gast-expo-2027-ljubljana/
+END:VEVENT
+END:VCALENDAR

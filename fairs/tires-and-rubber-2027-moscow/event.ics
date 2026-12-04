@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tires-and-rubber-2027-moscow@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:Tires & Rubber 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/tires-and-rubber-2027-moscow/
+DESCRIPTION:Tyres and rubber exhibition — https://goexpoatlas.com/fairs/
+ tires-and-rubber-2027-moscow/
+END:VEVENT
+END:VCALENDAR

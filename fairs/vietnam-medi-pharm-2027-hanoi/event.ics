@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vietnam-medi-pharm-2027-hanoi@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Vietnam Medi-Pharm 2027
+LOCATION:I.C.E. International Center for Exhibition Hanoi\, Hanoi\, Vietna
+ m
+URL:https://goexpoatlas.com/fairs/vietnam-medi-pharm-2027-hanoi/
+DESCRIPTION:Vietnam's international medical and pharmaceutical exhibition 
+ with free entry. — https://goexpoatlas.com/fairs/vietnam-medi-pharm-202
+ 7-hanoi/
+END:VEVENT
+END:VCALENDAR

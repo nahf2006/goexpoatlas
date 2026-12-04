@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-international-de-l-agriculture-2027-paris@goexpoatlas.com
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270308
+SUMMARY:Salon International de l'Agriculture 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-international-de-l-agriculture-202
+ 7-paris/
+DESCRIPTION:France's biggest agricultural show\, with over 4\,000 animals 
+ and regional produce\; Serbia is the 2027 guest of honour. — https://go
+ expoatlas.com/fairs/salon-international-de-l-agriculture-2027-paris/
+END:VEVENT
+END:VCALENDAR

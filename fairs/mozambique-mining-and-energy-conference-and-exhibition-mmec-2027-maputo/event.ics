@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mozambique-mining-and-energy-conference-and-exhibition-mmec-2027-maput
+ o@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:Mozambique Mining and Energy Conference and Exhibition (MMEC) 2027
+LOCATION:Joaquim Chissano International Conference Centre\, Maputo\, Mozam
+ bique
+URL:https://goexpoatlas.com/fairs/mozambique-mining-and-energy-conference-
+ and-exhibition-mmec-2027-maputo/
+DESCRIPTION:Conference and exhibition for mining\, oil\, gas and energy in
+  Mozambique. — https://goexpoatlas.com/fairs/mozambique-mining-and-ener
+ gy-conference-and-exhibition-mmec-2027-maputo/
+END:VEVENT
+END:VCALENDAR

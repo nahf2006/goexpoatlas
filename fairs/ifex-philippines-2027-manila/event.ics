@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifex-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:IFEX Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/ifex-philippines-2027-manila/
+DESCRIPTION:The Philippines' flagship international food and beverage trad
+ e show\, run by government agency CITEM for global buyers. — https://go
+ expoatlas.com/fairs/ifex-philippines-2027-manila/
+END:VEVENT
+END:VCALENDAR

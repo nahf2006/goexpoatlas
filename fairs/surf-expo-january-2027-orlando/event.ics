@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:surf-expo-january-2027-orlando@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270109
+SUMMARY:Surf Expo January 2027
+LOCATION:Orlando\, United States
+URL:https://goexpoatlas.com/fairs/surf-expo-january-2027-orlando/
+DESCRIPTION:Wholesale trade show for watersports\, boardsports and coastal
+  lifestyle products in Orlando. — https://goexpoatlas.com/fairs/surf-ex
+ po-january-2027-orlando/
+END:VEVENT
+END:VCALENDAR

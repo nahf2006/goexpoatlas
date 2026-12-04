@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:europort-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:Europort 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/europort-2027-rotterdam/
+DESCRIPTION:Leading international maritime exhibition for shipbuilding\, m
+ aritime technology and sustainable shipping. — https://goexpoatlas.com/
+ fairs/europort-2027-rotterdam/
+END:VEVENT
+END:VCALENDAR

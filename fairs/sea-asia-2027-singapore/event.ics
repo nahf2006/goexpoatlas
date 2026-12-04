@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sea-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Sea Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/sea-asia-2027-singapore/
+DESCRIPTION:Biennial maritime exhibition and conference during Singapore M
+ aritime Week. — https://goexpoatlas.com/fairs/sea-asia-2027-singapore/
+END:VEVENT
+END:VCALENDAR

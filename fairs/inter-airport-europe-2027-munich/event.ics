@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inter-airport-europe-2027-munich@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:inter airport Europe 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/inter-airport-europe-2027-munich/
+DESCRIPTION:The leading international exhibition for airport equipment\, t
+ echnology\, design and services in Munich. — https://goexpoatlas.com/fa
+ irs/inter-airport-europe-2027-munich/
+END:VEVENT
+END:VCALENDAR

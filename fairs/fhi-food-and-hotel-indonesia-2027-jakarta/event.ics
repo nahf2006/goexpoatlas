@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fhi-food-and-hotel-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270725
+SUMMARY:FHI Food & Hotel Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/fhi-food-and-hotel-indonesia-2027-jakart
+ a/
+DESCRIPTION:Annual food\, drink and hospitality trade fair in Jakarta\, co
+ -located with Hotelex Indonesia. — https://goexpoatlas.com/fairs/fhi-fo
+ od-and-hotel-indonesia-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

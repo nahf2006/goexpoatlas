@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-ferroviaria-2027-milan@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:EXPO Ferroviaria 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/expo-ferroviaria-2027-milan/
+DESCRIPTION:Italy's international exhibition for railway technology\, prod
+ ucts and systems in Milan. — https://goexpoatlas.com/fairs/expo-ferrovi
+ aria-2027-milan/
+END:VEVENT
+END:VCALENDAR

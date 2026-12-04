@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:construma-2027-budapest@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:CONSTRUMA 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/construma-2027-budapest/
+DESCRIPTION:Hungary's largest international building trade exhibition\, he
+ ld alongside HUNGAROTHERM and HOMEDesign. — https://goexpoatlas.com/fai
+ rs/construma-2027-budapest/
+END:VEVENT
+END:VCALENDAR

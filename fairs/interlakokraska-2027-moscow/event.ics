@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interlakokraska-2027-moscow@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Interlakokraska 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/interlakokraska-2027-moscow/
+DESCRIPTION:Paints and coatings exhibition — https://goexpoatlas.com/fai
+ rs/interlakokraska-2027-moscow/
+END:VEVENT
+END:VCALENDAR

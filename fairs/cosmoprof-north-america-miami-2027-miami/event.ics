@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmoprof-north-america-miami-2027-miami@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Cosmoprof North America Miami 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/cosmoprof-north-america-miami-2027-miami
+ /
+DESCRIPTION:Miami edition of Cosmoprof North America\, targeting the Ameri
+ cas and the Caribbean. — https://goexpoatlas.com/fairs/cosmoprof-north-
+ america-miami-2027-miami/
+END:VEVENT
+END:VCALENDAR

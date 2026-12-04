@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meble-polska-2027-poznan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:MEBLE POLSKA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/meble-polska-2027-poznan/
+DESCRIPTION:Poland's leading international furniture fair\, connecting man
+ ufacturers with buyers from Europe and beyond. — https://goexpoatlas.co
+ m/fairs/meble-polska-2027-poznan/
+END:VEVENT
+END:VCALENDAR

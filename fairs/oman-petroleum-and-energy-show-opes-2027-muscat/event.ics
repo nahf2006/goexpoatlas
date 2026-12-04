@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oman-petroleum-and-energy-show-opes-2027-muscat@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:Oman Petroleum & Energy Show (OPES) 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-petroleum-and-energy-show-opes-2027
+ -muscat/
+DESCRIPTION:Oman's main oil\, gas and energy exhibition\, co-located with 
+ Oman Sustainability Week. — https://goexpoatlas.com/fairs/oman-petroleu
+ m-and-energy-show-opes-2027-muscat/
+END:VEVENT
+END:VCALENDAR

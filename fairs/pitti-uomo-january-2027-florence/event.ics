@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pitti-uomo-january-2027-florence@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Pitti Uomo January 2027
+LOCATION:Fortezza da Basso\, Florence\, Italy
+URL:https://goexpoatlas.com/fairs/pitti-uomo-january-2027-florence/
+DESCRIPTION:The world's key menswear fair\, where over 700 brands present 
+ Fall/Winter 2027 collections in Florence. — https://goexpoatlas.com/fai
+ rs/pitti-uomo-january-2027-florence/
+END:VEVENT
+END:VCALENDAR

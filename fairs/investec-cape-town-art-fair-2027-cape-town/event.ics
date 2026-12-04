@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:investec-cape-town-art-fair-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Investec Cape Town Art Fair 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/investec-cape-town-art-fair-2027-cape-to
+ wn/
+DESCRIPTION:Africa's leading contemporary art fair with African and intern
+ ational galleries. — https://goexpoatlas.com/fairs/investec-cape-town-a
+ rt-fair-2027-cape-town/
+END:VEVENT
+END:VCALENDAR

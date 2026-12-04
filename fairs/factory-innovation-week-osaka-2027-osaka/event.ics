@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:factory-innovation-week-osaka-2027-osaka@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Factory Innovation Week Osaka 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/factory-innovation-week-osaka-2027-osaka
+ /
+DESCRIPTION:Osaka's factory innovation week: five shows on smart factories
+ \, robotics and green manufacturing. — https://goexpoatlas.com/fairs/fa
+ ctory-innovation-week-osaka-2027-osaka/
+END:VEVENT
+END:VCALENDAR

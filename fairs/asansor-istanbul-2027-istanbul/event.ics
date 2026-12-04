@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asansor-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Asansör Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/asansor-istanbul-2027-istanbul/
+DESCRIPTION:International lift and escalator exhibition in Istanbul\, held
+  every two years. — https://goexpoatlas.com/fairs/asansor-istanbul-2027
+ -istanbul/
+END:VEVENT
+END:VCALENDAR

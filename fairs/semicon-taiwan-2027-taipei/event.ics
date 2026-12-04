@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:semicon-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:SEMICON Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/semicon-taiwan-2027-taipei/
+DESCRIPTION:SEMICON Taiwan semiconductor industry exhibition\, moved earli
+ er to August for 2027. — https://goexpoatlas.com/fairs/semicon-taiwan-2
+ 027-taipei/
+END:VEVENT
+END:VCALENDAR

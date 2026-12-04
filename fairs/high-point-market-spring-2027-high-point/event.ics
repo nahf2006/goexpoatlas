@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:high-point-market-spring-2027-high-point@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270415
+SUMMARY:High Point Market Spring 2027
+LOCATION:High Point\, United States
+URL:https://goexpoatlas.com/fairs/high-point-market-spring-2027-high-point
+ /
+DESCRIPTION:The world's largest home furnishings trade market\, held twice
+  a year across more than 11 million sq ft of showrooms. — https://goexp
+ oatlas.com/fairs/high-point-market-spring-2027-high-point/
+END:VEVENT
+END:VCALENDAR

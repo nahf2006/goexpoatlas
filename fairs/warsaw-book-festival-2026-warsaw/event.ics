@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-book-festival-2026-warsaw@goexpoatlas.com
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Warsaw Book Festival 2026
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-book-festival-2026-warsaw/
+DESCRIPTION:First edition of the Warsaw book fair at Ptak Warsaw Expo\, wi
+ th publishers and author meetings. — https://goexpoatlas.com/fairs/wars
+ aw-book-festival-2026-warsaw/
+END:VEVENT
+END:VCALENDAR

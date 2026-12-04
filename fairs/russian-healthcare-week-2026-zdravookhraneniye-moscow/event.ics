@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:russian-healthcare-week-2026-zdravookhraneniye-moscow@goexpoatlas.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261211
+SUMMARY:Russian Healthcare Week 2026 (Zdravookhraneniye)
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/russian-healthcare-week-2026-zdravookhra
+ neniye-moscow/
+DESCRIPTION:Russia's largest series of healthcare congresses and trade sho
+ ws — https://goexpoatlas.com/fairs/russian-healthcare-week-2026-zdravoo
+ khraneniye-moscow/
+END:VEVENT
+END:VCALENDAR

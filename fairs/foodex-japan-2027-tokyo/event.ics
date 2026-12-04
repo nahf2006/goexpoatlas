@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodex-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:FOODEX JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/foodex-japan-2027-tokyo/
+DESCRIPTION:Asia's leading international food and beverage trade exhibitio
+ n. — https://goexpoatlas.com/fairs/foodex-japan-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

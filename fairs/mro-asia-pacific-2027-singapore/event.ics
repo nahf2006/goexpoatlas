@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mro-asia-pacific-2027-singapore@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:MRO Asia-Pacific 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/mro-asia-pacific-2027-singapore/
+DESCRIPTION:Asia-Pacific's largest aviation MRO exhibition and conference.
+  — https://goexpoatlas.com/fairs/mro-asia-pacific-2027-singapore/
+END:VEVENT
+END:VCALENDAR

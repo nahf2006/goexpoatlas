@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pack-expo-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270930
+SUMMARY:PACK EXPO Las Vegas 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/pack-expo-las-vegas-2027-las-vegas/
+DESCRIPTION:Major packaging and processing technology show at the Las Vega
+ s Convention Center. — https://goexpoatlas.com/fairs/pack-expo-las-vega
+ s-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

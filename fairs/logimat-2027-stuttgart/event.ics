@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:logimat-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:LogiMAT 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/logimat-2027-stuttgart/
+DESCRIPTION:Leading international trade fair for intralogistics solutions 
+ and process management. — https://goexpoatlas.com/fairs/logimat-2027-st
+ uttgart/
+END:VEVENT
+END:VCALENDAR

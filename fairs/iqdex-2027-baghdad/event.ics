@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iqdex-2027-baghdad@goexpoatlas.com
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270421
+SUMMARY:IQDEX 2027
+LOCATION:Baghdad International Fairground\, Baghdad\, Iraq
+URL:https://goexpoatlas.com/fairs/iqdex-2027-baghdad/
+DESCRIPTION:Iraq's international defence and security exhibition\, connect
+ ing military and security suppliers with Iraqi government buyers. — htt
+ ps://goexpoatlas.com/fairs/iqdex-2027-baghdad/
+END:VEVENT
+END:VCALENDAR

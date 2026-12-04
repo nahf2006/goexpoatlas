@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:marintec-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271130T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271204
+SUMMARY:Marintec China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/marintec-china-2027-shanghai/
+DESCRIPTION:Asia's major maritime exhibition for shipbuilding and marine e
+ quipment\, held every two years in odd years. — https://goexpoatlas.com
+ /fairs/marintec-china-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

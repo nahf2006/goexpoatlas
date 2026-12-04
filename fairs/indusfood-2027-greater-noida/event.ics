@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indusfood-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Indusfood 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/indusfood-2027-greater-noida/
+DESCRIPTION:International F&B sourcing show linking Indian exporters with 
+ buyers from over 100 countries. — https://goexpoatlas.com/fairs/indusfo
+ od-2027-greater-noida/
+END:VEVENT
+END:VCALENDAR

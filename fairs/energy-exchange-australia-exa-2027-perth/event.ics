@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:energy-exchange-australia-exa-2027-perth@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Energy Exchange Australia (EXA) 2027
+LOCATION:Perth Convention and Exhibition Centre\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/energy-exchange-australia-exa-2027-perth
+ /
+DESCRIPTION:Perth's main energy exhibition and conference (formerly AOG En
+ ergy)\, covering oil\, gas and new energy. — https://goexpoatlas.com/fa
+ irs/energy-exchange-australia-exa-2027-perth/
+END:VEVENT
+END:VCALENDAR

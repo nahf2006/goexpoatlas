@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mecspe-2027-bologna@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:MECSPE 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/mecspe-2027-bologna/
+DESCRIPTION:Italy leading trade fair for the manufacturing industry and pr
+ oduction technologies\, held in Bologna. — https://goexpoatlas.com/fair
+ s/mecspe-2027-bologna/
+END:VEVENT
+END:VCALENDAR

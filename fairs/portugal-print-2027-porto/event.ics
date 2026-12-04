@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:portugal-print-2027-porto@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Portugal Print 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/portugal-print-2027-porto/
+DESCRIPTION:Portugal only professional trade fair for printing\, packaging
+  and labelling — https://goexpoatlas.com/fairs/portugal-print-2027-port
+ o/
+END:VEVENT
+END:VCALENDAR

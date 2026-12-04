@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sigep-world-2027-rimini@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270128
+SUMMARY:Sigep World 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/sigep-world-2027-rimini/
+DESCRIPTION:World expo for foodservice excellence in gelato\, pastry\, bak
+ ery and coffee\, in Rimini. — https://goexpoatlas.com/fairs/sigep-world
+ -2027-rimini/
+END:VEVENT
+END:VCALENDAR

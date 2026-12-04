@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-elenex-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:Saudi Elenex 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-elenex-2027-riyadh/
+DESCRIPTION:Saudi Elenex 2027 is an Energy exhibition in Riyadh\, Saudi Ar
+ abia\, from 1 November 2027 to 4 November 2027 at Riyadh International Co
+ nvention & Exhibition Center. — https://goexpoatlas.com/fairs/saudi-ele
+ nex-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

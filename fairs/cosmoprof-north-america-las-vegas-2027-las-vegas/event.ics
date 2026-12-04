@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmoprof-north-america-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270716
+SUMMARY:Cosmoprof North America Las Vegas 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/cosmoprof-north-america-las-vegas-2027-l
+ as-vegas/
+DESCRIPTION:North America's leading B2B beauty trade show at Mandalay Bay 
+ Convention Center. — https://goexpoatlas.com/fairs/cosmoprof-north-amer
+ ica-las-vegas-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

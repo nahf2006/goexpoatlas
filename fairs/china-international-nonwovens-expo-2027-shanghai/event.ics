@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-international-nonwovens-expo-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:China International Nonwovens Expo 2027
+LOCATION:Shanghai World Expo Exhibition & Convention Center\, Shanghai\, C
+ hina
+URL:https://goexpoatlas.com/fairs/china-international-nonwovens-expo-2027-
+ shanghai/
+DESCRIPTION:Shanghai nonwovens expo covering materials\, machinery and end
+ -use applications. — https://goexpoatlas.com/fairs/china-international-
+ nonwovens-expo-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

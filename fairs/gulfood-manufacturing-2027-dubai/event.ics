@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gulfood-manufacturing-2027-dubai@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:Gulfood Manufacturing 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/gulfood-manufacturing-2027-dubai/
+DESCRIPTION:Gulfood Manufacturing\, covering food processing\, packaging\,
+  ingredients and supply chain. — https://goexpoatlas.com/fairs/gulfood-
+ manufacturing-2027-dubai/
+END:VEVENT
+END:VCALENDAR

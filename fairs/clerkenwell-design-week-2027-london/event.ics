@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:clerkenwell-design-week-2027-london@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Clerkenwell Design Week 2027
+LOCATION:London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/clerkenwell-design-week-2027-london/
+DESCRIPTION:Annual design festival spread across showrooms and historic ve
+ nues in London's Clerkenwell district. — https://goexpoatlas.com/fairs/
+ clerkenwell-design-week-2027-london/
+END:VEVENT
+END:VCALENDAR

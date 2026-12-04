@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seafood-expo-north-america-2027-boston@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:Seafood Expo North America 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, Boston
+ \, United States
+URL:https://goexpoatlas.com/fairs/seafood-expo-north-america-2027-boston/
+DESCRIPTION:North America's largest seafood trade event\, co-located with 
+ Seafood Processing North America. — https://goexpoatlas.com/fairs/seafo
+ od-expo-north-america-2027-boston/
+END:VEVENT
+END:VCALENDAR

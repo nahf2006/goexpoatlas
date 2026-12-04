@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:riga-food-2027-riga@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:Riga Food 2027
+LOCATION:Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/riga-food-2027-riga/
+DESCRIPTION:International food\, beverage\, processing and hospitality fai
+ r — https://goexpoatlas.com/fairs/riga-food-2027-riga/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:melbourne-international-flower-and-garden-show-2027-melbourne@goexpoat
+ las.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Melbourne International Flower & Garden Show 2027
+LOCATION:Royal Exhibition Building & Carlton Gardens\, Melbourne\, Austral
+ ia
+URL:https://goexpoatlas.com/fairs/melbourne-international-flower-and-garde
+ n-show-2027-melbourne/
+DESCRIPTION:A leading flower and garden show in the Southern Hemisphere\, 
+ at the Royal Exhibition Building and Carlton Gardens. — https://goexpoa
+ tlas.com/fairs/melbourne-international-flower-and-garden-show-2027-melbou
+ rne/
+END:VEVENT
+END:VCALENDAR

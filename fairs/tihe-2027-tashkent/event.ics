@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tihe-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:TIHE 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/tihe-2027-tashkent/
+DESCRIPTION:Tashkent International Healthcare Exhibition\, Uzbekistan's ma
+ in event for the medical and pharmaceutical sector. — https://goexpoatl
+ as.com/fairs/tihe-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

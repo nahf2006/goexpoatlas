@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fispal-tecnologia-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:Fispal Tecnologia 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fispal-tecnologia-2027-sao-paulo/
+DESCRIPTION:Latin American show for packaging and food and beverage proces
+ sing technology. — https://goexpoatlas.com/fairs/fispal-tecnologia-2027
+ -sao-paulo/
+END:VEVENT
+END:VCALENDAR

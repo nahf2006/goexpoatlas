@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agra-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:AGRA 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/agra-2027-plovdiv/
+DESCRIPTION:Bulgaria's leading international agricultural exhibition\, hel
+ d at International Fair Plovdiv alongside VINARIA and FOODTECH. — https
+ ://goexpoatlas.com/fairs/agra-2027-plovdiv/
+END:VEVENT
+END:VCALENDAR

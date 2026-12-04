@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agrofood-west-africa-accra-2027-accra@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Agrofood West Africa Accra 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/agrofood-west-africa-accra-2027-accra/
+DESCRIPTION:International food\, agriculture and packaging trade show in G
+ hana. — https://goexpoatlas.com/fairs/agrofood-west-africa-accra-2027-a
+ ccra/
+END:VEVENT
+END:VCALENDAR

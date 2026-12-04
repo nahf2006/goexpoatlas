@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:japan-international-boat-show-2027-yokohama@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Japan International Boat Show 2027
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/japan-international-boat-show-2027-yokoh
+ ama/
+DESCRIPTION:Japan's national boat and yacht show at Pacifico Yokohama and 
+ Yokohama Bayside Marina. — https://goexpoatlas.com/fairs/japan-internat
+ ional-boat-show-2027-yokohama/
+END:VEVENT
+END:VCALENDAR
