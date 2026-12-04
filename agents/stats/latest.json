@@ -1,6 +1,6 @@
 {
  "for_day": "2026-12-04",
- "fetched_at_utc": "2026-12-04T21:51:35Z",
+ "fetched_at_utc": "2026-12-04T22:17:38Z",
  "stats": {
   "yesterday": {
    "day": "2026-12-04",
@@ -95,7 +95,7 @@
      "visitors": 8
     }
    ],
-   "total_all_time": 949
+   "total_all_time": 962
   },
   "day_before": {
    "day": "2026-12-03",
@@ -194,22 +194,30 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 949
+   "total_all_time": 962
   },
   "today_so_far": {
    "day": "2026-12-05",
-   "views": 7,
-   "visitors": 7,
+   "views": 20,
+   "visitors": 20,
    "countries": [
     {
      "country": "US",
-     "visitors": 7,
-     "views": 7
+     "visitors": 20,
+     "views": 20
     }
    ],
    "pages": [
     {
-     "path": "/fairs/arabplast-2027-dubai/",
+     "path": "/fairs/intersolar-europe-2027-munich/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/fiji-tourism-exchange-2027-nadi/",
+     "views": 1
+    },
+    {
+     "path": "/country/cl/",
      "views": 1
     },
     {
@@ -217,33 +225,37 @@
      "views": 1
     },
     {
+     "path": "/fairs/africa-ev-mobility-expo-kenya-2026-evs-kenya-nairobi/",
+     "views": 1
+    },
+    {
      "path": "/fairs/automatica-2027-munich/",
      "views": 1
     },
     {
+     "path": "/city/waw/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/thailand-industrial-fair-2027-bangkok/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/hktdc-hong-kong-toys-and-games-fair-2027-hong-kong/",
+     "views": 1
+    },
+    {
      "path": "/fairs/eurasia-rail-2027-istanbul/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/lamiera-2027-milan/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/intersolar-europe-2027-munich/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/fidak-2026-foire-internationale-de-dakar-dakar/",
      "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 7
+     "visitors": 20
     }
    ],
-   "total_all_time": 949
+   "total_all_time": 962
   }
  }
 }
