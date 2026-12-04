@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automechanika-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Automechanika Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/automechanika-astana-2027-astana/
+DESCRIPTION:Automotive parts\, components and aftermarket fair in Astana\,
+  part of Messe Frankfurt's Automechanika network. — https://goexpoatlas
+ .com/fairs/automechanika-astana-2027-astana/
+END:VEVENT
+END:VCALENDAR

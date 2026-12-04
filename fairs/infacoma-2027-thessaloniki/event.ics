@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:infacoma-2027-thessaloniki@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Infacoma 2027
+LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
+ ece
+URL:https://goexpoatlas.com/fairs/infacoma-2027-thessaloniki/
+DESCRIPTION:International building materials and energy solutions exhibiti
+ on at TIF-Helexpo Thessaloniki\, co-located with Forward Green and Renewa
+ ble EnergyTech. — https://goexpoatlas.com/fairs/infacoma-2027-thessalon
+ iki/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tourism-and-travel-expo-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tourism & Travel Expo 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/tourism-and-travel-expo-2027-chisinau/
+DESCRIPTION:Moldova's international specialised tourism and travel exhibit
+ ion\, 30th edition at Moldexpo\, Chișinău. — https://goexpoatlas.com/
+ fairs/tourism-and-travel-expo-2027-chisinau/
+END:VEVENT
+END:VCALENDAR

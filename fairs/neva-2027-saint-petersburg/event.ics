@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:neva-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:NEVA 2027
+LOCATION:Saint Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/neva-2027-saint-petersburg/
+DESCRIPTION:Russia's biennial international maritime exhibition and confer
+ ence in St Petersburg\, covering shipbuilding\, shipping\, ports and mari
+ ne equipment. — https://goexpoatlas.com/fairs/neva-2027-saint-petersbur
+ g/
+END:VEVENT
+END:VCALENDAR

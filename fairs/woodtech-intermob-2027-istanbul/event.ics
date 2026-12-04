@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:woodtech-intermob-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271009T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:WOODTECH – INTERMOB 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/woodtech-intermob-2027-istanbul/
+DESCRIPTION:Co-located Woodtech and Intermob fairs at Tüyap Istanbul for 
+ woodworking machinery and the furniture supply industry. — https://goex
+ poatlas.com/fairs/woodtech-intermob-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:moldenergy-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Moldenergy 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/moldenergy-2027-chisinau/
+DESCRIPTION:Moldova's international specialised exhibition of energy\, ene
+ rgy efficiency and renewables\, co-located with Moldconstruct. — https:
+ //goexpoatlas.com/fairs/moldenergy-2027-chisinau/
+END:VEVENT
+END:VCALENDAR

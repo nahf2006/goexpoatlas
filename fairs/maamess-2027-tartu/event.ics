@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:maamess-2027-tartu@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Maamess 2027
+LOCATION:Tartu Näitused Fair Centre\, Tartu\, Estonia
+URL:https://goexpoatlas.com/fairs/maamess-2027-tartu/
+DESCRIPTION:The largest rural-life and agriculture fair in the Baltics\, h
+ eld every spring in Tartu. — https://goexpoatlas.com/fairs/maamess-2027
+ -tartu/
+END:VEVENT
+END:VCALENDAR

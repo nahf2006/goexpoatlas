@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13th-turkish-export-products-fair-turkmenistan-2027-ashgabat@goexpoatl
+ as.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:13th Turkish Export Products Fair Turkmenistan 2027
+LOCATION:Ashgabat\, Turkmenistan
+URL:https://goexpoatlas.com/fairs/13th-turkish-export-products-fair-turkme
+ nistan-2027-ashgabat/
+DESCRIPTION:Ashgabat showcase of Turkish export goods where Turkish manufa
+ cturers present construction\, food\, energy and technology products to T
+ urkmen buyers. — https://goexpoatlas.com/fairs/13th-turkish-export-prod
+ ucts-fair-turkmenistan-2027-ashgabat/
+END:VEVENT
+END:VCALENDAR

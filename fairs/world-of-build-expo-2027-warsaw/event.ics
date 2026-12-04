@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-of-build-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:World of Build Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/world-of-build-expo-2027-warsaw/
+DESCRIPTION:International trade fair for building technologies and materia
+ ls at Ptak Warsaw Expo\, aimed at contractors\, developers and distributo
+ rs. — https://goexpoatlas.com/fairs/world-of-build-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kyivbuild-ukraine-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:KyivBuild Ukraine 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/kyivbuild-ukraine-2027-kyiv/
+DESCRIPTION:Ukraine's main international building exhibition at Kyiv IEC\,
+  focused on construction materials and reconstruction technologies. — h
+ ttps://goexpoatlas.com/fairs/kyivbuild-ukraine-2027-kyiv/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:defea-2027-athens@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:DEFEA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/defea-2027-athens/
+DESCRIPTION:Athens international defence and security exhibition under the
+  auspices of the Hellenic Ministry of National Defence\, held every two y
+ ears at Metropolitan Expo. — https://goexpoatlas.com/fairs/defea-2027-a
+ thens/
+END:VEVENT
+END:VCALENDAR

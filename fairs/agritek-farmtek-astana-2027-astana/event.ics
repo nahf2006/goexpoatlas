@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agritek-farmtek-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:AgriTek / FarmTek Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/agritek-farmtek-astana-2027-astana/
+DESCRIPTION:International agriculture and animal husbandry exhibition at t
+ he EXPO centre in Astana\, supported by Kazakhstan's Ministry of Agricult
+ ure. — https://goexpoatlas.com/fairs/agritek-farmtek-astana-2027-astana
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:belagro-2027-minsk@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270613
+SUMMARY:Belagro 2027
+LOCATION:Minsk International Exhibition Centre (MIEC)\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/belagro-2027-minsk/
+DESCRIPTION:Belarus's flagship agricultural exhibition\, the core of the B
+ elarusian Agro-Industrial Week\, covering farm machinery\, technology and
+  livestock. — https://goexpoatlas.com/fairs/belagro-2027-minsk/
+END:VEVENT
+END:VCALENDAR

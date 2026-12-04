@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bishkek-international-tourism-fair-bitf-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Bishkek International Tourism Fair (BITF) 2027
+LOCATION:Zhashtyk Arena\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/bishkek-international-tourism-fair-bitf-
+ 2027-bishkek/
+DESCRIPTION:International tourism and hospitality fair in Bishkek with par
+ ticipants from Central Asia\, China and India. — https://goexpoatlas.co
+ m/fairs/bishkek-international-tourism-fair-bitf-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

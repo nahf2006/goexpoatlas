@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eurasia-packaging-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Eurasia Packaging Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/eurasia-packaging-istanbul-2027-istanbul
+ /
+DESCRIPTION:Eurasia's largest packaging industry fair\, organised by RX T
+ üyap with the Turkish Packaging Manufacturers Association at Tüyap Ista
+ nbul. — https://goexpoatlas.com/fairs/eurasia-packaging-istanbul-2027-i
+ stanbul/
+END:VEVENT
+END:VCALENDAR

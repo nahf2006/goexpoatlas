@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-and-drinks-moldova-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Food & Drinks Moldova 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/food-and-drinks-moldova-2027-chisinau/
+DESCRIPTION:Moldova's international specialised exhibition of food product
+ s and raw materials\, held alongside Food Technology and Packaging Depot.
+  — https://goexpoatlas.com/fairs/food-and-drinks-moldova-2027-chisinau/
+END:VEVENT
+END:VCALENDAR
