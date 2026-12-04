@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smart-city-expo-world-congress-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Smart City Expo World Congress 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/smart-city-expo-world-congress-2027-barc
+ elona/
+DESCRIPTION:The leading global event for smart cities in Barcelona\, where
+  over a thousand exhibitors present urban mobility\, energy and digital s
+ olutions. — https://goexpoatlas.com/fairs/smart-city-expo-world-congres
+ s-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

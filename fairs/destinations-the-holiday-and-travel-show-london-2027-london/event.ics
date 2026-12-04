@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:destinations-the-holiday-and-travel-show-london-2027-london@goexpoatla
+ s.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Destinations: The Holiday & Travel Show London 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/destinations-the-holiday-and-travel-show
+ -london-2027-london/
+DESCRIPTION:A consumer holiday and travel show in the Grand Hall at Olympi
+ a London\, with destination pavilions including Visit USA\, Discover Cana
+ da and LATA. — https://goexpoatlas.com/fairs/destinations-the-holiday-a
+ nd-travel-show-london-2027-london/
+END:VEVENT
+END:VCALENDAR

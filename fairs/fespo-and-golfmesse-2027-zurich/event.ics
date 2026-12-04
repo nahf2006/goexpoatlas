@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fespo-and-golfmesse-2027-zurich@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:FESPO & Golfmesse 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/fespo-and-golfmesse-2027-zurich/
+DESCRIPTION:Switzerland’s largest holiday and travel show in Zurich\, wi
+ th a dedicated golf fair and exhibitors from every continent. — https:/
+ /goexpoatlas.com/fairs/fespo-and-golfmesse-2027-zurich/
+END:VEVENT
+END:VCALENDAR

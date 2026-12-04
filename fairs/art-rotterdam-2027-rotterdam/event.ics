@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-rotterdam-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Art Rotterdam 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/art-rotterdam-2027-rotterdam/
+DESCRIPTION:A contemporary art fair at Rotterdam Ahoy incorporating Unseen
+  Photo and the Unseen Book Market\, with an invitation-only preview on 18
+  March. — https://goexpoatlas.com/fairs/art-rotterdam-2027-rotterdam/
+END:VEVENT
+END:VCALENDAR

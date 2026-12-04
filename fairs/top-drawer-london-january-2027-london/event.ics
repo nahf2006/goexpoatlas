@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:top-drawer-london-january-2027-london@goexpoatlas.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:Top Drawer London January 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/top-drawer-london-january-2027-london/
+DESCRIPTION:A trade-only show at Olympia London for design-led retail prod
+ ucts spanning gifts\, home\, fashion accessories and stationery. — http
+ s://goexpoatlas.com/fairs/top-drawer-london-january-2027-london/
+END:VEVENT
+END:VCALENDAR

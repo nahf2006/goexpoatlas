@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ornaris-bern-2027-bern@goexpoatlas.com
+DTSTAMP:20270822T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270825
+SUMMARY:ORNARIS Bern 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/ornaris-bern-2027-bern/
+DESCRIPTION:Switzerland’s trade fair for consumer goods\, gifts and deco
+ r\, where over 700 brands meet retailers in Bern every August. — https:
+ //goexpoatlas.com/fairs/ornaris-bern-2027-bern/
+END:VEVENT
+END:VCALENDAR

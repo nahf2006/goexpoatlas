@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agriflanders-2027-ghent@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Agriflanders 2027
+LOCATION:Flanders Expo\, Ghent\, Belgium
+URL:https://goexpoatlas.com/fairs/agriflanders-2027-ghent/
+DESCRIPTION:Flanders largest agricultural fair\, held every two years at F
+ landers Expo in Ghent\, covering machinery\, livestock and farm technolog
+ y. — https://goexpoatlas.com/fairs/agriflanders-2027-ghent/
+END:VEVENT
+END:VCALENDAR

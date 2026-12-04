@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:compamed-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:COMPAMED 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/compamed-2027-dusseldorf/
+DESCRIPTION:The leading international fair for medical technology supplier
+ s\, covering components\, materials and contract manufacturing\, held in 
+ Düsseldorf in parallel with MEDICA. — https://goexpoatlas.com/fairs/co
+ mpamed-2027-dusseldorf/
+END:VEVENT
+END:VCALENDAR

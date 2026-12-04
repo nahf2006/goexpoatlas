@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifa-berlin-2027-berlin@goexpoatlas.com
+DTSTAMP:20270903T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270908
+SUMMARY:IFA Berlin 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/ifa-berlin-2027-berlin/
+DESCRIPTION:One of the world oldest and largest shows for consumer electro
+ nics and home appliances\, held at Messe Berlin for trade and public visi
+ tors. — https://goexpoatlas.com/fairs/ifa-berlin-2027-berlin/
+END:VEVENT
+END:VCALENDAR

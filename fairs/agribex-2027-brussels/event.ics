@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agribex-2027-brussels@goexpoatlas.com
+DTSTAMP:20271208T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271213
+SUMMARY:Agribex 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/agribex-2027-brussels/
+DESCRIPTION:Belgium leading biennial agricultural show at Brussels Expo\, 
+ presenting farm\, horticulture and forestry machinery alongside the Bruss
+ els Livestock Show. — https://goexpoatlas.com/fairs/agribex-2027-brusse
+ ls/
+END:VEVENT
+END:VCALENDAR

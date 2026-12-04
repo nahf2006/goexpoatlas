@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medica-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:MEDICA 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/medica-2027-dusseldorf/
+DESCRIPTION:The world largest medical trade fair for devices\, medical tec
+ hnology\, diagnostics and digital health\, held annually in Düsseldorf a
+ longside the COMPAMED supplier fair. — https://goexpoatlas.com/fairs/me
+ dica-2027-dusseldorf/
+END:VEVENT
+END:VCALENDAR

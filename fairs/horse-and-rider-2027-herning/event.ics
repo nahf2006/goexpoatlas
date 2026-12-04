@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horse-and-rider-2027-herning@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Horse & Rider 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/horse-and-rider-2027-herning/
+DESCRIPTION:Denmark largest equestrian fair\, with riding gear\, stable su
+ pplies and feed\, held alongside the Danish Warmblood stallion show. — 
+ https://goexpoatlas.com/fairs/horse-and-rider-2027-herning/
+END:VEVENT
+END:VCALENDAR

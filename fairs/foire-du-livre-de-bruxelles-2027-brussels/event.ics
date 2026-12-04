@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foire-du-livre-de-bruxelles-2027-brussels@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Foire du Livre de Bruxelles 2027
+LOCATION:Tour & Taxis\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/foire-du-livre-de-bruxelles-2027-brussel
+ s/
+DESCRIPTION:Belgium largest French-language book fair\, bringing publisher
+ s\, authors and readers together at Tour & Taxis in Brussels. — https:/
+ /goexpoatlas.com/fairs/foire-du-livre-de-bruxelles-2027-brussels/
+END:VEVENT
+END:VCALENDAR

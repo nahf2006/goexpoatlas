@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:premiere-vision-paris-january-2027-paris@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Première Vision Paris January 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/premiere-vision-paris-january-2027-paris
+ /
+DESCRIPTION:The leading international show for fashion materials and servi
+ ces\, bringing fabric\, leather and accessory suppliers to Halls 5 and 6 
+ at Paris Nord Villepinte. — https://goexpoatlas.com/fairs/premiere-visi
+ on-paris-january-2027-paris/
+END:VEVENT
+END:VCALENDAR

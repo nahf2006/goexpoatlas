@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eicma-2027-milan@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271115
+SUMMARY:EICMA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/eicma-2027-milan/
+DESCRIPTION:The International Two-Wheeler Exhibition in Milan\, where lead
+ ing global manufacturers unveil their new motorcycle and e-mobility model
+ s. — https://goexpoatlas.com/fairs/eicma-2027-milan/
+END:VEVENT
+END:VCALENDAR

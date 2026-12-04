@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecomondo-2027-rimini@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Ecomondo 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/ecomondo-2027-rimini/
+DESCRIPTION:A leading European and Mediterranean exhibition for the green\
+ , circular and blue economy in Rimini\, marking its 30th edition. — htt
+ ps://goexpoatlas.com/fairs/ecomondo-2027-rimini/
+END:VEVENT
+END:VCALENDAR

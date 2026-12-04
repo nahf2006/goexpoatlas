@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:helsinki-outdoor-and-hunting-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Helsinki Outdoor & Hunting Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/helsinki-outdoor-and-hunting-expo-2027-h
+ elsinki/
+DESCRIPTION:Helsinki’s hunting\, hiking and outdoor expo\, held on the o
+ pening weekend of the boat show with a shared ticket. — https://goexpoa
+ tlas.com/fairs/helsinki-outdoor-and-hunting-expo-2027-helsinki/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gamescom-2027-cologne@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270830
+SUMMARY:gamescom 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/gamescom-2027-cologne/
+DESCRIPTION:The world largest event for computer and video games\, opening
+  with a business and media day before public days at Koelnmesse\, precede
+ d by Opening Night Live and the developer conference. — https://goexpoa
+ tlas.com/fairs/gamescom-2027-cologne/
+END:VEVENT
+END:VCALENDAR

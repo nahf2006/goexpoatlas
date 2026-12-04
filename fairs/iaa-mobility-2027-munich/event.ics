@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iaa-mobility-2027-munich@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:IAA MOBILITY 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/iaa-mobility-2027-munich/
+DESCRIPTION:Munich international mobility show combining a trade summit at
+  Messe München with a free public Open Space in the city centre\, coveri
+ ng cars\, bikes and future mobility tech. — https://goexpoatlas.com/fai
+ rs/iaa-mobility-2027-munich/
+END:VEVENT
+END:VCALENDAR

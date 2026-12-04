@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-green-week-2027-berlin@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270125
+SUMMARY:International Green Week 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/international-green-week-2027-berlin/
+DESCRIPTION:The world-famous Berlin fair for food\, agriculture and hortic
+ ulture\, where German states and many countries present regional products
+  to the public and trade over ten days\, alongside the Global Forum for F
+ ood and Agriculture. — https://goexpoatlas.com/fairs/international-gree
+ n-week-2027-berlin/
+END:VEVENT
+END:VCALENDAR

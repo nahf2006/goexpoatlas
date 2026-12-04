@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fruit-attraction-2027-madrid@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Fruit Attraction 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/fruit-attraction-2027-madrid/
+DESCRIPTION:Madrid international trade fair for the fresh fruit and vegeta
+ ble sector\, bringing together growers\, exporters and supply chains from
+  around the world. — https://goexpoatlas.com/fairs/fruit-attraction-202
+ 7-madrid/
+END:VEVENT
+END:VCALENDAR

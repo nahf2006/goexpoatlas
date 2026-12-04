@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:london-art-fair-2027-london@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270125
+SUMMARY:London Art Fair 2027
+LOCATION:Business Design Centre\, Islington\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/london-art-fair-2027-london/
+DESCRIPTION:An annual London fair of modern and contemporary art featuring
+  British and international galleries at the Business Design Centre in Isl
+ ington\, with a VIP preview on 19 January. — https://goexpoatlas.com/fa
+ irs/london-art-fair-2027-london/
+END:VEVENT
+END:VCALENDAR

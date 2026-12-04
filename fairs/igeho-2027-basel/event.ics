@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:igeho-2027-basel@goexpoatlas.com
+DTSTAMP:20271113T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271118
+SUMMARY:Igeho 2027
+LOCATION:Messe Basel\, Basel\, Switzerland
+URL:https://goexpoatlas.com/fairs/igeho-2027-basel/
+DESCRIPTION:Switzerland’s leading biennial fair for hospitality\, hotels
+ \, restaurants and catering\, held at Messe Basel. — https://goexpoatla
+ s.com/fairs/igeho-2027-basel/
+END:VEVENT
+END:VCALENDAR
