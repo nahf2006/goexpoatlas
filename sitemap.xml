@@ -1004,6 +1004,13 @@
   <url><loc>https://goexpoatlas.com/fairs/expo-pack-guadalajara-2027-guadalajara/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://goexpoatlas.com/fairs/expo-jamaica-2027-kingston/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://goexpoatlas.com/fairs/innovar-2027-yguazu/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goexpoatlas.com/fairs/agro-and-poultry-africa-2027-dar-es-salaam/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goexpoatlas.com/fairs/grains-africa-2027-dar-es-salaam/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goexpoatlas.com/fairs/paper-and-tissue-africa-2027-dar-es-salaam/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goexpoatlas.com/fairs/tanzania-dental-expo-2027-dar-es-salaam/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goexpoatlas.com/fairs/drc-mining-week-2027-lubumbashi/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goexpoatlas.com/fairs/nog-energy-week-2027-abuja/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goexpoatlas.com/fairs/medexpo-kenya-2027-nairobi/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://goexpoatlas.com/city/ruh/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/city/jed/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/city/dmm/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -1178,6 +1185,7 @@
   <url><loc>https://goexpoatlas.com/city/dur/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/country/za/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/city/los/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goexpoatlas.com/city/abv/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/country/ng/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/city/abj/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/country/ci/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -1278,6 +1286,7 @@
   <url><loc>https://goexpoatlas.com/city/mpm/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/country/mz/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/city/ark/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goexpoatlas.com/city/dar/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/country/tz/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/city/kla/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/country/ug/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -1355,6 +1364,8 @@
   <url><loc>https://goexpoatlas.com/country/jm/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/city/ygz/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/country/py/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goexpoatlas.com/city/fbm/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://goexpoatlas.com/country/cd/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/industry/technology-and-ai/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/industry/food-and-beverage/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://goexpoatlas.com/industry/furniture-and-interiors/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
