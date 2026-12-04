@@ -129,6 +129,32 @@ const ics = (f, venEn, cityEn, cEn, url, desc) => ['BEGIN:VCALENDAR', 'VERSION:2
   `DESCRIPTION:${icsEsc(desc + ' — ' + SITE + url)}`, 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
 const crumbsLD = L => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: L.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) });
 
+// ---- unique, data-driven sections for each fair page ----
+const MAR0 = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const MEN0 = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const quick = (f, tAr, tEn, cityAr, cityEn, cAr, cEn, days) => {
+  const y = f.s.getFullYear();
+  const inCityYr = fairs.filter(g => g.ci === f.ci && g.s.getFullYear() === y).length;
+  const sameIndCtry = fairs.filter(g => g.cc === f.cc && g.ti === f.ti && g.s.getFullYear() === y).length;
+  const sameMonthCity = fairs.filter(g => g !== f && g.ci === f.ci && g.s.getFullYear() === y && g.s.getMonth() === f.s.getMonth()).length;
+  const wd = f.s.toLocaleDateString('ar', { weekday: 'long' }), wdEn = f.s.toLocaleDateString('en-GB', { weekday: 'long' });
+  const v = f.past ? ['أقيم', 'استمر', 'was held', 'ran', 'وبدأ', 'opened'] : ['يقام', 'يستمر', 'takes place', 'runs', 'ويبدأ', 'opens'];
+  const cnt = n => n === 1 ? 'معرض واحد' : n === 2 ? 'معرضين' : `${n} ${n <= 10 ? 'معارض' : 'معرض'}`;
+  const ar1 = `${v[0]} ${esc(f.name)} في ${MAR0[f.s.getMonth()]} ${y}، ${v[4]} يوم ${wd} و${v[1]} ${days} ${days >= 3 && days <= 10 ? 'أيام' : 'يوم'}.`;
+  const ar2 = (inCityYr > 1 ? `هو واحد من ${cnt(inCityYr)} في ${esc(cityAr)} خلال ${y} في أطلس المعارض` : `هو المعرض الوحيد المسجّل في ${esc(cityAr)} خلال ${y} في أطلس المعارض`) + (sameIndCtry > 1 ? `، ومن ${cnt(sameIndCtry)} في قطاع ${esc(tAr)} في ${esc(cAr)}` : `، والوحيد في قطاع ${esc(tAr)} في ${esc(cAr)}`) + `${sameMonthCity ? `، ويقام في نفس الشهر ${sameMonthCity === 1 ? 'معرض آخر' : sameMonthCity === 2 ? 'معرضين آخرين' : `${sameMonthCity} ${sameMonthCity <= 10 ? 'معارض أخرى' : 'معرضاً آخر'}`} في المدينة` : ''}.`;
+  const en1 = `${esc(f.name)} ${v[2]} in ${MEN0[f.s.getMonth()]} ${y}. It ${v[5]} on ${wdEn} and ${v[3]} for ${days} day${days > 1 ? 's' : ''}. It is ${inCityYr > 1 ? `one of ${inCityYr} exhibitions` : 'the only exhibition'} listed in ${esc(cityEn)} for ${y}, and ${sameIndCtry > 1 ? `one of ${sameIndCtry} ${esc(tEn)} exhibitions` : `the only ${esc(tEn)} exhibition`} in ${esc(cEn)}${sameMonthCity ? `; ${sameMonthCity} other exhibition${sameMonthCity > 1 ? 's' : ''} in the city fall in the same month` : ''}.`;
+  return `<div class="card"><h2>نظرة سريعة · At a glance</h2><p>${ar1} ${ar2}</p><p class="en">${en1}</p></div>`;
+};
+const near = (A, f) => A.sort((a, b) => Math.abs(a.s - f.s) - Math.abs(b.s - f.s)).slice(0, 6).sort((a, b) => a.s - b.s);
+const li2 = (g, sub) => `<li><a href="/fairs/${g.slug}/"><b>${esc(g.name)}</b></a><br><small>${esc(fmtAr(g.s))} – ${esc(fmtAr(g.e))} · ${esc(sub(g))}</small></li>`;
+const related = f => {
+  const city = near(fairs.filter(g => g !== f && g.ci === f.ci && !g.past && baseN(g.name) !== baseN(f.name)), f);
+  const ind = near(fairs.filter(g => g !== f && g.ti === f.ti && g.ci !== f.ci && !g.past), f);
+  const cityAr = ar(CITY[f.ci]), cityEn = en(CITY[f.ci]), tAr = ar(TYPE[f.ti]), tEn = en(TYPE[f.ti]);
+  return (city.length ? `<div class="card"><h2>معارض أخرى في ${esc(cityAr)} · More in ${esc(cityEn)}</h2><ul class="l">${city.map(g => li2(g, g => `${ar(TYPE[g.ti])} · ${en(TYPE[g.ti])}`)).join('')}</ul></div>` : '') +
+    (ind.length ? `<div class="card"><h2>معارض ${esc(tAr)} في مدن أخرى · ${esc(tEn)} exhibitions elsewhere</h2><ul class="l">${ind.map(g => li2(g, g => `${ar(CITY[g.ci])}، ${ctryAr(g.cc)}`)).join('')}</ul></div>` : '');
+};
+
 const baseN = n => n.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/, '').trim().toLowerCase();
 const urls = ['/'];
 
@@ -177,7 +203,9 @@ ${row('المصدر', 'Source', httpsOk(f.src) ? `<a href="${esc(f.src)}" rel="n
 <p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((venEn ? venEn + ', ' : '') + cityEn)}" rel="noopener">الخريطة والاتجاهات · Map &amp; directions ↗</a></p>
 ${f.past || x.st === 2 ? '' : `<p>📅 أضف للتقويم · Add to calendar: <a href="${esc(gcal(f, venEn, cityEn, cEn, url))}" rel="noopener nofollow" target="_blank">Google</a> · <a href="${url}event.ics" download>Apple / Outlook (.ics)</a></p>`}</div>
 ${eds.length ? `<div class="card"><h2>دورات هذا المعرض · Other editions</h2><ul class="l">${eds.map(g => `<li><a href="/fairs/${g.slug}/">${esc(g.name)}</a> <small>— ${esc(fmtEn(g.s))}</small></li>`).join('')}</ul></div>` : ''}
-<div class="card"><a href="/city/${f.ci}/">كل معارض ${esc(cityAr)} · All exhibitions in ${esc(cityEn)}</a></div>`;
+${quick(f, tAr, tEn, cityAr, cityEn, cAr, cEn, days)}
+${related(f)}
+<div class="card"><a href="/city/${f.ci}/">كل معارض ${esc(cityAr)} · All exhibitions in ${esc(cityEn)}</a> · <a href="/industry/${slugify(tEn)}/">كل معارض ${esc(tAr)} · All ${esc(tEn)} exhibitions</a></div>`;
   const ev = {
     '@context': 'https://schema.org', '@type': 'ExhibitionEvent', name: f.name, startDate: iso(f.s), endDate: iso(f.e),
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
