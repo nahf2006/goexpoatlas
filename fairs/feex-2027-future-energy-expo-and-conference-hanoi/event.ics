@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feex-2027-future-energy-expo-and-conference-hanoi@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:FEEX 2027 – Future Energy Expo & Conference
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/feex-2027-future-energy-expo-and-confere
+ nce-hanoi/
+DESCRIPTION:B2B expo and conference in Hanoi on smart and renewable energy
+ \, data-centre infrastructure and EV charging. — https://goexpoatlas.co
+ m/fairs/feex-2027-future-energy-expo-and-conference-hanoi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pack-print-international-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:PACK PRINT INTERNATIONAL 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/pack-print-international-2027-bangkok/
+DESCRIPTION:Biennial packaging and printing exhibition for Southeast Asia 
+ in Bangkok\, run with the Thai packaging and printing associations. — h
+ ttps://goexpoatlas.com/fairs/pack-print-international-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

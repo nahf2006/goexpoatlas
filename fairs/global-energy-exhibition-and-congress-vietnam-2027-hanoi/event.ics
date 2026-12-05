@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-energy-exhibition-and-congress-vietnam-2027-hanoi@goexpoatlas.c
+ om
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Global Energy Exhibition & Congress Vietnam 2027
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/global-energy-exhibition-and-congress-vi
+ etnam-2027-hanoi/
+DESCRIPTION:Debut edition of a large energy exhibition and congress in Han
+ oi\, backed by Vietnam's trade ministry\, Petrovietnam and EVN. — https
+ ://goexpoatlas.com/fairs/global-energy-exhibition-and-congress-vietnam-20
+ 27-hanoi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:philmarine-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:PHILMARINE 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/philmarine-2027-manila/
+DESCRIPTION:Manila's international maritime and shipbuilding exhibition\, 
+ co-located with boating\, oil and gas\, naval defence and offshore wind s
+ hows. — https://goexpoatlas.com/fairs/philmarine-2027-manila/
+END:VEVENT
+END:VCALENDAR

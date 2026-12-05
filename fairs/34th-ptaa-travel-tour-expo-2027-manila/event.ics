@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:34th-ptaa-travel-tour-expo-2027-manila@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:34th PTAA Travel Tour Expo 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/34th-ptaa-travel-tour-expo-2027-manila/
+DESCRIPTION:The Philippines' biggest travel fair\, run by the national tra
+ vel agencies association\, selling flight and package deals to the public
+  alongside a concurrent international travel trade expo. — https://goex
+ poatlas.com/fairs/34th-ptaa-travel-tour-expo-2027-manila/
+END:VEVENT
+END:VCALENDAR

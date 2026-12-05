@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vietnam-ete-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270724
+SUMMARY:Vietnam ETE 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-ete-2027-ho-chi-minh-city/
+DESCRIPTION:Vietnam's international electrical technology and equipment sh
+ ow in Ho Chi Minh City\, held yearly since 2008 alongside a green energy 
+ expo. — https://goexpoatlas.com/fairs/vietnam-ete-2027-ho-chi-minh-city
+ /
+END:VEVENT
+END:VCALENDAR
