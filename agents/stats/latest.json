@@ -1,6 +1,6 @@
 {
  "for_day": "2026-12-05",
- "fetched_at_utc": "2026-12-05T21:47:00Z",
+ "fetched_at_utc": "2026-12-05T22:13:37Z",
  "stats": {
   "yesterday": {
    "day": "2026-12-05",
@@ -94,7 +94,7 @@
      "visitors": 3
     }
    ],
-   "total_all_time": 1083
+   "total_all_time": 1084
   },
   "day_before": {
    "day": "2026-12-04",
@@ -189,32 +189,41 @@
      "visitors": 8
     }
    ],
-   "total_all_time": 1083
+   "total_all_time": 1084
   },
   "today_so_far": {
    "day": "2026-12-06",
-   "views": 2,
-   "visitors": 2,
+   "views": 3,
+   "visitors": 3,
    "countries": [
     {
      "country": "NL",
      "visitors": 2,
      "views": 2
+    },
+    {
+     "country": "US",
+     "visitors": 1,
+     "views": 1
     }
    ],
    "pages": [
     {
      "path": "/",
      "views": 2
+    },
+    {
+     "path": "/fairs/ai-cyprus-expo-2027-limassol/",
+     "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 2
+     "visitors": 3
     }
    ],
-   "total_all_time": 1083
+   "total_all_time": 1084
   }
  }
 }
