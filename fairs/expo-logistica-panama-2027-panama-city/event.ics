@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-logistica-panama-2027-panama-city@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Expo Logística Panamá 2027
+LOCATION:Panama Convention Center\, Amador\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/expo-logistica-panama-2027-panama-city/
+DESCRIPTION:A logistics\, transport and supply-chain show built on Panama'
+ s role as a global transit hub\, co-located with EXPOCOMER. — https://g
+ oexpoatlas.com/fairs/expo-logistica-panama-2027-panama-city/
+END:VEVENT
+END:VCALENDAR

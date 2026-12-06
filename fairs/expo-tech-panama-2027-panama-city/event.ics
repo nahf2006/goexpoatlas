@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-tech-panama-2027-panama-city@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Expo Tech Panamá 2027
+LOCATION:Panama Convention Center\, Amador\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/expo-tech-panama-2027-panama-city/
+DESCRIPTION:A technology and digital-transformation show organised by the 
+ Panama chamber alongside EXPOCOMER at the Amador convention center. — h
+ ttps://goexpoatlas.com/fairs/expo-tech-panama-2027-panama-city/
+END:VEVENT
+END:VCALENDAR

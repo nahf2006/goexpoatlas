@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feria-internacional-de-david-2027-david@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270322
+SUMMARY:Feria Internacional de David 2027
+LOCATION:David\, Panama
+URL:https://goexpoatlas.com/fairs/feria-internacional-de-david-2027-david/
+DESCRIPTION:The largest agricultural and commercial fair in Panama's Chiri
+ quí province\, gathering national and international firms\, livestock br
+ eeders and artisans over eleven days. — https://goexpoatlas.com/fairs/f
+ eria-internacional-de-david-2027-david/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:exphore-2027-expo-hoteles-y-restaurantes-san-jose@goexpoatlas.com
+DTSTAMP:20270629T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:EXPHORE 2027 – Expo Hoteles y Restaurantes
+LOCATION:Costa Rica Convention Center\, San José\, Costa Rica
+URL:https://goexpoatlas.com/fairs/exphore-2027-expo-hoteles-y-restaurantes
+ -san-jose/
+DESCRIPTION:Costa Rica's supplier show for the hotel and restaurant trade\
+ , presenting equipment\, food and services to professionals at the Costa 
+ Rica Convention Center. — https://goexpoatlas.com/fairs/exphore-2027-ex
+ po-hoteles-y-restaurantes-san-jose/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nada-show-2027-orlando@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:NADA Show 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/nada-show-2027-orlando/
+DESCRIPTION:NADA's annual convention and expo for US auto dealers and thei
+ r suppliers\; the expo floor is open Feb 18–20. — https://goexpoatlas
+ .com/fairs/nada-show-2027-orlando/
+END:VEVENT
+END:VCALENDAR

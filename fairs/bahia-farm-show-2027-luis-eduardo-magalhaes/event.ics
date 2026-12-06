@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bahia-farm-show-2027-luis-eduardo-magalhaes@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270613
+SUMMARY:Bahia Farm Show 2027
+LOCATION:Luís Eduardo Magalhães\, Brazil
+URL:https://goexpoatlas.com/fairs/bahia-farm-show-2027-luis-eduardo-magalh
+ aes/
+DESCRIPTION:The largest agribusiness technology fair in Brazil's North and
+  Northeast\, held in Luís Eduardo Magalhães\, western Bahia. — https:
+ //goexpoatlas.com/fairs/bahia-farm-show-2027-luis-eduardo-magalhaes/
+END:VEVENT
+END:VCALENDAR

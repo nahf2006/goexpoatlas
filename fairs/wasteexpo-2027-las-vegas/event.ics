@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wasteexpo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:WasteExpo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/wasteexpo-2027-las-vegas/
+DESCRIPTION:North America's largest waste\, recycling and organics show\, 
+ becoming biennial from 2027. — https://goexpoatlas.com/fairs/wasteexpo-
+ 2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

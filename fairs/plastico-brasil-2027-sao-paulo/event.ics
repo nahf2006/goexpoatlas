@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plastico-brasil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Plástico Brasil 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/plastico-brasil-2027-sao-paulo/
+DESCRIPTION:Brazil's international plastics and rubber fair\, showing mach
+ inery\, materials and recycling solutions for converters. — https://goe
+ xpoatlas.com/fairs/plastico-brasil-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-roofing-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:International Roofing Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/international-roofing-expo-2027-las-vega
+ s/
+DESCRIPTION:North America's largest roofing and exteriors expo\, co-locate
+ d with the NRCA annual convention at LVCC West Hall. — https://goexpoat
+ las.com/fairs/international-roofing-expo-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

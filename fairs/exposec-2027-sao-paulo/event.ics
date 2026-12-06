@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:exposec-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Exposec 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/exposec-2027-sao-paulo/
+DESCRIPTION:Latin America's largest electronic security and safety technol
+ ogy fair\, held every year in São Paulo. — https://goexpoatlas.com/fai
+ rs/exposec-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

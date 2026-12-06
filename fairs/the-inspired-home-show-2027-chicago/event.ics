@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-inspired-home-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:The Inspired Home Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/the-inspired-home-show-2027-chicago/
+DESCRIPTION:North America's largest housewares trade show\, run by the Int
+ ernational Housewares Association and drawing retail buyers from more tha
+ n 100 countries. — https://goexpoatlas.com/fairs/the-inspired-home-show
+ -2027-chicago/
+END:VEVENT
+END:VCALENDAR

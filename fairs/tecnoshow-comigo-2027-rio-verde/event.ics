@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tecnoshow-comigo-2027-rio-verde@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tecnoshow Comigo 2027
+LOCATION:Rio Verde\, Brazil
+URL:https://goexpoatlas.com/fairs/tecnoshow-comigo-2027-rio-verde/
+DESCRIPTION:The largest farm-technology fair in Brazil's Centre-West\, org
+ anised by the COMIGO cooperative in Rio Verde\, Goiás. — https://goexp
+ oatlas.com/fairs/tecnoshow-comigo-2027-rio-verde/
+END:VEVENT
+END:VCALENDAR

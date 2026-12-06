@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:md-and-m-west-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:MD&M West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/md-and-m-west-2027-anaheim/
+DESCRIPTION:The largest US West Coast event for medical device design and 
+ manufacturing\, with the MedTech Conference and hands-on workshops. — h
+ ttps://goexpoatlas.com/fairs/md-and-m-west-2027-anaheim/
+END:VEVENT
+END:VCALENDAR

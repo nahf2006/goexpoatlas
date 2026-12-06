@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dtech-2027-distributech-international-atlanta@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:DTECH 2027 (DISTRIBUTECH International)
+LOCATION:Georgia World Congress Center\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/dtech-2027-distributech-international-at
+ lanta/
+DESCRIPTION:North America's leading event for electric transmission and di
+ stribution and grid-modernization technology. — https://goexpoatlas.com
+ /fairs/dtech-2027-distributech-international-atlanta/
+END:VEVENT
+END:VCALENDAR

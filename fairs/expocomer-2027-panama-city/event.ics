@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expocomer-2027-panama-city@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:EXPOCOMER 2027
+LOCATION:Panama Convention Center\, Amador\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/expocomer-2027-panama-city/
+DESCRIPTION:Panama's flagship international trade fair run by the CCIAP\, 
+ held in 2027 as part of a block of four co-located shows at the Amador co
+ nvention center. — https://goexpoatlas.com/fairs/expocomer-2027-panama-
+ city/
+END:VEVENT
+END:VCALENDAR

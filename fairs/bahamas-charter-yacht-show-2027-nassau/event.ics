@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bahamas-charter-yacht-show-2027-nassau@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270301
+SUMMARY:Bahamas Charter Yacht Show 2027
+LOCATION:Nassau\, Bahamas
+URL:https://goexpoatlas.com/fairs/bahamas-charter-yacht-show-2027-nassau/
+DESCRIPTION:A trade-only charter yacht show in Nassau and Paradise Island 
+ for charter brokers and crews\, closed to the general public. — https:/
+ /goexpoatlas.com/fairs/bahamas-charter-yacht-show-2027-nassau/
+END:VEVENT
+END:VCALENDAR

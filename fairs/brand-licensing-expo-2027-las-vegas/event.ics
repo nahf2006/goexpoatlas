@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:brand-licensing-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brand Licensing Expo 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/brand-licensing-expo-2027-las-vegas/
+DESCRIPTION:The world's largest brand licensing event\, where IP owners me
+ et manufacturers and retailers at Mandalay Bay\, Las Vegas. — https://g
+ oexpoatlas.com/fairs/brand-licensing-expo-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

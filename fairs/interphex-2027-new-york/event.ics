@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interphex-2027-new-york@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:INTERPHEX 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/interphex-2027-new-york/
+DESCRIPTION:A leading pharma and biotech manufacturing expo at the Javits 
+ Center in New York\, covering bioprocessing\, cleanrooms and contract pac
+ kaging. — https://goexpoatlas.com/fairs/interphex-2027-new-york/
+END:VEVENT
+END:VCALENDAR

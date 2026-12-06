@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:suriname-energy-oil-and-gas-summit-and-exhibition-seogs-2027-paramarib
+ o@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:Suriname Energy\, Oil & Gas Summit & Exhibition (SEOGS) 2027
+LOCATION:Roeli's Event Venue\, Paramaribo\, Suriname
+URL:https://goexpoatlas.com/fairs/suriname-energy-oil-and-gas-summit-and-e
+ xhibition-seogs-2027-paramaribo/
+DESCRIPTION:Suriname's energy\, oil and gas summit and exhibition in Param
+ aribo\, bringing operators and suppliers together around the country's fi
+ rst offshore production and LNG projects. — https://goexpoatlas.com/fai
+ rs/suriname-energy-oil-and-gas-summit-and-exhibition-seogs-2027-paramarib
+ o/
+END:VEVENT
+END:VCALENDAR

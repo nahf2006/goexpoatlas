@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expodireto-cotrijal-2027-nao-me-toque@goexpoatlas.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:Expodireto Cotrijal 2027
+LOCATION:Não-Me-Toque\, Brazil
+URL:https://goexpoatlas.com/fairs/expodireto-cotrijal-2027-nao-me-toque/
+DESCRIPTION:Major open-field agribusiness fair run by the Cotrijal coopera
+ tive in Não-Me-Toque\, Rio Grande do Sul\, with a new machinery area in 
+ 2027. — https://goexpoatlas.com/fairs/expodireto-cotrijal-2027-nao-me-t
+ oque/
+END:VEVENT
+END:VCALENDAR

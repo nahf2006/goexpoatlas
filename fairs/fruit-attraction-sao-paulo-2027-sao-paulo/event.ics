@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fruit-attraction-sao-paulo-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Fruit Attraction São Paulo 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fruit-attraction-sao-paulo-2027-sao-paul
+ o/
+DESCRIPTION:Trade fair for the fresh fruit and vegetable sector in the Sou
+ thern Hemisphere\, moving to Distrito Anhembi for its 4th edition. — ht
+ tps://goexpoatlas.com/fairs/fruit-attraction-sao-paulo-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:t-and-t-energy-conference-2027-port-of-spain@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:T&T Energy Conference 2027
+LOCATION:Hyatt Regency Trinidad\, Port of Spain\, Trinidad & Tobago
+URL:https://goexpoatlas.com/fairs/t-and-t-energy-conference-2027-port-of-s
+ pain/
+DESCRIPTION:The Energy Chamber's annual conference and tradeshow\, whose 2
+ 027 theme is maximising value from every molecule across the energy value
+  chain. — https://goexpoatlas.com/fairs/t-and-t-energy-conference-2027-
+ port-of-spain/
+END:VEVENT
+END:VCALENDAR

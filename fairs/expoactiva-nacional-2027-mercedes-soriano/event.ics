@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoactiva-nacional-2027-mercedes-soriano@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:Expoactiva Nacional 2027
+LOCATION:Mercedes (Soriano)\, Uruguay
+URL:https://goexpoatlas.com/fairs/expoactiva-nacional-2027-mercedes-sorian
+ o/
+DESCRIPTION:Uruguay's largest open-field agribusiness show\, run by the So
+ riano Rural Association\, with live machinery and harvest demonstrations 
+ on a site off Route 2 near Mercedes. — https://goexpoatlas.com/fairs/ex
+ poactiva-nacional-2027-mercedes-soriano/
+END:VEVENT
+END:VCALENDAR

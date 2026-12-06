@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intertraffic-americas-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Intertraffic Americas 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/intertraffic-americas-2027-mexico-city/
+DESCRIPTION:Latin American trade show for traffic technology\, mobility an
+ d road infrastructure\, run by RAI Amsterdam in Mexico City. — https://
+ goexpoatlas.com/fairs/intertraffic-americas-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR
