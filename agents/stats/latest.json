@@ -1,8 +1,107 @@
 {
- "for_day": "2026-12-05",
- "fetched_at_utc": "2026-12-05T22:13:37Z",
+ "for_day": "2026-12-06",
+ "fetched_at_utc": "2026-12-06T21:47:01Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-06",
+   "views": 40,
+   "visitors": 36,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 23,
+     "views": 24
+    },
+    {
+     "country": "CN",
+     "visitors": 4,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "NL",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "TR",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "CA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/industry/health-and-medicine/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/mactech-2026-cairo/",
+     "views": 2
+    },
+    {
+     "path": "/country/tt/",
+     "views": 2
+    },
+    {
+     "path": "/country/cr/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/osaka-motorcycle-show-2027-osaka/",
+     "views": 1
+    },
+    {
+     "path": "/country/pa/",
+     "views": 1
+    },
+    {
+     "path": "/country/uy/",
+     "views": 1
+    },
+    {
+     "path": "/industry/books/",
+     "views": 1
+    },
+    {
+     "path": "/city/cai/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 29
+    },
+    {
+     "source": "google.com",
+     "visitors": 4
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 4
+    }
+   ],
+   "total_all_time": 1119
+  },
+  "day_before": {
    "day": "2026-12-05",
    "views": 149,
    "visitors": 140,
@@ -94,136 +193,36 @@
      "visitors": 3
     }
    ],
-   "total_all_time": 1084
-  },
-  "day_before": {
-   "day": "2026-12-04",
-   "views": 152,
-   "visitors": 130,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 122,
-     "views": 126
-    },
-    {
-     "country": "IN",
-     "visitors": 2,
-     "views": 3
-    },
-    {
-     "country": "AE",
-     "visitors": 2,
-     "views": 2
-    },
-    {
-     "country": "SA",
-     "visitors": 1,
-     "views": 17
-    },
-    {
-     "country": "DZ",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "ES",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "PK",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/",
-     "views": 8
-    },
-    {
-     "path": "/#c-sa-ruh",
-     "views": 4
-    },
-    {
-     "path": "/#c-sa",
-     "views": 3
-    },
-    {
-     "path": "/#f-saudi-stitch-and-tex-2026-riyadh",
-     "views": 3
-    },
-    {
-     "path": "/city/scl/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/woodtech-and-mebelexpo-uzbekistan-2027-tashkent/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/warsaw-food-expo-2027-warsaw/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/semicon-taiwan-2027-taipei/",
-     "views": 2
-    },
-    {
-     "path": "/city/kin/",
-     "views": 2
-    },
-    {
-     "path": "/country/iq/",
-     "views": 2
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 123
-    },
-    {
-     "source": "google.com",
-     "visitors": 8
-    }
-   ],
-   "total_all_time": 1084
+   "total_all_time": 1119
   },
   "today_so_far": {
-   "day": "2026-12-06",
-   "views": 3,
-   "visitors": 3,
+   "day": "2026-12-07",
+   "views": 2,
+   "visitors": 2,
    "countries": [
     {
-     "country": "NL",
+     "country": "US",
      "visitors": 2,
      "views": 2
-    },
-    {
-     "country": "US",
-     "visitors": 1,
-     "views": 1
     }
    ],
    "pages": [
     {
-     "path": "/",
-     "views": 2
+     "path": "/fairs/foire-du-livre-de-bruxelles-2027-brussels/",
+     "views": 1
     },
     {
-     "path": "/fairs/ai-cyprus-expo-2027-limassol/",
+     "path": "/fairs/livestock-future-expo-and-conference-2027-riyadh/",
      "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 3
+     "visitors": 2
     }
    ],
-   "total_all_time": 1084
+   "total_all_time": 1119
   }
  }
 }
