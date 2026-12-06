@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sonex-2027-solar-near-east-exhibition-amman@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:SONEX 2027 – Solar Near East Exhibition
+LOCATION:Jordan International Exhibition Center (JIEC)\, Amman\, Jordan
+URL:https://goexpoatlas.com/fairs/sonex-2027-solar-near-east-exhibition-am
+ man/
+DESCRIPTION:Amman's specialist solar-energy exhibition\, held alongside JI
+ MEX at the Jordan International Exhibition Center. — https://goexpoatla
+ s.com/fairs/sonex-2027-solar-near-east-exhibition-amman/
+END:VEVENT
+END:VCALENDAR

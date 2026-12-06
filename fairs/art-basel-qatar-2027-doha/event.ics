@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-basel-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:Art Basel Qatar 2027
+LOCATION:Msheireb Downtown Doha (M7 & Doha Design District)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/art-basel-qatar-2027-doha/
+DESCRIPTION:Second edition of Art Basel Qatar in Msheireb Downtown Doha\, 
+ with 82 galleries from 37 countries each presenting a single artist. — 
+ https://goexpoatlas.com/fairs/art-basel-qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

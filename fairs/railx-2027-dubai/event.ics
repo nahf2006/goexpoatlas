@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:railx-2027-dubai@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:RailX 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/railx-2027-dubai/
+DESCRIPTION:Inaugural RailX conference and exhibition\, organised by Dubai
+  RTA to showcase rail\, metro and mobility technologies at DWTC. — http
+ s://goexpoatlas.com/fairs/railx-2027-dubai/
+END:VEVENT
+END:VCALENDAR

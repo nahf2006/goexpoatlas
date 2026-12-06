@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afro-plast-2027-cairo@goexpoatlas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270113
+SUMMARY:Afro Plast 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/afro-plast-2027-cairo/
+DESCRIPTION:African trade show for the plastics and rubber industry\, link
+ ing machinery\, raw-material and mould suppliers with manufacturers from 
+ Africa and the Middle East. — https://goexpoatlas.com/fairs/afro-plast-
+ 2027-cairo/
+END:VEVENT
+END:VCALENDAR

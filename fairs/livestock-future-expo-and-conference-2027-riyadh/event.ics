@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:livestock-future-expo-and-conference-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+SUMMARY:Livestock Future Expo & Conference 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/livestock-future-expo-and-conference-202
+ 7-riyadh/
+DESCRIPTION:Riyadh exhibition and conference for the livestock sector\, fr
+ om feed and veterinary health to farm technology\, held alongside SIMEC. 
+ — https://goexpoatlas.com/fairs/livestock-future-expo-and-conference-20
+ 27-riyadh/
+END:VEVENT
+END:VCALENDAR

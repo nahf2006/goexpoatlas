@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:imtm-2027-international-mediterranean-tourism-market-tel-aviv@goexpoat
+ las.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:IMTM 2027 – International Mediterranean Tourism Market
+LOCATION:Expo Tel Aviv (Israel Trade Fairs & Convention Center)\, Tel Aviv
+ \, Israel
+URL:https://goexpoatlas.com/fairs/imtm-2027-international-mediterranean-to
+ urism-market-tel-aviv/
+DESCRIPTION:Israel's main travel-trade fair\, gathering national tourism b
+ oards\, hotels\, airlines\, cruise lines and travel agents at Expo Tel Av
+ iv. — https://goexpoatlas.com/fairs/imtm-2027-international-mediterrane
+ an-tourism-market-tel-aviv/
+END:VEVENT
+END:VCALENDAR

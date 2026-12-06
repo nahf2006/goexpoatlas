@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agri-expo-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270202
+SUMMARY:Agri Expo Egypt 2027
+LOCATION:Cairo International Convention & Exhibition Centre\, Cairo\, Egyp
+ t
+URL:https://goexpoatlas.com/fairs/agri-expo-egypt-2027-cairo/
+DESCRIPTION:12th International Exhibition & Conference for Agricultural Su
+ pplies in Cairo\, focused on farm inputs\, irrigation and mechanisation. 
+ — https://goexpoatlas.com/fairs/agri-expo-egypt-2027-cairo/
+END:VEVENT
+END:VCALENDAR

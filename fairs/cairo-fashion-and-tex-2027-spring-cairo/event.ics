@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cairo-fashion-and-tex-2027-spring-cairo@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Cairo Fashion & Tex 2027 (Spring)
+LOCATION:Cairo International Convention & Exhibition Centre\, Cairo\, Egyp
+ t
+URL:https://goexpoatlas.com/fairs/cairo-fashion-and-tex-2027-spring-cairo/
+DESCRIPTION:Spring edition of Cairo's international fashion and textile fa
+ ir\, linking Egyptian garment and fabric makers with regional and interna
+ tional buyers. — https://goexpoatlas.com/fairs/cairo-fashion-and-tex-20
+ 27-spring-cairo/
+END:VEVENT
+END:VCALENDAR

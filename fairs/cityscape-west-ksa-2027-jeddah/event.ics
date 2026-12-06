@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cityscape-west-ksa-2027-jeddah@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Cityscape West KSA 2027
+LOCATION:Jeddah Superdome\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/cityscape-west-ksa-2027-jeddah/
+DESCRIPTION:First western-region edition of Cityscape\, linking developers
+  and investors with real estate opportunities in Jeddah\, Makkah and Madi
+ nah. — https://goexpoatlas.com/fairs/cityscape-west-ksa-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

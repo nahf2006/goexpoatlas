@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:achema-middle-east-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271011T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271014
+SUMMARY:ACHEMA Middle East 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/achema-middle-east-2027-riyadh/
+DESCRIPTION:Debut Middle East edition of ACHEMA for chemical\, pharma and 
+ process-industry technology\, under the patronage of Saudi Arabia's Minis
+ try of Industry and Mineral Resources. — https://goexpoatlas.com/fairs/
+ achema-middle-east-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

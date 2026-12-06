@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:windoorex-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Windoorex Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/windoorex-egypt-2027-cairo/
+DESCRIPTION:17th international exhibition for windows\, doors\, glass\, al
+ uminium and facade systems in Cairo\, aimed at contractors\, architects a
+ nd fabricators. — https://goexpoatlas.com/fairs/windoorex-egypt-2027-ca
+ iro/
+END:VEVENT
+END:VCALENDAR

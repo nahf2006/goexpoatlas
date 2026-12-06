@@ -4,16 +4,16 @@ PRODID:-//Expo Atlas//goexpoatlas.com//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:morocco-fashion-style-and-tex-2027-casablanca@goexpoatlas.com
+UID:morocco-fashion-style-and-tex-2027-el-jadida@goexpoatlas.com
 DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 SUMMARY:Morocco Fashion Style & Tex 2027
-LOCATION:Foire Internationale de Casablanca (OFEC)\, Casablanca\, Morocco
-URL:https://goexpoatlas.com/fairs/morocco-fashion-style-and-tex-2027-casab
- lanca/
+LOCATION:Parc d'Exposition Mohammed VI\, El Jadida\, El Jadida\, Morocco
+URL:https://goexpoatlas.com/fairs/morocco-fashion-style-and-tex-2027-el-ja
+ dida/
 DESCRIPTION:International textile\, fashion and accessories fair connectin
  g manufacturers with buyers. — https://goexpoatlas.com/fairs/morocco-fa
- shion-style-and-tex-2027-casablanca/
+ shion-style-and-tex-2027-el-jadida/
 END:VEVENT
 END:VCALENDAR
