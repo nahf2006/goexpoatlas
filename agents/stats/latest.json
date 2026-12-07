@@ -1,8 +1,107 @@
 {
- "for_day": "2026-12-06",
- "fetched_at_utc": "2026-12-06T22:15:37Z",
+ "for_day": "2026-12-07",
+ "fetched_at_utc": "2026-12-07T21:57:56Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-07",
+   "views": 56,
+   "visitors": 26,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 16,
+     "views": 17
+    },
+    {
+     "country": "EG",
+     "visitors": 3,
+     "views": 5
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 18
+    },
+    {
+     "country": "LY",
+     "visitors": 2,
+     "views": 5
+    },
+    {
+     "country": "TN",
+     "visitors": 1,
+     "views": 9
+    },
+    {
+     "country": "CN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/books/",
+     "views": 9
+    },
+    {
+     "path": "/fairs/cairo-international-book-fair-2027-cairo/",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 4
+    },
+    {
+     "path": "/fairs/livestock-future-expo-and-conference-2027-riyadh/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/festival-du-livre-de-paris-2027-paris/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/bologna-children-s-book-fair-2027-bologna/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/surf-expo-january-2027-orlando/",
+     "views": 1
+    },
+    {
+     "path": "/#f-christmas-days-2026-bratislava",
+     "views": 1
+    },
+    {
+     "path": "/fairs/worldfood-istanbul-2026-istanbul/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/expodireto-cotrijal-2027-nao-me-toque/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 22
+    },
+    {
+     "source": "google.com",
+     "visitors": 7
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1141
+  },
+  "day_before": {
    "day": "2026-12-06",
    "views": 40,
    "visitors": 36,
@@ -99,138 +198,32 @@
      "visitors": 4
     }
    ],
-   "total_all_time": 1121
+   "total_all_time": 1141
   },
-  "day_before": {
-   "day": "2026-12-05",
-   "views": 149,
-   "visitors": 140,
+  "today_so_far": {
+   "day": "2026-12-08",
+   "views": 1,
+   "visitors": 1,
    "countries": [
-    {
-     "country": "US",
-     "visitors": 133,
-     "views": 135
-    },
-    {
-     "country": "CN",
-     "visitors": 3,
-     "views": 3
-    },
     {
      "country": "SA",
      "visitors": 1,
-     "views": 6
-    },
-    {
-     "country": "EG",
-     "visitors": 1,
-     "views": 3
-    },
-    {
-     "country": "BR",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "CA",
-     "visitors": 1,
      "views": 1
     }
    ],
    "pages": [
     {
-     "path": "/",
-     "views": 4
-    },
-    {
-     "path": "/fairs/tourism-and-travel-expo-2027-chisinau/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/moldenergy-2027-chisinau/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/paperworld-middle-east-2027-dubai/",
-     "views": 2
-    },
-    {
-     "path": "/city/kiv/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/premiere-vision-paris-january-2027-paris/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/grains-africa-2027-dar-es-salaam/",
-     "views": 2
-    },
-    {
-     "path": "/city/tll/",
-     "views": 2
-    },
-    {
-     "path": "/city/aga/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/who-s-next-paris-january-2027-paris/",
-     "views": 2
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 124
-    },
-    {
-     "source": "google.com",
-     "visitors": 14
-    },
-    {
-     "source": "m.baidu.com",
-     "visitors": 3
-    }
-   ],
-   "total_all_time": 1121
-  },
-  "today_so_far": {
-   "day": "2026-12-07",
-   "views": 4,
-   "visitors": 4,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 4,
-     "views": 4
-    }
-   ],
-   "pages": [
-    {
-     "path": "/fairs/expodireto-cotrijal-2027-nao-me-toque/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/foire-du-livre-de-bruxelles-2027-brussels/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/livestock-future-expo-and-conference-2027-riyadh/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/cairo-international-book-fair-2027-cairo/",
+     "path": "/industry/books/",
      "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 4
+     "visitors": 1
     }
    ],
-   "total_all_time": 1121
+   "total_all_time": 1141
   }
  }
 }

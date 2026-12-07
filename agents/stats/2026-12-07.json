@@ -1,0 +1,229 @@
+{
+ "for_day": "2026-12-07",
+ "fetched_at_utc": "2026-12-07T21:57:56Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-07",
+   "views": 56,
+   "visitors": 26,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 16,
+     "views": 17
+    },
+    {
+     "country": "EG",
+     "visitors": 3,
+     "views": 5
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 18
+    },
+    {
+     "country": "LY",
+     "visitors": 2,
+     "views": 5
+    },
+    {
+     "country": "TN",
+     "visitors": 1,
+     "views": 9
+    },
+    {
+     "country": "CN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/books/",
+     "views": 9
+    },
+    {
+     "path": "/fairs/cairo-international-book-fair-2027-cairo/",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 4
+    },
+    {
+     "path": "/fairs/livestock-future-expo-and-conference-2027-riyadh/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/festival-du-livre-de-paris-2027-paris/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/bologna-children-s-book-fair-2027-bologna/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/surf-expo-january-2027-orlando/",
+     "views": 1
+    },
+    {
+     "path": "/#f-christmas-days-2026-bratislava",
+     "views": 1
+    },
+    {
+     "path": "/fairs/worldfood-istanbul-2026-istanbul/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/expodireto-cotrijal-2027-nao-me-toque/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 22
+    },
+    {
+     "source": "google.com",
+     "visitors": 7
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1141
+  },
+  "day_before": {
+   "day": "2026-12-06",
+   "views": 40,
+   "visitors": 36,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 23,
+     "views": 24
+    },
+    {
+     "country": "CN",
+     "visitors": 4,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "NL",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "TR",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "CA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/industry/health-and-medicine/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/mactech-2026-cairo/",
+     "views": 2
+    },
+    {
+     "path": "/country/tt/",
+     "views": 2
+    },
+    {
+     "path": "/country/cr/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/osaka-motorcycle-show-2027-osaka/",
+     "views": 1
+    },
+    {
+     "path": "/country/pa/",
+     "views": 1
+    },
+    {
+     "path": "/country/uy/",
+     "views": 1
+    },
+    {
+     "path": "/industry/books/",
+     "views": 1
+    },
+    {
+     "path": "/city/cai/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 29
+    },
+    {
+     "source": "google.com",
+     "visitors": 4
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 4
+    }
+   ],
+   "total_all_time": 1141
+  },
+  "today_so_far": {
+   "day": "2026-12-08",
+   "views": 1,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/books/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1141
+  }
+ }
+}
