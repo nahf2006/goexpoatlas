@@ -1,6 +1,6 @@
 {
  "for_day": "2026-12-07",
- "fetched_at_utc": "2026-12-07T21:57:56Z",
+ "fetched_at_utc": "2026-12-07T22:28:58Z",
  "stats": {
   "yesterday": {
    "day": "2026-12-07",
@@ -99,7 +99,7 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1141
+   "total_all_time": 1142
   },
   "day_before": {
    "day": "2026-12-06",
@@ -198,15 +198,20 @@
      "visitors": 4
     }
    ],
-   "total_all_time": 1141
+   "total_all_time": 1142
   },
   "today_so_far": {
    "day": "2026-12-08",
-   "views": 1,
-   "visitors": 1,
+   "views": 2,
+   "visitors": 2,
    "countries": [
     {
      "country": "SA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "US",
      "visitors": 1,
      "views": 1
     }
@@ -215,15 +220,19 @@
     {
      "path": "/industry/books/",
      "views": 1
+    },
+    {
+     "path": "/fairs/composite-and-non-metallic-expo-2026-dammam/",
+     "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 1
+     "visitors": 2
     }
    ],
-   "total_all_time": 1141
+   "total_all_time": 1142
   }
  }
 }
