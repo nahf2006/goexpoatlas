@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lisbon-food-affair-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:Lisbon Food Affair 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/lisbon-food-affair-2027-lisbon/
+DESCRIPTION:Trade-only food\, beverage and Horeca fair at FIL Lisbon with 
+ a hosted-buyers programme. Exhibitors come from Spain\, Italy\, Egypt and
+  other countries. — https://goexpoatlas.com/fairs/lisbon-food-affair-20
+ 27-lisbon/
+END:VEVENT
+END:VCALENDAR

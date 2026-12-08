@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:genera-2027-madrid@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Genera 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/genera-2027-madrid/
+DESCRIPTION:Madrid's international energy and environment fair for renewab
+ le and efficiency solutions. It runs within IFEMA's International Electri
+ fication and Decarbonisation Week. — https://goexpoatlas.com/fairs/gene
+ ra-2027-madrid/
+END:VEVENT
+END:VCALENDAR

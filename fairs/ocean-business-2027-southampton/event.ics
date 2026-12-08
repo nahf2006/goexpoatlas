@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ocean-business-2027-southampton@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Ocean Business 2027
+LOCATION:National Oceanography Centre\, Southampton\, Southampton\, United
+  Kingdom
+URL:https://goexpoatlas.com/fairs/ocean-business-2027-southampton/
+DESCRIPTION:Biennial international ocean-technology exhibition at the Nati
+ onal Oceanography Centre in Southampton. It features live on-water and ve
+ ssel demonstrations. — https://goexpoatlas.com/fairs/ocean-business-202
+ 7-southampton/
+END:VEVENT
+END:VCALENDAR

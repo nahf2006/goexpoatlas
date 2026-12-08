@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:marmomac-2027-verona@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271002
+SUMMARY:Marmomac 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/marmomac-2027-verona/
+DESCRIPTION:The leading international fair for natural stone and stone-pro
+ cessing technology in Verona. It brings together quarries\, machinery mak
+ ers and architects. — https://goexpoatlas.com/fairs/marmomac-2027-veron
+ a/
+END:VEVENT
+END:VCALENDAR

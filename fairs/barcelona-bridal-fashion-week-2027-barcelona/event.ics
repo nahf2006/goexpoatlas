@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:barcelona-bridal-fashion-week-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270419
+SUMMARY:Barcelona Bridal Fashion Week 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-bridal-fashion-week-2027-barce
+ lona/
+DESCRIPTION:International bridal fashion week in Barcelona pairing catwalk
+  shows with a trade fair for designers and buyers. Two show days are foll
+ owed by three trade days at Montjuïc. — https://goexpoatlas.com/fairs/
+ barcelona-bridal-fashion-week-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

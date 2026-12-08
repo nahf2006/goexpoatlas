@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ptsb-ideal-home-show-spring-2027-dublin@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:PTSB Ideal Home Show Spring 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/ptsb-ideal-home-show-spring-2027-dublin/
+DESCRIPTION:Ireland's largest home show\, held at RDS Simmonscourt in Dubl
+ in. It showcases interiors\, renovation\, home-energy and garden solution
+ s. — https://goexpoatlas.com/fairs/ptsb-ideal-home-show-spring-2027-dub
+ lin/
+END:VEVENT
+END:VCALENDAR

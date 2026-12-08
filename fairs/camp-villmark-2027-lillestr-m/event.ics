@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:camp-villmark-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Camp Villmark 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/camp-villmark-2027-lillestr-m/
+DESCRIPTION:Consumer show in Lillestrøm for lovers of nature and outdoor 
+ life. It features camping\, hunting\, fishing and trekking gear with hand
+ s-on activities. — https://goexpoatlas.com/fairs/camp-villmark-2027-lil
+ lestr-m/
+END:VEVENT
+END:VCALENDAR

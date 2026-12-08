@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:barcelona-building-construmat-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Barcelona Building Construmat 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-building-construmat-2027-barce
+ lona/
+DESCRIPTION:Barcelona's main construction trade show\, focused on innovati
+ on\, sustainability and digitalisation. The 2027 edition expands to two h
+ alls at Gran Via. — https://goexpoatlas.com/fairs/barcelona-building-co
+ nstrumat-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

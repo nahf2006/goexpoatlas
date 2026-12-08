@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interzum-2027-cologne@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:interzum 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/interzum-2027-cologne/
+DESCRIPTION:The leading biennial supplier fair for furniture production an
+ d interior design\, held in Cologne. It showcases the components\, materi
+ als and fittings used to make furniture. — https://goexpoatlas.com/fair
+ s/interzum-2027-cologne/
+END:VEVENT
+END:VCALENDAR

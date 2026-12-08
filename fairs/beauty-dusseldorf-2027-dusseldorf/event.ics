@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-dusseldorf-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:BEAUTY DÜSSELDORF 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/beauty-dusseldorf-2027-dusseldorf/
+DESCRIPTION:Trade fair in Düsseldorf for beauty\, cosmetics and spa profe
+ ssionals. It runs alongside TOP HAIR for hairdressing. — https://goexpo
+ atlas.com/fairs/beauty-dusseldorf-2027-dusseldorf/
+END:VEVENT
+END:VCALENDAR

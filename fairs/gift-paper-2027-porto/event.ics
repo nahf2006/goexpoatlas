@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gift-paper-2027-porto@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:Gift Paper 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/gift-paper-2027-porto/
+DESCRIPTION:International trade fair for stationery and gifts at Exponor n
+ ear Porto. It targets manufacturers\, distributors\, importers and retail
+ ers in the sector. — https://goexpoatlas.com/fairs/gift-paper-2027-port
+ o/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nauticampo-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nauticampo 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/nauticampo-2027-lisbon/
+DESCRIPTION:Public show for boats\, water sports\, camping and caravans at
+  FIL Lisbon. It brings outdoor-leisure and active-tourism exhibitors to f
+ amilies. — https://goexpoatlas.com/fairs/nauticampo-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

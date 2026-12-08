@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-gourmets-2027-madrid@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Salón Gourmets 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/salon-gourmets-2027-madrid/
+DESCRIPTION:Annual Madrid fair for premium food and drink that connects pr
+ oducers with distributors and professional buyers. The 2027 show is its 4
+ 0th edition. — https://goexpoatlas.com/fairs/salon-gourmets-2027-madrid
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sectech-norway-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Sectech Norway 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/sectech-norway-2027-lillestr-m/
+DESCRIPTION:Trade show for security technology aimed at the Norwegian mark
+ et. Manufacturers and distributors meet end users and installers\, with a
+ n open seminar stage. — https://goexpoatlas.com/fairs/sectech-norway-20
+ 27-lillestr-m/
+END:VEVENT
+END:VCALENDAR

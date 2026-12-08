@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hagemessen-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:Hagemessen 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/hagemessen-2027-lillestr-m/
+DESCRIPTION:Norway's big garden festival for anyone planning gardens and o
+ utdoor spaces. Nurseries and suppliers present plants\, greenhouses and l
+ andscaping ideas. — https://goexpoatlas.com/fairs/hagemessen-2027-lille
+ str-m/
+END:VEVENT
+END:VCALENDAR

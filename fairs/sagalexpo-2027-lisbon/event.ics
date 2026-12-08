@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sagalexpo-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Sagalexpo 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/sagalexpo-2027-lisbon/
+DESCRIPTION:Export fair for Portuguese food and drink that brings importer
+ s\, distributors and international buyers to Lisbon. It covers olive oil\
+ , wine\, dairy\, fish and packaging. — https://goexpoatlas.com/fairs/sa
+ galexpo-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

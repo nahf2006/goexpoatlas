@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:formnext-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:Formnext 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/formnext-2027-frankfurt/
+DESCRIPTION:The leading fair for additive manufacturing and industrial 3D 
+ printing in Frankfurt. It covers the whole process chain from design to p
+ ost-processing. — https://goexpoatlas.com/fairs/formnext-2027-frankfurt
+ /
+END:VEVENT
+END:VCALENDAR

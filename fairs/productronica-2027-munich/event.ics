@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:productronica-2027-munich@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:productronica 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/productronica-2027-munich/
+DESCRIPTION:A leading fair for electronics development and production\, he
+ ld in Munich every two years. It gathers suppliers of manufacturing equip
+ ment\, semiconductors and assembly technology. — https://goexpoatlas.co
+ m/fairs/productronica-2027-munich/
+END:VEVENT
+END:VCALENDAR

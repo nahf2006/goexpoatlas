@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agroteknikk-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:Agroteknikk 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/agroteknikk-2027-lillestr-m/
+DESCRIPTION:Norway's largest agricultural meeting place\, held every three
+  years in Lillestrøm. It shows the latest tractors\, machinery and farm 
+ technology to farmers and suppliers. — https://goexpoatlas.com/fairs/ag
+ roteknikk-2027-lillestr-m/
+END:VEVENT
+END:VCALENDAR
