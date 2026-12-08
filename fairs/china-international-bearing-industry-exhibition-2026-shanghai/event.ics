@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-international-bearing-industry-exhibition-2026-shanghai@goexpoat
+ las.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261213
+SUMMARY:China International Bearing Industry Exhibition 2026
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/china-international-bearing-industry-exh
+ ibition-2026-shanghai/
+DESCRIPTION:20th edition of China's bearing industry show\, organised by t
+ he China Bearing Industry Association\, covering bearings and the special
+ ised equipment used to make them. — https://goexpoatlas.com/fairs/china
+ -international-bearing-industry-exhibition-2026-shanghai/
+END:VEVENT
+END:VCALENDAR

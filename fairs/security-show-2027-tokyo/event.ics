@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:security-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:SECURITY SHOW 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/security-show-2027-tokyo/
+DESCRIPTION:Japan's main security and safety trade show\, run by Nikkei in
+  Tokyo Big Sight's East Hall. — https://goexpoatlas.com/fairs/security-
+ show-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:craft-trend-fair-2026-seoul@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY:Craft Trend Fair 2026
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/craft-trend-fair-2026-seoul/
+DESCRIPTION:Korea's largest contemporary craft fair\, run by the Korea Cra
+ ft & Design Foundation in COEX Hall A with makers\, galleries and worksho
+ ps. — https://goexpoatlas.com/fairs/craft-trend-fair-2026-seoul/
+END:VEVENT
+END:VCALENDAR

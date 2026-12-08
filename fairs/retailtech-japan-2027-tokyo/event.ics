@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:retailtech-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:RETAILTECH JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/retailtech-japan-2027-tokyo/
+DESCRIPTION:Nikkei's retail and distribution IT show at Tokyo Big Sight\, 
+ covering payments and smart-store systems\, held alongside JAPAN SHOP and
+  SECURITY SHOW. — https://goexpoatlas.com/fairs/retailtech-japan-2027-t
+ okyo/
+END:VEVENT
+END:VCALENDAR

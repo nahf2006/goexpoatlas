@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dpes-sign-expo-china-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:DPES Sign Expo China 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/dpes-sign-expo-china-2027-guangzhou/
+DESCRIPTION:DPES Sign Expo China in Guangzhou\, a major show for signage\,
+  digital printing\, LED displays and textile print technology. — https:
+ //goexpoatlas.com/fairs/dpes-sign-expo-china-2027-guangzhou/
+END:VEVENT
+END:VCALENDAR

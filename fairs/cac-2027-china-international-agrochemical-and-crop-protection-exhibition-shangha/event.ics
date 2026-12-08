@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cac-2027-china-international-agrochemical-and-crop-protection-exhibiti
+ on-shangha@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:CAC 2027 – China International Agrochemical & Crop Protection Ex
+ hibition
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/cac-2027-china-international-agrochemica
+ l-and-crop-protection-exhibition-shangha/
+DESCRIPTION:27th edition of the world's largest agrochemical and crop prot
+ ection show\, held at NECC Shanghai. — https://goexpoatlas.com/fairs/ca
+ c-2027-china-international-agrochemical-and-crop-protection-exhibition-sh
+ angha/
+END:VEVENT
+END:VCALENDAR

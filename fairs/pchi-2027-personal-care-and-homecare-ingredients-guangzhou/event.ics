@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pchi-2027-personal-care-and-homecare-ingredients-guangzhou@goexpoatlas
+ .com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:PCHi 2027 – Personal Care and Homecare Ingredients
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/pchi-2027-personal-care-and-homecare-ing
+ redients-guangzhou/
+DESCRIPTION:China's ingredients show for cosmetics\, personal care and hom
+ ecare formulators\, held each February at the Canton Fair Complex in Guan
+ gzhou. — https://goexpoatlas.com/fairs/pchi-2027-personal-care-and-home
+ care-ingredients-guangzhou/
+END:VEVENT
+END:VCALENDAR

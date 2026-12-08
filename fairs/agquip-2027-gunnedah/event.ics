@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agquip-2027-gunnedah@goexpoatlas.com
+DTSTAMP:20270817T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270820
+SUMMARY:AgQuip 2027
+LOCATION:AgQuip Field Days Site\, Gunnedah\, Gunnedah\, Australia
+URL:https://goexpoatlas.com/fairs/agquip-2027-gunnedah/
+DESCRIPTION:One of Australia's largest agricultural field days\, held each
+  August at Gunnedah\, NSW\, showcasing farm machinery and agtech. — htt
+ ps://goexpoatlas.com/fairs/agquip-2027-gunnedah/
+END:VEVENT
+END:VCALENDAR

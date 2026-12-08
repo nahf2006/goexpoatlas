@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:australian-pharmacy-professional-conference-and-trade-exhibition-app-2
+ 027-gold-c@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Australian Pharmacy Professional Conference & Trade Exhibition (AP
+ P) 2027
+LOCATION:Gold Coast Convention and Exhibition Centre\, Gold Coast\, Austra
+ lia
+URL:https://goexpoatlas.com/fairs/australian-pharmacy-professional-confere
+ nce-and-trade-exhibition-app-2027-gold-c/
+DESCRIPTION:Australia's largest annual pharmacy gathering\, pairing a prof
+ essional conference with a trade exhibition of pharmacy suppliers on the 
+ Gold Coast. — https://goexpoatlas.com/fairs/australian-pharmacy-profess
+ ional-conference-and-trade-exhibition-app-2027-gold-c/
+END:VEVENT
+END:VCALENDAR

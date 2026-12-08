@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ijt-2027-international-jewellery-tokyo-chiba@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:IJT 2027 – International Jewellery Tokyo
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/ijt-2027-international-jewellery-tokyo-c
+ hiba/
+DESCRIPTION:Japan's largest jewellery trade show\, held at Makuhari Messe 
+ and drawing buyers from Japan and across Asia. — https://goexpoatlas.co
+ m/fairs/ijt-2027-international-jewellery-tokyo-chiba/
+END:VEVENT
+END:VCALENDAR

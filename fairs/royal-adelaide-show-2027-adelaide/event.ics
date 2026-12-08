@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:royal-adelaide-show-2027-adelaide@goexpoatlas.com
+DTSTAMP:20270904T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270913
+SUMMARY:Royal Adelaide Show 2027
+LOCATION:Adelaide Showground\, Adelaide\, Australia
+URL:https://goexpoatlas.com/fairs/royal-adelaide-show-2027-adelaide/
+DESCRIPTION:South Australia's largest annual event\, nine days at the Adel
+ aide Showground with livestock and horticulture competitions\, food and w
+ ine pavilions and commercial exhibitors. — https://goexpoatlas.com/fair
+ s/royal-adelaide-show-2027-adelaide/
+END:VEVENT
+END:VCALENDAR

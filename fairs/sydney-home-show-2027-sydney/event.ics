@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sydney-home-show-2027-sydney@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Sydney Home Show 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-home-show-2027-sydney/
+DESCRIPTION:Consumer home show at ICC Sydney bringing together hundreds of
+  exhibitors in renovation\, interiors and outdoor living. — https://goe
+ xpoatlas.com/fairs/sydney-home-show-2027-sydney/
+END:VEVENT
+END:VCALENDAR

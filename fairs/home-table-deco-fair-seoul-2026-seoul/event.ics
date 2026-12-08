@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-table-deco-fair-seoul-2026-seoul@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY:Home·Table Deco Fair Seoul 2026
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/home-table-deco-fair-seoul-2026-seoul/
+DESCRIPTION:The winter edition of COEX's home and tableware decor fair\, f
+ ocused on interior styling and holiday-season goods. — https://goexpoat
+ las.com/fairs/home-table-deco-fair-seoul-2026-seoul/
+END:VEVENT
+END:VCALENDAR

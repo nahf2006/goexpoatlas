@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yarn-expo-spring-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Yarn Expo Spring 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/yarn-expo-spring-2027-shanghai/
+DESCRIPTION:Spring yarn and fibre sourcing fair in Shanghai\, held alongsi
+ de Intertextile Shanghai Apparel Fabrics at NECC. — https://goexpoatlas
+ .com/fairs/yarn-expo-spring-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

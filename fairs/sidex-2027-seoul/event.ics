@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sidex-2027-seoul@goexpoatlas.com
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:SIDEX 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/sidex-2027-seoul/
+DESCRIPTION:The Seoul Dental Association's international dental exhibition
+  and congress at COEX\, one of Asia's major dental equipment shows. — h
+ ttps://goexpoatlas.com/fairs/sidex-2027-seoul/
+END:VEVENT
+END:VCALENDAR

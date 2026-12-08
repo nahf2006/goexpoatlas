@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bio-asia-taiwan-exhibition-2027-taipei@goexpoatlas.com
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270801
+SUMMARY:BIO Asia–Taiwan Exhibition 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/bio-asia-taiwan-exhibition-2027-taipei/
+DESCRIPTION:The exhibition of BIO Asia–Taiwan on 4F of Nangang Hall 1\, 
+ gathering pharma\, medtech and digital-health companies with internationa
+ l partnering meetings. — https://goexpoatlas.com/fairs/bio-asia-taiwan-
+ exhibition-2027-taipei/
+END:VEVENT
+END:VCALENDAR

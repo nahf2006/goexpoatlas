@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pata-travel-mart-ptm-2027-macau@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:PATA Travel Mart (PTM) 2027
+LOCATION:Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/pata-travel-mart-ptm-2027-macau/
+DESCRIPTION:PATA's travel trade mart returns to Macao for the first time s
+ ince 2017\, pairing sellers and buyers with an insight forum and the PATA
+  Gold Awards. — https://goexpoatlas.com/fairs/pata-travel-mart-ptm-2027
+ -macau/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:shenzhen-international-furniture-fair-shenzhen-creative-week-2027-shen
+ zhen@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:Shenzhen International Furniture Fair (Shenzhen Creative Week) 202
+ 7
+LOCATION:Shenzhen Convention & Exhibition Center (Futian)\, Shenzhen\, Chi
+ na
+URL:https://goexpoatlas.com/fairs/shenzhen-international-furniture-fair-sh
+ enzhen-creative-week-2027-shenzhen/
+DESCRIPTION:42nd Shenzhen International Furniture Fair\, staged as Shenzhe
+ n Creative Week with a strong focus on original Chinese design brands. 
+ — https://goexpoatlas.com/fairs/shenzhen-international-furniture-fair-s
+ henzhen-creative-week-2027-shenzhen/
+END:VEVENT
+END:VCALENDAR

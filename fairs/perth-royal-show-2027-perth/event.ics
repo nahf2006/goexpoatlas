@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:perth-royal-show-2027-perth@goexpoatlas.com
+DTSTAMP:20270925T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20271003
+SUMMARY:Perth Royal Show 2027
+LOCATION:Claremont Showground\, Perth\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/perth-royal-show-2027-perth/
+DESCRIPTION:Western Australia's annual royal agricultural show\, eight day
+ s at Claremont Showground combining livestock and produce competitions wi
+ th commercial exhibitors and family entertainment. — https://goexpoatla
+ s.com/fairs/perth-royal-show-2027-perth/
+END:VEVENT
+END:VCALENDAR

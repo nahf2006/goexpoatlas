@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosme-week-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:COSME Week TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/cosme-week-tokyo-2027-tokyo/
+DESCRIPTION:Tokyo's cosmetics trade week combining COSME TOKYO\, COSME Tec
+ h\, Cosmetics Marketing Expo and HAIR EXPO\, moved to February for this e
+ dition. — https://goexpoatlas.com/fairs/cosme-week-tokyo-2027-tokyo/
+END:VEVENT
+END:VCALENDAR
