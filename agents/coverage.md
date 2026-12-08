@@ -318,3 +318,17 @@
 - 2026-12-06 | الأمريكتان | do | دُقّق معرض كتاب سانتو دومينغو (أُضيف عدد الزوار) وExpo Ferretera (مطابق). DATE وExpo Cibao 2027 غير معلنين.
 - 2026-12-06 | الأمريكتان | sv | لا يوجد موثّق (لا معرض بتواريخ 2027 معلنة).
 - 2026-12-06 | الأمريكتان | hn | لا يوجد موثّق (Agromercados وExpo Horeca 2027 بمصدر رسمي واحد فقط؛ Cafexpo مجمّعات فقط).
+- 2026-12-09 | أوروبا الغربية والشمالية | es | أُضيف Salón Gourmets وConstrumat وBarcelona Bridal Fashion Week وGenera 2027؛ دُقّق FITUR وISE وICE وIntergift وMadrid Fusión (صحيحة)، وأُثري RAIL Live بمصدر رسمي (Terrapinn)؛ رُفض C&R 2027 (مصدر رسمي واحد)، وCevisama وHábitat وSIMO بلا تواريخ 2027 رسمية، وGlobal Mobility Call التالي 2028.
+- 2026-12-09 | أوروبا الغربية والشمالية | de | أُضيف interzum وproductronica وEXPO REAL وFormnext وBEAUTY DÜSSELDORF 2027؛ دُقّق Christmasworld وGreen Week (صحيحة)؛ رُفض IWA 2027 لتضارب مارس/أبريل، وCARAVAN SALON 2027 مجمّعات فقط، وDOMOTEX التالي 2028.
+- 2026-12-09 | أوروبا الغربية والشمالية | fr | دُقّق Rétromobile وPremière Vision وWho's Next (صحيحة)؛ رُفض EQUIP AUTO 2027 لتعذّر فتح الموقع الرسمي.
+- 2026-12-09 | أوروبا الغربية والشمالية | it | أُضيف Marmomac 2027 (التاريخ الرسمي 28 سبتمبر–1 أكتوبر يتقدّم على المجمّعات)؛ أُثري Arte Fiera بعدد العارضين 201؛ دُقّق Pitti Uomo وVicenzaoro وMilano Home (صحيحة).
+- 2026-12-09 | أوروبا الغربية والشمالية | gb | أُضيف Ocean Business 2027 (ساوثهامبتون)؛ أُثري Destinations بالمنظم؛ دُقّق Toy Fair وTop Drawer وLondon Art Fair (صحيحة)؛ London Wine Fair 2027 مجمّعات فقط.
+- 2026-12-09 | أوروبا الغربية والشمالية | nl | لا جديد غير موجود؛ GreenTech وIBC وHuishoudbeurs موجودة وIntertraffic في السنوات الزوجية.
+- 2026-12-09 | أوروبا الغربية والشمالية | ie | أُضيف PTSB Ideal Home Show Spring 2027 (RDS)؛ دُقّق Showcase Ireland (ساعة 10) وCATEX (مهني)؛ رُفض Irish Running Show لمصدر واحد.
+- 2026-12-09 | أوروبا الغربية والشمالية | mt | لا جديد؛ SiGMA Europe 2027 (3–5 مايو) مؤيد بمصدرين ثانويين مع مجمّع متضارب (نوفمبر) وتعذّر فتح sigma.world، فبقي بلا تغيير.
+- 2026-12-09 | أوروبا الغربية والشمالية | pt | أُضيف Lisbon Food Affair وNauticampo وSagalexpo (لشبونة) وGift Paper (إكسبونور)؛ صُحّح مكان World of Coffee إلى FIL وأُثري Qualifica بمصدر رسمي؛ تأكدت BTL وFuturália.
+- 2026-12-09 | أوروبا الغربية والشمالية | no | أُضيف Agroteknikk وCamp Villmark وHagemessen وSectech Norway 2027 (نوفا سبكتروم)؛ أُثري Nor-Shipping بأرقام 2025 الرسمية وUMAMI Arena بالمنظم؛ Oslo Motor Show وOslo Design Fair بلا تواريخ.
+- 2026-12-09 | أوروبا الغربية والشمالية | mc | لا جديد؛ دُقّق Top Marques (ساعة 10)؛ Luxe Pack وEVER وArt Monte-Carlo 2027 بلا تأكيد رسمي.
+- 2026-12-09 | أوروبا الغربية والشمالية | is | لا يوجد موثّق: IceFish التالي 2028، Mid-Atlantic وSUMAR EXPO 2027 مصدر واحد.
+- 2026-12-09 | أوروبا الغربية والشمالية | ad | لا يوجد موثّق؛ فيرا أندورا 2027 بلا تواريخ.
+- 2026-12-09 | أوروبا الغربية والشمالية | sm | لا يوجد موثّق؛ San Marino Comics وSposi Expo 2027 بلا تواريخ.
