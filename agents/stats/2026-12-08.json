@@ -1,6 +1,6 @@
 {
  "for_day": "2026-12-08",
- "fetched_at_utc": "2026-12-08T21:56:30Z",
+ "fetched_at_utc": "2026-12-08T22:24:28Z",
  "stats": {
   "yesterday": {
    "day": "2026-12-08",
@@ -80,7 +80,7 @@
      "visitors": 2
     }
    ],
-   "total_all_time": 1178
+   "total_all_time": 1179
   },
   "day_before": {
    "day": "2026-12-07",
@@ -179,16 +179,32 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1178
+   "total_all_time": 1179
   },
   "today_so_far": {
    "day": "2026-12-09",
-   "views": 0,
-   "visitors": 0,
-   "countries": [],
-   "pages": [],
-   "sources": [],
-   "total_all_time": 1178
+   "views": 1,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/city/kun/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1179
   }
  }
 }
