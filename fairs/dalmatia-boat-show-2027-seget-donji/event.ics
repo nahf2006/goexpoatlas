@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dalmatia-boat-show-2027-seget-donji@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Dalmatia Boat Show 2027
+LOCATION:Marina Baotić\, Seget Donji\, Seget Donji\, Croatia
+URL:https://goexpoatlas.com/fairs/dalmatia-boat-show-2027-seget-donji/
+DESCRIPTION:Annual in-water boat and yacht show at Marina Baotić near Tro
+ gir in Dalmatia\, presenting vessels from day-boats to luxury yachts. —
+  https://goexpoatlas.com/fairs/dalmatia-boat-show-2027-seget-donji/
+END:VEVENT
+END:VCALENDAR

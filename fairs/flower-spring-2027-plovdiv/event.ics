@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:flower-spring-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270405
+SUMMARY:Flower Spring 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/flower-spring-2027-plovdiv/
+DESCRIPTION:Specialised exhibition of flowers\, ornamental plants and gard
+ en supplies in Plovdiv\, held since 1998 with a focus on floristics\, fru
+ it growing and landscape design. — https://goexpoatlas.com/fairs/flower
+ -spring-2027-plovdiv/
+END:VEVENT
+END:VCALENDAR

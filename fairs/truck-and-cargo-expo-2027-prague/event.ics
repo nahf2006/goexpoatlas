@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:truck-and-cargo-expo-2027-prague@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Truck & Cargo Expo 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/truck-and-cargo-expo-2027-prague/
+DESCRIPTION:Second edition of the biennial Central European truck and logi
+ stics fair in Prague\, aimed at transport and logistics companies in Czec
+ hia and neighbouring countries. — https://goexpoatlas.com/fairs/truck-a
+ nd-cargo-expo-2027-prague/
+END:VEVENT
+END:VCALENDAR

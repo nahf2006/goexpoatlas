@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amberif-spring-2027-gdansk@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:AMBERIF Spring 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/amberif-spring-2027-gdansk/
+DESCRIPTION:An international trade fair for amber\, jewellery and gemstone
+ s held in Gdańsk\, the Baltic amber capital\, aimed at jewellery traders
+  and makers. — https://goexpoatlas.com/fairs/amberif-spring-2027-gdansk
+ /
+END:VEVENT
+END:VCALENDAR

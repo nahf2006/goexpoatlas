@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ief-international-education-fair-tbilisi-2027-tbilisi@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:IEF International Education Fair Tbilisi 2027
+LOCATION:Holiday Inn Tbilisi\, Tbilisi\, Georgia
+URL:https://goexpoatlas.com/fairs/ief-international-education-fair-tbilisi
+ -2027-tbilisi/
+DESCRIPTION:One-day education fair at Holiday Inn Tbilisi where students a
+ nd parents meet foreign university representatives\, part of a spring tou
+ r across several cities. Entry is free with prior registration. — https
+ ://goexpoatlas.com/fairs/ief-international-education-fair-tbilisi-2027-tb
+ ilisi/
+END:VEVENT
+END:VCALENDAR

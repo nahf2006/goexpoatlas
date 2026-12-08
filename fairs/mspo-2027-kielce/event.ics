@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mspo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270831T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:MSPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/mspo-2027-kielce/
+DESCRIPTION:The International Defence Industry Exhibition in Kielce\, the 
+ largest of its kind in Central and Eastern Europe\, drew more than 1\,200
+  exhibitors from 43 countries in 2026. — https://goexpoatlas.com/fairs/
+ mspo-2027-kielce/
+END:VEVENT
+END:VCALENDAR

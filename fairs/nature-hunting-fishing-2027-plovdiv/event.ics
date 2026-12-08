@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nature-hunting-fishing-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270405
+SUMMARY:Nature\, Hunting\, Fishing 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/nature-hunting-fishing-2027-plovdiv/
+DESCRIPTION:30th international nature\, hunting and fishing exhibition in 
+ Plovdiv under the auspices of Bulgaria's agriculture ministry\, held alon
+ gside Flower Spring. — https://goexpoatlas.com/fairs/nature-hunting-fis
+ hing-2027-plovdiv/
+END:VEVENT
+END:VCALENDAR

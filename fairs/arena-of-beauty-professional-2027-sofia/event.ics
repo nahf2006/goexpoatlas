@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arena-of-beauty-professional-2027-sofia@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Arena of Beauty Professional 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/arena-of-beauty-professional-2027-sofia/
+DESCRIPTION:B2B beauty and spa trade expo for industry professionals at In
+ ter Expo Center Sofia. — https://goexpoatlas.com/fairs/arena-of-beauty-
+ professional-2027-sofia/
+END:VEVENT
+END:VCALENDAR

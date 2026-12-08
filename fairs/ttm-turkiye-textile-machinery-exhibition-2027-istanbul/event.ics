@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ttm-turkiye-textile-machinery-exhibition-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270905T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270908
+SUMMARY:TTM Türkiye Textile Machinery Exhibition 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ttm-turkiye-textile-machinery-exhibition
+ -2027-istanbul/
+DESCRIPTION:International textile machinery and technology exhibition at I
+ stanbul Expo Center\, covering spinning\, weaving\, knitting\, dyeing\, f
+ inishing and printing\, for textile and apparel manufacturers. — https:
+ //goexpoatlas.com/fairs/ttm-turkiye-textile-machinery-exhibition-2027-ist
+ anbul/
+END:VEVENT
+END:VCALENDAR

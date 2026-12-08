@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:for-fishing-2027-prague@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:FOR FISHING 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-fishing-2027-prague/
+DESCRIPTION:The Czech Republic's largest fishing fair at PVA EXPO PRAHA\; 
+ one ticket also covers the co-located FOR BOAT boat and water sports fair
+ . — https://goexpoatlas.com/fairs/for-fishing-2027-prague/
+END:VEVENT
+END:VCALENDAR

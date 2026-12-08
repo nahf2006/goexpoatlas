@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:innoprom-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270709
+SUMMARY:INNOPROM 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/innoprom-2027-yekaterinburg/
+DESCRIPTION:Russia's main international industrial trade fair\, held yearl
+ y in Yekaterinburg in the Urals\; its 16th edition featured over 850 exhi
+ biting companies and national pavilions from Asia. — https://goexpoatla
+ s.com/fairs/innoprom-2027-yekaterinburg/
+END:VEVENT
+END:VCALENDAR

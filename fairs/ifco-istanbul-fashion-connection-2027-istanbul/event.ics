@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifco-istanbul-fashion-connection-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:IFCO Istanbul Fashion Connection 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ifco-istanbul-fashion-connection-2027-is
+ tanbul/
+DESCRIPTION:Istanbul's international ready-to-wear trade fair run by the T
+ urkish textile and apparel exporters' unions (İTKİB)\, showcasing Turki
+ sh manufacturers' collections to global buyers\; the February 2026 editio
+ n drew nearly 30\,000 trade visitors across six halls. — https://goexpo
+ atlas.com/fairs/ifco-istanbul-fashion-connection-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

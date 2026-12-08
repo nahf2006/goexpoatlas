@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-industry-week-2027-warsaw@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Warsaw Industry Week 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-industry-week-2027-warsaw/
+DESCRIPTION:A large industrial trade fair at Ptak Warsaw Expo that brings 
+ several specialised shows on machinery\, automation and metalworking toge
+ ther under one roof for three days. — https://goexpoatlas.com/fairs/war
+ saw-industry-week-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

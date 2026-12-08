@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-and-hair-expo-zagreb-2027-zagreb@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Beauty & Hair Expo Zagreb 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/beauty-and-hair-expo-zagreb-2027-zagreb/
+DESCRIPTION:Croatia's largest beauty platform\, a two-day fair at Zagreb F
+ air with workshops and live demonstrations for professionals\, salon owne
+ rs and beauty enthusiasts. — https://goexpoatlas.com/fairs/beauty-and-h
+ air-expo-zagreb-2027-zagreb/
+END:VEVENT
+END:VCALENDAR

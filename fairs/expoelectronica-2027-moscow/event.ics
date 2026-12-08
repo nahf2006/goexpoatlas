@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoelectronica-2027-moscow@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:ExpoElectronica 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/expoelectronica-2027-moscow/
+DESCRIPTION:Moscow's international exhibition of electronic components and
+  production equipment\, co-located with the ExpoCifra IT show and featuri
+ ng many Russian\, Belarusian and Chinese companies. — https://goexpoatl
+ as.com/fairs/expoelectronica-2027-moscow/
+END:VEVENT
+END:VCALENDAR

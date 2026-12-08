@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:texhibition-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Texhibition Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/texhibition-istanbul-2027-istanbul/
+DESCRIPTION:Istanbul's twice-yearly fabric\, denim\, yarn and textile acce
+ ssories fair at Istanbul Expo Center\, aimed at fashion sourcing\; its 10
+ th edition in September 2026 drew over 15\,000 trade visitors. — https:
+ //goexpoatlas.com/fairs/texhibition-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

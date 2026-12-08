@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isk-sodex-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:ISK-SODEX Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/isk-sodex-istanbul-2027-istanbul/
+DESCRIPTION:Türkiye's largest HVAC&R exhibition\, also covering pumps\, v
+ alves\, insulation and water treatment\, held every two years at Istanbul
+  Expo Center by Hannover Messe's Turkish arm. — https://goexpoatlas.com
+ /fairs/isk-sodex-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR
