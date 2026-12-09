@@ -1,0 +1,211 @@
+{
+ "for_day": "2026-12-09",
+ "fetched_at_utc": "2026-12-09T22:11:06Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-09",
+   "views": 76,
+   "visitors": 63,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 59,
+     "views": 61
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 8
+    },
+    {
+     "country": "HK",
+     "visitors": 1,
+     "views": 6
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/country/de/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/gift-paper-2027-porto/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/perth-royal-show-2027-perth/",
+     "views": 2
+    },
+    {
+     "path": "/country/ca/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/karachi-world-book-fair-2026-karachi/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/middle-east-poultry-expo-2027-riyadh/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/home-table-deco-fair-seoul-2026-seoul/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/heimtextil-2027-frankfurt/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/craft-trend-fair-2026-seoul/",
+     "views": 2
+    },
+    {
+     "path": "/city/fra/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 62
+    },
+    {
+     "source": "google.com",
+     "visitors": 3
+    },
+    {
+     "source": "google.com.hk",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1242
+  },
+  "day_before": {
+   "day": "2026-12-08",
+   "views": 40,
+   "visitors": 38,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 35,
+     "views": 35
+    },
+    {
+     "country": "PS",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/city/bsl/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/pittcon-2027-conference-expo-pittsburgh/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/feex-2027-future-energy-expo-and-conference-hanoi/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/royal-canberra-show-2027-canberra/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/middle-east-energy-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/handicrafts-and-artisanal-businesses-expo-2026-dammam/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/saudi-maritime-congress-2026-dammam/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/budma-2027-poznan/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/vietnam-medi-pharm-2027-hanoi/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/windoorex-egypt-2027-cairo/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 37
+    },
+    {
+     "source": "google.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1242
+  },
+  "today_so_far": {
+   "day": "2026-12-10",
+   "views": 7,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 7
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/biofach-2027-nuremberg/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/internorga-2027-hamburg/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/sial-canada-2027-toronto/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 1
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1242
+  }
+ }
+}

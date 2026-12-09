@@ -1,8 +1,92 @@
 {
- "for_day": "2026-12-08",
- "fetched_at_utc": "2026-12-08T22:24:28Z",
+ "for_day": "2026-12-09",
+ "fetched_at_utc": "2026-12-09T22:11:06Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-09",
+   "views": 76,
+   "visitors": 63,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 59,
+     "views": 61
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 8
+    },
+    {
+     "country": "HK",
+     "visitors": 1,
+     "views": 6
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/country/de/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/gift-paper-2027-porto/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/perth-royal-show-2027-perth/",
+     "views": 2
+    },
+    {
+     "path": "/country/ca/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/karachi-world-book-fair-2026-karachi/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/middle-east-poultry-expo-2027-riyadh/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/home-table-deco-fair-seoul-2026-seoul/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/heimtextil-2027-frankfurt/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/craft-trend-fair-2026-seoul/",
+     "views": 2
+    },
+    {
+     "path": "/city/fra/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 62
+    },
+    {
+     "source": "google.com",
+     "visitors": 3
+    },
+    {
+     "source": "google.com.hk",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1242
+  },
+  "day_before": {
    "day": "2026-12-08",
    "views": 40,
    "visitors": 38,
@@ -80,121 +164,34 @@
      "visitors": 2
     }
    ],
-   "total_all_time": 1179
-  },
-  "day_before": {
-   "day": "2026-12-07",
-   "views": 56,
-   "visitors": 26,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 16,
-     "views": 17
-    },
-    {
-     "country": "EG",
-     "visitors": 3,
-     "views": 5
-    },
-    {
-     "country": "SA",
-     "visitors": 2,
-     "views": 18
-    },
-    {
-     "country": "LY",
-     "visitors": 2,
-     "views": 5
-    },
-    {
-     "country": "TN",
-     "visitors": 1,
-     "views": 9
-    },
-    {
-     "country": "CN",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "DZ",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/industry/books/",
-     "views": 9
-    },
-    {
-     "path": "/fairs/cairo-international-book-fair-2027-cairo/",
-     "views": 4
-    },
-    {
-     "path": "/",
-     "views": 4
-    },
-    {
-     "path": "/fairs/livestock-future-expo-and-conference-2027-riyadh/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/festival-du-livre-de-paris-2027-paris/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/bologna-children-s-book-fair-2027-bologna/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/surf-expo-january-2027-orlando/",
-     "views": 1
-    },
-    {
-     "path": "/#f-christmas-days-2026-bratislava",
-     "views": 1
-    },
-    {
-     "path": "/fairs/worldfood-istanbul-2026-istanbul/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/expodireto-cotrijal-2027-nao-me-toque/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 22
-    },
-    {
-     "source": "google.com",
-     "visitors": 7
-    },
-    {
-     "source": "m.baidu.com",
-     "visitors": 1
-    }
-   ],
-   "total_all_time": 1179
+   "total_all_time": 1242
   },
   "today_so_far": {
-   "day": "2026-12-09",
-   "views": 1,
+   "day": "2026-12-10",
+   "views": 7,
    "visitors": 1,
    "countries": [
     {
-     "country": "US",
+     "country": "EG",
      "visitors": 1,
-     "views": 1
+     "views": 7
     }
    ],
    "pages": [
     {
-     "path": "/city/kun/",
+     "path": "/industry/food-and-beverage/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/biofach-2027-nuremberg/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/internorga-2027-hamburg/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/sial-canada-2027-toronto/",
      "views": 1
     }
    ],
@@ -202,9 +199,13 @@
     {
      "source": "direct",
      "visitors": 1
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
     }
    ],
-   "total_all_time": 1179
+   "total_all_time": 1242
   }
  }
 }
