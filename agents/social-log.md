@@ -5,3 +5,4 @@
 - 2026-12-03 | معرض الرياض الدولي للكتاب 2026 (Riyadh International Book Fair 2026) | https://goexpoatlas.com/fairs/riyadh-international-book-fair-2026-riyadh/ | مجدول
 - 2026-12-04 | معرض CIDEX 2026 الدمام | https://goexpoatlas.com/fairs/cidex-2026-dammam/ | مجدول
 - 2026-12-05 | معارض الأسبوع الجاي: Saudi Stitch & Tex 2026 الرياض، Food Africa Cairo 2026، SEMICON Japan 2026 طوكيو، Istanbul Book Fair 2026 | https://goexpoatlas.com/#explore | مجدول
+- 2026-12-09 | معرض MedTech Saudi 2026 الرياض (مع LabTech Saudi 2026) | https://goexpoatlas.com/fairs/medtech-saudi-2026-riyadh/ | مجدول
