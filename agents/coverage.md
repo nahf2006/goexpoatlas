@@ -462,3 +462,21 @@
 - 2026-12-10 | أفريقيا جنوب الصحراء | sc | لا يوجد موثّق: أسبوع سيشل البحري 2028.
 - 2026-12-10 | أفريقيا جنوب الصحراء | km | لا يوجد موثّق: BIK بلا تواريخ.
 - 2026-12-10 | أفريقيا جنوب الصحراء | st | لا يوجد موثّق.
+- 2026-12-11 | أوروبا الغربية والشمالية | nl | أُضيف BouwBeurs 2027 (أوترخت) وInterClassics Maastricht 2027 وNegenmaandenbeurs 2027 (راي)؛ أُثري Horecava بالساعات؛ دُقّق GetAway وHuishoudbeurs (صحيحة).
+- 2026-12-11 | أوروبا الغربية والشمالية | be | أُضيف Machineering 2027 وArt Brussels 2027؛ صُحّح بدء Batibouw إلى 13 فبراير (الموقع الرسمي) وأُثري Agriflanders (المنظم والأرقام) وVelofollies (المنظم والساعات والدورة)؛ دُقّق Motor Show؛ Tavola التالي 2028.
+- 2026-12-11 | أوروبا الغربية والشمالية | lu | أُضيف Antiques & Art Fair Luxembourg 2027 وSalon des vins de Bordeaux 2027؛ دُقّق Expo Creativ؛ Home Expo 2027 بلا تواريخ رسمية بعد.
+- 2026-12-11 | أوروبا الغربية والشمالية | dk | أُضيف WindEurope Annual Event 2027 (بيلا سنتر)؛ دُقّق CIFF وFormland وFerie for Alle (صحيحة)؛ Boat Show Denmark التالي 2028.
+- 2026-12-11 | أوروبا الغربية والشمالية | se | أُضيف Elmia Wood وElmia Solar & Energy Solutions وElmia Husvagn Husbil 2027؛ أُثري Stockholm Furniture Fair بالساعات؛ Allt för Sjön 2027 بلا تواريخ.
+- 2026-12-11 | أوروبا الغربية والشمالية | fi | أُضيف Educa 2027 وVerkosto 2027 (تامبيري)؛ دُقّق Matka وVene والصيد والأنشطة الخارجية (صحيحة)؛ رُفض Finnclean وGolf Fair (مصدر واحد) وHabitare بلا تواريخ.
+- 2026-12-11 | أوروبا الغربية والشمالية | ch | أُضيف Tier&Technik 2027 وBAUMAG 2027 (لوتسيرن) وBauen & Modernisieren 2027؛ أُثري FESPO بالموقع؛ رُفض Forstmesse Luzern (تضارب نهاية) وAuto Zürich (مصدر واحد).
+- 2026-12-11 | أوروبا الغربية والشمالية | at | أُضيف HANDWERK Wels وmoto-austria 2027؛ دُقّق Ferien-Messe وVienna Drive وHäuslbauermesse وBauen+Wohnen وHohe Jagd (صحيحة)؛ رُفض SMART Automation (تضارب المدينة) وWIM وPFERD Wels (مصادر غير كافية).
+- 2026-12-11 | أوروبا الغربية والشمالية | li | لا يوجد موثّق: LIHGA التالي 2028 بلا تواريخ.
+- 2026-12-11 | أوروبا الغربية والشمالية | is | لا يوجد موثّق: IceFish التالي 2028.
+- 2026-12-11 | أوروبا الغربية والشمالية | sm | لا يوجد موثّق لعام 2027.
+- 2026-12-11 | أوروبا الغربية والشمالية | ad | لا يوجد موثّق لعام 2027.
+- 2026-12-11 | أوروبا الغربية والشمالية | va | لا توجد معارض تجارية.
+- 2026-12-11 | أوروبا الغربية والشمالية | de | imm cologne 2027 أُلغي رسمياً (بيان كولن ميسي 9 نوفمبر) فوُضع st:2؛ أُضيف INTERMOT 2027 (19–21 فبراير)؛ دُقّق Christmasworld وAmbiente (صحيحة).
+- 2026-12-11 | أوروبا الغربية والشمالية | fr | دُقّق Lingerie وWho's Next وPremière Vision وRétromobile (أُثري بالمنظم وعدد العارضين).
+- 2026-12-11 | أوروبا الغربية والشمالية | it | دُقّق Pitti Uomo وVicenzaoro (أُضيفت الساعات) وBIT (أُضيف الموقع) وMilano Home (21–24 يناير رسمياً رغم تقويم لومبارديا 14–17).
+- 2026-12-11 | أوروبا الغربية والشمالية | es | دُقّق Madrid Fusión وIntergift (صحيحة)؛ لا إلغاءات.
+- 2026-12-11 | أوروبا الغربية والشمالية | gb | دُقّق Top Drawer وToy Fair وLondon Art Fair وDestinations وSpring Fair (صحيحة)؛ لا إلغاءات.
