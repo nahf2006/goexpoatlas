@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:facilities-integrate-2027-auckland@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:Facilities Integrate 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/facilities-integrate-2027-auckland/
+DESCRIPTION:Free trade-only expo for facilities management and smart build
+ ings in Auckland\, co-located with BuildNZ and The National Safety Show. 
+ — https://goexpoatlas.com/fairs/facilities-integrate-2027-auckland/
+END:VEVENT
+END:VCALENDAR

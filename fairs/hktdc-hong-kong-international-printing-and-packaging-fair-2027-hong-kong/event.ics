@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-printing-and-packaging-fair-2027-hong-ko
+ ng@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:HKTDC Hong Kong International Printing & Packaging Fair 2027
+LOCATION:AsiaWorld-Expo\, Hong Kong\, Hong Kong SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-printing-a
+ nd-packaging-fair-2027-hong-kong/
+DESCRIPTION:Sourcing fair for printing services\, packaging products and r
+ elated machinery at AsiaWorld-Expo. — https://goexpoatlas.com/fairs/hkt
+ dc-hong-kong-international-printing-and-packaging-fair-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

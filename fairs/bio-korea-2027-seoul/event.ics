@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bio-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:BIO KOREA 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/bio-korea-2027-seoul/
+DESCRIPTION:Korea's annual international bio-health convention\, held sinc
+ e 2006\, combining an exhibition\, business partnering and an investment 
+ forum. — https://goexpoatlas.com/fairs/bio-korea-2027-seoul/
+END:VEVENT
+END:VCALENDAR

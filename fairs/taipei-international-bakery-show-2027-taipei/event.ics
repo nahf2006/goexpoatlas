@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taipei-international-bakery-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Taipei International Bakery Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-international-bakery-show-2027-ta
+ ipei/
+DESCRIPTION:Taipei International Bakery Show for baked goods and bakery eq
+ uipment in Nangang Hall 1\, held with TAIREX. — https://goexpoatlas.com
+ /fairs/taipei-international-bakery-show-2027-taipei/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:japan-build-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20271208T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271211
+SUMMARY:JAPAN BUILD TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-build-tokyo-2027-tokyo/
+DESCRIPTION:RX Japan's International Building & Home Week at Tokyo Big Sig
+ ht\, grouping shows for building materials\, construction tech and smart 
+ buildings. — https://goexpoatlas.com/fairs/japan-build-tokyo-2027-tokyo
+ /
+END:VEVENT
+END:VCALENDAR

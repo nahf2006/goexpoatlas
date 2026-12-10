@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automotive-world-nagoya-2027-nagoya@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:AUTOMOTIVE WORLD Nagoya 2027
+LOCATION:Port Messe Nagoya\, Nagoya\, Japan
+URL:https://goexpoatlas.com/fairs/automotive-world-nagoya-2027-nagoya/
+DESCRIPTION:The autumn Nagoya edition of AUTOMOTIVE WORLD\, set in the hea
+ rt of Japan's car industry and showcasing EV and vehicle-electronics tech
+ nology. — https://goexpoatlas.com/fairs/automotive-world-nagoya-2027-na
+ goya/
+END:VEVENT
+END:VCALENDAR

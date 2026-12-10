@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ptc-asia-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:PTC ASIA 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/ptc-asia-2027-shanghai/
+DESCRIPTION:Asia's leading power transmission and control fair in Shanghai
+ \, covering hydraulics\, pneumatics\, gears\, bearings and motors for mac
+ hine builders. — https://goexpoatlas.com/fairs/ptc-asia-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

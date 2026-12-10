@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:appex-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:APPEX 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/appex-2027-melbourne/
+DESCRIPTION:Australasia's triennial processing and packaging expo\, run by
+  the APPMA at MCEC with zones for materials\, packaging machinery\, proce
+ ssing equipment and IT. — https://goexpoatlas.com/fairs/appex-2027-melb
+ ourne/
+END:VEVENT
+END:VCALENDAR

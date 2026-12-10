@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-national-safety-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:The National Safety Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/the-national-safety-show-2027-auckland/
+DESCRIPTION:Free trade-only workplace health and safety show in Auckland f
+ eaturing PPE\, site safety and risk-management solutions\, co-located wit
+ h BuildNZ. — https://goexpoatlas.com/fairs/the-national-safety-show-202
+ 7-auckland/
+END:VEVENT
+END:VCALENDAR

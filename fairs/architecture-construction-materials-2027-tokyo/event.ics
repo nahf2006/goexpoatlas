@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:architecture-construction-materials-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:ARCHITECTURE + CONSTRUCTION MATERIALS 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/architecture-construction-materials-2027
+ -tokyo/
+DESCRIPTION:Nikkei's architecture and building-materials show in its 33rd 
+ edition\, focused on sustainable materials\, timber building and disaster
+  resilience. — https://goexpoatlas.com/fairs/architecture-construction-
+ materials-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

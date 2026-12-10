@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-xiamen-international-stone-fair-2027-xiamen@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:China Xiamen International Stone Fair 2027
+LOCATION:Xiamen International Conference & Exhibition Center\, Xiamen\, Ch
+ ina
+URL:https://goexpoatlas.com/fairs/china-xiamen-international-stone-fair-20
+ 27-xiamen/
+DESCRIPTION:The 27th China Xiamen International Stone Fair\, one of the wo
+ rld's biggest marketplaces for natural stone\, stone machinery and tools\
+ , drawing quarries\, processors and construction buyers to Xiamen each Ma
+ rch. — https://goexpoatlas.com/fairs/china-xiamen-international-stone-f
+ air-2027-xiamen/
+END:VEVENT
+END:VCALENDAR

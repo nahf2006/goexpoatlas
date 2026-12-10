@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:macao-international-travel-industry-expo-2027-macau@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Macao International Travel (Industry) Expo 2027
+LOCATION:The Venetian Macao Cotai Expo\, Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/macao-international-travel-industry-expo
+ -2027-macau/
+DESCRIPTION:Macao's annual travel industry expo at Cotai Expo\, pairing in
+ ternational exhibitors with hosted buyers and open to the public. — htt
+ ps://goexpoatlas.com/fairs/macao-international-travel-industry-expo-2027-
+ macau/
+END:VEVENT
+END:VCALENDAR

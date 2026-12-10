@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nano-korea-2027-goyang@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:NANO KOREA 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/nano-korea-2027-goyang/
+DESCRIPTION:Korea's national nanotechnology show at KINTEX\, backed by the
+  science and industry ministries and gathering companies and research ins
+ titutes. — https://goexpoatlas.com/fairs/nano-korea-2027-goyang/
+END:VEVENT
+END:VCALENDAR

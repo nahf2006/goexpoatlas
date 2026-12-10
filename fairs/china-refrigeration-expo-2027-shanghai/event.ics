@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-refrigeration-expo-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:China Refrigeration Expo 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/china-refrigeration-expo-2027-shanghai/
+DESCRIPTION:The 38th China Refrigeration Expo\, Asia's flagship show for r
+ efrigeration\, air-conditioning\, heat pumps and HVAC\, filling 12 halls 
+ of SNIEC in Shanghai. — https://goexpoatlas.com/fairs/china-refrigerati
+ on-expo-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

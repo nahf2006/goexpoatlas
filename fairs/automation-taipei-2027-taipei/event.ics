@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automation-taipei-2027-taipei@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Automation Taipei 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/automation-taipei-2027-taipei/
+DESCRIPTION:Taipei industrial automation show in Nangang Halls 1 & 2\, co-
+ located with TAIROS and mould\, laser and 3D-printing shows. — https://
+ goexpoatlas.com/fairs/automation-taipei-2027-taipei/
+END:VEVENT
+END:VCALENDAR

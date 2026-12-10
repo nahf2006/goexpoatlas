@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atlife-2027-taipei@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:ATLife 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/atlife-2027-taipei/
+DESCRIPTION:Assistive Technology for Life show in Taipei\, featuring mobil
+ ity\, rehabilitation and long-term care solutions. — https://goexpoatla
+ s.com/fairs/atlife-2027-taipei/
+END:VEVENT
+END:VCALENDAR

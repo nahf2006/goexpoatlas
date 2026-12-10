@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodtech-packtech-2027-auckland@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Foodtech Packtech 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/foodtech-packtech-2027-auckland/
+DESCRIPTION:New Zealand's trade show for food and beverage manufacturing\,
+  processing and packaging technology at Auckland Showgrounds\, with a fre
+ e seminar programme. — https://goexpoatlas.com/fairs/foodtech-packtech-
+ 2027-auckland/
+END:VEVENT
+END:VCALENDAR

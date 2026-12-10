@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aimex-asia-pacific-s-international-mining-exhibition-2027-adelaide@goe
+ xpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:AIMEX – Asia-Pacific's International Mining Exhibition 2027
+LOCATION:Adelaide Showground\, Adelaide\, Australia
+URL:https://goexpoatlas.com/fairs/aimex-asia-pacific-s-international-minin
+ g-exhibition-2027-adelaide/
+DESCRIPTION:Biennial Asia-Pacific mining trade exhibition\; the 2027 editi
+ on is held at Adelaide Showground\, showcasing mining equipment\, automat
+ ion and electrification technology. — https://goexpoatlas.com/fairs/aim
+ ex-asia-pacific-s-international-mining-exhibition-2027-adelaide/
+END:VEVENT
+END:VCALENDAR

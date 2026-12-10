@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-lighting-fair-spring-edition-2027-hong-k
+ ong@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:HKTDC Hong Kong International Lighting Fair (Spring Edition) 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-lighting-f
+ air-spring-edition-2027-hong-kong/
+DESCRIPTION:Spring edition of the Hong Kong lighting sourcing fair\, stage
+ d together with the Smart Lighting Expo. — https://goexpoatlas.com/fair
+ s/hktdc-hong-kong-international-lighting-fair-spring-edition-2027-hong-ko
+ ng/
+END:VEVENT
+END:VCALENDAR

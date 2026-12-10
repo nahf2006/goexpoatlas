@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-jewellery-show-2027-hong-kong@goexpoatla
+ s.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270309
+SUMMARY:HKTDC Hong Kong International Jewellery Show 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-jewellery-
+ show-2027-hong-kong/
+DESCRIPTION:One of the world's largest jewellery marketplaces\, held at HK
+ CEC alongside the Diamond\, Gem & Pearl Show at AsiaWorld-Expo (March 2
+ –6). — https://goexpoatlas.com/fairs/hktdc-hong-kong-international-je
+ wellery-show-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

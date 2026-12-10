@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prolight-sound-guangzhou-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Prolight + Sound Guangzhou 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/prolight-sound-guangzhou-2027-guangzhou/
+DESCRIPTION:Guangzhou's pro audio and stage lighting show\, South China's 
+ main platform for event\, stage and entertainment technology. — https:/
+ /goexpoatlas.com/fairs/prolight-sound-guangzhou-2027-guangzhou/
+END:VEVENT
+END:VCALENDAR

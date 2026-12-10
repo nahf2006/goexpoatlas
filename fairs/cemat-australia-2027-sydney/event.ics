@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cemat-australia-2027-sydney@goexpoatlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:CeMAT Australia 2027
+LOCATION:Sydney Olympic Park\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/cemat-australia-2027-sydney/
+DESCRIPTION:Trade-only materials handling\, logistics and supply-chain sho
+ w from Deutsche Messe's CeMAT family\, held at Sydney Showground in Sydne
+ y Olympic Park. — https://goexpoatlas.com/fairs/cemat-australia-2027-sy
+ dney/
+END:VEVENT
+END:VCALENDAR

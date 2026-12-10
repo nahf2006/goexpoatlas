@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:novacancy-2027-sydney@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270917
+SUMMARY:NoVacancy 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/novacancy-2027-sydney/
+DESCRIPTION:Australia's trade expo and conference for the hotel and accomm
+ odation sector\, covering technology\, design and guest experience\, co-l
+ ocated with Hospitality Design Live in 2027. — https://goexpoatlas.com/
+ fairs/novacancy-2027-sydney/
+END:VEVENT
+END:VCALENDAR

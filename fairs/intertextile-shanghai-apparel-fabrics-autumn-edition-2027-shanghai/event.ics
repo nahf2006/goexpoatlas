@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intertextile-shanghai-apparel-fabrics-autumn-edition-2027-shanghai@goe
+ xpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Intertextile Shanghai Apparel Fabrics – Autumn Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-apparel-fabrics-au
+ tumn-edition-2027-shanghai/
+DESCRIPTION:The world's largest apparel fabrics and accessories fair\, aut
+ umn edition at NECC Shanghai. — https://goexpoatlas.com/fairs/intertext
+ ile-shanghai-apparel-fabrics-autumn-edition-2027-shanghai/
+END:VEVENT
+END:VCALENDAR
