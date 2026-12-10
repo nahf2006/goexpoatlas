@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bouwbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:BouwBeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/bouwbeurs-2027-utrecht/
+DESCRIPTION:The Netherlands' largest construction trade fair\, bringing su
+ ppliers\, contractors and architects together for five days at Jaarbeurs 
+ Utrecht. — https://goexpoatlas.com/fairs/bouwbeurs-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

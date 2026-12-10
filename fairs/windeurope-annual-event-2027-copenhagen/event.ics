@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:windeurope-annual-event-2027-copenhagen@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:WindEurope Annual Event 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/windeurope-annual-event-2027-copenhagen/
+DESCRIPTION:Europe's main annual wind-energy conference and exhibition\, h
+ eld in Copenhagen in 2027 with more than 500 companies from the wind supp
+ ly chain. — https://goexpoatlas.com/fairs/windeurope-annual-event-2027-
+ copenhagen/
+END:VEVENT
+END:VCALENDAR

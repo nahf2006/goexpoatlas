@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intermot-2027-cologne@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:INTERMOT 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/intermot-2027-cologne/
+DESCRIPTION:Germany's leading motorcycle industry fair\, run with the IVM 
+ association\, moving to February in 2027 and expanding from two to four h
+ alls. — https://goexpoatlas.com/fairs/intermot-2027-cologne/
+END:VEVENT
+END:VCALENDAR

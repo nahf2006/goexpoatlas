@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:negenmaandenbeurs-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Negenmaandenbeurs 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/negenmaandenbeurs-2027-amsterdam/
+DESCRIPTION:The Dutch consumer fair for expecting and new parents at RAI A
+ msterdam\, showing pregnancy\, baby and nursery products. — https://goe
+ xpoatlas.com/fairs/negenmaandenbeurs-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

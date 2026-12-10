@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:machineering-2027-brussels@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Machineering 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/machineering-2027-brussels/
+DESCRIPTION:A Belgian trade fair for machine building and manufacturing te
+ chnology\, where machinery\, automation and metalworking suppliers meet i
+ ndustrial professionals at Brussels Expo. — https://goexpoatlas.com/fai
+ rs/machineering-2027-brussels/
+END:VEVENT
+END:VCALENDAR

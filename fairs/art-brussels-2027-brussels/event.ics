@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-brussels-2027-brussels@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Art Brussels 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/art-brussels-2027-brussels/
+DESCRIPTION:Belgium's main contemporary art fair\, with a selection of int
+ ernational galleries at Brussels Expo. — https://goexpoatlas.com/fairs/
+ art-brussels-2027-brussels/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:moto-austria-2027-wels@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:moto-austria 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/moto-austria-2027-wels/
+DESCRIPTION:Austria's big motorcycle show at Messe Wels\, presenting new m
+ odels\, accessories and riding gear from brands and dealers. — https://
+ goexpoatlas.com/fairs/moto-austria-2027-wels/
+END:VEVENT
+END:VCALENDAR

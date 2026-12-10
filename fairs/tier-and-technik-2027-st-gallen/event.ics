@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tier-and-technik-2027-st-gallen@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Tier&Technik 2027
+LOCATION:Olma Messen Areal\, St. Gallen\, Switzerland
+URL:https://goexpoatlas.com/fairs/tier-and-technik-2027-st-gallen/
+DESCRIPTION:Switzerland's international fair for livestock farming\, crop 
+ production and agricultural technology\, held yearly at the Olma grounds 
+ in St. Gallen. — https://goexpoatlas.com/fairs/tier-and-technik-2027-st
+ -gallen/
+END:VEVENT
+END:VCALENDAR

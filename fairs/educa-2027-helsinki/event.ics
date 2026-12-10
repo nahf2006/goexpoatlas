@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:educa-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:Educa 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/educa-2027-helsinki/
+DESCRIPTION:Finland's largest education fair for teachers and early-childh
+ ood professionals\, combining a learning-materials and edtech exhibition 
+ with talks. — https://goexpoatlas.com/fairs/educa-2027-helsinki/
+END:VEVENT
+END:VCALENDAR

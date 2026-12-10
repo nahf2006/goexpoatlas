@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-des-vins-de-bordeaux-et-d-aquitaine-2027-luxembourg@goexpoatlas.
+ com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:Salon des vins de Bordeaux et d'Aquitaine 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/salon-des-vins-de-bordeaux-et-d-aquitain
+ e-2027-luxembourg/
+DESCRIPTION:A consumer wine fair at Luxexpo where independent Bordeaux and
+  New Aquitaine winegrowers present and sell their wines. — https://goex
+ poatlas.com/fairs/salon-des-vins-de-bordeaux-et-d-aquitaine-2027-luxembou
+ rg/
+END:VEVENT
+END:VCALENDAR

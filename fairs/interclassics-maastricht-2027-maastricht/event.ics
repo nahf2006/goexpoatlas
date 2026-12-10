@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interclassics-maastricht-2027-maastricht@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:InterClassics Maastricht 2027
+LOCATION:MECC Maastricht\, Maastricht\, Netherlands
+URL:https://goexpoatlas.com/fairs/interclassics-maastricht-2027-maastricht
+ /
+DESCRIPTION:A major classic-car show in Maastricht displaying over 800 car
+ s\, from prewar models to modern supercars. — https://goexpoatlas.com/f
+ airs/interclassics-maastricht-2027-maastricht/
+END:VEVENT
+END:VCALENDAR

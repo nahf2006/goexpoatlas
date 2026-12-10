@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elmia-husvagn-husbil-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270913
+SUMMARY:Elmia Husvagn Husbil 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-husvagn-husbil-2027-jonkoping/
+DESCRIPTION:Scandinavia's leading caravan and motorhome show\, where maker
+ s and dealers present new models and camping gear. — https://goexpoatla
+ s.com/fairs/elmia-husvagn-husbil-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

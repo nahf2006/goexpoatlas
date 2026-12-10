@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:handwerk-wels-2027-wels@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:HANDWERK Wels 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/handwerk-wels-2027-wels/
+DESCRIPTION:An Austrian trade fair for the wood\, tools\, paint and crafts
+  trade\, aimed at craft professionals at Messe Wels. — https://goexpoat
+ las.com/fairs/handwerk-wels-2027-wels/
+END:VEVENT
+END:VCALENDAR

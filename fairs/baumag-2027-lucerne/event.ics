@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baumag-2027-lucerne@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:BAUMAG 2027
+LOCATION:Messe Luzern\, Lucerne\, Switzerland
+URL:https://goexpoatlas.com/fairs/baumag-2027-lucerne/
+DESCRIPTION:A Swiss trade fair for construction machinery\, equipment and 
+ tools\, organised by ZT Fachmessen at Messe Luzern. — https://goexpoatl
+ as.com/fairs/baumag-2027-lucerne/
+END:VEVENT
+END:VCALENDAR

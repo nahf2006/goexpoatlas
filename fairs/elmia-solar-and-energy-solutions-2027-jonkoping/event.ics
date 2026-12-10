@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elmia-solar-and-energy-solutions-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Elmia Solar & Energy Solutions 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-solar-and-energy-solutions-2027-jo
+ nkoping/
+DESCRIPTION:Sweden's main solar-energy trade fair\, expanded for 2027 to c
+ over the wider energy system including storage and flexibility. — https
+ ://goexpoatlas.com/fairs/elmia-solar-and-energy-solutions-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

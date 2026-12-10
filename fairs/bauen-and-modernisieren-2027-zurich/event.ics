@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bauen-and-modernisieren-2027-zurich@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:Bauen & Modernisieren 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/bauen-and-modernisieren-2027-zurich/
+DESCRIPTION:A long-running Zurich fair on building\, renovating and modern
+ ising homes\, with building products\, home technology and energy solutio
+ ns. — https://goexpoatlas.com/fairs/bauen-and-modernisieren-2027-zurich
+ /
+END:VEVENT
+END:VCALENDAR

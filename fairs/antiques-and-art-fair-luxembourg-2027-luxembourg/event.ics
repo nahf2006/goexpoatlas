@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:antiques-and-art-fair-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Antiques & Art Fair Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/antiques-and-art-fair-luxembourg-2027-lu
+ xembourg/
+DESCRIPTION:A long-running antiques and art fair in Luxembourg with around
+  a hundred dealers and galleries from the Greater Region and beyond. — 
+ https://goexpoatlas.com/fairs/antiques-and-art-fair-luxembourg-2027-luxem
+ bourg/
+END:VEVENT
+END:VCALENDAR

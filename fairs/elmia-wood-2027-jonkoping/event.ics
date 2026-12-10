@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elmia-wood-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:Elmia Wood 2027
+LOCATION:Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-wood-2027-jonkoping/
+DESCRIPTION:A major outdoor forestry fair held in a working forest near J
+ önköping\, where forestry machines are demonstrated live. — https://g
+ oexpoatlas.com/fairs/elmia-wood-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR
