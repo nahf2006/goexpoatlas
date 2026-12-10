@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iaapa-expo-2027-orlando@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:IAAPA Expo 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/iaapa-expo-2027-orlando/
+DESCRIPTION:The global attractions industry's largest expo in Orlando\; sh
+ ow floor open Nov 16–19\, with education from Nov 15. — https://goexp
+ oatlas.com/fairs/iaapa-expo-2027-orlando/
+END:VEVENT
+END:VCALENDAR

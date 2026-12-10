@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fabtech-2027-chicago@goexpoatlas.com
+DTSTAMP:20270913T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270917
+SUMMARY:FABTECH 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/fabtech-2027-chicago/
+DESCRIPTION:North America's largest metal forming\, fabricating\, welding 
+ and finishing event\, returning to McCormick Place in Chicago. — https:
+ //goexpoatlas.com/fairs/fabtech-2027-chicago/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:buildex-vancouver-2027-vancouver@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:BUILDEX Vancouver 2027
+LOCATION:Vancouver Convention Centre\, Vancouver\, Canada
+URL:https://goexpoatlas.com/fairs/buildex-vancouver-2027-vancouver/
+DESCRIPTION:Western Canada's largest trade show and conference for design\
+ , construction and property management\, at the Vancouver Convention Cent
+ re. — https://goexpoatlas.com/fairs/buildex-vancouver-2027-vancouver/
+END:VEVENT
+END:VCALENDAR

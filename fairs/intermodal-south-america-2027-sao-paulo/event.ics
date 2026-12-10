@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intermodal-south-america-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Intermodal South America 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/intermodal-south-america-2027-sao-paulo/
+DESCRIPTION:Latin America's leading exhibition for logistics\, cargo trans
+ port and foreign trade\, held at Distrito Anhembi in São Paulo. — http
+ s://goexpoatlas.com/fairs/intermodal-south-america-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

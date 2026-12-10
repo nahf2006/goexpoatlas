@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:motortec-chile-2027-santiago@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:Motortec Chile 2027
+LOCATION:Espacio Riesco Convention Center\, Santiago\, Santiago\, Chile
+URL:https://goexpoatlas.com/fairs/motortec-chile-2027-santiago/
+DESCRIPTION:Chile's automotive parts and aftermarket trade show organised 
+ by IFEMA Madrid\, aimed at repair shops and distributors at Espacio Riesc
+ o. — https://goexpoatlas.com/fairs/motortec-chile-2027-santiago/
+END:VEVENT
+END:VCALENDAR

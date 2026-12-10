@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:proflora-2027-bogota@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:Proflora 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/proflora-2027-bogota/
+DESCRIPTION:Colombia's leading international flower show\, held every two 
+ years at Corferias\, bringing together growers\, exporters and buyers fro
+ m world markets. — https://goexpoatlas.com/fairs/proflora-2027-bogota/
+END:VEVENT
+END:VCALENDAR

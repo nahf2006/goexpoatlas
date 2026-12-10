@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wms-2027-woodworking-machinery-and-supply-conference-and-expo-toronto@
+ goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:WMS 2027 – Woodworking Machinery & Supply Conference and Expo
+LOCATION:Toronto Congress Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/wms-2027-woodworking-machinery-and-suppl
+ y-conference-and-expo-toronto/
+DESCRIPTION:Canada's national event for the wood industry\, bringing woodw
+ orking machinery and supply vendors together with furniture and cabinet m
+ akers. — https://goexpoatlas.com/fairs/wms-2027-woodworking-machinery-a
+ nd-supply-conference-and-expo-toronto/
+END:VEVENT
+END:VCALENDAR

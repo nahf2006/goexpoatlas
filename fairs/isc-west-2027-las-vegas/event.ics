@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isc-west-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:ISC West 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/isc-west-2027-las-vegas/
+DESCRIPTION:The largest converged security industry event in the US\, cove
+ ring surveillance\, access control and public safety technology in Las Ve
+ gas. — https://goexpoatlas.com/fairs/isc-west-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

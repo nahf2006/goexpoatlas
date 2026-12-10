@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agro-en-punta-2027-punta-del-este@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270206
+SUMMARY:Agro en Punta 2027
+LOCATION:Centro de Convenciones de Punta del Este\, Punta del Este\, Urugu
+ ay
+URL:https://goexpoatlas.com/fairs/agro-en-punta-2027-punta-del-este/
+DESCRIPTION:International agribusiness expo and business forum at the Punt
+ a del Este Convention Centre\, combining agro-industry exhibitors with fo
+ rums on the future of farming in the region. — https://goexpoatlas.com/
+ fairs/agro-en-punta-2027-punta-del-este/
+END:VEVENT
+END:VCALENDAR

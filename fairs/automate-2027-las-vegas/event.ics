@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automate-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Automate 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/automate-2027-las-vegas/
+DESCRIPTION:North America's largest automation and robotics show\, moving 
+ to the Las Vegas Convention Center for 2027. — https://goexpoatlas.com/
+ fairs/automate-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

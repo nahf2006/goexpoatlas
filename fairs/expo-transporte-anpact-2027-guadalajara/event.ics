@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-transporte-anpact-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Expo Transporte ANPACT 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-transporte-anpact-2027-guadalajara/
+DESCRIPTION:Mexico's largest road transport and commercial vehicle show\, 
+ organized by ANPACT and moving to Guadalajara in 2027. — https://goexpo
+ atlas.com/fairs/expo-transporte-anpact-2027-guadalajara/
+END:VEVENT
+END:VCALENDAR

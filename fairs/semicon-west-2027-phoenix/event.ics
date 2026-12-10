@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:semicon-west-2027-phoenix@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:SEMICON West 2027
+LOCATION:Phoenix Convention Center\, Phoenix\, United States
+URL:https://goexpoatlas.com/fairs/semicon-west-2027-phoenix/
+DESCRIPTION:North America's flagship semiconductor supply-chain exhibition
+ \, moving to a spring slot at the Phoenix Convention Center\, its long-te
+ rm home. — https://goexpoatlas.com/fairs/semicon-west-2027-phoenix/
+END:VEVENT
+END:VCALENDAR

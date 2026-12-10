@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concrete-show-south-america-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270817T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270820
+SUMMARY:Concrete Show South America 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/concrete-show-south-america-2027-sao-pau
+ lo/
+DESCRIPTION:South America's main trade show for the concrete and construct
+ ion supply chain\, held at São Paulo Expo. — https://goexpoatlas.com/f
+ airs/concrete-show-south-america-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

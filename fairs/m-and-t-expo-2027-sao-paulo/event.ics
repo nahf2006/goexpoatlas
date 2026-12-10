@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:m-and-t-expo-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:M&T Expo 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/m-and-t-expo-2027-sao-paulo/
+DESCRIPTION:Brazil's international trade fair for construction and mining 
+ machinery and equipment\, part of the bauma network. — https://goexpoat
+ las.com/fairs/m-and-t-expo-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cafexpo-honduras-2027-san-pedro-sula@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+SUMMARY:Cafexpo Honduras 2027
+LOCATION:Copantl Hotel & Convention Center\, San Pedro Sula\, Honduras
+URL:https://goexpoatlas.com/fairs/cafexpo-honduras-2027-san-pedro-sula/
+DESCRIPTION:Honduras' national coffee expo organised by IHCAFE in San Pedr
+ o Sula\, bringing producers\, exporters\, roasters and baristas together 
+ with an exhibition area and competitions. — https://goexpoatlas.com/fai
+ rs/cafexpo-honduras-2027-san-pedro-sula/
+END:VEVENT
+END:VCALENDAR

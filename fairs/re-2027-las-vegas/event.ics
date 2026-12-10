@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:re-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:RE+ 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/re-2027-las-vegas/
+DESCRIPTION:North America's largest clean energy event\, covering solar\, 
+ storage and hydrogen at the Las Vegas Convention Center. — https://goex
+ poatlas.com/fairs/re-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

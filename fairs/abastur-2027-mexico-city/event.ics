@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abastur-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:ABASTUR 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/abastur-2027-mexico-city/
+DESCRIPTION:Latin America's leading supply show for the hospitality\, rest
+ aurant and hotel industry\, held in Mexico City. — https://goexpoatlas.
+ com/fairs/abastur-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

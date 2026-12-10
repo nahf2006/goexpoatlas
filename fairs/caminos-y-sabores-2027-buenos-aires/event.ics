@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caminos-y-sabores-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270708T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:Caminos y Sabores 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/caminos-y-sabores-2027-buenos-aires/
+DESCRIPTION:Large fair of Argentine regional foods bringing together produ
+ cers and artisans from across the provinces\, held at BA Ferial on the Ri
+ ver Plate waterfront. — https://goexpoatlas.com/fairs/caminos-y-sabores
+ -2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

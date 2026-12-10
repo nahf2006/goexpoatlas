@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aapex-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:AAPEX 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/aapex-2027-las-vegas/
+DESCRIPTION:The leading automotive aftermarket trade event in Las Vegas\, 
+ held during SEMA week and connecting manufacturers\, distributors and rep
+ air shops. — https://goexpoatlas.com/fairs/aapex-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:guyana-energy-conference-and-supply-chain-expo-2027-georgetown@goexpoa
+ tlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:Guyana Energy Conference and Supply Chain Expo 2027
+LOCATION:Guyana Marriott Hotel\, Georgetown\, Guyana
+URL:https://goexpoatlas.com/fairs/guyana-energy-conference-and-supply-chai
+ n-expo-2027-georgetown/
+DESCRIPTION:Sixth edition of the Guyana Energy Conference and Supply Chain
+  Expo at the Guyana Marriott in Georgetown\, bringing oil and gas operato
+ rs and local and international suppliers together around Guyana's fast-gr
+ owing energy sector. — https://goexpoatlas.com/fairs/guyana-energy-conf
+ erence-and-supply-chain-expo-2027-georgetown/
+END:VEVENT
+END:VCALENDAR
