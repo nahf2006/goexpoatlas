@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foire-internationale-du-livre-de-tunis-2027-tunis@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270503
+SUMMARY:Foire Internationale du Livre de Tunis 2027
+LOCATION:Parc des Expositions du Kram\, Tunis\, Tunisia
+URL:https://goexpoatlas.com/fairs/foire-internationale-du-livre-de-tunis-2
+ 027-tunis/
+DESCRIPTION:41st Tunis International Book Fair at the Kram exhibition park
+ \, Tunisia's largest book event with Arab and foreign publishers\, a cult
+ ural programme and literary prizes over 11 days. — https://goexpoatlas.
+ com/fairs/foire-internationale-du-livre-de-tunis-2027-tunis/
+END:VEVENT
+END:VCALENDAR

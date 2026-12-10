@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iran-telecom-2027-tehran@goexpoatlas.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270109
+SUMMARY:Iran Telecom 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-telecom-2027-tehran/
+DESCRIPTION:27th Iran international telecom\, IT and digital-economy exhib
+ ition at the Tehran International Permanent Fairground\, bringing togethe
+ r operators\, network suppliers and software firms. — https://goexpoatl
+ as.com/fairs/iran-telecom-2027-tehran/
+END:VEVENT
+END:VCALENDAR

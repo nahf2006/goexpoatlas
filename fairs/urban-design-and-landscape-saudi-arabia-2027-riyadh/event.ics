@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:urban-design-and-landscape-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Urban Design & Landscape Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/urban-design-and-landscape-saudi-arabia-
+ 2027-riyadh/
+DESCRIPTION:Specialist show for landscaping\, urban design and public spac
+ es\, held within the May Big 5 Construct Saudi week at Riyadh Front. — 
+ https://goexpoatlas.com/fairs/urban-design-and-landscape-saudi-arabia-202
+ 7-riyadh/
+END:VEVENT
+END:VCALENDAR

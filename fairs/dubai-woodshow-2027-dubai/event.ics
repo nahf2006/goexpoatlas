@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dubai-woodshow-2027-dubai@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Dubai WoodShow 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-woodshow-2027-dubai/
+DESCRIPTION:Dubai's international wood and woodworking machinery show at D
+ ubai World Trade Centre\, featuring an official German pavilion of woodwo
+ rking machinery makers. — https://goexpoatlas.com/fairs/dubai-woodshow-
+ 2027-dubai/
+END:VEVENT
+END:VCALENDAR

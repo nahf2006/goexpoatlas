@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jewels-of-emirates-show-al-ain-2027-al-ain@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:Jewels of Emirates Show Al Ain 2027
+LOCATION:ADNEC Centre Al Ain\, Al Ain\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/jewels-of-emirates-show-al-ain-2027-al-a
+ in/
+DESCRIPTION:First Al Ain edition of the Jewels of Emirates Show\, organise
+ d by Expo Centre Sharjah with ADNEC Group across the whole ADNEC Centre A
+ l Ain. — https://goexpoatlas.com/fairs/jewels-of-emirates-show-al-ain-2
+ 027-al-ain/
+END:VEVENT
+END:VCALENDAR

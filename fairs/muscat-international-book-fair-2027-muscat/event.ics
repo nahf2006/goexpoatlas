@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:muscat-international-book-fair-2027-muscat@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270404
+SUMMARY:Muscat International Book Fair 2027
+LOCATION:Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/muscat-international-book-fair-2027-musc
+ at/
+DESCRIPTION:The 30th Muscat book fair\, postponed from 2026\, with Al Wust
+ a Governorate as guest of honour\; one of the Gulf's most visited book fa
+ irs. — https://goexpoatlas.com/fairs/muscat-international-book-fair-202
+ 7-muscat/
+END:VEVENT
+END:VCALENDAR

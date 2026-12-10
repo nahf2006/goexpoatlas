@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tehran-international-tourism-exhibition-2027-tehran@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Tehran International Tourism Exhibition 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/tehran-international-tourism-exhibition-
+ 2027-tehran/
+DESCRIPTION:20th Tehran International Tourism and Related Industries Exhib
+ ition\, Iran's main annual travel-trade gathering with provincial pavilio
+ ns\, travel agencies\, hotels and foreign country stands. — https://goe
+ xpoatlas.com/fairs/tehran-international-tourism-exhibition-2027-tehran/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gulf-print-and-pack-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Gulf Print & Pack 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/gulf-print-and-pack-2027-dubai/
+DESCRIPTION:15th edition of the Gulf's printing and packaging machinery sh
+ ow at Dubai World Trade Centre\, moved to January to ease shipping of hea
+ vy equipment. — https://goexpoatlas.com/fairs/gulf-print-and-pack-2027-
+ dubai/
+END:VEVENT
+END:VCALENDAR

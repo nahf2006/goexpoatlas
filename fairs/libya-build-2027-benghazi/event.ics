@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:libya-build-2027-benghazi@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:Libya Build 2027
+LOCATION:Benghazi International Conference and Exhibition Center\, Benghaz
+ i\, Libya
+URL:https://goexpoatlas.com/fairs/libya-build-2027-benghazi/
+DESCRIPTION:Libya's international building and construction show\; its 19t
+ h edition is held at the Benghazi International Conference and Exhibition
+  Center\, targeting suppliers and contractors chasing reconstruction proj
+ ects. — https://goexpoatlas.com/fairs/libya-build-2027-benghazi/
+END:VEVENT
+END:VCALENDAR

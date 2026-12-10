@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:siphal-2027-algiers@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:SIPHAL 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/siphal-2027-algiers/
+DESCRIPTION:Algeria's international pharmacy exhibition at the SAFEX Pins 
+ Maritimes fairground\, gathering drug makers\, distributors and pharmacis
+ ts amid the country's push for local pharma production. — https://goexp
+ oatlas.com/fairs/siphal-2027-algiers/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seamless-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Seamless Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/seamless-middle-east-2027-dubai/
+DESCRIPTION:Two-day exhibition and conference on payments\, digital commer
+ ce and retail technology at Dubai World Trade Centre. — https://goexpoa
+ tlas.com/fairs/seamless-middle-east-2027-dubai/
+END:VEVENT
+END:VCALENDAR

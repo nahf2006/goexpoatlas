@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:buildex-syria-2027-damascus@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Buildex Syria 2027
+LOCATION:Damascus International Fairground\, Damascus\, Syria
+URL:https://goexpoatlas.com/fairs/buildex-syria-2027-damascus/
+DESCRIPTION:Syria's largest building and construction materials show at th
+ e Damascus Fairground\, focused on reconstruction opportunities\; its 24t
+ h edition drew 710 companies from 51 countries. — https://goexpoatlas.c
+ om/fairs/buildex-syria-2027-damascus/
+END:VEVENT
+END:VCALENDAR

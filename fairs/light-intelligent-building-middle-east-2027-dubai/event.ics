@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:light-intelligent-building-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Light + Intelligent Building Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/light-intelligent-building-middle-east-2
+ 027-dubai/
+DESCRIPTION:Lighting and intelligent-building technology show at Dubai Wor
+ ld Trade Centre\, held alongside Intersec with the THINKLIGHT and Smart B
+ uilding Summit conferences. — https://goexpoatlas.com/fairs/light-intel
+ ligent-building-middle-east-2027-dubai/
+END:VEVENT
+END:VCALENDAR

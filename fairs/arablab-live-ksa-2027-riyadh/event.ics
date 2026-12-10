@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arablab-live-ksa-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:ARABLAB LIVE KSA 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/arablab-live-ksa-2027-riyadh/
+DESCRIPTION:Lab science and analytics exhibition and conference at The Are
+ na Riyadh\, focused on Saudi quality infrastructure and metrology\; moved
+  from December 2026 to June 2027. — https://goexpoatlas.com/fairs/arabl
+ ab-live-ksa-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baghdad-international-fair-2027-baghdad@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270130
+SUMMARY:Baghdad International Fair 2027
+LOCATION:Baghdad International Fairground\, Baghdad\, Iraq
+URL:https://goexpoatlas.com/fairs/baghdad-international-fair-2027-baghdad/
+DESCRIPTION:Golden-jubilee 50th edition of Baghdad's multi-sector internat
+ ional fair at the Mansour fairground\, with national pavilions from acros
+ s the region and beyond. — https://goexpoatlas.com/fairs/baghdad-intern
+ ational-fair-2027-baghdad/
+END:VEVENT
+END:VCALENDAR

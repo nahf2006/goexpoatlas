@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:equip-auto-algeria-2027-algiers@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270402
+SUMMARY:Equip Auto Algeria 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/equip-auto-algeria-2027-algiers/
+DESCRIPTION:Algeria's automotive aftermarket and maintenance show\, drawin
+ g local manufacturers and national pavilions from Asia and Turkey\; aimed
+  at parts dealers\, workshop owners and fleet managers. — https://goexp
+ oatlas.com/fairs/equip-auto-algeria-2027-algiers/
+END:VEVENT
+END:VCALENDAR

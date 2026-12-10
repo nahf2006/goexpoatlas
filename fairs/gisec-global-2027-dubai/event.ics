@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gisec-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:GISEC Global 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/gisec-global-2027-dubai/
+DESCRIPTION:Gulf information security expo and conference at Dubai Exhibit
+ ion Centre\, Expo City\, backed by the UAE Cyber Security Council and Dub
+ ai Electronic Security Center. — https://goexpoatlas.com/fairs/gisec-gl
+ obal-2027-dubai/
+END:VEVENT
+END:VCALENDAR

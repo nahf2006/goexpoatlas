@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solar-and-storage-live-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270420
+SUMMARY:Solar & Storage Live Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-egypt-2027-cairo/
+DESCRIPTION:8th edition of Egypt's two-day solar and energy-storage exhibi
+ tion and conference\, co-located with EVCharge Live for electric-vehicle 
+ charging. — https://goexpoatlas.com/fairs/solar-and-storage-live-egypt-
+ 2027-cairo/
+END:VEVENT
+END:VCALENDAR
