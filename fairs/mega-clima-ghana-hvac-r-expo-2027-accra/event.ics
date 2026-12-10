@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mega-clima-ghana-hvac-r-expo-2027-accra@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Mega Clima Ghana HVAC-R Expo 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/mega-clima-ghana-hvac-r-expo-2027-accra/
+DESCRIPTION:Specialised HVAC and refrigeration exhibition for Ghana and We
+ st Africa aimed at distributors\, contractors and HVAC engineers. — htt
+ ps://goexpoatlas.com/fairs/mega-clima-ghana-hvac-r-expo-2027-accra/
+END:VEVENT
+END:VCALENDAR

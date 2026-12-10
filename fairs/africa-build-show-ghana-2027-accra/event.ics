@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:africa-build-show-ghana-2027-accra@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:Africa Build Show Ghana 2027
+LOCATION:Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/africa-build-show-ghana-2027-accra/
+DESCRIPTION:Construction\, building-materials and finishes exhibition in A
+ ccra\, held alongside the MegaWatt Africa power show. — https://goexpoa
+ tlas.com/fairs/africa-build-show-ghana-2027-accra/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foire-des-produits-et-services-algeriens-niamey-2027-niamey@goexpoatla
+ s.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270131
+SUMMARY:Foire des produits et services algériens – Niamey 2027
+LOCATION:Niamey\, Niger
+URL:https://goexpoatlas.com/fairs/foire-des-produits-et-services-algeriens
+ -niamey-2027-niamey/
+DESCRIPTION:Fair of Algerian products and services in Niger's capital Niam
+ ey\, aimed at expanding Algerian companies' presence and bilateral trade.
+  — https://goexpoatlas.com/fairs/foire-des-produits-et-services-algerie
+ ns-niamey-2027-niamey/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:air-cargo-africa-and-transport-logistic-africa-2027-nairobi@goexpoatla
+ s.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:air cargo Africa & transport logistic Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/air-cargo-africa-and-transport-logistic-
+ africa-2027-nairobi/
+DESCRIPTION:Messe München's biennial air cargo\, transport and logistics 
+ exhibition and conference for Africa in Nairobi\, bringing together airli
+ nes\, ports and logistics providers. — https://goexpoatlas.com/fairs/ai
+ r-cargo-africa-and-transport-logistic-africa-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

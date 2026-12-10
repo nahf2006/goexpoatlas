@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nampo-harvest-day-2027-bothaville@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:NAMPO Harvest Day 2027
+LOCATION:NAMPO Park\, Bothaville\, Bothaville\, South Africa
+URL:https://goexpoatlas.com/fairs/nampo-harvest-day-2027-bothaville/
+DESCRIPTION:South Africa's largest privately run agricultural show and har
+ vest day\, organised by Grain SA at NAMPO Park near Bothaville\, where ma
+ nufacturers show farm machinery and inputs to tens of thousands of farmer
+ s. — https://goexpoatlas.com/fairs/nampo-harvest-day-2027-bothaville/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uganda-buildcon-international-expo-2027-kampala@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270807
+SUMMARY:Uganda Buildcon International Expo 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/uganda-buildcon-international-expo-2027-
+ kampala/
+DESCRIPTION:International building materials and construction machinery ex
+ po in Kampala covering finishing materials\, kitchens and bathrooms. — 
+ https://goexpoatlas.com/fairs/uganda-buildcon-international-expo-2027-kam
+ pala/
+END:VEVENT
+END:VCALENDAR

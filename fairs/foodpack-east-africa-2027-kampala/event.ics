@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodpack-east-africa-2027-kampala@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Foodpack East Africa 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/foodpack-east-africa-2027-kampala/
+DESCRIPTION:Trade show for food processing and packaging in East Africa\, 
+ held in Kampala alongside other MXM shows. — https://goexpoatlas.com/fa
+ irs/foodpack-east-africa-2027-kampala/
+END:VEVENT
+END:VCALENDAR

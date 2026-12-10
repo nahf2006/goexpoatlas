@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:grande-braderie-de-madagascar-2026-antananarivo@goexpoatlas.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Grande Braderie de Madagascar 2026
+LOCATION:CCI Ivato (Centre de Conférences Internationales d'Ivato)\, Anta
+ nanarivo\, Antananarivo\, Madagascar
+URL:https://goexpoatlas.com/fairs/grande-braderie-de-madagascar-2026-antan
+ anarivo/
+DESCRIPTION:Large pre-Christmas consumer sales fair at CCI Ivato\, back af
+ ter several years\, where every exhibitor offers discounts and late-night
+  shopping evenings are held. — https://goexpoatlas.com/fairs/grande-bra
+ derie-de-madagascar-2026-antananarivo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:west-africa-warehousing-and-logistics-expo-2027-lagos@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:West Africa Warehousing & Logistics Expo 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/west-africa-warehousing-and-logistics-ex
+ po-2027-lagos/
+DESCRIPTION:A new dmg events show in Lagos dedicated to warehousing and su
+ pply chains in West Africa\, with its first edition at the Landmark Centr
+ e. — https://goexpoatlas.com/fairs/west-africa-warehousing-and-logistic
+ s-expo-2027-lagos/
+END:VEVENT
+END:VCALENDAR

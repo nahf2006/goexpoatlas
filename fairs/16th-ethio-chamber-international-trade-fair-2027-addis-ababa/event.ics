@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16th-ethio-chamber-international-trade-fair-2027-addis-ababa@goexpoatl
+ as.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:16th Ethio-Chamber International Trade Fair 2027
+LOCATION:Addis Ababa Exhibition Centre\, Meskel Square\, Addis Ababa\, Eth
+ iopia
+URL:https://goexpoatlas.com/fairs/16th-ethio-chamber-international-trade-f
+ air-2027-addis-ababa/
+DESCRIPTION:General international trade fair run by the Ethiopian Chamber 
+ of Commerce in Addis Ababa\, where local and foreign manufacturers and se
+ rvice providers explore the Ethiopian market. — https://goexpoatlas.com
+ /fairs/16th-ethio-chamber-international-trade-fair-2027-addis-ababa/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:big-5-construct-ethiopia-2027-addis-ababa@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:Big 5 Construct Ethiopia 2027
+LOCATION:Addis International Convention Centre\, Addis Ababa\, Ethiopia
+URL:https://goexpoatlas.com/fairs/big-5-construct-ethiopia-2027-addis-abab
+ a/
+DESCRIPTION:Ethiopia's leading international construction show\, bringing 
+ material and equipment suppliers together with contractors and engineers\
+ , alongside a conference and CPD training. — https://goexpoatlas.com/fa
+ irs/big-5-construct-ethiopia-2027-addis-ababa/
+END:VEVENT
+END:VCALENDAR

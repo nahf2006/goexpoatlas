@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wtm-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:WTM Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/wtm-africa-2027-cape-town/
+DESCRIPTION:World Travel Market's African edition in Cape Town\, linking d
+ estinations\, hotels and airlines with hosted buyers through pre-schedule
+ d business meetings. — https://goexpoatlas.com/fairs/wtm-africa-2027-ca
+ pe-town/
+END:VEVENT
+END:VCALENDAR

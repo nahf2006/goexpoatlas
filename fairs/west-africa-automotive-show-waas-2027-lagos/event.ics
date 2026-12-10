@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:west-africa-automotive-show-waas-2027-lagos@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:West Africa Automotive Show (WAAS) 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/west-africa-automotive-show-waas-2027-la
+ gos/
+DESCRIPTION:Trade show for West Africa's auto parts and aftermarket sector
+ \, connecting international suppliers with distributors and workshops in 
+ Lagos. — https://goexpoatlas.com/fairs/west-africa-automotive-show-waas
+ -2027-lagos/
+END:VEVENT
+END:VCALENDAR
