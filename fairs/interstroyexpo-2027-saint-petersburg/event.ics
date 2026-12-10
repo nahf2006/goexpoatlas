@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interstroyexpo-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:InterStroyExpo 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/interstroyexpo-2027-saint-petersburg/
+DESCRIPTION:International construction\, design and restoration exhibition
+  in St Petersburg\, the leading building show for north-west Russia\, hel
+ d at ExpoForum. — https://goexpoatlas.com/fairs/interstroyexpo-2027-sai
+ nt-petersburg/
+END:VEVENT
+END:VCALENDAR

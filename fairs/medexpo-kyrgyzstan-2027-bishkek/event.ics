@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medexpo-kyrgyzstan-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:MedExpo Kyrgyzstan 2027
+LOCATION:Arena of KSAPES\, Bishkek\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/medexpo-kyrgyzstan-2027-bishkek/
+DESCRIPTION:Bishkek's international specialised healthcare exhibition show
+ ing medical equipment\, pharmaceuticals and digital health technologies\,
+  with backing from Kyrgyzstan's Ministry of Health. — https://goexpoatl
+ as.com/fairs/medexpo-kyrgyzstan-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

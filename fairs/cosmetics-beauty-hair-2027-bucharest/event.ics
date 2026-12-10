@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmetics-beauty-hair-2027-bucharest@goexpoatlas.com
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:Cosmetics Beauty Hair 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/cosmetics-beauty-hair-2027-bucharest/
+DESCRIPTION:Romexpo's beauty and hairdressing fair in Bucharest\, showcasi
+ ng cosmetics\, salon products and beauty equipment. — https://goexpoatl
+ as.com/fairs/cosmetics-beauty-hair-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bishkek-fashion-and-textile-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Bishkek Fashion & Textile 2027
+LOCATION:Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/bishkek-fashion-and-textile-2027-bishkek
+ /
+DESCRIPTION:Bishkek's international specialised fashion and textile exhibi
+ tion\, bringing Kyrgyz garment and fabric producers together with regiona
+ l suppliers. — https://goexpoatlas.com/fairs/bishkek-fashion-and-textil
+ e-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

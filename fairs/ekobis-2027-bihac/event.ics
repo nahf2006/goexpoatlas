@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ekobis-2027-bihac@goexpoatlas.com
+DTSTAMP:20270902T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270906
+SUMMARY:EKOBIS 2027
+LOCATION:Bihać\, Bosnia & Herzegovina
+URL:https://goexpoatlas.com/fairs/ekobis-2027-bihac/
+DESCRIPTION:EKOBIS\, the International Ecology Fair in Bihać organised by
+  the Una-Sana Canton Chamber of Commerce\, focused on environment\, energ
+ y and sustainable development. — https://goexpoatlas.com/fairs/ekobis-2
+ 027-bihac/
+END:VEVENT
+END:VCALENDAR

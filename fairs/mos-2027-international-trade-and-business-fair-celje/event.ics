@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mos-2027-international-trade-and-business-fair-celje@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270920
+SUMMARY:MOS 2027 – International Trade and Business Fair
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/mos-2027-international-trade-and-busines
+ s-fair-celje/
+DESCRIPTION:The international crafts and business fair in Celje\, Slovenia
+ 's largest multi-sector general fair\, in its 59th edition. — https://g
+ oexpoatlas.com/fairs/mos-2027-international-trade-and-business-fair-celje
+ /
+END:VEVENT
+END:VCALENDAR

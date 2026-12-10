@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:health-service-and-pharmacy-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Health Service & Pharmacy EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/health-service-and-pharmacy-expo-2027-ye
+ revan/
+DESCRIPTION:Yerevan exhibition for health services and pharmacy covering m
+ edical equipment\, diagnostics\, dentistry and pharmaceuticals\, held in 
+ the September cluster alongside Armenia EXPO. — https://goexpoatlas.com
+ /fairs/health-service-and-pharmacy-expo-2027-yerevan/
+END:VEVENT
+END:VCALENDAR

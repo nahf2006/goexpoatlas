@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agro-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:Agro Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/agro-belgrade-2027-belgrade/
+DESCRIPTION:International fruit\, vegetable and viticulture fair at the Be
+ lgrade Fair\, with conferences and round tables on farm technology and EU
+  agricultural policy. — https://goexpoatlas.com/fairs/agro-belgrade-202
+ 7-belgrade/
+END:VEVENT
+END:VCALENDAR

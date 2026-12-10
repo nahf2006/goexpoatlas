@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:romtherm-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Romtherm 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/romtherm-2027-bucharest/
+DESCRIPTION:Romania's specialised fair for heating\, air-conditioning\, ve
+ ntilation and sanitary installations\, part of Romexpo's April building a
+ nd home week. — https://goexpoatlas.com/fairs/romtherm-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

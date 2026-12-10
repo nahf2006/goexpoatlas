@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mobila-expo-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Mobila Expo 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/mobila-expo-2027-bucharest/
+DESCRIPTION:Romexpo's furniture and interior design fair in Bucharest\, co
+ -located each April with Construct Ambient Expo and Romtherm. — https:/
+ /goexpoatlas.com/fairs/mobila-expo-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interliber-2027-zagreb@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271115
+SUMMARY:Interliber 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/interliber-2027-zagreb/
+DESCRIPTION:Zagreb's international book fair\, Croatia's main event for pu
+ blishers and booksellers\, combining book sales with author meetings and 
+ launches. — https://goexpoatlas.com/fairs/interliber-2027-zagreb/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:industry-days-2027-international-industrial-trade-exhibition-budapest@
+ goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:INDUSTRY DAYS 2027 – International Industrial Trade Exhibition
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/industry-days-2027-international-industr
+ ial-trade-exhibition-budapest/
+DESCRIPTION:International industrial trade exhibition at HUNGEXPO Budapest
+ \, co-located with AUTOMOTIVE HUNGARY and adding a defence-industry focus
+  and an Economic Forum in 2027. — https://goexpoatlas.com/fairs/industr
+ y-days-2027-international-industrial-trade-exhibition-budapest/
+END:VEVENT
+END:VCALENDAR

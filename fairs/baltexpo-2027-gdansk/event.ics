@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baltexpo-2027-gdansk@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:BALTEXPO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/baltexpo-2027-gdansk/
+DESCRIPTION:The 24th International Maritime and Military Fair in Gdańsk\,
+  a biennial meeting point for shipbuilding\, ports and the naval sector o
+ n the Baltic coast. — https://goexpoatlas.com/fairs/baltexpo-2027-gdans
+ k/
+END:VEVENT
+END:VCALENDAR

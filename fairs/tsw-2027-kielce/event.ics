@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tsw-2027-kielce@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270116
+SUMMARY:TSW 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/tsw-2027-kielce/
+DESCRIPTION:Specialist fair for the fruit and vegetable growing sector in 
+ Kielce\, where professional growers meet suppliers of machinery\, nursery
+  stock\, crop protection and storage technology. — https://goexpoatlas.
+ com/fairs/tsw-2027-kielce/
+END:VEVENT
+END:VCALENDAR

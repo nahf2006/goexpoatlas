@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:translogistica-kazakhstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:TransLogistica Kazakhstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/translogistica-kazakhstan-2027-almaty/
+DESCRIPTION:Kazakhstan International Transport & Logistics Exhibition\, al
+ ternating between Astana and Almaty and focused on transit corridors link
+ ing China\, Central Asia and Europe. — https://goexpoatlas.com/fairs/tr
+ anslogistica-kazakhstan-2027-almaty/
+END:VEVENT
+END:VCALENDAR

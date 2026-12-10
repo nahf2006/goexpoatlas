@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-charge-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:EV Charge Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ev-charge-show-2027-istanbul/
+DESCRIPTION:Specialist exhibition and conference on electric-vehicle charg
+ ing technology and equipment at Istanbul Expo Center\, bringing together 
+ charger makers\, network operators and software providers. — https://go
+ expoatlas.com/fairs/ev-charge-show-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

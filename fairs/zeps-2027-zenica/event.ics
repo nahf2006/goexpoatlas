@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zeps-2027-zenica@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:ZEPS 2027
+LOCATION:Kamberovića polje Fairground\, Zenica\, Zenica\, Bosnia & Herzeg
+ ovina
+URL:https://goexpoatlas.com/fairs/zeps-2027-zenica/
+DESCRIPTION:ZEPS in Zenica\, one of the largest international general trad
+ e fairs in the Western Balkans\, focused on industry and B2B matchmaking 
+ with strong Turkish participation. — https://goexpoatlas.com/fairs/zeps
+ -2027-zenica/
+END:VEVENT
+END:VCALENDAR

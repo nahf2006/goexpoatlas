@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-economy-fair-mostar-2027-mostar@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:International Economy Fair Mostar 2027
+LOCATION:Mostar Fair (Mostarski sajam)\, Rodoč\, Mostar\, Bosnia & Herzeg
+ ovina
+URL:https://goexpoatlas.com/fairs/international-economy-fair-mostar-2027-m
+ ostar/
+DESCRIPTION:Bosnia and Herzegovina's largest general economy fair\, held y
+ early in Mostar with industry\, construction\, agri-food and automotive s
+ ections plus a wine show\; BiH is partner country in 2027. — https://go
+ expoatlas.com/fairs/international-economy-fair-mostar-2027-mostar/
+END:VEVENT
+END:VCALENDAR

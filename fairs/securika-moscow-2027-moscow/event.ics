@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:securika-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Securika Moscow 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/securika-moscow-2027-moscow/
+DESCRIPTION:Russia's main international exhibition of security and fire-pr
+ otection systems\, held at Crocus Expo with video surveillance\, access c
+ ontrol and alarm solutions. — https://goexpoatlas.com/fairs/securika-mo
+ scow-2027-moscow/
+END:VEVENT
+END:VCALENDAR

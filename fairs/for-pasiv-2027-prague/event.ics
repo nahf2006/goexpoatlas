@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:for-pasiv-2027-prague@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:FOR PASIV 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-pasiv-2027-prague/
+DESCRIPTION:Fair for low-energy\, passive and zero-energy buildings at PVA
+  EXPO PRAHA with an advisory centre for individual projects\, held alongs
+ ide FOR WOOD and FOR THERM on one ticket. — https://goexpoatlas.com/fai
+ rs/for-pasiv-2027-prague/
+END:VEVENT
+END:VCALENDAR

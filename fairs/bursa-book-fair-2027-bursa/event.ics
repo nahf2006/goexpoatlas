@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bursa-book-fair-2027-bursa@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Bursa Book Fair 2027
+LOCATION:Merinos Atatürk Culture Center\, Bursa\, Bursa\, Türkiye
+URL:https://goexpoatlas.com/fairs/bursa-book-fair-2027-bursa/
+DESCRIPTION:Bursa's annual nine-day book fair organised by Tüyap at the M
+ erinos cultural campus\, hosting publishers plus talks and signings by hu
+ ndreds of authors and poets. — https://goexpoatlas.com/fairs/bursa-book
+ -fair-2027-bursa/
+END:VEVENT
+END:VCALENDAR

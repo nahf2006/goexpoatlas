@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:education-and-career-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Education & Career EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/education-and-career-expo-2027-yerevan/
+DESCRIPTION:Annual two-day education and careers fair at the Karen Demirch
+ yan Complex in Yerevan\, where universities\, training centres and employ
+ ers present their programmes. — https://goexpoatlas.com/fairs/education
+ -and-career-expo-2027-yerevan/
+END:VEVENT
+END:VCALENDAR

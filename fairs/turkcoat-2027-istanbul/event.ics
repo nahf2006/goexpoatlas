@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:turkcoat-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:Turkcoat 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/turkcoat-2027-istanbul/
+DESCRIPTION:10th international exhibition for paints\, paint raw materials
+ \, construction chemicals and lab/production equipment at Istanbul Expo C
+ enter\, alongside Artkim's polyurethane\, composites and industrial-coati
+ ngs shows. — https://goexpoatlas.com/fairs/turkcoat-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

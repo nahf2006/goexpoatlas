@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:translogistica-caspian-2027-baku@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:TransLogistica Caspian 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/translogistica-caspian-2027-baku/
+DESCRIPTION:The 24th Caspian International Transport\, Transit and Logisti
+ cs Exhibition\, held during Baku Energy Week at Baku Expo Center. — htt
+ ps://goexpoatlas.com/fairs/translogistica-caspian-2027-baku/
+END:VEVENT
+END:VCALENDAR

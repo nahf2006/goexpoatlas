@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mining-and-metals-central-asia-2027-almaty@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Mining and Metals Central Asia 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/mining-and-metals-central-asia-2027-alma
+ ty/
+DESCRIPTION:Central Asia's international mining and metallurgy exhibition 
+ (MMCA) at Atakent in Almaty\, co-located with Kazcomak and featuring an o
+ utdoor heavy-machinery display. — https://goexpoatlas.com/fairs/mining-
+ and-metals-central-asia-2027-almaty/
+END:VEVENT
+END:VCALENDAR

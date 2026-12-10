@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mebel-2027-moscow@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:MEBEL 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mebel-2027-moscow/
+DESCRIPTION:Russia's largest international exhibition of furniture\, fitti
+ ngs and upholstery materials\, organised by Expocentre at Crocus Expo wit
+ h makers from Russia\, Asia and Europe. — https://goexpoatlas.com/fairs
+ /mebel-2027-moscow/
+END:VEVENT
+END:VCALENDAR

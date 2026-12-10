@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rommedica-2027-bucharest@goexpoatlas.com
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Rommedica 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/rommedica-2027-bucharest/
+DESCRIPTION:Romexpo's medical equipment and healthcare solutions fair\, co
+ -located with the Denta dental show and the national optics salon. — ht
+ tps://goexpoatlas.com/fairs/rommedica-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

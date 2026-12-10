@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agrothessaly-2027-larissa@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Agrothessaly 2027
+LOCATION:Neapolis Covered Market\, Larissa\, Larissa\, Greece
+URL:https://goexpoatlas.com/fairs/agrothessaly-2027-larissa/
+DESCRIPTION:Greece's pan-Hellenic agriculture and livestock exhibition\, o
+ rganised every two years by TIF-Helexpo with the Municipality of Larissa 
+ in the heart of the Thessaly plain. — https://goexpoatlas.com/fairs/agr
+ othessaly-2027-larissa/
+END:VEVENT
+END:VCALENDAR

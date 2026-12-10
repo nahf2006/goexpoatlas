@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caspian-power-2027-baku@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Caspian Power 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/caspian-power-2027-baku/
+DESCRIPTION:The 15th Caspian International Clean Energy Exhibition at Baku
+  Expo Center\, part of Baku Energy Week alongside Caspian Oil & Gas. — 
+ https://goexpoatlas.com/fairs/caspian-power-2027-baku/
+END:VEVENT
+END:VCALENDAR

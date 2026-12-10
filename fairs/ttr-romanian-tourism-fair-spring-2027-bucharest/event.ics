@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ttr-romanian-tourism-fair-spring-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:TTR – Romanian Tourism Fair (Spring) 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/ttr-romanian-tourism-fair-spring-2027-bu
+ charest/
+DESCRIPTION:The spring edition of the Romanian Tourism Fair (TTR) at Romex
+ po\, where travel agencies\, tour operators and hotels present destinatio
+ ns and discounted summer holiday offers. — https://goexpoatlas.com/fair
+ s/ttr-romanian-tourism-fair-spring-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

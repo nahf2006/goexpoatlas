@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquatherm-almaty-2027-almaty@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Aquatherm Almaty 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/aquatherm-almaty-2027-almaty/
+DESCRIPTION:International exhibition of domestic and industrial heating\, 
+ water supply\, sanitary\, air-conditioning and ventilation equipment\, he
+ ld at Atakent in Almaty alongside KazBuild. — https://goexpoatlas.com/f
+ airs/aquatherm-almaty-2027-almaty/
+END:VEVENT
+END:VCALENDAR

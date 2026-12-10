@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beton-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:BETON 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/beton-2027-istanbul/
+DESCRIPTION:Biennial concrete\, cement\, aggregates and construction-equip
+ ment fair and congress run with the Turkish Ready Mixed Concrete Associat
+ ion at Istanbul Expo Center. — https://goexpoatlas.com/fairs/beton-2027
+ -istanbul/
+END:VEVENT
+END:VCALENDAR
