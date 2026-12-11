@@ -1,0 +1,209 @@
+{
+ "for_day": "2026-12-11",
+ "fetched_at_utc": "2026-12-11T22:06:19Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-11",
+   "views": 215,
+   "visitors": 200,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 195,
+     "views": 201
+    },
+    {
+     "country": "SN",
+     "visitors": 2,
+     "views": 5
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 6
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/fidak-2026-foire-internationale-de-dakar-dakar/",
+     "views": 3
+    },
+    {
+     "path": "/",
+     "views": 2
+    },
+    {
+     "path": "/city/vie/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/sa/",
+     "views": 2
+    },
+    {
+     "path": "/#f-vienna-drive-2027-vienna",
+     "views": 2
+    },
+    {
+     "path": "/fairs/vienna-drive-2027-vienna/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/ae/",
+     "views": 2
+    },
+    {
+     "path": "/industry/technology-and-ai/ae/",
+     "views": 2
+    },
+    {
+     "path": "/industry/travel-and-tourism/tr/",
+     "views": 2
+    },
+    {
+     "path": "/city/dkr/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 196
+    },
+    {
+     "source": "google.com",
+     "visitors": 5
+    }
+   ],
+   "total_all_time": 1476
+  },
+  "day_before": {
+   "day": "2026-12-10",
+   "views": 45,
+   "visitors": 34,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 29,
+     "views": 29
+    },
+    {
+     "country": "EG",
+     "visitors": 3,
+     "views": 11
+    },
+    {
+     "country": "IQ",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "LY",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 5
+    },
+    {
+     "path": "/fairs/pitti-uomo-january-2027-florence/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/biofach-2027-nuremberg/",
+     "views": 2
+    },
+    {
+     "path": "/city/flr/",
+     "views": 2
+    },
+    {
+     "path": "/country/mg/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/light-intelligent-building-middle-east-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/guyana-energy-conference-and-supply-chain-expo-2027-georgetown/",
+     "views": 1
+    },
+    {
+     "path": "/city/pdp/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/internorga-2027-hamburg/",
+     "views": 1
+    },
+    {
+     "path": "/city/tnr/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 33
+    },
+    {
+     "source": "google.com",
+     "visitors": 3
+    }
+   ],
+   "total_all_time": 1476
+  },
+  "today_so_far": {
+   "day": "2026-12-12",
+   "views": 2,
+   "visitors": 2,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "US",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/city/prg/",
+     "views": 1
+    },
+    {
+     "path": "/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 1
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1476
+  }
+ }
+}

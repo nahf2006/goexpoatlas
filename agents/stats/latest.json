@@ -1,8 +1,93 @@
 {
- "for_day": "2026-12-10",
- "fetched_at_utc": "2026-12-10T22:45:45Z",
+ "for_day": "2026-12-11",
+ "fetched_at_utc": "2026-12-11T22:06:19Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-11",
+   "views": 215,
+   "visitors": 200,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 195,
+     "views": 201
+    },
+    {
+     "country": "SN",
+     "visitors": 2,
+     "views": 5
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 6
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/fidak-2026-foire-internationale-de-dakar-dakar/",
+     "views": 3
+    },
+    {
+     "path": "/",
+     "views": 2
+    },
+    {
+     "path": "/city/vie/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/sa/",
+     "views": 2
+    },
+    {
+     "path": "/#f-vienna-drive-2027-vienna",
+     "views": 2
+    },
+    {
+     "path": "/fairs/vienna-drive-2027-vienna/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/ae/",
+     "views": 2
+    },
+    {
+     "path": "/industry/technology-and-ai/ae/",
+     "views": 2
+    },
+    {
+     "path": "/industry/travel-and-tourism/tr/",
+     "views": 2
+    },
+    {
+     "path": "/city/dkr/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 196
+    },
+    {
+     "source": "google.com",
+     "visitors": 5
+    }
+   ],
+   "total_all_time": 1476
+  },
+  "day_before": {
    "day": "2026-12-10",
    "views": 45,
    "visitors": 34,
@@ -80,100 +165,45 @@
      "visitors": 3
     }
    ],
-   "total_all_time": 1275
+   "total_all_time": 1476
   },
-  "day_before": {
-   "day": "2026-12-09",
-   "views": 76,
-   "visitors": 63,
+  "today_so_far": {
+   "day": "2026-12-12",
+   "views": 2,
+   "visitors": 2,
    "countries": [
     {
-     "country": "US",
-     "visitors": 59,
-     "views": 61
-    },
-    {
-     "country": "EG",
-     "visitors": 2,
-     "views": 8
-    },
-    {
-     "country": "HK",
+     "country": "CN",
      "visitors": 1,
-     "views": 6
+     "views": 1
     },
     {
-     "country": "KW",
+     "country": "US",
      "visitors": 1,
      "views": 1
     }
    ],
    "pages": [
     {
-     "path": "/country/de/",
-     "views": 2
+     "path": "/city/prg/",
+     "views": 1
     },
     {
-     "path": "/fairs/gift-paper-2027-porto/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/perth-royal-show-2027-perth/",
-     "views": 2
-    },
-    {
-     "path": "/country/ca/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/karachi-world-book-fair-2026-karachi/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/middle-east-poultry-expo-2027-riyadh/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/home-table-deco-fair-seoul-2026-seoul/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/heimtextil-2027-frankfurt/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/craft-trend-fair-2026-seoul/",
-     "views": 2
-    },
-    {
-     "path": "/city/fra/",
+     "path": "/",
      "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 62
+     "visitors": 1
     },
     {
-     "source": "google.com",
-     "visitors": 3
-    },
-    {
-     "source": "google.com.hk",
+     "source": "m.baidu.com",
      "visitors": 1
     }
    ],
-   "total_all_time": 1275
-  },
-  "today_so_far": {
-   "day": "2026-12-11",
-   "views": 0,
-   "visitors": 0,
-   "countries": [],
-   "pages": [],
-   "sources": [],
-   "total_all_time": 1275
+   "total_all_time": 1476
   }
  }
 }
