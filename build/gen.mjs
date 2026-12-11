@@ -112,7 +112,7 @@ try {
 const oldHomeSeo = (html.match(/<!--SEO:BODY-->[\s\S]*?<!--\/SEO:BODY-->/) || [''])[0];
 
 // Wipe old generated folders so removed fairs disappear
-for (const d of ['fairs', 'city', 'country', 'industry', 'month', 'guide', 'guides']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
+for (const d of ['fairs', 'city', 'country', 'venue', 'industry', 'month', 'guide', 'guides']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
 
 // ---- calendar + breadcrumb helpers ----
 const ymd = d => iso(d).replace(/-/g, '');
@@ -193,6 +193,11 @@ const faq = (f, o) => {
 };
 
 const baseN = n =>n.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/, '').trim().toLowerCase();
+// ---- Venue pages: every exhibition centre hosting 2+ listed fairs gets /venue/<key>/ ----
+const VENP = {};
+fairs.forEach(f => { if (f.ven) (VENP[f.ven] = VENP[f.ven] || []).push(f); });
+Object.keys(VENP).forEach(k => { if (VENP[k].length < 2) delete VENP[k]; });
+const venLink = k => VENP[k] ? `/venue/${k}/` : '';
 const urls = ['/'];
 
 for (const f of fairs) {
@@ -217,7 +222,7 @@ ${row('القطاع', 'Industry', esc(tAr + ' · ' + tEn))}
 ${row('التاريخ', 'Dates', esc(`${fmtAr(f.s)} – ${fmtAr(f.e)}`) + `<br><span class="en">${esc(fmtEn(f.s) + ' – ' + fmtEn(f.e))}</span>`)}
 ${row('المدة', 'Duration', `${days} ${days >= 3 && days <= 10 ? 'أيام' : 'يوم'} · ${days} day${days > 1 ? 's' : ''}`)}
 ${row('المدينة', 'City', esc(`${cityAr}، ${cAr} · ${cityEn}, ${cEn}`))}
-${row('المكان', 'Venue', venAr ? esc(`${venAr} · ${venEn}`) : null)}
+${row('المكان', 'Venue', venAr ? (venLink(f.ven) ? `<a href="${venLink(f.ven)}">${esc(`${venAr} · ${venEn}`)}</a>` : esc(`${venAr} · ${venEn}`)) : null)}
 ${row('العنوان', 'Address', addr && addr[0] ? esc(`${addr[0]} · ${addr[1]}`) : null)}
 ${row('ساعات العمل', 'Opening hours', x.hrs ? esc(x.hrs) : f.h != null ? `${f.h}:00` : null)}
 ${row('الجهة المنظمة', 'Organiser', x.org ? esc(x.org) : null)}
@@ -276,7 +281,7 @@ for (const w of W) {
       desc: `كل المعارض القادمة في ${cityAr}، ${cAr}: التواريخ والأماكن والتفاصيل والحجز المجاني. Upcoming trade shows and exhibitions in ${cityEn}, ${cEn}.`,
       url,
       body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="/country/${w.k}/">${esc(cAr)}</a></p><div class="card"><h1>معارض ${esc(cityAr)} القادمة<br><span class="en" style="font-size:20px">Upcoming exhibitions in ${esc(cityEn)}</span></h1><p>${up.length} معرض قادم · ${up.length} upcoming</p><a class="cta" href="/#c-${w.k}-${ci}">افتح في الموقع · Open in Expo Atlas</a></div>
-<div class="card">${up.length ? list(up) : '<p>لا توجد معارض قادمة مسجّلة حالياً.</p>'}</div>${past.length ? `<div class="card"><h2>معارض منتهية · Past exhibitions</h2>${list(past.slice(0, 30))}</div>` : ''}`,
+<div class="card">${up.length ? list(up) : '<p>لا توجد معارض قادمة مسجّلة حالياً.</p>'}</div>${(() => { const vs = [...new Set(L.map(f => f.ven).filter(k => VENP[k]))]; return vs.length ? `<div class="card"><h2>مراكز المعارض · Exhibition venues</h2><ul class="l">${vs.map(k => `<li><a href="/venue/${k}/"><b>${esc(ar(VEN[k]))}</b> · ${esc(en(VEN[k]))}</a> <small>— ${VENP[k].filter(f => !f.past).length} قادم</small></li>`).join('')}</ul></div>` : ''; })()}${past.length ? `<div class="card"><h2>معارض منتهية · Past exhibitions</h2>${list(past.slice(0, 30))}</div>` : ''}`,
       jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: `Exhibitions in ${cityEn}`, itemListElement: up.slice(0, 50).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/fairs/${f.slug}/`, name: f.name })) },
         crumbsLD([['أطلس المعارض', '/'], [cAr, `/country/${w.k}/`], [cityAr, url]])],
     }));
@@ -298,6 +303,39 @@ for (const w of W) {
   urls.push(url);
 }
 
+
+// ---------- Venue pages ----------
+for (const k of Object.keys(VENP)) {
+  const L = VENP[k].sort((a, b) => a.s - b.s), upV = L.filter(f => !f.past), pastV = L.filter(f => f.past).reverse();
+  const cc = {}; L.forEach(f => cc[f.ci] = (cc[f.ci] || 0) + 1);
+  const ci = Object.keys(cc).sort((a, b) => cc[b] - cc[a])[0], w = cityOf(ci);
+  const vAr = ar(VEN[k]), vEn = en(VEN[k]), cityAr = ar(CITY[ci]), cityEn = en(CITY[ci]), cAr = ctryAr(w.k), cEn = ctryEn(w.k);
+  const addr = ADDR && ADDR[k], url = `/venue/${k}/`;
+  const geo = addr && addr[2] && /^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(addr[2]) ? addr[2].split(',').map(Number) : null;
+  const inds = [...new Set(upV.map(f => f.ti))].map(ti => `${ar(TYPE[ti])}`);
+  const nxt = upV[0];
+  const sumAr = `${vAr} في ${cityAr}، ${cAr}. ${upV.length ? `يستضيف ${upV.length} ${upV.length === 1 ? 'معرضاً قادماً' : upV.length <= 10 ? 'معارض قادمة' : 'معرضاً قادماً'} في أطلس المعارض، أقربها ${nxt.name} (${fmtAr(nxt.s)})` : 'لا توجد معارض قادمة مسجّلة حالياً'}${inds.length ? `، في قطاعات: ${inds.slice(0, 6).join('، ')}` : ''}.`;
+  const sumEn = `${vEn} is an exhibition venue in ${cityEn}, ${cEn}. ${upV.length ? `Expo Atlas lists ${upV.length} upcoming exhibition${upV.length > 1 ? 's' : ''} here; the next is ${nxt.name} (${fmtEn(nxt.s)}).` : 'No upcoming exhibitions are listed right now.'}`;
+  const mapQ = geo ? geo.join(',') : `${vEn}, ${cityEn}`;
+  const place = { '@context': 'https://schema.org', '@type': 'ExhibitionCenter', name: vEn, alternateName: vAr, url: SITE + url,
+    address: { '@type': 'PostalAddress', streetAddress: addr && addr[1] || undefined, addressLocality: cityEn, addressCountry: w.k.toUpperCase() },
+    geo: geo ? { '@type': 'GeoCoordinates', latitude: geo[0], longitude: geo[1] } : undefined,
+    event: upV.slice(0, 20).map(f => ({ '@type': 'ExhibitionEvent', name: f.name, startDate: iso(f.s), endDate: iso(f.e), url: `${SITE}/fairs/${f.slug}/`, location: { '@type': 'Place', name: vEn, address: { '@type': 'PostalAddress', addressLocality: cityEn, addressCountry: w.k.toUpperCase() } } })) };
+  out(url, page({
+    title: `معارض ${vAr} ${now.getFullYear()}–${now.getFullYear() + 1} | Events at ${vEn} | أطلس المعارض`,
+    desc: `${sumAr} ${sumEn}`.slice(0, 300),
+    url,
+    body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="/country/${w.k}/">${esc(cAr)}</a> › <a href="/city/${ci}/">${esc(cityAr)}</a></p>
+<div class="card"><h1>${esc(vAr)}<br><span class="en" style="font-size:20px">${esc(vEn)}</span></h1><p>${esc(sumAr)}</p><p class="en">${esc(sumEn)}</p>
+<dl>${addr && addr[0] ? `<dt>العنوان · <span class="en">Address</span></dt><dd>${esc(addr[0])}<br><span class="en">${esc(addr[1])}</span></dd>` : ''}<dt>المدينة · <span class="en">City</span></dt><dd><a href="/city/${ci}/">${esc(`${cityAr}، ${cAr} · ${cityEn}, ${cEn}`)}</a></dd><dt>المعارض القادمة · <span class="en">Upcoming</span></dt><dd>${upV.length}</dd></dl>
+<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQ)}" rel="noopener">الخريطة والاتجاهات · Map &amp; directions ↗</a></p></div>
+<div class="card"><h2>المعارض القادمة في ${esc(vAr)} · Upcoming events</h2>${upV.length ? list(upV) : '<p>لا توجد معارض قادمة مسجّلة حالياً. · No upcoming events listed.</p>'}</div>
+${pastV.length ? `<div class="card"><h2>معارض منتهية · Past events</h2>${list(pastV.slice(0, 30))}</div>` : ''}
+<div class="card"><a href="/city/${ci}/">كل معارض ${esc(cityAr)} · All exhibitions in ${esc(cityEn)}</a> · <a href="/country/${w.k}/">معارض ${esc(cAr)} · ${esc(cEn)}</a></div>`,
+    jsonld: [place, crumbsLD([['أطلس المعارض', '/'], [cAr, `/country/${w.k}/`], [cityAr, `/city/${ci}/`], [vAr, url]])],
+  }));
+  urls.push(url);
+}
 
 // ---------- Industry pages, month pages, guides hub (automatic SEO entry points) ----------
 const up = fairs.filter(f => !f.past).sort((a, b) => a.s - b.s);
@@ -413,7 +451,7 @@ oldHash['/'] = oldHomeSeo ? fp(oldHomeSeo) : undefined;
 const lastmod = u => (oldMod[u] && oldHash[u] && oldHash[u] === newHash[u]) ? oldMod[u] : today;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><changefreq>${u === '/' || /^\/(city|country|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><changefreq>${u === '/' || /^\/(city|country|venue|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
 </urlset>
 `);
 console.log(`generated ${fairs.length} fair pages, ${urls.length} urls`);
