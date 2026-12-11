@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whx-jakarta-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:WHX Jakarta 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/whx-jakarta-2027-tangerang/
+DESCRIPTION:Informa's Indonesian edition of World Health Expo\, formerly A
+ sia Health\, combining medical equipment and laboratory exhibits with acc
+ redited conference tracks. — https://goexpoatlas.com/fairs/whx-jakarta-
+ 2027-tangerang/
+END:VEVENT
+END:VCALENDAR

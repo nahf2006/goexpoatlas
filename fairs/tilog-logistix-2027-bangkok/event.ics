@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tilog-logistix-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:TILOG-LOGISTIX 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/tilog-logistix-2027-bangkok/
+DESCRIPTION:Thailand's main international logistics\, material handling an
+ d warehousing show\, run with the Department of International Trade Promo
+ tion. It is held at BITEC in Bangkok for ASEAN supply chain buyers. — h
+ ttps://goexpoatlas.com/fairs/tilog-logistix-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

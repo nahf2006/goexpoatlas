@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-asia-2026-karachi@goexpoatlas.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:Beauty Asia 2026
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/beauty-asia-2026-karachi/
+DESCRIPTION:Annual beauty\, personal care and fitness products show at Kar
+ achi Expo Centre\, held alongside the International Consumer Products Fai
+ r and House Hold Asia. — https://goexpoatlas.com/fairs/beauty-asia-2026
+ -karachi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metalexpo-myanmar-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Metalexpo Myanmar 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/metalexpo-myanmar-2027-yangon/
+DESCRIPTION:Myanmar's international metalworking technology and machine to
+ ols show at Yangon Convention Centre. It runs alongside Yorkers' agricult
+ ure\, textile\, plastics and wood fairs. — https://goexpoatlas.com/fair
+ s/metalexpo-myanmar-2027-yangon/
+END:VEVENT
+END:VCALENDAR

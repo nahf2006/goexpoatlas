@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-food-pro-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:Global Food Pro 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/global-food-pro-2027-bengaluru/
+DESCRIPTION:International food-processing exhibition and conference in Ben
+ galuru backed by India's food processing and MSME ministries. Focused on 
+ B2B meetings between Indian manufacturers and international buyers. — h
+ ttps://goexpoatlas.com/fairs/global-food-pro-2027-bengaluru/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:itcn-asia-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:ITCN Asia Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/itcn-asia-lahore-2027-lahore/
+DESCRIPTION:Pakistan's largest IT and telecom exhibition and conference\, 
+ with its winter edition at Lahore Expo Centre. — https://goexpoatlas.co
+ m/fairs/itcn-asia-lahore-2027-lahore/
+END:VEVENT
+END:VCALENDAR

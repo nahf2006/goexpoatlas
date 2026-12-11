@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifex-2027-indonesia-international-furniture-expo-tangerang@goexpoatlas
+ .com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:IFEX 2027 – Indonesia International Furniture Expo
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/ifex-2027-indonesia-international-furnit
+ ure-expo-tangerang/
+DESCRIPTION:Indonesia's largest export-oriented furniture and craft fair\,
+  organised by Dyandra with the HIMKI furniture association and aimed at i
+ nternational buyers. — https://goexpoatlas.com/fairs/ifex-2027-indonesi
+ a-international-furniture-expo-tangerang/
+END:VEVENT
+END:VCALENDAR

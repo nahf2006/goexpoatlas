@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:phar-med-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Phar-Med Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/phar-med-cambodia-2027-phnom-penh/
+DESCRIPTION:Tenth edition of Cambodia's international pharmaceutical\, med
+ ical\, hospital and dental exhibition on Diamond Island\, Phnom Penh. It 
+ runs alongside LAB Cambodia and Beauty Connect and is endorsed by Cambodi
+ a's Ministry of Commerce. — https://goexpoatlas.com/fairs/phar-med-camb
+ odia-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

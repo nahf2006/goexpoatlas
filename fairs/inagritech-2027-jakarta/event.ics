@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inagritech-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:INAGRITECH 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/inagritech-2027-jakarta/
+DESCRIPTION:Indonesia's international agricultural machinery and technolog
+ y exhibition in Jakarta\, co-located with INAPALM\, sugar and food manufa
+ cturing shows. — https://goexpoatlas.com/fairs/inagritech-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

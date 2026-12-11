@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:malaysia-international-jewellery-fair-mijf-2027-kuala-lumpur@goexpoatl
+ as.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270119
+SUMMARY:Malaysia International Jewellery Fair (MIJF) 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/malaysia-international-jewellery-fair-mi
+ jf-2027-kuala-lumpur/
+DESCRIPTION:The Malaysia International Jewellery Fair at the Kuala Lumpur 
+ Convention Centre\, held twice a year with hundreds of thousands of jewel
+ lery pieces and gemstones on show. The January edition opens Asia's 2027 
+ jewellery calendar. — https://goexpoatlas.com/fairs/malaysia-internatio
+ nal-jewellery-fair-mijf-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

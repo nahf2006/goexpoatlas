@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:india-art-fair-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:India Art Fair 2027
+LOCATION:NSIC Exhibition Grounds\, Okhla\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/india-art-fair-2027-new-delhi/
+DESCRIPTION:South Asia's leading art fair bringing Indian and internationa
+ l galleries and institutions to New Delhi. Two VIP preview days are follo
+ wed by two public days with pre-booked passes. — https://goexpoatlas.co
+ m/fairs/india-art-fair-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR

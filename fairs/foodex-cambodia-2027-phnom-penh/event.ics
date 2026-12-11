@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodex-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:FoodEx Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/foodex-cambodia-2027-phnom-penh/
+DESCRIPTION:Fourth edition of Cambodia's international expo for food and b
+ everage products\, processing technology\, services and franchising. It i
+ s held at the Diamond Island centre in Phnom Penh. — https://goexpoatla
+ s.com/fairs/foodex-cambodia-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

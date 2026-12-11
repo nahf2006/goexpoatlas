@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:industrial-transformation-asia-pacific-itap-2027-singapore@goexpoatlas
+ .com
+DTSTAMP:20270720T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:Industrial Transformation ASIA-PACIFIC (ITAP) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/industrial-transformation-asia-pacific-i
+ tap-2027-singapore/
+DESCRIPTION:Hannover Messe's Asia-Pacific industrial transformation show\,
+  returning as a full-scale edition at Marina Bay Sands in 2027 after its 
+ 2026 relaunch. Focused on Industry 4.0 and smart manufacturing in Southea
+ st Asia. — https://goexpoatlas.com/fairs/industrial-transformation-asia
+ -pacific-itap-2027-singapore/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inapa-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:INAPA 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/inapa-2027-jakarta/
+DESCRIPTION:Southeast Asia's major auto parts\, accessories and equipment 
+ trade show in Jakarta\, co-located with tyre\, rubber and fastener exhibi
+ tions. — https://goexpoatlas.com/fairs/inapa-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

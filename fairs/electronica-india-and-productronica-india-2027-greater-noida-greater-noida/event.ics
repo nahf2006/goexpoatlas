@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:electronica-india-and-productronica-india-2027-greater-noida-greater-n
+ oida@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:electronica India & productronica India 2027 (Greater Noida)
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/electronica-india-and-productronica-indi
+ a-2027-greater-noida-greater-noida/
+DESCRIPTION:North India edition of the electronics components and manufact
+ uring fairs in Delhi NCR. Serves the electronics manufacturing cluster ar
+ ound Noida and Uttar Pradesh. — https://goexpoatlas.com/fairs/electroni
+ ca-india-and-productronica-india-2027-greater-noida-greater-noida/
+END:VEVENT
+END:VCALENDAR

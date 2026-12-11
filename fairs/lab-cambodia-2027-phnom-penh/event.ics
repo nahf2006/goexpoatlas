@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lab-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:LAB Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/lab-cambodia-2027-phnom-penh/
+DESCRIPTION:Tenth edition of Cambodia's laboratory\, analytical and biotec
+ hnology instruments show on Diamond Island\, Phnom Penh. It is co-located
+  with the Phar-Med Cambodia pharmaceutical and medical fair. — https://
+ goexpoatlas.com/fairs/lab-cambodia-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

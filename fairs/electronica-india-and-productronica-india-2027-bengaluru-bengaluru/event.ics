@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:electronica-india-and-productronica-india-2027-bengaluru-bengaluru@goe
+ xpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:electronica India & productronica India 2027 (Bengaluru)
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/electronica-india-and-productronica-indi
+ a-2027-bengaluru-bengaluru/
+DESCRIPTION:Twin trade fairs for electronic components and electronics man
+ ufacturing technology in Bengaluru. Target India's growing electronics su
+ pply chain from components to production lines. — https://goexpoatlas.c
+ om/fairs/electronica-india-and-productronica-india-2027-bengaluru-bengalu
+ ru/
+END:VEVENT
+END:VCALENDAR

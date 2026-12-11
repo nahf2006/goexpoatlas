@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gartex-texprocess-india-delhi-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270805T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270808
+SUMMARY:Gartex Texprocess India Delhi 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/gartex-texprocess-india-delhi-2027-new-d
+ elhi/
+DESCRIPTION:Flagship New Delhi edition of Gartex Texprocess India for garm
+ ent and textile technology. Connects machinery\, fabric and trims supplie
+ rs with north India's apparel factories. — https://goexpoatlas.com/fair
+ s/gartex-texprocess-india-delhi-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR

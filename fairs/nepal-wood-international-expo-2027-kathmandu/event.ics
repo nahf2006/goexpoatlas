@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nepal-wood-international-expo-2027-kathmandu@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Nepal Wood International Expo 2027
+LOCATION:Bhrikuti Mandap Exhibition Hall\, Kathmandu\, Nepal
+URL:https://goexpoatlas.com/fairs/nepal-wood-international-expo-2027-kathm
+ andu/
+DESCRIPTION:Annual international wood\, woodworking machinery and furnitur
+ e industry show at Bhrikuti Mandap\, Kathmandu. — https://goexpoatlas.c
+ om/fairs/nepal-wood-international-expo-2027-kathmandu/
+END:VEVENT
+END:VCALENDAR

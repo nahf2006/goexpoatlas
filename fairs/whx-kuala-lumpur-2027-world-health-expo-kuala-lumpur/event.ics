@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whx-kuala-lumpur-2027-world-health-expo-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270716
+SUMMARY:WHX Kuala Lumpur 2027 (World Health Expo)
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/whx-kuala-lumpur-2027-world-health-expo-
+ kuala-lumpur/
+DESCRIPTION:World Health Expo Kuala Lumpur (formerly Asia Health) by Infor
+ ma\, connecting medical device and equipment suppliers with Southeast Asi
+ an hospital buyers. Runs alongside WHX Labs at MITEC. — https://goexpoa
+ tlas.com/fairs/whx-kuala-lumpur-2027-world-health-expo-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

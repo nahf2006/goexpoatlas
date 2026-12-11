@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gartex-texprocess-india-mumbai-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Gartex Texprocess India Mumbai 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/gartex-texprocess-india-mumbai-2027-mumb
+ ai/
+DESCRIPTION:Mumbai edition of Gartex Texprocess India for garment and text
+ ile manufacturing technology. Shows sewing and printing machinery\, fabri
+ cs and trims for western India's apparel makers. — https://goexpoatlas.
+ com/fairs/gartex-texprocess-india-mumbai-2027-mumbai/
+END:VEVENT
+END:VCALENDAR

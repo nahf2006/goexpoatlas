@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:manila-international-auto-show-2027-manila@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Manila International Auto Show 2027
+LOCATION:Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/manila-international-auto-show-2027-mani
+ la/
+DESCRIPTION:The Philippines' biggest consumer auto show\, split in 2027 be
+ tween SMXCITE for major brands and the World Trade Center for test drives
+ \, commercial vehicles and aftermarket. — https://goexpoatlas.com/fairs
+ /manila-international-auto-show-2027-manila/
+END:VEVENT
+END:VCALENDAR

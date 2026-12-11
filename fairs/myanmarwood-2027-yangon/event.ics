@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:myanmarwood-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:MyanmarWood 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmarwood-2027-yangon/
+DESCRIPTION:Myanmar's international fair for woodworking machinery\, cutti
+ ng tools and hand tools in Yangon. It targets the country's furniture mak
+ ers and timber industry. — https://goexpoatlas.com/fairs/myanmarwood-20
+ 27-yangon/
+END:VEVENT
+END:VCALENDAR

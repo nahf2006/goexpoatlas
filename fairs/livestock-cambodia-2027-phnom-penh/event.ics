@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:livestock-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Livestock Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/livestock-cambodia-2027-phnom-penh/
+DESCRIPTION:Ninth international exhibition and conference on livestock\, d
+ airy\, feed and meat processing in Cambodia. It is held on Diamond Island
+  in Phnom Penh with seminars and business matching. — https://goexpoatl
+ as.com/fairs/livestock-cambodia-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR
