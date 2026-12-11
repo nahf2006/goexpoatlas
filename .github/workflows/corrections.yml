@@ -1,0 +1,50 @@
+# يحفظ اقتراحات التصحيح المعلّقة (بدون إيميلات) في المستودع كل ليلة، عشان الرحّالين يراجعونها
+# Saves pending correction suggestions (no emails) into the repo nightly for the data agents.
+name: Save correction suggestions
+
+on:
+  schedule:
+    - cron: '15 21 * * *'   # 00:15 Riyadh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: corrections
+  cancel-in-progress: false
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Fetch pending corrections
+        run: |
+          mkdir -p agents/corrections
+          touch agents/corrections/done.md
+          if ! curl -sf --max-time 30 https://goexpoatlas.com/api/corrections -o /tmp/c.json; then
+            echo "corrections endpoint not available yet (run supabase-corrections.sql) — skipping"; exit 0
+          fi
+          python3 - <<'PY'
+          import json, re
+          rows = json.load(open('/tmp/c.json'))
+          if not isinstance(rows, list): raise SystemExit(0)
+          done = set(re.findall(r'^- *#?(\d+)', open('agents/corrections/done.md').read(), re.M))
+          rows = [r for r in rows if str(r.get('id')) not in done]
+          json.dump(rows, open('agents/corrections/pending.json', 'w'), ensure_ascii=False, indent=1)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "expo-atlas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add agents/corrections
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "اقتراحات التصحيح: تحديث القائمة المعلّقة"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            sleep 10
+          done
+          exit 1
