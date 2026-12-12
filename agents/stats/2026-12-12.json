@@ -1,0 +1,251 @@
+{
+ "for_day": "2026-12-12",
+ "fetched_at_utc": "2026-12-12T22:08:48Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-12",
+   "views": 76,
+   "visitors": 29,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 12,
+     "views": 13
+    },
+    {
+     "country": "CN",
+     "visitors": 8,
+     "views": 8
+    },
+    {
+     "country": "TR",
+     "visitors": 2,
+     "views": 4
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 37
+    },
+    {
+     "country": "LY",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "PS",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "BH",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "TN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/saudi-arabia-coatings-show-2027-riyadh/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/natural-world-expo-saudi-arabia-2027-riyadh/",
+     "views": 3
+    },
+    {
+     "path": "/industry/industry-and-trade/sa/",
+     "views": 3
+    },
+    {
+     "path": "/industry/food-and-beverage/sa/",
+     "views": 2
+    },
+    {
+     "path": "/city/ruh/",
+     "views": 2
+    },
+    {
+     "path": "/month/2027-04/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/tr/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/tr/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/it/",
+     "views": 2
+    },
+    {
+     "path": "/country/sa/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 14
+    },
+    {
+     "source": "google.com",
+     "visitors": 11
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 8
+    },
+    {
+     "source": "google.com.hk",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1505
+  },
+  "day_before": {
+   "day": "2026-12-11",
+   "views": 215,
+   "visitors": 200,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 195,
+     "views": 201
+    },
+    {
+     "country": "SN",
+     "visitors": 2,
+     "views": 5
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 6
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/fidak-2026-foire-internationale-de-dakar-dakar/",
+     "views": 3
+    },
+    {
+     "path": "/",
+     "views": 2
+    },
+    {
+     "path": "/city/vie/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/sa/",
+     "views": 2
+    },
+    {
+     "path": "/#f-vienna-drive-2027-vienna",
+     "views": 2
+    },
+    {
+     "path": "/fairs/vienna-drive-2027-vienna/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/ae/",
+     "views": 2
+    },
+    {
+     "path": "/industry/technology-and-ai/ae/",
+     "views": 2
+    },
+    {
+     "path": "/industry/travel-and-tourism/tr/",
+     "views": 2
+    },
+    {
+     "path": "/city/dkr/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 196
+    },
+    {
+     "source": "google.com",
+     "visitors": 5
+    }
+   ],
+   "total_all_time": 1505
+  },
+  "today_so_far": {
+   "day": "2026-12-13",
+   "views": 3,
+   "visitors": 3,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "US",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/odontologisk-riksstamma-and-swedental-2027-stockholm/",
+     "views": 1
+    },
+    {
+     "path": "/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/medica-2027-dusseldorf/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "m.baidu.com",
+     "visitors": 2
+    },
+    {
+     "source": "direct",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1505
+  }
+ }
+}
