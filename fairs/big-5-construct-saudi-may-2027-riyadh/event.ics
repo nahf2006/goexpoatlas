@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:big-5-construct-saudi-may-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Big 5 Construct Saudi (May) 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/big-5-construct-saudi-may-2027-riyadh/
+DESCRIPTION:May edition of Saudi Arabia's major construction show at Riyad
+ h Front\, co-located with the marble & stone\, landscape and facades show
+ s. — https://goexpoatlas.com/fairs/big-5-construct-saudi-may-2027-riyad
+ h/
+END:VEVENT
+END:VCALENDAR

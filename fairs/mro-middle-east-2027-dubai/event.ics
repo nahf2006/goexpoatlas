@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mro-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:MRO Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/mro-middle-east-2027-dubai/
+DESCRIPTION:Middle East aircraft maintenance\, repair and overhaul show\, 
+ co-located with Aircraft Interiors Middle East at Dubai World Trade Centr
+ e. — https://goexpoatlas.com/fairs/mro-middle-east-2027-dubai/
+END:VEVENT
+END:VCALENDAR

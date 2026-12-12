@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:make-it-in-the-emirates-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:Make it in the Emirates 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/make-it-in-the-emirates-2027-abu-dhabi/
+DESCRIPTION:The UAE industry ministry's platform for localising manufactur
+ ing\; the 2026 edition drew over 1\,200 exhibitors and 146\,000 visitors 
+ at ADNEC. — https://goexpoatlas.com/fairs/make-it-in-the-emirates-2027-
+ abu-dhabi/
+END:VEVENT
+END:VCALENDAR

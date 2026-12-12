@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:africa-health-excon-2027-cairo@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Africa Health ExCon 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/africa-health-excon-2027-cairo/
+DESCRIPTION:Africa Health ExCon in Cairo under Egypt's Unified Procurement
+  Authority\, opening on 21 June followed by three days of exhibition and 
+ conferences. — https://goexpoatlas.com/fairs/africa-health-excon-2027-c
+ airo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:qatar-perfume-and-oud-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270404
+SUMMARY:Qatar Perfume & Oud Exhibition 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-perfume-and-oud-exhibition-2027-do
+ ha/
+DESCRIPTION:Consumer show for perfumes\, oud and incense at Doha Exhibitio
+ n & Convention Center\, organised by Expo Centre Sharjah with DECC. — h
+ ttps://goexpoatlas.com/fairs/qatar-perfume-and-oud-exhibition-2027-doha/
+END:VEVENT
+END:VCALENDAR

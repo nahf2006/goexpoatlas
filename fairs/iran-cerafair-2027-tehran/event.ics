@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iran-cerafair-2027-tehran@goexpoatlas.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270109
+SUMMARY:Iran Cerafair 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-cerafair-2027-tehran/
+DESCRIPTION:31st international ceramic\, porcelain and sanitary tiles exhi
+ bition at Tehran's permanent fairground. — https://goexpoatlas.com/fair
+ s/iran-cerafair-2027-tehran/
+END:VEVENT
+END:VCALENDAR

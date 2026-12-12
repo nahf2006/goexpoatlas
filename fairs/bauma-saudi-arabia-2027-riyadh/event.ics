@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bauma-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270508T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270512
+SUMMARY:bauma SAUDI ARABIA 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/bauma-saudi-arabia-2027-riyadh/
+DESCRIPTION:First Saudi edition of bauma\, the world's leading constructio
+ n machinery brand\, at Riyadh Front. — https://goexpoatlas.com/fairs/ba
+ uma-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

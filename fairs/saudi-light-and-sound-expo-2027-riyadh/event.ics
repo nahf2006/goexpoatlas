@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-light-and-sound-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Saudi Light & Sound Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-light-and-sound-expo-2027-riyadh/
+DESCRIPTION:Pro audio\, lighting and live-event technology show co-located
+  with SEA Expo at Riyadh Front. — https://goexpoatlas.com/fairs/saudi-l
+ ight-and-sound-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

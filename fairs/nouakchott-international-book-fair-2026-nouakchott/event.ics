@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nouakchott-international-book-fair-2026-nouakchott@goexpoatlas.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270107
+SUMMARY:Nouakchott International Book Fair 2026
+LOCATION:Nouakchott\, Mauritania
+URL:https://goexpoatlas.com/fairs/nouakchott-international-book-fair-2026-
+ nouakchott/
+DESCRIPTION:Second edition of the Nouakchott International Book Fair "Dese
+ rt Shelves" at the Olympic Complex\, held with the Arab Publishers Associ
+ ation after a postponement from 19 December. — https://goexpoatlas.com/
+ fairs/nouakchott-international-book-fair-2026-nouakchott/
+END:VEVENT
+END:VCALENDAR

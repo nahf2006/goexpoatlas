@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ghedex-2027-muscat@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:GHEDEX 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/ghedex-2027-muscat/
+DESCRIPTION:Global Higher Education Exhibition in Muscat\, bringing local 
+ and international universities together with students and parents at OCEC
+ . — https://goexpoatlas.com/fairs/ghedex-2027-muscat/
+END:VEVENT
+END:VCALENDAR

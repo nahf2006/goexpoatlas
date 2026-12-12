@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-airport-show-2027-dubai@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:The Airport Show 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/the-airport-show-2027-dubai/
+DESCRIPTION:The region's leading airport industry show for airport technol
+ ogy\, security and ground-handling equipment in Dubai. — https://goexpo
+ atlas.com/fairs/the-airport-show-2027-dubai/
+END:VEVENT
+END:VCALENDAR

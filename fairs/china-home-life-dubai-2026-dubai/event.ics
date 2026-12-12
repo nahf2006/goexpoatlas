@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-home-life-dubai-2026-dubai@goexpoatlas.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261218
+SUMMARY:China Home Life Dubai 2026
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/china-home-life-dubai-2026-dubai/
+DESCRIPTION:Chinese suppliers' fair for home\, furniture and household pro
+ ducts in Halls 3–5 and 8 of Dubai World Trade Centre\, alongside the ap
+ pliance and baby-products shows. — https://goexpoatlas.com/fairs/china-
+ home-life-dubai-2026-dubai/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paper-middle-east-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270911T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:Paper Middle East Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/paper-middle-east-egypt-2027-cairo/
+DESCRIPTION:Egypt's paper and board industry show\, co-located with Tissue
+ -ME at Egypt International Exhibition Center. — https://goexpoatlas.com
+ /fairs/paper-middle-east-egypt-2027-cairo/
+END:VEVENT
+END:VCALENDAR
