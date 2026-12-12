@@ -443,7 +443,7 @@ const byCountry = L => { const g = {}; L.forEach(f => (g[f.cc] = g[f.cc] || []).
 
 // Guides written by the content agent: content/guides/*.md  (front matter: title, description, date)
 const md = t => {
-  const inl = z => esc(z).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, (m0, a, h) => `<a href="${h}">${a}</a>`);
+  const inl = z => esc(z).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, (m0, a, h) => liveLink(h) ? `<a href="${h}">${a}</a>` : a);
   const out2 = []; let list = null;
   for (const line of t.split('\n')) {
     const l = line.trimEnd();
@@ -457,6 +457,15 @@ const md = t => {
   return out2.join('\n');
 };
 const gdir = path.join(ROOT, 'content', 'guides'), guideLinks = [];
+// Internal links to pages that no longer exist (e.g. a fair the data agents renamed or removed) are shown as plain text instead of a broken link.
+const deadLinks = [];
+const liveLink = h => {
+  if (!h.startsWith('/')) return true;
+  const u = h.split(/[?#]/)[0];
+  if (u === '/' || u === '/guide/' || urls.includes(u) || (fs.existsSync(gdir) && /^\/guides\/[^/]+\/$/.test(u) && fs.existsSync(path.join(gdir, u.slice(8, -1) + '.md')))) return true;
+  if (!u.endsWith('/') && fs.existsSync(path.join(ROOT, u))) return true;
+  deadLinks.push(h); return false;
+};
 if (fs.existsSync(gdir)) {
   fs.readdirSync(gdir).filter(f => f.endsWith('.md')).sort().reverse().forEach(file => {
     const raw = fs.readFileSync(path.join(gdir, file), 'utf8');
@@ -521,3 +530,4 @@ ${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><c
 </urlset>
 `);
 console.log(`generated ${fairs.length} fair pages, ${urls.length} urls`);
+if (deadLinks.length) console.log(`unlinked ${deadLinks.length} dead internal link(s) in guides: ${[...new Set(deadLinks)].join(' ')}`);
