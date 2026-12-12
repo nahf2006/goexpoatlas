@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plastex-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Plastex Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/plastex-uzbekistan-2027-tashkent/
+DESCRIPTION:Tashkent's international plastics and polymer industry exhibit
+ ion\, covering raw materials\, processing machinery and recycling technol
+ ogy. — https://goexpoatlas.com/fairs/plastex-uzbekistan-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

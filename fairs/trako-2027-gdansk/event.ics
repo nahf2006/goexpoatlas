@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:trako-2027-gdansk@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:TRAKO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/trako-2027-gdansk/
+DESCRIPTION:Biennial international railway fair in Gdańsk where manufactu
+ rers present rolling stock\, trams\, signalling systems and rail infrastr
+ ucture. — https://goexpoatlas.com/fairs/trako-2027-gdansk/
+END:VEVENT
+END:VCALENDAR

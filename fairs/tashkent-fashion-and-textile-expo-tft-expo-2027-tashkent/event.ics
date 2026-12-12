@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tashkent-fashion-and-textile-expo-tft-expo-2027-tashkent@goexpoatlas.c
+ om
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Tashkent Fashion & Textile Expo (TFT Expo) 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/tashkent-fashion-and-textile-expo-tft-ex
+ po-2027-tashkent/
+DESCRIPTION:International fashion and textile fair run by Turkey's Lider E
+ xpo at CAEx Tashkent\, aimed at wholesale and retail buyers from Uzbekist
+ an and neighbouring countries. — https://goexpoatlas.com/fairs/tashkent
+ -fashion-and-textile-expo-tft-expo-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pet-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:Pet İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/pet-izmir-2027-izmir/
+DESCRIPTION:Türkiye's largest pet industry trade fair\, held at Fuar İzm
+ ir\, covering pet food\, supplies\, aquarium and bird products. — https
+ ://goexpoatlas.com/fairs/pet-izmir-2027-izmir/
+END:VEVENT
+END:VCALENDAR

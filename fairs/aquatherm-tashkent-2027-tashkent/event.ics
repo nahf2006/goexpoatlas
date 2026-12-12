@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquatherm-tashkent-2027-tashkent@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Aquatherm Tashkent 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/aquatherm-tashkent-2027-tashkent/
+DESCRIPTION:Tashkent's international exhibition for heating\, ventilation\
+ , air conditioning\, water supply and plumbing\; the 2027 show is its 15t
+ h anniversary edition. — https://goexpoatlas.com/fairs/aquatherm-tashke
+ nt-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

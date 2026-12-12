@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stom-tool-2027-industrial-spring-kielce@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:STOM-TOOL 2027 (Industrial Spring)
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/stom-tool-2027-industrial-spring-kielce/
+DESCRIPTION:Industrial Spring in Kielce\, where STOM-TOOL for metalworking
+  machine tools is held alongside laser\, robotics\, welding and metrology
+  shows\, with machines demonstrated in operation. — https://goexpoatlas
+ .com/fairs/stom-tool-2027-industrial-spring-kielce/
+END:VEVENT
+END:VCALENDAR

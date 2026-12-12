@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:textileexpo-uzbekistan-spring-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:TextileExpo Uzbekistan Spring 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/textileexpo-uzbekistan-spring-2027-tashk
+ ent/
+DESCRIPTION:Spring edition of Tashkent's international textile and garment
+  industry exhibition\, with a specialised buyers programme linking suppli
+ ers to Central Asian retailers. — https://goexpoatlas.com/fairs/textile
+ expo-uzbekistan-spring-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

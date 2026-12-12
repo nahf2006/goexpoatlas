@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodtech-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:FOODTECH 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/foodtech-2027-plovdiv/
+DESCRIPTION:34th edition of the food and beverage technology exhibition at
+  International Fair Plovdiv\, organised with industry associations as par
+ t of one forum with AGRA and VINARIA. — https://goexpoatlas.com/fairs/f
+ oodtech-2027-plovdiv/
+END:VEVENT
+END:VCALENDAR

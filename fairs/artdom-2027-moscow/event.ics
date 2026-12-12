@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:artdom-2027-moscow@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:ARTDOM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/artdom-2027-moscow/
+DESCRIPTION:International design\, furniture and art fair at Crocus Expo\,
+  where hundreds of Russian and international brands show furniture\, deco
+ r and artworks to designers and the public. — https://goexpoatlas.com/f
+ airs/artdom-2027-moscow/
+END:VEVENT
+END:VCALENDAR

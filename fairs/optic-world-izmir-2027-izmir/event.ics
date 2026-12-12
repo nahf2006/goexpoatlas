@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:optic-world-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Optic World İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/optic-world-izmir-2027-izmir/
+DESCRIPTION:Optics\, eyewear and ophthalmology technology fair at Fuar İz
+ mir\, organised by İZFAŞ for optical-sector professionals. — https://
+ goexpoatlas.com/fairs/optic-world-izmir-2027-izmir/
+END:VEVENT
+END:VCALENDAR

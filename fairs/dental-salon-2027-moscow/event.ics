@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dental-salon-2027-moscow@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:DENTAL SALON 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/dental-salon-2027-moscow/
+DESCRIPTION:Moscow's spring international dental forum and exhibition at C
+ rocus Expo\, showing equipment\, materials and digital technology for den
+ tists and dental labs. — https://goexpoatlas.com/fairs/dental-salon-202
+ 7-moscow/
+END:VEVENT
+END:VCALENDAR

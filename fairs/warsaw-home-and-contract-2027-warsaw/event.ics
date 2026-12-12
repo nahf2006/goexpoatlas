@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-home-and-contract-2027-warsaw@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:Warsaw Home & Contract 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-home-and-contract-2027-warsaw/
+DESCRIPTION:Large contract and interior-design trade week at Ptak Warsaw E
+ xpo\, combining furniture\, bathroom\, kitchen\, lighting and textile sec
+ tions for architects\, designers and investors. — https://goexpoatlas.c
+ om/fairs/warsaw-home-and-contract-2027-warsaw/
+END:VEVENT
+END:VCALENDAR
