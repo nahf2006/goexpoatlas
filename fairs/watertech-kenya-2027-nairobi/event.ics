@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:watertech-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Watertech Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/watertech-kenya-2027-nairobi/
+DESCRIPTION:The 6th water and wastewater technology show in Nairobi\, pres
+ enting treatment\, pumping and irrigation solutions for East African util
+ ities\, farms and factories. — https://goexpoatlas.com/fairs/watertech-
+ kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:botswana-mining-and-energy-conference-and-expo-2027-gaborone@goexpoatl
+ as.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270324
+SUMMARY:Botswana Mining & Energy Conference and Expo 2027
+LOCATION:Gaborone Fairgrounds\, Gaborone\, Botswana
+URL:https://goexpoatlas.com/fairs/botswana-mining-and-energy-conference-an
+ d-expo-2027-gaborone/
+DESCRIPTION:Two-day mining and energy conference and expo in Gaborone\, br
+ inging together mine operators\, suppliers and energy project developers 
+ in Botswana and southern Africa. — https://goexpoatlas.com/fairs/botswa
+ na-mining-and-energy-conference-and-expo-2027-gaborone/
+END:VEVENT
+END:VCALENDAR

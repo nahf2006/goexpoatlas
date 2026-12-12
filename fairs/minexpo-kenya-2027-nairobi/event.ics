@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:minexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Minexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/minexpo-kenya-2027-nairobi/
+DESCRIPTION:The 11th mining machinery and equipment show in Nairobi\, held
+  alongside Buildexpo Kenya and aimed at East Africa's mining and quarryin
+ g firms. — https://goexpoatlas.com/fairs/minexpo-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR
