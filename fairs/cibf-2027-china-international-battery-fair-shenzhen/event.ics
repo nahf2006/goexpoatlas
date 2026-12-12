@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cibf-2027-china-international-battery-fair-shenzhen@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:CIBF 2027 – China International Battery Fair
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/cibf-2027-china-international-battery-fa
+ ir-shenzhen/
+DESCRIPTION:19th China International Battery Fair in Shenzhen\, one of the
+  world's largest shows for batteries\, materials and energy storage. — 
+ https://goexpoatlas.com/fairs/cibf-2027-china-international-battery-fair-
+ shenzhen/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ciif-2027-china-international-industry-fair-shanghai@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:CIIF 2027 – China International Industry Fair
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/ciif-2027-china-international-industry-f
+ air-shanghai/
+DESCRIPTION:China's flagship industrial fair\, with about ten themed shows
+  on automation\, robotics\, energy and materials at NECC Shanghai. — ht
+ tps://goexpoatlas.com/fairs/ciif-2027-china-international-industry-fair-s
+ hanghai/
+END:VEVENT
+END:VCALENDAR

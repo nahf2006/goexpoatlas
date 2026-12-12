@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fashion-access-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Fashion Access 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/fashion-access-2027-hong-kong/
+DESCRIPTION:Trade fair for bags\, leather goods\, footwear and fashion acc
+ essories\, held alongside APLF Leather & Materials+ in Hong Kong. — htt
+ ps://goexpoatlas.com/fairs/fashion-access-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

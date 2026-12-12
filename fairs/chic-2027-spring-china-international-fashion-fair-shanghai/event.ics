@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chic-2027-spring-china-international-fashion-fair-shanghai@goexpoatlas
+ .com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:CHIC 2027 Spring – China International Fashion Fair
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/chic-2027-spring-china-international-fas
+ hion-fair-shanghai/
+DESCRIPTION:Spring edition of China's leading fashion and accessories fair
+ \, held alongside Intertextile at NECC Shanghai. — https://goexpoatlas.
+ com/fairs/chic-2027-spring-china-international-fashion-fair-shanghai/
+END:VEVENT
+END:VCALENDAR

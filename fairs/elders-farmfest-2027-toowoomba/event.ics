@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elders-farmfest-2027-toowoomba@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Elders FarmFest 2027
+LOCATION:Kingsthorpe Park\, Toowoomba\, Toowoomba\, Australia
+URL:https://goexpoatlas.com/fairs/elders-farmfest-2027-toowoomba/
+DESCRIPTION:Queensland's premier primary-industry field days\, running sin
+ ce 1975 at Kingsthorpe Park near Toowoomba. — https://goexpoatlas.com/f
+ airs/elders-farmfest-2027-toowoomba/
+END:VEVENT
+END:VCALENDAR

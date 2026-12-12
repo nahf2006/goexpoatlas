@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-medical-and-healthcare-fair-2027-hong-ko
+ ng@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:HKTDC Hong Kong International Medical and Healthcare Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-medical-an
+ d-healthcare-fair-2027-hong-kong/
+DESCRIPTION:HKTDC trade fair for medical devices and healthcare supplies\,
+  held as part of Hong Kong International Healthcare Week. — https://goe
+ xpoatlas.com/fairs/hktdc-hong-kong-international-medical-and-healthcare-f
+ air-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

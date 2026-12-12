@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interior-lifestyle-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:Interior Lifestyle Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interior-lifestyle-tokyo-2027-tokyo/
+DESCRIPTION:Messe Frankfurt's interior and lifestyle design fair in Tokyo 
+ Big Sight's West Halls\, gathering Japanese and international brands for 
+ furniture\, decor and tableware. — https://goexpoatlas.com/fairs/interi
+ or-lifestyle-tokyo-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

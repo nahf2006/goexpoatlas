@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-diamond-gem-and-pearl-show-2027-hong-kon
+ g@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270307
+SUMMARY:HKTDC Hong Kong International Diamond\, Gem & Pearl Show 2027
+LOCATION:AsiaWorld-Expo\, Hong Kong\, Hong Kong SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-diamond-ge
+ m-and-pearl-show-2027-hong-kong/
+DESCRIPTION:HKTDC show for diamonds\, gemstones and pearls at AsiaWorld-Ex
+ po\, run in parallel with the International Jewellery Show at HKCEC. — 
+ https://goexpoatlas.com/fairs/hktdc-hong-kong-international-diamond-gem-a
+ nd-pearl-show-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

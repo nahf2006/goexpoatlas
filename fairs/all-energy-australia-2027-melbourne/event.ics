@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:all-energy-australia-2027-melbourne@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:All-Energy Australia 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/all-energy-australia-2027-melbourne/
+DESCRIPTION:Australia's largest clean-energy exhibition and conference\, h
+ eld annually at MCEC in Melbourne. — https://goexpoatlas.com/fairs/all-
+ energy-australia-2027-melbourne/
+END:VEVENT
+END:VCALENDAR

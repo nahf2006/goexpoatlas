@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hort-connections-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:Hort Connections 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/hort-connections-2027-melbourne/
+DESCRIPTION:The Southern Hemisphere's largest fresh-produce and horticultu
+ re conference with trade show\, moving to Melbourne in 2027. — https://
+ goexpoatlas.com/fairs/hort-connections-2027-melbourne/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:japan-drone-2027-chiba@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Japan Drone 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/japan-drone-2027-chiba/
+DESCRIPTION:Japan's main drone and advanced air mobility show\, run by JUI
+ DA at Makuhari Messe. — https://goexpoatlas.com/fairs/japan-drone-2027-
+ chiba/
+END:VEVENT
+END:VCALENDAR

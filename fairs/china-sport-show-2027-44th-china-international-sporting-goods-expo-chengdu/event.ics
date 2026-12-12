@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-sport-show-2027-44th-china-international-sporting-goods-expo-che
+ ngdu@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:China Sport Show 2027 (44th China International Sporting Goods Exp
+ o)
+LOCATION:Western China International Expo City\, Chengdu\, Chengdu\, China
+URL:https://goexpoatlas.com/fairs/china-sport-show-2027-44th-china-interna
+ tional-sporting-goods-expo-chengdu/
+DESCRIPTION:Asia's largest sporting goods show\; the 44th edition moves to
+  Chengdu after the 2026 edition in Xiamen. — https://goexpoatlas.com/fa
+ irs/china-sport-show-2027-44th-china-international-sporting-goods-expo-ch
+ engdu/
+END:VEVENT
+END:VCALENDAR

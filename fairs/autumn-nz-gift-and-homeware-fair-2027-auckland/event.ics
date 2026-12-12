@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:autumn-nz-gift-and-homeware-fair-2027-auckland@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:Autumn NZ Gift & Homeware Fair 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/autumn-nz-gift-and-homeware-fair-2027-au
+ ckland/
+DESCRIPTION:Auckland's autumn trade-only fair for retailers\, showcasing g
+ ifts\, homewares and decor. — https://goexpoatlas.com/fairs/autumn-nz-g
+ ift-and-homeware-fair-2027-auckland/
+END:VEVENT
+END:VCALENDAR

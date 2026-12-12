@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:awe-2027-appliance-and-electronics-world-expo-shanghai@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:AWE 2027 – Appliance & Electronics World Expo
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/awe-2027-appliance-and-electronics-world
+ -expo-shanghai/
+DESCRIPTION:Shanghai appliance and consumer electronics expo\, one of the 
+ sector's largest worldwide\, with a strong focus on smart home and AI. 
+ — https://goexpoatlas.com/fairs/awe-2027-appliance-and-electronics-worl
+ d-expo-shanghai/
+END:VEVENT
+END:VCALENDAR

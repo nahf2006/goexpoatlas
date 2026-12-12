@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prowine-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:ProWine Shanghai 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/prowine-shanghai-2027-shanghai/
+DESCRIPTION:International wine and spirits trade fair in Shanghai from the
+  ProWine network\, aimed at importers\, distributors and hospitality buye
+ rs. — https://goexpoatlas.com/fairs/prowine-shanghai-2027-shanghai/
+END:VEVENT
+END:VCALENDAR
