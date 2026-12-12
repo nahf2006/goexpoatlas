@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fimec-2027-novo-hamburgo@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:FIMEC 2027
+LOCATION:Fenac Exhibition Centre\, Novo Hamburgo\, Novo Hamburgo\, Brazil
+URL:https://goexpoatlas.com/fairs/fimec-2027-novo-hamburgo/
+DESCRIPTION:Brazil's international fair for leather\, chemicals\, componen
+ ts and machinery for footwear and tanneries\, in its 50th edition in Novo
+  Hamburgo. — https://goexpoatlas.com/fairs/fimec-2027-novo-hamburgo/
+END:VEVENT
+END:VCALENDAR

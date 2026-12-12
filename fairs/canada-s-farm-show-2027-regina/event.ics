@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:canada-s-farm-show-2027-regina@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Canada's Farm Show 2027
+LOCATION:REAL District\, Regina\, Regina\, Canada
+URL:https://goexpoatlas.com/fairs/canada-s-farm-show-2027-regina/
+DESCRIPTION:Western Canada's major indoor farm trade show\, held each Marc
+ h at REAL District in Regina and featuring machinery and agtech for produ
+ cers. — https://goexpoatlas.com/fairs/canada-s-farm-show-2027-regina/
+END:VEVENT
+END:VCALENDAR

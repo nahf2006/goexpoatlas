@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-feria-mundial-zona-libre-de-colon-2027-panama-city@goexpoatlas.co
+ m
+DTSTAMP:20270823T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270825
+SUMMARY:Expo Feria Mundial Zona Libre de Colón 2027
+LOCATION:Atlapa Convention Centre\, Panama City\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/expo-feria-mundial-zona-libre-de-colon-2
+ 027-panama-city/
+DESCRIPTION:A trade fair where 200-plus Colón Free Zone companies show th
+ eir ranges to importers and distributors from 40-plus countries at Atlapa
+  in Panama City. — https://goexpoatlas.com/fairs/expo-feria-mundial-zon
+ a-libre-de-colon-2027-panama-city/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fiee-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:FIEE 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
+DESCRIPTION:Brazil's biennial international fair for the electrical\, elec
+ tronics\, energy and automation industries\, held at São Paulo Expo. —
+  https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

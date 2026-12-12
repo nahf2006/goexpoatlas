@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-fair-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270904T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270908
+SUMMARY:Beauty Fair 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/beauty-fair-2027-sao-paulo/
+DESCRIPTION:The Americas' largest beauty fair\, filling every hall of Expo
+  Center Norte for salon professionals and distributors. — https://goexp
+ oatlas.com/fairs/beauty-fair-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

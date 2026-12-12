@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-cihac-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:Expo CIHAC 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/expo-cihac-2027-mexico-city/
+DESCRIPTION:Mexico and Latin America's largest construction and architectu
+ re trade show\, run by Informa Markets at Centro Banamex. — https://goe
+ xpoatlas.com/fairs/expo-cihac-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

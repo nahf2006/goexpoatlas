@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:autoamericas-show-2027-santo-domingo@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270425
+SUMMARY:AutoAmericas Show 2027
+LOCATION:Dominican Fiesta Hotel Convention Center\, Santo Domingo\, Domini
+ can Republic
+URL:https://goexpoatlas.com/fairs/autoamericas-show-2027-santo-domingo/
+DESCRIPTION:An auto-parts and aftermarket exhibition and congress for Lati
+ n America and the Caribbean\, relocated from Miami to Santo Domingo since
+  2026. — https://goexpoatlas.com/fairs/autoamericas-show-2027-santo-dom
+ ingo/
+END:VEVENT
+END:VCALENDAR

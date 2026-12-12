@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rsna-2027-annual-meeting-of-the-radiological-society-of-north-america-
+ chicago@goexpoatlas.com
+DTSTAMP:20271114T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271119
+SUMMARY:RSNA 2027 – Annual Meeting of the Radiological Society of North 
+ America
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/rsna-2027-annual-meeting-of-the-radiolog
+ ical-society-of-north-america-chicago/
+DESCRIPTION:The world's largest radiology meeting and medical-imaging exhi
+ bition at McCormick Place\; technical exhibits run Nov 14–17. — https
+ ://goexpoatlas.com/fairs/rsna-2027-annual-meeting-of-the-radiological-soc
+ iety-of-north-america-chicago/
+END:VEVENT
+END:VCALENDAR

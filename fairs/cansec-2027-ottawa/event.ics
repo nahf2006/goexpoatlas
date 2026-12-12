@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cansec-2027-ottawa@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:CANSEC 2027
+LOCATION:Cohere Centre (formerly EY Centre)\, Ottawa\, Ottawa\, Canada
+URL:https://goexpoatlas.com/fairs/cansec-2027-ottawa/
+DESCRIPTION:Canada's largest defence and security trade show\, run by CADS
+ I in Ottawa\, bringing industry together with government\, military and i
+ nternational delegations. — https://goexpoatlas.com/fairs/cansec-2027-o
+ ttawa/
+END:VEVENT
+END:VCALENDAR

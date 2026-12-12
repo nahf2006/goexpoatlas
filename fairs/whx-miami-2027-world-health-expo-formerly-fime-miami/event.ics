@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whx-miami-2027-world-health-expo-formerly-fime-miami@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:WHX Miami 2027 (World Health Expo\, formerly FIME)
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/whx-miami-2027-world-health-expo-formerl
+ y-fime-miami/
+DESCRIPTION:The Americas' leading medical device and equipment trade show\
+ , linking manufacturers with distributors from Latin America and the Cari
+ bbean. — https://goexpoatlas.com/fairs/whx-miami-2027-world-health-expo
+ -formerly-fime-miami/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nbaa-bace-2027-nbaa-business-aviation-convention-and-exhibition-las-ve
+ gas@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:NBAA-BACE 2027 (NBAA Business Aviation Convention & Exhibition)
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/nbaa-bace-2027-nbaa-business-aviation-co
+ nvention-and-exhibition-las-vegas/
+DESCRIPTION:The world's largest business aviation convention and exhibitio
+ n\, with an indoor exhibit hall and a static aircraft display. — https:
+ //goexpoatlas.com/fairs/nbaa-bace-2027-nbaa-business-aviation-convention-
+ and-exhibition-las-vegas/
+END:VEVENT
+END:VCALENDAR

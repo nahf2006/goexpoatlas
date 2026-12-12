@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:verticon-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:VERTICON 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/verticon-2027-anaheim/
+DESCRIPTION:The world's largest vertical-aviation and helicopter trade sho
+ w (formerly HAI HELI-EXPO)\; exhibits open March 16–18. — https://goe
+ xpoatlas.com/fairs/verticon-2027-anaheim/
+END:VEVENT
+END:VCALENDAR
