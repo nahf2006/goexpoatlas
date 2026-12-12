@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:logistics-and-automation-zurich-2027-zurich@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:LOGISTICS & AUTOMATION Zürich 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/logistics-and-automation-zurich-2027-zur
+ ich/
+DESCRIPTION:Swiss trade fair for intralogistics and automation held with t
+ he EMPACK packaging show\, alternating each year between Zürich and Bern
+ . — https://goexpoatlas.com/fairs/logistics-and-automation-zurich-2027-
+ zurich/
+END:VEVENT
+END:VCALENDAR

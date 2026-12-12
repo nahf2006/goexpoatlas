@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fachpack-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:FACHPACK 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/fachpack-2027-nuremberg/
+DESCRIPTION:European trade fair for packaging\, technology and processing\
+ , from materials and machines to packaging logistics\, with a strong focu
+ s on sustainable packaging. — https://goexpoatlas.com/fairs/fachpack-20
+ 27-nuremberg/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cannes-yachting-festival-2027-cannes@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:Cannes Yachting Festival 2027
+LOCATION:Cannes\, France
+URL:https://goexpoatlas.com/fairs/cannes-yachting-festival-2027-cannes/
+DESCRIPTION:Europe's largest in-water boat show and the opener of the Medi
+ terranean boat show season\, with hundreds of yachts moored in two harbou
+ rs in central Cannes. — https://goexpoatlas.com/fairs/cannes-yachting-f
+ estival-2027-cannes/
+END:VEVENT
+END:VCALENDAR

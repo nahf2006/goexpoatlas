@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aero-2027-friedrichshafen@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270418
+SUMMARY:AERO 2027
+LOCATION:Messe Friedrichshafen\, Friedrichshafen\, Germany
+URL:https://goexpoatlas.com/fairs/aero-2027-friedrichshafen/
+DESCRIPTION:Europe's leading general aviation fair\, showing aircraft from
+  ultralights to business jets by Lake Constance\, with a dedicated busine
+ ss aviation hub. — https://goexpoatlas.com/fairs/aero-2027-friedrichsha
+ fen/
+END:VEVENT
+END:VCALENDAR

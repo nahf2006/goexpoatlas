@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pollutec-2027-lyon@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271016
+SUMMARY:Pollutec 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/pollutec-2027-lyon/
+DESCRIPTION:France's leading environmental equipment and services show\, h
+ eld every two years in Lyon\, covering water\, waste\, air and soil for i
+ ndustry and local authorities. — https://goexpoatlas.com/fairs/pollutec
+ -2027-lyon/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:equip-auto-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271017
+SUMMARY:EQUIP AUTO Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/equip-auto-paris-2027-paris/
+DESCRIPTION:France's biennial trade show for the automotive aftermarket an
+ d mobility services\, covering the whole repair chain from parts and tool
+ s to bodywork and EV servicing. — https://goexpoatlas.com/fairs/equip-a
+ uto-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:internationale-handwerksmesse-ihm-2027-munich@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Internationale Handwerksmesse (IHM) 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/internationale-handwerksmesse-ihm-2027-m
+ unich/
+DESCRIPTION:Germany's largest crafts fair\, pairing a trade show for skill
+ ed trades with a big public fair on home\, living and renovation in Munic
+ h. — https://goexpoatlas.com/fairs/internationale-handwerksmesse-ihm-20
+ 27-munich/
+END:VEVENT
+END:VCALENDAR

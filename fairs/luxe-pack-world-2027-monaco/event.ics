@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luxe-pack-world-2027-monaco@goexpoatlas.com
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271007
+SUMMARY:LUXE PACK WORLD 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/luxe-pack-world-2027-monaco/
+DESCRIPTION:The leading luxury packaging show in Monaco\, connecting perfu
+ me\, cosmetics\, spirits and fine food brands with packaging suppliers\; 
+ renamed LUXE PACK WORLD from 2027. — https://goexpoatlas.com/fairs/luxe
+ -pack-world-2027-monaco/
+END:VEVENT
+END:VCALENDAR

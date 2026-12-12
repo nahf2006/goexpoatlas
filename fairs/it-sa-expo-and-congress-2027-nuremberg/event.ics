@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:it-sa-expo-and-congress-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:it-sa Expo&Congress 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/it-sa-expo-and-congress-2027-nuremberg/
+DESCRIPTION:One of Europe's largest IT security fairs\, dedicated to cyber
+ security solutions for companies and public bodies\, with a parallel cong
+ ress programme. — https://goexpoatlas.com/fairs/it-sa-expo-and-congress
+ -2027-nuremberg/
+END:VEVENT
+END:VCALENDAR

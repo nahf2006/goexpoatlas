@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mipcom-cannes-2027-cannes@goexpoatlas.com
+DTSTAMP:20271018T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:MIPCOM Cannes 2027
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+URL:https://goexpoatlas.com/fairs/mipcom-cannes-2027-cannes/
+DESCRIPTION:The world's main autumn market for TV and streaming content ri
+ ghts\, gathering buyers\, distributors and producers at the Palais des Fe
+ stivals in Cannes. — https://goexpoatlas.com/fairs/mipcom-cannes-2027-c
+ annes/
+END:VEVENT
+END:VCALENDAR

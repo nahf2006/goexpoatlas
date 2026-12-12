@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caravan-salon-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270906
+SUMMARY:CARAVAN SALON 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/caravan-salon-2027-dusseldorf/
+DESCRIPTION:The world's leading motorhome and caravan fair\, where most ne
+ w caravanning models are presented each year across Düsseldorf's halls a
+ nd outdoor grounds. — https://goexpoatlas.com/fairs/caravan-salon-2027-
+ dusseldorf/
+END:VEVENT
+END:VCALENDAR

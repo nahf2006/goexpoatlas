@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:leipziger-buchmesse-2027-leipzig@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Leipziger Buchmesse 2027
+LOCATION:Leipziger Messe\, Leipzig\, Germany
+URL:https://goexpoatlas.com/fairs/leipziger-buchmesse-2027-leipzig/
+DESCRIPTION:Germany's big spring book fair\, held alongside the city-wide 
+ Leipzig liest reading festival and known for its manga and comics area. 
+ — https://goexpoatlas.com/fairs/leipziger-buchmesse-2027-leipzig/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dmea-2027-munich@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:DMEA 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/dmea-2027-munich/
+DESCRIPTION:Europe's leading digital health event\, combining a healthcare
+  IT exhibition with a congress\, moving from Berlin to Munich from 2027. 
+ — https://goexpoatlas.com/fairs/dmea-2027-munich/
+END:VEVENT
+END:VCALENDAR

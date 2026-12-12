@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momad-february-2027-madrid@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:MOMAD February 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/momad-february-2027-madrid/
+DESCRIPTION:Spain's main trade fair for fashion\, footwear and accessories
+ \, held at IFEMA together with the Bisutex costume jewellery show. — ht
+ tps://goexpoatlas.com/fairs/momad-february-2027-madrid/
+END:VEVENT
+END:VCALENDAR
