@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inter-foodtech-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Inter FoodTech 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/inter-foodtech-2027-mumbai/
+DESCRIPTION:Food and beverage processing technology fair in Mumbai\, co-lo
+ cated with Snack & BakeTec and Pack Mech Ex. — https://goexpoatlas.com/
+ fairs/inter-foodtech-2027-mumbai/
+END:VEVENT
+END:VCALENDAR

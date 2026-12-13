@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:india-machine-tools-show-imtos-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270514T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270518
+SUMMARY:India Machine Tools Show (IMTOS) 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/india-machine-tools-show-imtos-2027-new-
+ delhi/
+DESCRIPTION:Biennial machine-tool and manufacturing-technology trade show 
+ at Yashobhoomi\, New Delhi\, aimed at manufacturers and industrial buyers
+ . — https://goexpoatlas.com/fairs/india-machine-tools-show-imtos-2027-n
+ ew-delhi/
+END:VEVENT
+END:VCALENDAR
