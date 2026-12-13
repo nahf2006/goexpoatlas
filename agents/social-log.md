@@ -9,3 +9,4 @@
 - 2026-12-10 | معرض International Gold & Jewellery Exhibition 2026 الكويت | https://goexpoatlas.com/fairs/international-gold-and-jewellery-exhibition-2026-kuwait-city/ | مجدول
 - 2026-12-11 | معرض CES 2027 لاس فيغاس | https://goexpoatlas.com/fairs/ces-2027-las-vegas/ | مجدول
 - 2026-12-12 | معارض الأسبوع الجاي: Saudi Arabia Smart Grid (SASG) 2026 الرياض، Qatar Medicare 2026 الدوحة، Gulf 4P 2026 الدمام، WorldFood Istanbul 2026 إسطنبول، nano tech 2026 طوكيو | https://goexpoatlas.com/#explore | مجدول
+- 2026-12-13 | مقال: أهم معارض السعودية والخليج في يناير 2027 | https://goexpoatlas.com/guides/2026-12-13-saudi-gulf-exhibitions-january-2027/ | مجدول
