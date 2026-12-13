@@ -1,0 +1,247 @@
+{
+ "for_day": "2026-12-13",
+ "fetched_at_utc": "2026-12-13T22:02:14Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-13",
+   "views": 56,
+   "visitors": 37,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 25,
+     "views": 26
+    },
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 9
+    },
+    {
+     "country": "YE",
+     "visitors": 1,
+     "views": 5
+    },
+    {
+     "country": "BH",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "FR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 8
+    },
+    {
+     "path": "/city/add/",
+     "views": 3
+    },
+    {
+     "path": "/#explore",
+     "views": 2
+    },
+    {
+     "path": "/industry/books/",
+     "views": 1
+    },
+    {
+     "path": "/#f-egypes-2027-egypt-energy-show-cairo",
+     "views": 1
+    },
+    {
+     "path": "/fairs/gisec-global-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/industry/furniture-and-interiors/pl/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/aeedc-dubai-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/guides/2026-12-13-saudi-gulf-exhibitions-january-2027/",
+     "views": 1
+    },
+    {
+     "path": "/venue/palaiscannes/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 31
+    },
+    {
+     "source": "google.com",
+     "visitors": 8
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1537
+  },
+  "day_before": {
+   "day": "2026-12-12",
+   "views": 76,
+   "visitors": 29,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 12,
+     "views": 13
+    },
+    {
+     "country": "CN",
+     "visitors": 8,
+     "views": 8
+    },
+    {
+     "country": "TR",
+     "visitors": 2,
+     "views": 4
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 37
+    },
+    {
+     "country": "LY",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "PS",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "BH",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "TN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/saudi-arabia-coatings-show-2027-riyadh/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/natural-world-expo-saudi-arabia-2027-riyadh/",
+     "views": 3
+    },
+    {
+     "path": "/industry/industry-and-trade/sa/",
+     "views": 3
+    },
+    {
+     "path": "/industry/food-and-beverage/sa/",
+     "views": 2
+    },
+    {
+     "path": "/city/ruh/",
+     "views": 2
+    },
+    {
+     "path": "/month/2027-04/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/tr/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/tr/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/it/",
+     "views": 2
+    },
+    {
+     "path": "/country/sa/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 14
+    },
+    {
+     "source": "google.com",
+     "visitors": 11
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 8
+    },
+    {
+     "source": "google.com.hk",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1537
+  },
+  "today_so_far": {
+   "day": "2026-12-14",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1537
+  }
+ }
+}

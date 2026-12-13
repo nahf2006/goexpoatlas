@@ -1,8 +1,122 @@
 {
- "for_day": "2026-12-12",
- "fetched_at_utc": "2026-12-12T22:35:54Z",
+ "for_day": "2026-12-13",
+ "fetched_at_utc": "2026-12-13T22:02:14Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-13",
+   "views": 56,
+   "visitors": 37,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 25,
+     "views": 26
+    },
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 9
+    },
+    {
+     "country": "YE",
+     "visitors": 1,
+     "views": 5
+    },
+    {
+     "country": "BH",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "FR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 8
+    },
+    {
+     "path": "/city/add/",
+     "views": 3
+    },
+    {
+     "path": "/#explore",
+     "views": 2
+    },
+    {
+     "path": "/industry/books/",
+     "views": 1
+    },
+    {
+     "path": "/#f-egypes-2027-egypt-energy-show-cairo",
+     "views": 1
+    },
+    {
+     "path": "/fairs/gisec-global-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/industry/furniture-and-interiors/pl/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/aeedc-dubai-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/guides/2026-12-13-saudi-gulf-exhibitions-january-2027/",
+     "views": 1
+    },
+    {
+     "path": "/venue/palaiscannes/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 31
+    },
+    {
+     "source": "google.com",
+     "visitors": 8
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1537
+  },
+  "day_before": {
    "day": "2026-12-12",
    "views": 76,
    "visitors": 29,
@@ -118,134 +232,16 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1505
-  },
-  "day_before": {
-   "day": "2026-12-11",
-   "views": 215,
-   "visitors": 200,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 195,
-     "views": 201
-    },
-    {
-     "country": "SN",
-     "visitors": 2,
-     "views": 5
-    },
-    {
-     "country": "MA",
-     "visitors": 1,
-     "views": 6
-    },
-    {
-     "country": "SA",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "DZ",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/fairs/fidak-2026-foire-internationale-de-dakar-dakar/",
-     "views": 3
-    },
-    {
-     "path": "/",
-     "views": 2
-    },
-    {
-     "path": "/city/vie/",
-     "views": 2
-    },
-    {
-     "path": "/industry/industry-and-trade/sa/",
-     "views": 2
-    },
-    {
-     "path": "/#f-vienna-drive-2027-vienna",
-     "views": 2
-    },
-    {
-     "path": "/fairs/vienna-drive-2027-vienna/",
-     "views": 2
-    },
-    {
-     "path": "/industry/industry-and-trade/ae/",
-     "views": 2
-    },
-    {
-     "path": "/industry/technology-and-ai/ae/",
-     "views": 2
-    },
-    {
-     "path": "/industry/travel-and-tourism/tr/",
-     "views": 2
-    },
-    {
-     "path": "/city/dkr/",
-     "views": 2
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 196
-    },
-    {
-     "source": "google.com",
-     "visitors": 5
-    }
-   ],
-   "total_all_time": 1505
+   "total_all_time": 1537
   },
   "today_so_far": {
-   "day": "2026-12-13",
-   "views": 3,
-   "visitors": 3,
-   "countries": [
-    {
-     "country": "CN",
-     "visitors": 2,
-     "views": 2
-    },
-    {
-     "country": "US",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/fairs/odontologisk-riksstamma-and-swedental-2027-stockholm/",
-     "views": 1
-    },
-    {
-     "path": "/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/medica-2027-dusseldorf/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "m.baidu.com",
-     "visitors": 2
-    },
-    {
-     "source": "direct",
-     "visitors": 1
-    }
-   ],
-   "total_all_time": 1505
+   "day": "2026-12-14",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1537
   }
  }
 }
