@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adihex-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270906
+SUMMARY:ADIHEX 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/adihex-2027-abu-dhabi/
+DESCRIPTION:The Abu Dhabi International Hunting and Equestrian Exhibition\
+ , the region's largest show of its kind\, runs ten days at ADNEC with fal
+ conry\, horses\, hunting and outdoor gear and Emirati heritage. The 2026 
+ edition drew 481\,576 visitors and 2\,405 exhibitors and brands from 71 c
+ ountries. — https://goexpoatlas.com/fairs/adihex-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

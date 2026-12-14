@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aero-middle-east-x-sand-and-fun-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271212
+SUMMARY:AERO Middle East x Sand & Fun 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/aero-middle-east-x-sand-and-fun-2027-riy
+ adh/
+DESCRIPTION:The first regional edition of the AERO general-aviation show\,
+  held at Thumamah Airport in Riyadh by Messe Frankfurt Saudi Arabia and t
+ he Saudi Aviation Club alongside Sand & Fun. It brings light aircraft\, b
+ usiness jets and flight training together with flying displays for famili
+ es. — https://goexpoatlas.com/fairs/aero-middle-east-x-sand-and-fun-202
+ 7-riyadh/
+END:VEVENT
+END:VCALENDAR

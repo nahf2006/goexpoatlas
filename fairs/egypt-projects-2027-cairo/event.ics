@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:egypt-projects-2027-cairo@goexpoatlas.com
+DTSTAMP:20270918T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270921
+SUMMARY:Egypt Projects 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/egypt-projects-2027-cairo/
+DESCRIPTION:10th Egypt Projects construction and building-materials show a
+ t EIEC\, organised by AGEX. — https://goexpoatlas.com/fairs/egypt-proje
+ cts-2027-cairo/
+END:VEVENT
+END:VCALENDAR

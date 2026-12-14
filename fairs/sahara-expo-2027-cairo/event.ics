@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sahara-expo-2027-cairo@goexpoatlas.com
+DTSTAMP:20270919T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270922
+SUMMARY:SAHARA Expo 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/sahara-expo-2027-cairo/
+DESCRIPTION:39th edition of SAHARA\, Egypt's longest-running international
+  agriculture show\, at EIEC by Informa Markets\, covering machinery\, irr
+ igation\, fertilisers\, seeds and livestock. — https://goexpoatlas.com/
+ fairs/sahara-expo-2027-cairo/
+END:VEVENT
+END:VCALENDAR

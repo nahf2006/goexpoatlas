@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:viv-mea-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:VIV MEA 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/viv-mea-2027-abu-dhabi/
+DESCRIPTION:Biennial Middle East & Africa livestock and animal-protein tra
+ de show in Abu Dhabi by Dutch organiser Jaarbeurs\, focused on poultry\, 
+ feed\, animal health and food security. — https://goexpoatlas.com/fairs
+ /viv-mea-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

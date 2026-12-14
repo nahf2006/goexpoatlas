@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:notes-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Notes Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/notes-dubai-2027-dubai/
+DESCRIPTION:First edition of a niche and artisanal perfumery show at the D
+ ubai Mall Exhibition Centre\, by Messe Frankfurt Middle East with Notes S
+ hanghai. Days one and two are for trade\; day three opens to consumers. 
+ — https://goexpoatlas.com/fairs/notes-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

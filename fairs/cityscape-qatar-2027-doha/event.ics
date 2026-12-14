@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cityscape-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Cityscape Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/cityscape-qatar-2027-doha/
+DESCRIPTION:Cityscape Qatar real-estate show at DECC\, bringing developers
+ \, investors and home buyers together around Qatari projects and property
+  finance. — https://goexpoatlas.com/fairs/cityscape-qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:transport-logistic-middle-east-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:transport logistic Middle East 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/transport-logistic-middle-east-2027-riya
+ dh/
+DESCRIPTION:The Riyadh edition of Munich's transport logistic brand\, co-l
+ ocated with air cargo Middle East and project cargo Middle East at Riyadh
+  Front. — https://goexpoatlas.com/fairs/transport-logistic-middle-east-
+ 2027-riyadh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iraq-energy-expo-and-conference-2027-baghdad@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Iraq Energy Expo & Conference 2027
+LOCATION:Baghdad International Fairground\, Baghdad\, Iraq
+URL:https://goexpoatlas.com/fairs/iraq-energy-expo-and-conference-2027-bag
+ hdad/
+DESCRIPTION:12th Iraq Energy Expo & Conference at the Baghdad Internationa
+ l Fairground\, centred on power\, oil and gas and renewables for Iraq's e
+ nergy-sector rebuild. — https://goexpoatlas.com/fairs/iraq-energy-expo-
+ and-conference-2027-baghdad/
+END:VEVENT
+END:VCALENDAR

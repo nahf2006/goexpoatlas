@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:erbil-autoshow-2027-erbil@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Erbil Autoshow 2027
+LOCATION:Erbil International Fairground\, Erbil\, Iraq
+URL:https://goexpoatlas.com/fairs/erbil-autoshow-2027-erbil/
+DESCRIPTION:12th Erbil Autoshow at the Erbil International Fairground\, sh
+ owing cars\, EVs and spare parts for the Kurdistan Region market. — htt
+ ps://goexpoatlas.com/fairs/erbil-autoshow-2027-erbil/
+END:VEVENT
+END:VCALENDAR
