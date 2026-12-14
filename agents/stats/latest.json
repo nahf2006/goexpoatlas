@@ -1,8 +1,118 @@
 {
- "for_day": "2026-12-13",
- "fetched_at_utc": "2026-12-13T22:32:43Z",
+ "for_day": "2026-12-14",
+ "fetched_at_utc": "2026-12-14T22:00:43Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-14",
+   "views": 39,
+   "visitors": 13,
+   "countries": [
+    {
+     "country": "EG",
+     "visitors": 3,
+     "views": 13
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 9
+    },
+    {
+     "country": "SY",
+     "visitors": 1,
+     "views": 5
+    },
+    {
+     "country": "IQ",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "US",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "BH",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "AE",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/ifco-istanbul-fashion-connection-2027-istanbul/",
+     "views": 3
+    },
+    {
+     "path": "/industry/fashion/tr/",
+     "views": 2
+    },
+    {
+     "path": "/industry/books/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 2
+    },
+    {
+     "path": "/#f-ifco-istanbul-fashion-connection-2027-istanbul",
+     "views": 2
+    },
+    {
+     "path": "/venue/istexpo/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/worldfood-istanbul-2026-istanbul/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/siam-2027-meknes/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/mecspe-2027-bologna/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/istanbul-book-fair-2026-istanbul/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "google.com",
+     "visitors": 10
+    },
+    {
+     "source": "direct",
+     "visitors": 9
+    }
+   ],
+   "total_all_time": 1551
+  },
+  "day_before": {
    "day": "2026-12-13",
    "views": 56,
    "visitors": 37,
@@ -72,31 +182,31 @@
      "views": 2
     },
     {
+     "path": "/#c-sa",
+     "views": 1
+    },
+    {
+     "path": "/fairs/16th-ethio-chamber-international-trade-fair-2027-addis-ababa/",
+     "views": 1
+    },
+    {
+     "path": "/venue/aiccadd/",
+     "views": 1
+    },
+    {
+     "path": "/industry/security-and-defence/de/",
+     "views": 1
+    },
+    {
+     "path": "/venue/kif/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/foodex-saudi-2027-riyadh/",
+     "views": 1
+    },
+    {
      "path": "/industry/books/",
-     "views": 1
-    },
-    {
-     "path": "/#f-egypes-2027-egypt-energy-show-cairo",
-     "views": 1
-    },
-    {
-     "path": "/fairs/gisec-global-2027-dubai/",
-     "views": 1
-    },
-    {
-     "path": "/industry/furniture-and-interiors/pl/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/aeedc-dubai-2027-dubai/",
-     "views": 1
-    },
-    {
-     "path": "/guides/2026-12-13-saudi-gulf-exhibitions-january-2027/",
-     "views": 1
-    },
-    {
-     "path": "/venue/palaiscannes/",
      "views": 1
     }
    ],
@@ -114,134 +224,44 @@
      "visitors": 2
     }
    ],
-   "total_all_time": 1537
+   "total_all_time": 1551
   },
-  "day_before": {
-   "day": "2026-12-12",
-   "views": 76,
-   "visitors": 29,
+  "today_so_far": {
+   "day": "2026-12-15",
+   "views": 6,
+   "visitors": 1,
    "countries": [
-    {
-     "country": "US",
-     "visitors": 12,
-     "views": 13
-    },
-    {
-     "country": "CN",
-     "visitors": 8,
-     "views": 8
-    },
-    {
-     "country": "TR",
-     "visitors": 2,
-     "views": 4
-    },
-    {
-     "country": "SA",
-     "visitors": 1,
-     "views": 37
-    },
-    {
-     "country": "LY",
-     "visitors": 1,
-     "views": 4
-    },
     {
      "country": "EG",
      "visitors": 1,
-     "views": 3
-    },
-    {
-     "country": "PS",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "DZ",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "BH",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "TN",
-     "visitors": 1,
-     "views": 1
+     "views": 6
     }
    ],
    "pages": [
     {
-     "path": "/fairs/saudi-arabia-coatings-show-2027-riyadh/",
+     "path": "/#c-nl-utc",
      "views": 3
     },
     {
-     "path": "/fairs/natural-world-expo-saudi-arabia-2027-riyadh/",
-     "views": 3
-    },
-    {
-     "path": "/industry/industry-and-trade/sa/",
-     "views": 3
-    },
-    {
-     "path": "/industry/food-and-beverage/sa/",
+     "path": "/city/utc/",
      "views": 2
     },
     {
-     "path": "/city/ruh/",
-     "views": 2
-    },
-    {
-     "path": "/month/2027-04/",
-     "views": 2
-    },
-    {
-     "path": "/industry/industry-and-trade/tr/",
-     "views": 2
-    },
-    {
-     "path": "/industry/food-and-beverage/tr/",
-     "views": 2
-    },
-    {
-     "path": "/industry/food-and-beverage/it/",
-     "views": 2
-    },
-    {
-     "path": "/country/sa/",
-     "views": 2
+     "path": "/venue/jaarbeurs/",
+     "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 14
+     "visitors": 1
     },
     {
      "source": "google.com",
-     "visitors": 11
-    },
-    {
-     "source": "m.baidu.com",
-     "visitors": 8
-    },
-    {
-     "source": "google.com.hk",
      "visitors": 1
     }
    ],
-   "total_all_time": 1537
-  },
-  "today_so_far": {
-   "day": "2026-12-14",
-   "views": 0,
-   "visitors": 0,
-   "countries": [],
-   "pages": [],
-   "sources": [],
-   "total_all_time": 1537
+   "total_all_time": 1551
   }
  }
 }
