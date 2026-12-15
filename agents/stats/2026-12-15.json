@@ -1,0 +1,250 @@
+{
+ "for_day": "2026-12-15",
+ "fetched_at_utc": "2026-12-15T22:12:42Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-15",
+   "views": 50,
+   "visitors": 14,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 17
+    },
+    {
+     "country": "MA",
+     "visitors": 2,
+     "views": 17
+    },
+    {
+     "country": "PS",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "OM",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DK",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "NG",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/books/",
+     "views": 5
+    },
+    {
+     "path": "/#c-nl-ams",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 4
+    },
+    {
+     "path": "/#c-nl-utc",
+     "views": 3
+    },
+    {
+     "path": "/city/utc/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 2
+    },
+    {
+     "path": "/guides/2026-12-13-saudi-gulf-exhibitions-january-2027/",
+     "views": 1
+    },
+    {
+     "path": "/venue/jaarbeurs/",
+     "views": 1
+    },
+    {
+     "path": "/#f-plma-world-of-private-label-2027-amsterdam",
+     "views": 1
+    },
+    {
+     "path": "/industry/industry-and-trade/cn/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 12
+    },
+    {
+     "source": "google.com",
+     "visitors": 9
+    },
+    {
+     "source": "google.ng",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1565
+  },
+  "day_before": {
+   "day": "2026-12-14",
+   "views": 39,
+   "visitors": 13,
+   "countries": [
+    {
+     "country": "EG",
+     "visitors": 3,
+     "views": 13
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 9
+    },
+    {
+     "country": "SY",
+     "visitors": 1,
+     "views": 5
+    },
+    {
+     "country": "IQ",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "US",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "BH",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "AE",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/ifco-istanbul-fashion-connection-2027-istanbul/",
+     "views": 3
+    },
+    {
+     "path": "/industry/fashion/tr/",
+     "views": 2
+    },
+    {
+     "path": "/#f-ifco-istanbul-fashion-connection-2027-istanbul",
+     "views": 2
+    },
+    {
+     "path": "/fairs/siam-2027-meknes/",
+     "views": 2
+    },
+    {
+     "path": "/industry/books/",
+     "views": 2
+    },
+    {
+     "path": "/venue/istexpo/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/worldfood-istanbul-2026-istanbul/",
+     "views": 2
+    },
+    {
+     "path": "/venue/kram/",
+     "views": 1
+    },
+    {
+     "path": "/#f-christmas-days-2026-bratislava",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "google.com",
+     "visitors": 10
+    },
+    {
+     "source": "direct",
+     "visitors": 9
+    }
+   ],
+   "total_all_time": 1565
+  },
+  "today_so_far": {
+   "day": "2026-12-16",
+   "views": 1,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/country/sa/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1565
+  }
+ }
+}
