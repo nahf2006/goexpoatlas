@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abcasa-fair-february-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270218
+SUMMARY:ABCASA Fair February 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/abcasa-fair-february-2027-sao-paulo/
+DESCRIPTION:São Paulo fair for homeware\, decoration and gifts\, reserved
+  exclusively for retailers and industry professionals. — https://goexpo
+ atlas.com/fairs/abcasa-fair-february-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

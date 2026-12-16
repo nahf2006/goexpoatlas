@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automec-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270425
+SUMMARY:Automec 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/automec-2027-sao-paulo/
+DESCRIPTION:Biennial international trade show for auto parts\, workshop eq
+ uipment and services at São Paulo Expo\, aimed at aftermarket decision-m
+ akers. — https://goexpoatlas.com/fairs/automec-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifat-brasil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:IFAT Brasil 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/ifat-brasil-2027-sao-paulo/
+DESCRIPTION:The Brazilian edition of Messe München's IFAT environmental t
+ echnology fair\, held every two years at Expo Center Norte. — https://g
+ oexpoatlas.com/fairs/ifat-brasil-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquatech-mexico-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Aquatech Mexico 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/aquatech-mexico-2027-mexico-city/
+DESCRIPTION:The 10th edition of Mexico City's water technology show\, cove
+ ring water and wastewater treatment\, process control\, transport and sto
+ rage. — https://goexpoatlas.com/fairs/aquatech-mexico-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

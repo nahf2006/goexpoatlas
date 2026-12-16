@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:commodity-classic-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Commodity Classic 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/commodity-classic-2027-new-orleans/
+DESCRIPTION:A US farm convention and trade show managed by farmers for far
+ mers\, with exhibitors focused on row-crop products and services. — htt
+ ps://goexpoatlas.com/fairs/commodity-classic-2027-new-orleans/
+END:VEVENT
+END:VCALENDAR

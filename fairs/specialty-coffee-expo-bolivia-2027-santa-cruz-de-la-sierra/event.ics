@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:specialty-coffee-expo-bolivia-2027-santa-cruz-de-la-sierra@goexpoatlas
+ .com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:Specialty Coffee Expo Bolivia 2027
+LOCATION:Santa Cruz de la Sierra\, Bolivia
+URL:https://goexpoatlas.com/fairs/specialty-coffee-expo-bolivia-2027-santa
+ -cruz-de-la-sierra/
+DESCRIPTION:A fair dedicated to Bolivian specialty coffee\, connecting pro
+ ducers\, companies and professionals and promoting its international reac
+ h. — https://goexpoatlas.com/fairs/specialty-coffee-expo-bolivia-2027-s
+ anta-cruz-de-la-sierra/
+END:VEVENT
+END:VCALENDAR

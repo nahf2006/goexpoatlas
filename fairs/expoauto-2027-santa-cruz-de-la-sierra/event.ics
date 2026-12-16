@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoauto-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:Expoauto 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/expoauto-2027-santa-cruz-de-la-sierra/
+DESCRIPTION:Fexpocruz's motor show in Santa Cruz\, opening its 2027 fair c
+ alendar. It presents new hybrid\, electric and combustion vehicles. — h
+ ttps://goexpoatlas.com/fairs/expoauto-2027-santa-cruz-de-la-sierra/
+END:VEVENT
+END:VCALENDAR

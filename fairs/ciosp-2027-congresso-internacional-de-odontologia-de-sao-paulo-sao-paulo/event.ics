@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ciosp-2027-congresso-internacional-de-odontologia-de-sao-paulo-sao-pau
+ lo@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:CIOSP 2027 – Congresso Internacional de Odontologia de São Paul
+ o
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/ciosp-2027-congresso-internacional-de-od
+ ontologia-de-sao-paulo-sao-paulo/
+DESCRIPTION:Dental congress and exhibition run by the São Paulo dental su
+ rgeons' association\; its 44th edition expands to five pavilions at Expo 
+ Center Norte. — https://goexpoatlas.com/fairs/ciosp-2027-congresso-inte
+ rnacional-de-odontologia-de-sao-paulo-sao-paulo/
+END:VEVENT
+END:VCALENDAR

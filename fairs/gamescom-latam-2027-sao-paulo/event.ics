@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gamescom-latam-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:gamescom latam 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/gamescom-latam-2027-sao-paulo/
+DESCRIPTION:The Latin American edition of gamescom in São Paulo\, includi
+ ng the BIG Festival for indie games\; the 2026 edition drew a record 154\
+ ,000 visitors. — https://goexpoatlas.com/fairs/gamescom-latam-2027-sao-
+ paulo/
+END:VEVENT
+END:VCALENDAR

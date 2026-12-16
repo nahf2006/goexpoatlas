@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agropecruz-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:Agropecruz 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/agropecruz-2027-santa-cruz-de-la-sierra/
+DESCRIPTION:Agricultural and livestock fair highlighting Bolivian cattle g
+ enetics\, held together with the Expoleche dairy fair and the Expopet pet
+  fair. — https://goexpoatlas.com/fairs/agropecruz-2027-santa-cruz-de-la
+ -sierra/
+END:VEVENT
+END:VCALENDAR

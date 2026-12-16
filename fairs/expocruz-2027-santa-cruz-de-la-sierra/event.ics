@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expocruz-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270917T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270927
+SUMMARY:Expocruz 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/expocruz-2027-santa-cruz-de-la-sierra/
+DESCRIPTION:Santa Cruz's traditional ten-day September fair\, bringing tog
+ ether companies\, producers and entrepreneurs and linking them with domes
+ tic and international markets. — https://goexpoatlas.com/fairs/expocruz
+ -2027-santa-cruz-de-la-sierra/
+END:VEVENT
+END:VCALENDAR

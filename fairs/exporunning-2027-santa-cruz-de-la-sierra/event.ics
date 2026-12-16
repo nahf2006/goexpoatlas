@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:exporunning-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270715T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270718
+SUMMARY:Exporunning 2027
+LOCATION:Santa Cruz de la Sierra\, Bolivia
+URL:https://goexpoatlas.com/fairs/exporunning-2027-santa-cruz-de-la-sierra
+ /
+DESCRIPTION:Sports expo tied to the Santa Cruz 42K marathon\, combining ru
+ nning\, wellbeing and business opportunities. — https://goexpoatlas.com
+ /fairs/exporunning-2027-santa-cruz-de-la-sierra/
+END:VEVENT
+END:VCALENDAR

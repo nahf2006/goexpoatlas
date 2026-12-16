@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ficad-expoforest-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:FICAD – Expoforest 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/ficad-expoforest-2027-santa-cruz-de-la-s
+ ierra/
+DESCRIPTION:Twin fairs for construction\, design and the timber sector in 
+ Santa Cruz\, with an international architecture seminar\, a forestry busi
+ ness round and a sustainable energy pavilion. — https://goexpoatlas.com
+ /fairs/ficad-expoforest-2027-santa-cruz-de-la-sierra/
+END:VEVENT
+END:VCALENDAR

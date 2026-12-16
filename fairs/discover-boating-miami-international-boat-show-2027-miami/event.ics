@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:discover-boating-miami-international-boat-show-2027-miami@goexpoatlas.
+ com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:Discover Boating Miami International Boat Show 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/discover-boating-miami-international-boa
+ t-show-2027-miami/
+DESCRIPTION:Miami's boat and yacht show\, with thousands of boats across f
+ our locations on one ticket and its hub at the Miami Beach Convention Cen
+ ter. — https://goexpoatlas.com/fairs/discover-boating-miami-internation
+ al-boat-show-2027-miami/
+END:VEVENT
+END:VCALENDAR
