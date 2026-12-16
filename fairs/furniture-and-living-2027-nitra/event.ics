@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:furniture-and-living-2027-nitra@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270426
+SUMMARY:Furniture and Living 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/furniture-and-living-2027-nitra/
+DESCRIPTION:Slovakia's international fair for furniture\, home accessories
+  and interior design in Nitra\, held on the same days as the GARDENIA gar
+ den fair. — https://goexpoatlas.com/fairs/furniture-and-living-2027-nit
+ ra/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:industrial-armenia-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Industrial Armenia EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/industrial-armenia-expo-2027-yerevan/
+DESCRIPTION:The industry-focused show among Yerevan's September fairs\, in
+  its 26th edition. — https://goexpoatlas.com/fairs/industrial-armenia-e
+ xpo-2027-yerevan/
+END:VEVENT
+END:VCALENDAR

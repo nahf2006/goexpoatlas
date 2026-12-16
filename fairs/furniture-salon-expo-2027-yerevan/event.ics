@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:furniture-salon-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Furniture Salon EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/furniture-salon-expo-2027-yerevan/
+DESCRIPTION:Yerevan's furniture salon\, in its 26th edition\, held alongsi
+ de Build EXPO in the same complex. — https://goexpoatlas.com/fairs/furn
+ iture-salon-expo-2027-yerevan/
+END:VEVENT
+END:VCALENDAR

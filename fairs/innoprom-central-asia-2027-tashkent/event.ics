@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:innoprom-central-asia-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:INNOPROM. Central Asia 2027
+LOCATION:Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/innoprom-central-asia-2027-tashkent/
+DESCRIPTION:Seventh edition of the international industrial exhibition in 
+ Tashkent. The April 2026 edition had more than 350 exhibitors on 18\,000 
+ m² and participants from 35 countries. — https://goexpoatlas.com/fairs
+ /innoprom-central-asia-2027-tashkent/
+END:VEVENT
+END:VCALENDAR
