@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saipec-2027-sub-saharan-africa-international-petroleum-exhibition-and-
+ conference@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:SAIPEC 2027 – Sub-Saharan Africa International Petroleum Exhibit
+ ion & Conference
+LOCATION:Eko Convention Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/saipec-2027-sub-saharan-africa-internati
+ onal-petroleum-exhibition-and-conference/
+DESCRIPTION:Sub-Saharan oil and gas exhibition and conference hosted by PE
+ TAN in Lagos. It brings together national and international oil companies
+ \, EPC firms and technology providers\, with a focus on local content. 
+ — https://goexpoatlas.com/fairs/saipec-2027-sub-saharan-africa-internat
+ ional-petroleum-exhibition-and-conference/
+END:VEVENT
+END:VCALENDAR

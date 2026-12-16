@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifat-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:IFAT Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/ifat-africa-2027-johannesburg/
+DESCRIPTION:The IFAT family's environmental technology show in Midrand\, f
+ ocused on water\, sewage\, refuse and recycling. The 2025 edition drew 7\
+ ,768 trade visitors and 178 exhibitors alongside analytica Lab Africa. 
+ — https://goexpoatlas.com/fairs/ifat-africa-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR
