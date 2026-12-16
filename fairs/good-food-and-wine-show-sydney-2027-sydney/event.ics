@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:good-food-and-wine-show-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270625T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Good Food & Wine Show Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/good-food-and-wine-show-sydney-2027-sydn
+ ey/
+DESCRIPTION:Sydney is the second stop of the consumer food and drink show'
+ s 2027 tour\, on the last weekend of June. — https://goexpoatlas.com/fa
+ irs/good-food-and-wine-show-sydney-2027-sydney/
+END:VEVENT
+END:VCALENDAR

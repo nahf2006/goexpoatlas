@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taipei-photography-and-video-device-exhibition-2027-taipei@goexpoatlas
+ .com
+DTSTAMP:20271001T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271005
+SUMMARY:Taipei Photography & Video Device Exhibition 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-photography-and-video-device-exhi
+ bition-2027-taipei/
+DESCRIPTION:Camera and video equipment show in Nangang Hall 1\, staged at 
+ the same time as the fishing tackle and outdoor shows there. — https://
+ goexpoatlas.com/fairs/taipei-photography-and-video-device-exhibition-2027
+ -taipei/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hcj-2027-hoteres-japan-caterex-japan-japan-food-service-equipment-show
+ -tokyo@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:HCJ 2027 (HOTERES JAPAN\, CATEREX JAPAN\, JAPAN FOOD SERVICE EQUIP
+ MENT SHOW)
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/hcj-2027-hoteres-japan-caterex-japan-jap
+ an-food-service-equipment-show-tokyo/
+DESCRIPTION:Three co-located Japanese shows for hotels and restaurants\, c
+ atering and commercial kitchen equipment\, filling East Halls 1–6 at To
+ kyo Big Sight. — https://goexpoatlas.com/fairs/hcj-2027-hoteres-japan-c
+ aterex-japan-japan-food-service-equipment-show-tokyo/
+END:VEVENT
+END:VCALENDAR

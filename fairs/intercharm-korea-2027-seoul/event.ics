@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intercharm-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:InterCHARM Korea 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/intercharm-korea-2027-seoul/
+DESCRIPTION:B2B K-beauty show at Coex in Seoul where Korean cosmetics make
+ rs meet trade buyers\, with more than 50 countries represented in 2026. 
+ — https://goexpoatlas.com/fairs/intercharm-korea-2027-seoul/
+END:VEVENT
+END:VCALENDAR

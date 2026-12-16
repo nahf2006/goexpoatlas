@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chan-chao-taipei-international-wine-and-spirits-festival-spring-2027-t
+ aipei@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270427
+SUMMARY:Chan Chao Taipei International Wine & Spirits Festival Spring 2027
+LOCATION:Taipei World Trade Center (TWTC) Exhibition Hall 1\, Taipei\, Tai
+ wan
+URL:https://goexpoatlas.com/fairs/chan-chao-taipei-international-wine-and-
+ spirits-festival-spring-2027-taipei/
+DESCRIPTION:Spring edition of the wine and spirits festival in Hall 1 of T
+ aipei World Trade Center\; another edition follows at Nangang in November
+ . — https://goexpoatlas.com/fairs/chan-chao-taipei-international-wine-a
+ nd-spirits-festival-spring-2027-taipei/
+END:VEVENT
+END:VCALENDAR

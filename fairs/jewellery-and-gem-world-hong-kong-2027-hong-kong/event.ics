@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jewellery-and-gem-world-hong-kong-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270921
+SUMMARY:Jewellery & Gem WORLD Hong Kong 2027
+LOCATION:AsiaWorld-Expo\, Hong Kong\, Hong Kong SAR China
+URL:https://goexpoatlas.com/fairs/jewellery-and-gem-world-hong-kong-2027-h
+ ong-kong/
+DESCRIPTION:September jewellery fair split over two venues: raw materials 
+ at AsiaWorld-Expo on 14–18 September and finished jewellery at the Hong
+  Kong Convention and Exhibition Centre on 16–20 September. — https://
+ goexpoatlas.com/fairs/jewellery-and-gem-world-hong-kong-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

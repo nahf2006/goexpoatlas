@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beyond-2027-beyond-expo-macau@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:BEYOND 2027 (BEYOND Expo)
+LOCATION:The Venetian Macao Cotai Expo\, Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/beyond-2027-beyond-expo-macau/
+DESCRIPTION:Asian tech festival in Macao\, formerly branded BEYOND Expo\, 
+ pairing a debut floor for frontier technologies with summits and startup
+ –investor meetings. — https://goexpoatlas.com/fairs/beyond-2027-beyon
+ d-expo-macau/
+END:VEVENT
+END:VCALENDAR

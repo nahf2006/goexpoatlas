@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:imarc-2027-international-mining-and-resources-conference-expo-sydney@g
+ oexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:IMARC 2027 – International Mining and Resources Conference + Exp
+ o
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/imarc-2027-international-mining-and-reso
+ urces-conference-expo-sydney/
+DESCRIPTION:International mining and resources conference and expo in Sydn
+ ey\, bringing miners\, technology suppliers and investors together over t
+ hree days. — https://goexpoatlas.com/fairs/imarc-2027-international-min
+ ing-and-resources-conference-expo-sydney/
+END:VEVENT
+END:VCALENDAR

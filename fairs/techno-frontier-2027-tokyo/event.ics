@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:techno-frontier-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:TECHNO-FRONTIER 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/techno-frontier-2027-tokyo/
+DESCRIPTION:Industrial technology show run by the Japan Management Associa
+ tion in East Halls 1–3 of Tokyo Big Sight\; the 2026 edition had 842 bo
+ oths over three days. — https://goexpoatlas.com/fairs/techno-frontier-2
+ 027-tokyo/
+END:VEVENT
+END:VCALENDAR

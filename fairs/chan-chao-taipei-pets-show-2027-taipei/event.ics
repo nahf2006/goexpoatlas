@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chan-chao-taipei-pets-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20270702T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270706
+SUMMARY:Chan Chao Taipei Pets Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/chan-chao-taipei-pets-show-2027-taipei/
+DESCRIPTION:Summer pet show in Nangang Hall 1\; the same organiser runs si
+ ster shows in Taichung and Kaohsiung during 2027. — https://goexpoatlas
+ .com/fairs/chan-chao-taipei-pets-show-2027-taipei/
+END:VEVENT
+END:VCALENDAR

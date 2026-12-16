@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:good-food-and-wine-show-perth-2027-perth@goexpoatlas.com
+DTSTAMP:20270820T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:Good Food & Wine Show Perth 2027
+LOCATION:Perth Convention and Exhibition Centre\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/good-food-and-wine-show-perth-2027-perth
+ /
+DESCRIPTION:The Western Australian leg of this public food and drink show\
+ , held in August between the Sydney and Brisbane stops. — https://goexp
+ oatlas.com/fairs/good-food-and-wine-show-perth-2027-perth/
+END:VEVENT
+END:VCALENDAR

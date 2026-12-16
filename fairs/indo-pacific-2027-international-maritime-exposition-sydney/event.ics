@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indo-pacific-2027-international-maritime-exposition-sydney@goexpoatlas
+ .com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Indo Pacific 2027 International Maritime Exposition
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/indo-pacific-2027-international-maritime
+ -exposition-sydney/
+DESCRIPTION:Regional exposition in Sydney covering both the commercial mar
+ itime sector and naval defence. — https://goexpoatlas.com/fairs/indo-pa
+ cific-2027-international-maritime-exposition-sydney/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:laser-and-photonics-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Laser & Photonics Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/laser-and-photonics-taiwan-2027-taipei/
+DESCRIPTION:Specialist laser and photonics show on the first floor of Nang
+ ang Hall 2\, held during the August automation week. — https://goexpoat
+ las.com/fairs/laser-and-photonics-taiwan-2027-taipei/
+END:VEVENT
+END:VCALENDAR

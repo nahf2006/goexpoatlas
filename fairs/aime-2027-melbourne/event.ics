@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aime-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:AIME 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/aime-2027-melbourne/
+DESCRIPTION:Asia-Pacific business-events exhibition built around pre-sched
+ uled meetings between exhibitors and buyers. 15 February is a knowledge d
+ ay and welcome event\; the trade show floor runs 16–17 February. — ht
+ tps://goexpoatlas.com/fairs/aime-2027-melbourne/
+END:VEVENT
+END:VCALENDAR
