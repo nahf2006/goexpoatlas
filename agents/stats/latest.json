@@ -1,8 +1,102 @@
 {
- "for_day": "2026-12-15",
- "fetched_at_utc": "2026-12-15T22:44:23Z",
+ "for_day": "2026-12-16",
+ "fetched_at_utc": "2026-12-16T21:37:25Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-16",
+   "views": 13,
+   "visitors": 11,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 5
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "PL",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/oman-petroleum-and-energy-show-opes-2027-muscat/",
+     "views": 2
+    },
+    {
+     "path": "/#c-kw",
+     "views": 1
+    },
+    {
+     "path": "/venue/messemuc/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/world-future-energy-summit-2027-abu-dhabi/",
+     "views": 1
+    },
+    {
+     "path": "/country/kw/",
+     "views": 1
+    },
+    {
+     "path": "/#f-world-future-energy-summit-2027-abu-dhabi",
+     "views": 1
+    },
+    {
+     "path": "/country/sa/",
+     "views": 1
+    },
+    {
+     "path": "/country/mm/",
+     "views": 1
+    },
+    {
+     "path": "/country/ae/",
+     "views": 1
+    },
+    {
+     "path": "/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 6
+    },
+    {
+     "source": "google.com",
+     "visitors": 5
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1576
+  },
+  "day_before": {
    "day": "2026-12-15",
    "views": 50,
    "visitors": 14,
@@ -109,150 +203,53 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1566
-  },
-  "day_before": {
-   "day": "2026-12-14",
-   "views": 39,
-   "visitors": 13,
-   "countries": [
-    {
-     "country": "EG",
-     "visitors": 3,
-     "views": 13
-    },
-    {
-     "country": "SA",
-     "visitors": 2,
-     "views": 9
-    },
-    {
-     "country": "SY",
-     "visitors": 1,
-     "views": 5
-    },
-    {
-     "country": "IQ",
-     "visitors": 1,
-     "views": 3
-    },
-    {
-     "country": "DZ",
-     "visitors": 1,
-     "views": 3
-    },
-    {
-     "country": "US",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "DE",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "BH",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "TN",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "AE",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/fairs/ifco-istanbul-fashion-connection-2027-istanbul/",
-     "views": 3
-    },
-    {
-     "path": "/industry/fashion/tr/",
-     "views": 2
-    },
-    {
-     "path": "/#f-ifco-istanbul-fashion-connection-2027-istanbul",
-     "views": 2
-    },
-    {
-     "path": "/fairs/siam-2027-meknes/",
-     "views": 2
-    },
-    {
-     "path": "/industry/books/",
-     "views": 2
-    },
-    {
-     "path": "/venue/istexpo/",
-     "views": 2
-    },
-    {
-     "path": "/industry/food-and-beverage/",
-     "views": 2
-    },
-    {
-     "path": "/fairs/worldfood-istanbul-2026-istanbul/",
-     "views": 2
-    },
-    {
-     "path": "/venue/kram/",
-     "views": 1
-    },
-    {
-     "path": "/#f-christmas-days-2026-bratislava",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "google.com",
-     "visitors": 10
-    },
-    {
-     "source": "direct",
-     "visitors": 9
-    }
-   ],
-   "total_all_time": 1566
+   "total_all_time": 1576
   },
   "today_so_far": {
-   "day": "2026-12-16",
-   "views": 2,
+   "day": "2026-12-17",
+   "views": 4,
    "visitors": 2,
    "countries": [
     {
+     "country": "KW",
+     "visitors": 1,
+     "views": 2
+    },
+    {
      "country": "SA",
-     "visitors": 2,
+     "visitors": 1,
      "views": 2
     }
    ],
    "pages": [
     {
-     "path": "/country/sa/",
+     "path": "/fairs/tourism-fair-albania-tfa-2027-tirana/",
      "views": 1
     },
     {
-     "path": "/country/mm/",
+     "path": "/fairs/interior-design-and-furnishing-expo-idf-oman-2027-muscat/",
+     "views": 1
+    },
+    {
+     "path": "/#f-tourism-fair-albania-tfa-2027-tirana",
+     "views": 1
+    },
+    {
+     "path": "/venue/ocec/",
      "views": 1
     }
    ],
    "sources": [
     {
      "source": "direct",
-     "visitors": 1
+     "visitors": 2
     },
     {
      "source": "google.com",
-     "visitors": 1
+     "visitors": 2
     }
    ],
-   "total_all_time": 1566
+   "total_all_time": 1576
   }
  }
 }

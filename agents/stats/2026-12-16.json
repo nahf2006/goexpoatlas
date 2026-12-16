@@ -1,0 +1,255 @@
+{
+ "for_day": "2026-12-16",
+ "fetched_at_utc": "2026-12-16T21:37:25Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-16",
+   "views": 13,
+   "visitors": 11,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 5
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "PL",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/oman-petroleum-and-energy-show-opes-2027-muscat/",
+     "views": 2
+    },
+    {
+     "path": "/#c-kw",
+     "views": 1
+    },
+    {
+     "path": "/venue/messemuc/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/world-future-energy-summit-2027-abu-dhabi/",
+     "views": 1
+    },
+    {
+     "path": "/country/kw/",
+     "views": 1
+    },
+    {
+     "path": "/#f-world-future-energy-summit-2027-abu-dhabi",
+     "views": 1
+    },
+    {
+     "path": "/country/sa/",
+     "views": 1
+    },
+    {
+     "path": "/country/mm/",
+     "views": 1
+    },
+    {
+     "path": "/country/ae/",
+     "views": 1
+    },
+    {
+     "path": "/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 6
+    },
+    {
+     "source": "google.com",
+     "visitors": 5
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1576
+  },
+  "day_before": {
+   "day": "2026-12-15",
+   "views": 50,
+   "visitors": 14,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 17
+    },
+    {
+     "country": "MA",
+     "visitors": 2,
+     "views": 17
+    },
+    {
+     "country": "PS",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "OM",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DK",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "NG",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/books/",
+     "views": 5
+    },
+    {
+     "path": "/#c-nl-ams",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 4
+    },
+    {
+     "path": "/#c-nl-utc",
+     "views": 3
+    },
+    {
+     "path": "/city/utc/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 2
+    },
+    {
+     "path": "/guides/2026-12-13-saudi-gulf-exhibitions-january-2027/",
+     "views": 1
+    },
+    {
+     "path": "/venue/jaarbeurs/",
+     "views": 1
+    },
+    {
+     "path": "/#f-plma-world-of-private-label-2027-amsterdam",
+     "views": 1
+    },
+    {
+     "path": "/industry/industry-and-trade/cn/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 12
+    },
+    {
+     "source": "google.com",
+     "visitors": 9
+    },
+    {
+     "source": "google.ng",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1576
+  },
+  "today_so_far": {
+   "day": "2026-12-17",
+   "views": 4,
+   "visitors": 2,
+   "countries": [
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/tourism-fair-albania-tfa-2027-tirana/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/interior-design-and-furnishing-expo-idf-oman-2027-muscat/",
+     "views": 1
+    },
+    {
+     "path": "/#f-tourism-fair-albania-tfa-2027-tirana",
+     "views": 1
+    },
+    {
+     "path": "/venue/ocec/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 2
+    },
+    {
+     "source": "google.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1576
+  }
+ }
+}
