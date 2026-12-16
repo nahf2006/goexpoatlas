@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:health-and-rehab-scandinavia-2027-copenhagen@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Health & Rehab Scandinavia 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/health-and-rehab-scandinavia-2027-copenh
+ agen/
+DESCRIPTION:A Copenhagen fair for assistive devices and rehabilitation\, s
+ panning mobility aids\, treatment and training tools and hospital equipme
+ nt. — https://goexpoatlas.com/fairs/health-and-rehab-scandinavia-2027-c
+ openhagen/
+END:VEVENT
+END:VCALENDAR

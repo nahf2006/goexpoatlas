@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aula-2027-madrid@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270222
+SUMMARY:AULA 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/aula-2027-madrid/
+DESCRIPTION:Madrid's international student and educational offer fair\, pa
+ rt of Education Week at IFEMA. It helps students compare study and traini
+ ng options. — https://goexpoatlas.com/fairs/aula-2027-madrid/
+END:VEVENT
+END:VCALENDAR

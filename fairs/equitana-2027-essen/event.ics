@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:equitana-2027-essen@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270325
+SUMMARY:EQUITANA 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/equitana-2027-essen/
+DESCRIPTION:A seven-day equestrian fair in Essen combining riding and stab
+ le suppliers with live shows and competitions. The 2025 edition featured 
+ around 700 exhibitors. — https://goexpoatlas.com/fairs/equitana-2027-es
+ sen/
+END:VEVENT
+END:VCALENDAR

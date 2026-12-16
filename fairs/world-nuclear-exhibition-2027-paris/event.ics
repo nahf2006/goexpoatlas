@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-nuclear-exhibition-2027-paris@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:World Nuclear Exhibition 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/world-nuclear-exhibition-2027-paris/
+DESCRIPTION:The civil nuclear industry gathers near Paris\, covering the f
+ uel cycle\, advanced reactors\, operation and maintenance. Held every two
+  years\, it uses halls 5A and 6 at Villepinte. — https://goexpoatlas.co
+ m/fairs/world-nuclear-exhibition-2027-paris/
+END:VEVENT
+END:VCALENDAR

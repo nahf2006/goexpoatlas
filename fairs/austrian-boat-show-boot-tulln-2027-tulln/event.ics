@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:austrian-boat-show-boot-tulln-2027-tulln@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Austrian Boat Show – BOOT TULLN 2027
+LOCATION:Messe Tulln\, Tulln\, Austria
+URL:https://goexpoatlas.com/fairs/austrian-boat-show-boot-tulln-2027-tulln
+ /
+DESCRIPTION:A boat and water sports show on the Danube in Tulln with more 
+ than 320 exhibitors. Visitors can try boats in the water during the event
+ . — https://goexpoatlas.com/fairs/austrian-boat-show-boot-tulln-2027-tu
+ lln/
+END:VEVENT
+END:VCALENDAR

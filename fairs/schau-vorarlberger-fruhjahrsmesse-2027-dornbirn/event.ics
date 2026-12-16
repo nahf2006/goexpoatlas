@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:schau-vorarlberger-fruhjahrsmesse-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:SCHAU! Vorarlberger Frühjahrsmesse 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/schau-vorarlberger-fruhjahrsmesse-2027-d
+ ornbirn/
+DESCRIPTION:Vorarlberg's spring consumer fair\, with around 280 exhibitors
+  across six themed areas from gardening and camping to living and wine. I
+ t draws visitors from Austria\, Germany\, Switzerland and Liechtenstein. 
+ — https://goexpoatlas.com/fairs/schau-vorarlberger-fruhjahrsmesse-2027-
+ dornbirn/
+END:VEVENT
+END:VCALENDAR

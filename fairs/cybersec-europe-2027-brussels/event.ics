@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cybersec-europe-2027-brussels@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Cybersec Europe 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/cybersec-europe-2027-brussels/
+DESCRIPTION:A two-day cybersecurity show at Brussels Expo. The 2027 editio
+ n adds a theatre for operational technology security and an expanded Tech
+  Theatre. — https://goexpoatlas.com/fairs/cybersec-europe-2027-brussels
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-mondial-du-tourisme-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Salon Mondial du Tourisme Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-mondial-du-tourisme-paris-2027-par
+ is/
+DESCRIPTION:The 50th edition of the Paris tourism show\, with more than 40
+ 0 destinations and a dedicated Japan area. A business hub for travel prof
+ essionals runs on Thursday and Friday. — https://goexpoatlas.com/fairs/
+ salon-mondial-du-tourisme-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR
