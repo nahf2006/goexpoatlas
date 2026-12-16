@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oman-design-and-build-week-2027-muscat@goexpoatlas.com
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270422
+SUMMARY:Oman Design & Build Week 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-design-and-build-week-2027-muscat/
+DESCRIPTION:Oman's combined real estate\, architecture\, building material
+ s and interiors event\, with a property conference and the Ministry of Ho
+ using and Urban Planning as partner. The 2026 edition counted 34\,000 att
+ endees and 160 exhibitors. — https://goexpoatlas.com/fairs/oman-design-
+ and-build-week-2027-muscat/
+END:VEVENT
+END:VCALENDAR

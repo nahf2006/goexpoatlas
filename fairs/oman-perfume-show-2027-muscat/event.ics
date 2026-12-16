@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oman-perfume-show-2027-muscat@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+SUMMARY:Oman Perfume Show 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-perfume-show-2027-muscat/
+DESCRIPTION:Oman's perfume and frankincense exhibition\, running for seven
+  days in Muscat. — https://goexpoatlas.com/fairs/oman-perfume-show-2027
+ -muscat/
+END:VEVENT
+END:VCALENDAR

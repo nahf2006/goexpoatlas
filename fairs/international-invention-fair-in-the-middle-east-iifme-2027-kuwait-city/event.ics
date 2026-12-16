@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-invention-fair-in-the-middle-east-iifme-2027-kuwait-city
+ @goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270204
+SUMMARY:International Invention Fair in the Middle East (IIFME) 2027
+LOCATION:Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/international-invention-fair-in-the-midd
+ le-east-iifme-2027-kuwait-city/
+DESCRIPTION:17th edition of the Kuwait Science Club's invention fair\, at 
+ the Arraya Ballroom\, Courtyard by Marriott Kuwait City. Patent-holding i
+ nventors compete in 22 classes for medals and cash prizes. — https://go
+ expoatlas.com/fairs/international-invention-fair-in-the-middle-east-iifme
+ -2027-kuwait-city/
+END:VEVENT
+END:VCALENDAR

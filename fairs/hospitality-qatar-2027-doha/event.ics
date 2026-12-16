@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hospitality-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Hospitality Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/hospitality-qatar-2027-doha/
+DESCRIPTION:Twelfth edition of Qatar's hospitality exhibition\, staged alo
+ ngside Food Qatar at the Doha Exhibition and Convention Center. — https
+ ://goexpoatlas.com/fairs/hospitality-qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

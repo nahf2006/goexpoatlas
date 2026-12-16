@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:qatar-medicare-2027-doha@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Qatar Medicare 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-medicare-2027-doha/
+DESCRIPTION:Third edition of Doha's international healthcare exhibition an
+ d conference\, with the Beauty & Wellcare Show running under its umbrella
+ . — https://goexpoatlas.com/fairs/qatar-medicare-2027-doha/
+END:VEVENT
+END:VCALENDAR

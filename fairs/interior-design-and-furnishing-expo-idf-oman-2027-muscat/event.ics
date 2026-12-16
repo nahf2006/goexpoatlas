@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interior-design-and-furnishing-expo-idf-oman-2027-muscat@goexpoatlas.c
+ om
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Interior Design & Furnishing Expo (IDF Oman) 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/interior-design-and-furnishing-expo-idf-
+ oman-2027-muscat/
+DESCRIPTION:Three-day interior design and furnishing exhibition in Muscat 
+ at the Oman Convention & Exhibition Centre. — https://goexpoatlas.com/f
+ airs/interior-design-and-furnishing-expo-idf-oman-2027-muscat/
+END:VEVENT
+END:VCALENDAR

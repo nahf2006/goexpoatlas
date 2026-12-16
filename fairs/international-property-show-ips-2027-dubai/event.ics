@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-property-show-ips-2027-dubai@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:International Property Show (IPS) 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/international-property-show-ips-2027-dub
+ ai/
+DESCRIPTION:23rd edition of Dubai's international real-estate investment s
+ how. Entry is free for professional visitors\, with online pre-registrati
+ on available. — https://goexpoatlas.com/fairs/international-property-sh
+ ow-ips-2027-dubai/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emirates-perfumes-and-oud-exhibition-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271018
+SUMMARY:Emirates Perfumes and Oud Exhibition 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/emirates-perfumes-and-oud-exhibition-202
+ 7-sharjah/
+DESCRIPTION:Ten-day perfume and oud exhibition in Sharjah\, held at the sa
+ me time and venue as the Middle East Cosmetics Show. — https://goexpoat
+ las.com/fairs/emirates-perfumes-and-oud-exhibition-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:watch-and-jewellery-middle-east-show-2027-59th-edition-sharjah@goexpoa
+ tlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270503
+SUMMARY:Watch & Jewellery Middle East Show 2027 (59th edition)
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/watch-and-jewellery-middle-east-show-202
+ 7-59th-edition-sharjah/
+DESCRIPTION:Spring edition of the twice-yearly watch and jewellery show he
+ ld in Sharjah since 1993\, bringing trade buyers and shoppers together. 
+ — https://goexpoatlas.com/fairs/watch-and-jewellery-middle-east-show-20
+ 27-59th-edition-sharjah/
+END:VEVENT
+END:VCALENDAR

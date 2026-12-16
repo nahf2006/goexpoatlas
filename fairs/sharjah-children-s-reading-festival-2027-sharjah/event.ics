@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sharjah-children-s-reading-festival-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270405
+SUMMARY:Sharjah Children's Reading Festival 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/sharjah-children-s-reading-festival-2027
+ -sharjah/
+DESCRIPTION:Sharjah's festival of books and reading for children and young
+  readers at Expo Centre Sharjah. — https://goexpoatlas.com/fairs/sharja
+ h-children-s-reading-festival-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

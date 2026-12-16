@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acres-sharjah-real-estate-exhibition-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:ACRES Sharjah Real Estate Exhibition 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/acres-sharjah-real-estate-exhibition-202
+ 7-sharjah/
+DESCRIPTION:Sharjah's four-day property show with more than 110 developers
+  from across the UAE. Registration fees are reduced for the event\, and t
+ he 2026 edition drew over 18\,000 visitors. — https://goexpoatlas.com/f
+ airs/acres-sharjah-real-estate-exhibition-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

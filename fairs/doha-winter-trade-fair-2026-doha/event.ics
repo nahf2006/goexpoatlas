@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:doha-winter-trade-fair-2026-doha@goexpoatlas.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270109
+SUMMARY:Doha Winter Trade Fair 2026
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/doha-winter-trade-fair-2026-doha/
+DESCRIPTION:Large shopping trade fair in Doha with more than 19 participat
+ ing countries\, selling goods for the winter season\, Shaban and Ramadan 
+ directly to visitors. — https://goexpoatlas.com/fairs/doha-winter-trade
+ -fair-2026-doha/
+END:VEVENT
+END:VCALENDAR

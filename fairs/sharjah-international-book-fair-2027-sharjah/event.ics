@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sharjah-international-book-fair-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271115
+SUMMARY:Sharjah International Book Fair 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/sharjah-international-book-fair-2027-sha
+ rjah/
+DESCRIPTION:Sharjah's annual international book fair for publishers and re
+ aders\, running for 13 days at Expo Centre Sharjah. — https://goexpoatl
+ as.com/fairs/sharjah-international-book-fair-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

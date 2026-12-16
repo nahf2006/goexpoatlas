@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:index-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:INDEX Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/index-dubai-2027-dubai/
+DESCRIPTION:Dubai's interiors\, furniture and fit-out show for designers\,
+  architects\, retailers and developers. It is co-located with The Hotel S
+ how and Workspace\; under-18s are not admitted. — https://goexpoatlas.c
+ om/fairs/index-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

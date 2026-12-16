@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bahrain-international-garden-show-2027-manama@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270329
+SUMMARY:Bahrain International Garden Show 2027
+LOCATION:Exhibition World Bahrain\, Sakhir\, Manama\, Bahrain
+URL:https://goexpoatlas.com/fairs/bahrain-international-garden-show-2027-m
+ anama/
+DESCRIPTION:Bahrain's garden and agriculture show under royal patronage\, 
+ with local and international companies and institutions. Opening day on 2
+ 4 March is by invitation\; the public is admitted 25–28 March. — http
+ s://goexpoatlas.com/fairs/bahrain-international-garden-show-2027-manama/
+END:VEVENT
+END:VCALENDAR

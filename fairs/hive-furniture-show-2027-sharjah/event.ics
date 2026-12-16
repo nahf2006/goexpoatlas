@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hive-furniture-show-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:HIVE Furniture Show 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/hive-furniture-show-2027-sharjah/
+DESCRIPTION:Three-day furniture exhibition at Expo Centre Sharjah. — htt
+ ps://goexpoatlas.com/fairs/hive-furniture-show-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

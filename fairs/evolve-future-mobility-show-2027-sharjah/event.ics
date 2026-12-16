@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:evolve-future-mobility-show-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271128
+SUMMARY:Evolve Future Mobility Show 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/evolve-future-mobility-show-2027-sharjah
+ /
+DESCRIPTION:Four-day show on the future of mobility and vehicles at Expo C
+ entre Sharjah. — https://goexpoatlas.com/fairs/evolve-future-mobility-s
+ how-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

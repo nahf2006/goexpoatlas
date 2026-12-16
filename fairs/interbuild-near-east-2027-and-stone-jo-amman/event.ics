@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interbuild-near-east-2027-and-stone-jo-amman@goexpoatlas.com
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270910
+SUMMARY:INTERBUILD Near East 2027 & STONE-JO
+LOCATION:Jordan International Exhibition Center (JIEC)\, Amman\, Jordan
+URL:https://goexpoatlas.com/fairs/interbuild-near-east-2027-and-stone-jo-a
+ mman/
+DESCRIPTION:18th edition of Amman's building show\, incorporating STONE-JO
+  for stone and marble\, WOODEX for wood industries and a green building f
+ orum. The organiser reports over 13\,000 trade visitors in 2026. — http
+ s://goexpoatlas.com/fairs/interbuild-near-east-2027-and-stone-jo-amman/
+END:VEVENT
+END:VCALENDAR

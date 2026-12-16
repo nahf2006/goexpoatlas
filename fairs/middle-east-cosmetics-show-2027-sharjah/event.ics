@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:middle-east-cosmetics-show-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271018
+SUMMARY:Middle East Cosmetics Show 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/middle-east-cosmetics-show-2027-sharjah/
+DESCRIPTION:Cosmetics show at Expo Centre Sharjah\, running in parallel wi
+ th the Emirates Perfumes and Oud Exhibition. — https://goexpoatlas.com/
+ fairs/middle-east-cosmetics-show-2027-sharjah/
+END:VEVENT
+END:VCALENDAR
