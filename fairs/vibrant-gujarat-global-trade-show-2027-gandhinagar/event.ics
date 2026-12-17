@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vibrant-gujarat-global-trade-show-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270114
+SUMMARY:Vibrant Gujarat Global Trade Show 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/vibrant-gujarat-global-trade-show-2027-g
+ andhinagar/
+DESCRIPTION:Trade show accompanying the 11th Vibrant Gujarat Global Summit
+ \, running five days around the 10–12 January summit. It features a Guj
+ arat Arena plus MSME and startup sections. — https://goexpoatlas.com/fa
+ irs/vibrant-gujarat-global-trade-show-2027-gandhinagar/
+END:VEVENT
+END:VCALENDAR

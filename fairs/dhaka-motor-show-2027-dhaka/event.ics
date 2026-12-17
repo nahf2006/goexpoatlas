@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dhaka-motor-show-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Dhaka Motor Show 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/dhaka-motor-show-2027-dhaka/
+DESCRIPTION:Bangladesh's show for brand-new automobiles\, drawing importer
+ s\, distributors\, workshops and the general public. Bike and auto parts 
+ shows run alongside it. — https://goexpoatlas.com/fairs/dhaka-motor-sho
+ w-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

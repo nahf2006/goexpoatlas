@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cambuild-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:CamBuild 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/cambuild-2027-phnom-penh/
+DESCRIPTION:The 16th edition of Cambodia's international building\, constr
+ uction and M&E show. CAMWATER and CAMENERGY are co-located. — https://g
+ oexpoatlas.com/fairs/cambuild-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

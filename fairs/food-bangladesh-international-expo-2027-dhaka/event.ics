@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-bangladesh-international-expo-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Food Bangladesh International Expo 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/food-bangladesh-international-expo-2027-
+ dhaka/
+DESCRIPTION:International food expo in Dhaka sharing its dates with agricu
+ lture and poultry shows\, open to public and trade. — https://goexpoatl
+ as.com/fairs/food-bangladesh-international-expo-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-poultry-and-livestock-bangladesh-expo-2027-dhaka@goexpoa
+ tlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:International Poultry & Livestock Bangladesh Expo 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/international-poultry-and-livestock-bang
+ ladesh-expo-2027-dhaka/
+DESCRIPTION:Bangladesh show focused on poultry and livestock\, staged next
+  to the agriculture and food expos. — https://goexpoatlas.com/fairs/int
+ ernational-poultry-and-livestock-bangladesh-expo-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

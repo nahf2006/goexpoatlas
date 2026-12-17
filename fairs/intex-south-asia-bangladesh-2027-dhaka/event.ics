@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intex-south-asia-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Intex South Asia – Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/intex-south-asia-bangladesh-2027-dhaka/
+DESCRIPTION:Bangladesh leg of the Intex South Asia textile sourcing series
+ \, which also runs in Sri Lanka. For trade professionals only. — https:
+ //goexpoatlas.com/fairs/intex-south-asia-bangladesh-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

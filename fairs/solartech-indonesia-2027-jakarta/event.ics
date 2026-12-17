@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solartech-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Solartech Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/solartech-indonesia-2027-jakarta/
+DESCRIPTION:Jakarta solar show covering cells\, modules\, inverters and mo
+ unting through to production equipment. It coincides with lighting and en
+ ergy storage fairs at JIExpo. — https://goexpoatlas.com/fairs/solartech
+ -indonesia-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ipf-bangladesh-2027-bangladesh-international-plastics-printing-and-pac
+ kaging-ind@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:IPF Bangladesh 2027 – Bangladesh International Plastics\, Printi
+ ng & Packaging Industry Fair
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/ipf-bangladesh-2027-bangladesh-internati
+ onal-plastics-printing-and-packaging-ind/
+DESCRIPTION:The 19th edition of Dhaka's plastics\, printing and packaging 
+ fair moves from January to late March. The 2026 edition drew 29\,274 visi
+ tors and 400 exhibitors. — https://goexpoatlas.com/fairs/ipf-bangladesh
+ -2027-bangladesh-international-plastics-printing-and-packaging-ind/
+END:VEVENT
+END:VCALENDAR

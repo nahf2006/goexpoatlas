@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:safe-hvac-r-and-cold-chain-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:Safe HVAC-R & Cold Chain Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/safe-hvac-r-and-cold-chain-bangladesh-20
+ 27-dhaka/
+DESCRIPTION:Dhaka exhibition for air conditioning\, refrigeration\, ventil
+ ation and cold chain\, open to trade and public. — https://goexpoatlas.
+ com/fairs/safe-hvac-r-and-cold-chain-bangladesh-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

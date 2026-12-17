@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asia-pharma-expo-and-asia-lab-expo-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Asia Pharma Expo & Asia Lab Expo 2027
+LOCATION:Bangladesh-China Friendship Exhibition Centre (BCFEC)\, Purbachal
+ \, Dhaka\, Bangladesh
+URL:https://goexpoatlas.com/fairs/asia-pharma-expo-and-asia-lab-expo-2027-
+ dhaka/
+DESCRIPTION:Two co-located shows for the pharmaceutical industry and labor
+ atory equipment at the Purbachal exhibition centre near Dhaka. Trade visi
+ tors only. — https://goexpoatlas.com/fairs/asia-pharma-expo-and-asia-la
+ b-expo-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

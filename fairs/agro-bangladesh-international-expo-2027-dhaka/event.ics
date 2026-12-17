@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agro-bangladesh-international-expo-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Agro Bangladesh International Expo 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/agro-bangladesh-international-expo-2027-
+ dhaka/
+DESCRIPTION:Three-day international agriculture expo at Dhaka's Bashundhar
+ a convention city\, open to the sector and the public. — https://goexpo
+ atlas.com/fairs/agro-bangladesh-international-expo-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

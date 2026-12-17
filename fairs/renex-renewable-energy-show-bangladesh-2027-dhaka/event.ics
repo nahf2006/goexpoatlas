@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:renex-renewable-energy-show-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:RENEX – Renewable Energy Show Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/renex-renewable-energy-show-bangladesh-2
+ 027-dhaka/
+DESCRIPTION:Dhaka's dedicated renewable energy show\, held concurrently wi
+ th the BPLX power and lighting expo. — https://goexpoatlas.com/fairs/re
+ nex-renewable-energy-show-bangladesh-2027-dhaka/
+END:VEVENT
+END:VCALENDAR
