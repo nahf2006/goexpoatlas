@@ -1,0 +1,199 @@
+{
+ "for_day": "2026-12-17",
+ "fetched_at_utc": "2026-12-17T21:37:21Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-17",
+   "views": 24,
+   "visitors": 9,
+   "countries": [
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 8
+    },
+    {
+     "country": "GR",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "SG",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/real-estate-and-construction/eg/",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 4
+    },
+    {
+     "path": "/fairs/windoorex-egypt-2027-cairo/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/gr/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/tourism-fair-albania-tfa-2027-tirana/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/cityscape-global-2027-riyadh/",
+     "views": 1
+    },
+    {
+     "path": "/#explore",
+     "views": 1
+    },
+    {
+     "path": "/fairs/hvac-r-egypt-expo-2027-cairo/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/zootechnia-2027-thessaloniki/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/interior-design-and-furnishing-expo-idf-oman-2027-muscat/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 9
+    },
+    {
+     "source": "google.com",
+     "visitors": 4
+    }
+   ],
+   "total_all_time": 1582
+  },
+  "day_before": {
+   "day": "2026-12-16",
+   "views": 13,
+   "visitors": 11,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 5
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "PL",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/oman-petroleum-and-energy-show-opes-2027-muscat/",
+     "views": 2
+    },
+    {
+     "path": "/#c-kw",
+     "views": 1
+    },
+    {
+     "path": "/venue/messemuc/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/world-future-energy-summit-2027-abu-dhabi/",
+     "views": 1
+    },
+    {
+     "path": "/country/kw/",
+     "views": 1
+    },
+    {
+     "path": "/#f-world-future-energy-summit-2027-abu-dhabi",
+     "views": 1
+    },
+    {
+     "path": "/country/sa/",
+     "views": 1
+    },
+    {
+     "path": "/country/mm/",
+     "views": 1
+    },
+    {
+     "path": "/country/ae/",
+     "views": 1
+    },
+    {
+     "path": "/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 6
+    },
+    {
+     "source": "google.com",
+     "visitors": 5
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1582
+  },
+  "today_so_far": {
+   "day": "2026-12-18",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1582
+  }
+ }
+}
