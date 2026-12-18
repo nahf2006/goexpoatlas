@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:in-cosmetics-global-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:in-cosmetics Global 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/in-cosmetics-global-2027-barcelona/
+DESCRIPTION:Leading global trade show for personal-care ingredients\, wher
+ e raw-material suppliers meet product formulators. The 2027 edition takes
+  place at Fira Barcelona Gran Via. — https://goexpoatlas.com/fairs/in-c
+ osmetics-global-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

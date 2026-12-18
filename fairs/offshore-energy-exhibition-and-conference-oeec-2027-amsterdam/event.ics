@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:offshore-energy-exhibition-and-conference-oeec-2027-amsterdam@goexpoat
+ las.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:Offshore Energy Exhibition & Conference (OEEC) 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/offshore-energy-exhibition-and-conferenc
+ e-oeec-2027-amsterdam/
+DESCRIPTION:An annual exhibition and conference at RAI Amsterdam for the o
+ ffshore energy sector\, from offshore wind to oil and gas and carbon capt
+ ure. It is preceded by the Offshore Energy Awards dinner on 22 November. 
+ — https://goexpoatlas.com/fairs/offshore-energy-exhibition-and-conferen
+ ce-oeec-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

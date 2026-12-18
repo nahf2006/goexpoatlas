@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sportfiskemassan-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Sportfiskemässan 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/sportfiskemassan-2027-stockholm/
+DESCRIPTION:Sweden's largest consumer show for sport fishing\, moving to S
+ tockholmsmässan for 2027. It features tackle\, boats and fishing trips w
+ ith live demonstrations. — https://goexpoatlas.com/fairs/sportfiskemass
+ an-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sectech-sweden-2027-stockholm@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:Sectech Sweden 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/sectech-sweden-2027-stockholm/
+DESCRIPTION:Swedish security technology show in Stockholm linking manufact
+ urers and distributors with installers and end users. Entry is free with 
+ registration and includes a seminar programme. — https://goexpoatlas.co
+ m/fairs/sectech-sweden-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

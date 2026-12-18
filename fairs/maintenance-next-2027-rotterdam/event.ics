@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:maintenance-next-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Maintenance NEXT 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/maintenance-next-2027-rotterdam/
+DESCRIPTION:A professional fair for industrial maintenance and asset manag
+ ement at Rotterdam Ahoy\, occupying Halls 2 to 5 over three days. It targ
+ ets maintenance managers and technicians from manufacturing\, port and pr
+ ocess industries. — https://goexpoatlas.com/fairs/maintenance-next-2027
+ -rotterdam/
+END:VEVENT
+END:VCALENDAR

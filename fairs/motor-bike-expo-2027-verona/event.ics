@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:motor-bike-expo-2027-verona@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Motor Bike Expo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/motor-bike-expo-2027-verona/
+DESCRIPTION:A consumer motorcycle show in Verona bringing together manufac
+ turers\, custom builders and rider clubs with live shows. Its 19th editio
+ n spreads over eight halls and outdoor areas at Veronafiere. — https://
+ goexpoatlas.com/fairs/motor-bike-expo-2027-verona/
+END:VEVENT
+END:VCALENDAR

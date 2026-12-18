@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:infratech-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:InfraTech 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/infratech-2027-rotterdam/
+DESCRIPTION:Dutch civil engineering and infrastructure fair filling all si
+ x halls of Rotterdam Ahoy\, with the Municipality of Rotterdam and Rijksw
+ aterstaat as main partners. More than 500 exhibitors show construction ma
+ chinery\, road technology\, underground infrastructure and energy solutio
+ ns. — https://goexpoatlas.com/fairs/infratech-2027-rotterdam/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automobile-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Automobile Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/automobile-barcelona-2027-barcelona/
+DESCRIPTION:Barcelona's international motor show in its 44th edition\, mov
+ ing in 2027 from Montjuïc to the Gran Via venue. Press and trade days on
+  8–9 April precede the public opening. — https://goexpoatlas.com/fair
+ s/automobile-barcelona-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

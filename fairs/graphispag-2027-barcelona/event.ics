@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:graphispag-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:Graphispag 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/graphispag-2027-barcelona/
+DESCRIPTION:Spain's trade fair for the printing and visual communication i
+ ndustry\, occupying Hall 1 at Gran Via. It runs alongside the Hispack pac
+ kaging show on the same dates and venue. — https://goexpoatlas.com/fair
+ s/graphispag-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

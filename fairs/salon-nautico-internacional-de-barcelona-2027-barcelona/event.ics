@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-nautico-internacional-de-barcelona-2027-barcelona@goexpoatlas.co
+ m
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:Salón Náutico Internacional de Barcelona 2027
+LOCATION:Port Vell\, Port of Barcelona\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/salon-nautico-internacional-de-barcelona
+ -2027-barcelona/
+DESCRIPTION:Barcelona's international boat show held afloat at Port Vell a
+ cross the Bosch i Alsina\, Espanya and Barcelona wharves. It displays yac
+ hts\, boats and nautical equipment to trade and public visitors. — http
+ s://goexpoatlas.com/fairs/salon-nautico-internacional-de-barcelona-2027-b
+ arcelona/
+END:VEVENT
+END:VCALENDAR

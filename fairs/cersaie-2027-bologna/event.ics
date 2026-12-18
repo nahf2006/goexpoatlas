@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cersaie-2027-bologna@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271002
+SUMMARY:CERSAIE 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/cersaie-2027-bologna/
+DESCRIPTION:The leading international show for ceramic tiles and bathroom 
+ furnishings\, held every year at BolognaFiere. Architects\, designers and
+  distributors come to see the latest surfaces and sanitaryware. — https
+ ://goexpoatlas.com/fairs/cersaie-2027-bologna/
+END:VEVENT
+END:VCALENDAR

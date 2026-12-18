@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:antikmassan-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Antikmässan 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/antikmassan-2027-stockholm/
+DESCRIPTION:Stockholm's major antiques fair\, running since 1978\, with de
+ alers in antiques\, art and design classics. Thousands of furniture piece
+ s\, artworks and decorative items are offered for sale. — https://goexp
+ oatlas.com/fairs/antikmassan-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

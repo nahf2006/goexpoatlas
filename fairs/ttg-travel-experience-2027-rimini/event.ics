@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ttg-travel-experience-2027-rimini@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:TTG Travel Experience 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/ttg-travel-experience-2027-rimini/
+DESCRIPTION:Italy's main B2B tourism marketplace in Rimini\, linking Itali
+ an and international destinations with tour operators and travel agents. 
+ It takes place every autumn at the Rimini Expo Centre. — https://goexpo
+ atlas.com/fairs/ttg-travel-experience-2027-rimini/
+END:VEVENT
+END:VCALENDAR

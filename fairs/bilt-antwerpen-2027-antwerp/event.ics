@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bilt-antwerpen-2027-antwerp@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:BILT Antwerpen 2027
+LOCATION:Antwerp Expo\, Antwerp\, Belgium
+URL:https://goexpoatlas.com/fairs/bilt-antwerpen-2027-antwerp/
+DESCRIPTION:Antwerp's new building and home fair that merges the former Bi
+ s\, Wonen and Bouw&reno shows under the BILT brand. Over two hundred regi
+ onal suppliers present building\, renovation and interior solutions acros
+ s nine days at Antwerp Expo. — https://goexpoatlas.com/fairs/bilt-antwe
+ rpen-2027-antwerp/
+END:VEVENT
+END:VCALENDAR

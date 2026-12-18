@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hauslbauermesse-klagenfurt-2027-klagenfurt@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Häuslbauermesse Klagenfurt 2027
+LOCATION:Kärntner Messen Klagenfurt\, Klagenfurt\, Austria
+URL:https://goexpoatlas.com/fairs/hauslbauermesse-klagenfurt-2027-klagenfu
+ rt/
+DESCRIPTION:Carinthia's fair for home building\, renovation and energy sav
+ ing\, hosting the Alpe-Adria real-estate show in Hall 5. — https://goex
+ poatlas.com/fairs/hauslbauermesse-klagenfurt-2027-klagenfurt/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:barcelona-wine-week-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Barcelona Wine Week 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-wine-week-2027-barcelona/
+DESCRIPTION:Trade show for Spanish wine in Halls 1 and 2 at Montjuïc\, ex
+ pecting around 1\,300 exhibiting companies in 2027. The 2027 edition high
+ lights age-worthy wines and adds a Horeca-focused day. — https://goexpo
+ atlas.com/fairs/barcelona-wine-week-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:golfmessut-golf-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Golfmessut – Golf Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/golfmessut-golf-expo-2027-helsinki/
+DESCRIPTION:Helsinki's annual golf fair that kicks off the Finnish playing
+  season. It showcases equipment\, golf travel and courses with try-outs a
+ nd contests for visitors. — https://goexpoatlas.com/fairs/golfmessut-go
+ lf-expo-2027-helsinki/
+END:VEVENT
+END:VCALENDAR

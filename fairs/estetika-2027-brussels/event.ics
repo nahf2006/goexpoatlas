@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:estetika-2027-brussels@goexpoatlas.com
+DTSTAMP:20270925T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270928
+SUMMARY:Estetika 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/estetika-2027-brussels/
+DESCRIPTION:Belgium's professional beauty and body-care trade fair in Hall
+ s 4 and 8 of Brussels Expo\, open to trade visitors only. Beauty and nail
+  salon owners meet suppliers of cosmetics and aesthetic equipment. — ht
+ tps://goexpoatlas.com/fairs/estetika-2027-brussels/
+END:VEVENT
+END:VCALENDAR

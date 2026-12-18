@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:key-the-energy-transition-expo-2027-rimini@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:KEY – The Energy Transition Expo 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/key-the-energy-transition-expo-2027-rimi
+ ni/
+DESCRIPTION:Italy's main exhibition for energy-transition and renewable te
+ chnologies at the Rimini Expo Centre. The 2027 edition grows to 26 halls 
+ covering solar\, storage\, efficiency and e-mobility. — https://goexpoa
+ tlas.com/fairs/key-the-energy-transition-expo-2027-rimini/
+END:VEVENT
+END:VCALENDAR

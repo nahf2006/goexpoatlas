@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:european-motor-show-2027-dublin@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:European Motor Show 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/european-motor-show-2027-dublin/
+DESCRIPTION:Consumer motor show in the RDS Main Hall in Dublin\, in its se
+ cond edition after launching in 2026. It includes a calmer early sensory 
+ hour for visitors with sensory needs. — https://goexpoatlas.com/fairs/e
+ uropean-motor-show-2027-dublin/
+END:VEVENT
+END:VCALENDAR

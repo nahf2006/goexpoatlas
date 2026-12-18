@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:antwerpxl-2027-antwerp@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:AntwerpXL 2027
+LOCATION:Antwerp Expo\, Antwerp\, Belgium
+URL:https://goexpoatlas.com/fairs/antwerpxl-2027-antwerp/
+DESCRIPTION:A biennial show at Antwerp Expo for breakbulk\, project cargo\
+ , heavy-lift and RoRo shipping. It runs alongside the Transport & Logisti
+ cs and Logistics & Industrial Build shows. — https://goexpoatlas.com/fa
+ irs/antwerpxl-2027-antwerp/
+END:VEVENT
+END:VCALENDAR

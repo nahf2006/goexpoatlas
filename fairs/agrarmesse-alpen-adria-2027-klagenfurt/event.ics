@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agrarmesse-alpen-adria-2027-klagenfurt@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:Agrarmesse Alpen-Adria 2027
+LOCATION:Kärntner Messen Klagenfurt\, Klagenfurt\, Austria
+URL:https://goexpoatlas.com/fairs/agrarmesse-alpen-adria-2027-klagenfurt/
+DESCRIPTION:A biennial agricultural fair in Klagenfurt that gathers farmer
+ s from the Alps–Adriatic region around machinery\, forestry technology 
+ and livestock. — https://goexpoatlas.com/fairs/agrarmesse-alpen-adria-2
+ 027-klagenfurt/
+END:VEVENT
+END:VCALENDAR

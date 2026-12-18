@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nordic-marine-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Nordic Marine Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/nordic-marine-expo-2027-helsinki/
+DESCRIPTION:First edition of a professional maritime expo held alongside t
+ he Helsinki International Boat Show. Day one is for professionals with ta
+ lks on regulation\, emissions and rescue\, then it opens to boat show vis
+ itors. — https://goexpoatlas.com/fairs/nordic-marine-expo-2027-helsinki
+ /
+END:VEVENT
+END:VCALENDAR

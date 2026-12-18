@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:textiles-recycling-expo-2027-brussels@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Textiles Recycling Expo 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/textiles-recycling-expo-2027-brussels/
+DESCRIPTION:A free-to-attend exhibition and conference dedicated to textil
+ e recycling and circular fashion at Brussels Expo. Its second edition in 
+ 2026 recorded 5\,607 visitors. — https://goexpoatlas.com/fairs/textiles
+ -recycling-expo-2027-brussels/
+END:VEVENT
+END:VCALENDAR

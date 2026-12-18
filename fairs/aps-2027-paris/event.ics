@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aps-2027-paris@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:APS 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/aps-2027-paris/
+DESCRIPTION:A biennial French trade show on site and people security\, cov
+ ering alarms\, video surveillance and access control in Paris. It targets
+  security managers\, installers and solution providers. — https://goexp
+ oatlas.com/fairs/aps-2027-paris/
+END:VEVENT
+END:VCALENDAR

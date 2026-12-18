@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sigma-europe-2027-st-julian-s@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271111
+SUMMARY:SiGMA Europe 2027
+LOCATION:Intercontinental Arena Conference Centre\, St. Julian's\, St. Jul
+ ian's\, Malta
+URL:https://goexpoatlas.com/fairs/sigma-europe-2027-st-julian-s/
+DESCRIPTION:SiGMA Europe igaming and betting summit and expo in Malta\; th
+ e 2027 edition is held at the Intercontinental Arena Conference Centre in
+  St. Julian\\'s.' — https://goexpoatlas.com/fairs/sigma-europe-2027-st-
+ julian-s/
+END:VEVENT
+END:VCALENDAR

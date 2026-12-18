@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agro-alpin-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20271104T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:Agro Alpin 2027
+LOCATION:Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/agro-alpin-2027-innsbruck/
+DESCRIPTION:Innsbruck's fair for mountain agriculture and forestry\, showi
+ ng tractors\, forestry equipment and woodworking machinery. — https://g
+ oexpoatlas.com/fairs/agro-alpin-2027-innsbruck/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:com-bau-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:com:bau 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/com-bau-2027-dornbirn/
+DESCRIPTION:Vorarlberg's building\, renovation and financing fair in Dornb
+ irn\; the 2027 edition is themed “the home of tomorrow”. — https://
+ goexpoatlas.com/fairs/com-bau-2027-dornbirn/
+END:VEVENT
+END:VCALENDAR

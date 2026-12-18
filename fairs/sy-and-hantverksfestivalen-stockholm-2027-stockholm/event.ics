@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sy-and-hantverksfestivalen-stockholm-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sy- & Hantverksfestivalen Stockholm 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/sy-and-hantverksfestivalen-stockholm-202
+ 7-stockholm/
+DESCRIPTION:A consumer festival for sewing and handicrafts at Stockholmsm
+ ässan. It offers fabrics\, yarn and craft supplies with workshops and de
+ monstrations for hobbyists. — https://goexpoatlas.com/fairs/sy-and-hant
+ verksfestivalen-stockholm-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

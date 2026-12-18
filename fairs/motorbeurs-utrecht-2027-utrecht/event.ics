@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:motorbeurs-utrecht-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:MOTORbeurs Utrecht 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/motorbeurs-utrecht-2027-utrecht/
+DESCRIPTION:The Netherlands' main motorcycle show and the traditional star
+ t of the riding season\, where most major brands present new models at Ja
+ arbeurs Utrecht. Its 40th edition in 2026 drew 97\,000 visitors. — http
+ s://goexpoatlas.com/fairs/motorbeurs-utrecht-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

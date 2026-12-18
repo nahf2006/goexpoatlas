@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anuga-select-iberica-2027-madrid@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Anuga Select Ibérica 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/anuga-select-iberica-2027-madrid/
+DESCRIPTION:First edition of the IFEMA–Koelnmesse food and beverage trad
+ e fair\, filling four halls in Madrid. It absorbs Meat Attraction and the
+  Bakery & Ice Cream Attraction (formerly InterSICOP) as dedicated areas. 
+ — https://goexpoatlas.com/fairs/anuga-select-iberica-2027-madrid/
+END:VEVENT
+END:VCALENDAR
