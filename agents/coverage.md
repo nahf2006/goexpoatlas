@@ -875,3 +875,26 @@
 - 2026-12-18 | أفريقيا جنوب الصحراء | ao | لا يوجد موثّق: Angola Oil & Gas 2027 في showsbee «TBD» مع نص متضارب (2–4 أكتوبر).
 - 2026-12-18 | أفريقيا جنوب الصحراء | cm | لا يوجد موثّق: PROMOTE التالي يونيو 2028 بلا أيام.
 - 2026-12-18 | أفريقيا جنوب الصحراء | mu | لا يوجد موثّق: لا معارض 2027 بتواريخ في SVICC.
+- 2026-12-19 | أوروبا الغربية والشمالية | de | دُقّق 6 معارض (Ambiente، Christmasworld، BIOFACH، Spielwarenmesse، FRUIT LOGISTICA، ISM) وتأكدت تواريخها رسمياً بلا إلغاء أو تأجيل؛ E-world وEuroCIS بلا مصدر رسمي يذكر المكان فلم يُوضع chk؛ لا جديد.
+- 2026-12-19 | أوروبا الغربية والشمالية | fr | دُقّق 4 معارض (Première Vision، Wine Paris، Rétromobile، Pharmapack) مؤكدة رسمياً؛ أُضيف SOLUTRANS 2027 وAPS 2027؛ Who's Next بمصدر ثانوي فقط.
+- 2026-12-19 | أوروبا الغربية والشمالية | it | أُضيف CERSAIE 2027 وMotor Bike Expo 2027 وKEY 2027 وTTG 2027؛ MIDO أُثري بالساعات؛ BIT وArte Fiera وMilano Home تواريخها مطابقة لكن بلا تأكيد رسمي للمكان.
+- 2026-12-19 | أوروبا الغربية والشمالية | es | أُضيف 7 معارض موثقة (Anuga Select Ibérica، Barcelona Wine Week، in-cosmetics Global، Automobile Barcelona، Graphispag، Salón Náutico، IBTM World) وتحقق رسمي لـ ISE وMadrid Fusión وIntergift.
+- 2026-12-19 | أوروبا الغربية والشمالية | gb | دُقّق 4 معارض (Bett، Spring Fair، Destinations، Top Drawer) مؤكدة رسمياً بلا تغيير؛ UK Construction Week بلا تواريخ منشورة وPure London صار ضمن Spring Fair.
+- 2026-12-19 | أوروبا الغربية والشمالية | nl | أُضيف 4 (MOTORbeurs Utrecht، InfraTech، Maintenance NEXT، OEEC) وتدقيق BouwBeurs وThe GetAway (chk) وInterClassics وNegenmaandenbeurs (التواريخ صحيحة من مصادر ثانوية فقط، بدون chk).
+- 2026-12-19 | أوروبا الغربية والشمالية | be | أُضيف 5 (BILT Antwerpen، Estetika، TransformIT Europe، Textiles Recycling Expo، AntwerpXL) وتدقيق Agriflanders وBatibouw (chk وحقول جديدة)؛ رُفض Horecatel لتعذّر فتح الموقع الرسمي.
+- 2026-12-19 | أوروبا الغربية والشمالية | ch | دققت 6 معارض (BAUMAG، FESPO، LOGISTICS & AUTOMATION، Giardina، Tier&Technik، معرض كتاب جنيف) وأضفت chk لثلاثة من مصادر رسمية؛ لا معارض جديدة موثقة (Swissbau في 2028 وSwiss Plastics في 2029 وAuto Zürich 2027 بلا تاريخ دقيق).
+- 2026-12-19 | أوروبا الغربية والشمالية | at | أُضيف Agrarmesse Alpen-Adria وHäuslbauermesse Klagenfurt وcom:bau وAgro Alpin (بلا مكان مؤكد) ومدينة كلاغنفورت؛ دُقّق Bauen+Wohnen وDie Hohe Jagd (chk) وHäuslbauermesse Graz وmoto-austria؛ رُفض Klagenfurter Herbstmesse (مجمّعان فقط).
+- 2026-12-19 | أوروبا الغربية والشمالية | pt | تأكيد BTL 2027 (3–7 مارس) بمصدرين غير رسميين؛ Futurália لا تزال «تواريخ قيد التأكيد» في visitlisboa؛ أُضيفت عناوين FIL وExponor بدون إحداثيات.
+- 2026-12-19 | أوروبا الغربية والشمالية | ie | أُضيف European Motor Show 2027 (RDS 30–31 يناير) وتأكيد Holiday World Show وShowcase Ireland؛ أُضيف عنوان وإحداثيات RDS.
+- 2026-12-19 | أوروبا الغربية والشمالية | lu | لا جديد موثّق؛ تدقيق صالون نبيذ بوردو (التواريخ والساعات مطابقة في visitluxembourg) ومعرض التحف (لم يتأكد تاريخ 2027 من مصدر رسمي)؛ Nexus 2027 مؤتمر بلا معرض واضح.
+- 2026-12-19 | أوروبا الغربية والشمالية | dk | تُحقق رسمياً من Formland Spring؛ CIFF تواريخه مؤكدة من مصادر ثانوية لكن مكانه غير مدرج في تقويم بيلا سنتر؛ Agromek القادم 2028.
+- 2026-12-19 | أوروبا الغربية والشمالية | se | أُضيفت 7 معارض 2027 في ستوكهولمسماسن (Formex August، Sportfiskemässan، Nordiska Trädgårdar، Antikmässan، Sy- & Hantverksfestivalen، Totalförsvarsmässan، Sectech Sweden) وتُحقق من Elmia Solar رسمياً.
+- 2026-12-19 | أوروبا الغربية والشمالية | no | تُحقق رسمياً من Sectech Norway (أضيف المنظم)، وUMAMI Arena مؤكد من مصدرين غير رسميين (الموقع الرسمي محجوب).
+- 2026-12-19 | أوروبا الغربية والشمالية | fi | أُضيف Golfmessut وNordic Marine Expo 2027، وتُحقق رسمياً من Educa وErämessut وVene Båt مع إثراء الأرقام والتذاكر؛ Verkosto تأكد من J-messe فقط.
+- 2026-12-19 | أوروبا الغربية والشمالية | is | لم يُعثر على معرض موثّق لعام 2027 (نفدت ميزانية البحث قبل التعمق).
+- 2026-12-19 | أوروبا الغربية والشمالية | mt | تصحيح SiGMA Europe 2027 إلى 8–10 نوفمبر في Intercontinental Arena بسانت جوليانز حسب الموقع الرسمي.
+- 2026-12-19 | أوروبا الغربية والشمالية | mc | لا جديد موثّق؛ رُفض Art3f Monaco 2027 (مصدران ثانويان قد لا يكونان مستقلين)؛ Top Marques وMonaco Yacht Show وLUXE PACK موجودة.
+- 2026-12-19 | أوروبا الغربية والشمالية | ad | معرض أندورا لا فيلا (أكتوبر) لم تُعلن تواريخ 2027 بعد؛ لا يوجد موثّق لـ2027.
+- 2026-12-19 | أوروبا الغربية والشمالية | li | لا معرض موثق بمصدرين؛ WINE DATE Vaduz (5–6 مارس 2027) مصدره الوحيد messen.de فلم يُضف.
+- 2026-12-19 | أوروبا الغربية والشمالية | sm | لم يُبحث بعمق لنفاد حصة البحث؛ لا يوجد موثّق.
+- 2026-12-19 | أوروبا الغربية والشمالية | va | لا توجد معارض تجارية (بحثت ولم أجد سوى معارض فنية/دينية غير تجارية).
