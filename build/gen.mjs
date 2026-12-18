@@ -204,6 +204,13 @@ const IC = {};
 fairs.forEach(f => { if (!f.past) (IC[f.ti + '|' + f.cc] = IC[f.ti + '|' + f.cc] || []).push(f); });
 Object.keys(IC).forEach(k => { if (IC[k].length < 3) delete IC[k]; });
 const icUrl = (ti, cc) => IC[ti + '|' + cc] ? `/industry/${indSlug(ti)}/${cc}/` : '';
+// ---- Country × month landing pages: 3+ upcoming fairs starting in one country in one month (same 14 months as /month/) ----
+const mKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+const MONTHS = [...new Set(fairs.filter(f => !f.past).map(f => mKey(f.s)))].sort().slice(0, 14);
+const CM = {};
+fairs.forEach(f => { if (!f.past && MONTHS.includes(mKey(f.s))) (CM[f.cc + '|' + mKey(f.s)] = CM[f.cc + '|' + mKey(f.s)] || []).push(f); });
+Object.keys(CM).forEach(k => { if (CM[k].length < 3) delete CM[k]; else CM[k].sort((a, b) => a.s - b.s); });
+const cmUrl = (cc, m) => CM[cc + '|' + m] ? `/month/${m}/${cc}/` : '';
 // ---- "Verified against the official source" date (x.chk, set by the data agents) ----
 const chkOk = f => /^\d{4}-\d{2}-\d{2}$/.test(f.x.chk || '') && dt(f.x.chk) <= now ? dt(f.x.chk) : null;
 const chkMark = f => chkOk(f) ? ` <span title="تم التحقق من المصدر الرسمي · Verified" style="color:#1f7a52">✔️</span>` : '';
@@ -273,7 +280,7 @@ ${quick(f, tAr, tEn, cityAr, cityEn, cAr, cEn, days)}
 ${related(f)}
 ${faqHtml}
 ${fixForm(f)}
-<div class="card"><a href="/city/${f.ci}/">كل معارض ${esc(cityAr)} · All exhibitions in ${esc(cityEn)}</a> · <a href="/industry/${slugify(tEn)}/">كل معارض ${esc(tAr)} · All ${esc(tEn)} exhibitions</a>${icUrl(f.ti, f.cc) ? ` · <a href="${icUrl(f.ti, f.cc)}">معارض ${esc(tAr)} في ${esc(cAr)} · ${esc(tEn)} in ${esc(cEn)}</a>` : ''}</div>`;
+<div class="card"><a href="/city/${f.ci}/">كل معارض ${esc(cityAr)} · All exhibitions in ${esc(cityEn)}</a> · <a href="/industry/${slugify(tEn)}/">كل معارض ${esc(tAr)} · All ${esc(tEn)} exhibitions</a>${icUrl(f.ti, f.cc) ? ` · <a href="${icUrl(f.ti, f.cc)}">معارض ${esc(tAr)} في ${esc(cAr)} · ${esc(tEn)} in ${esc(cEn)}</a>` : ''}${cmUrl(f.cc, mKey(f.s)) ? ` · <a href="${cmUrl(f.cc, mKey(f.s))}">معارض ${esc(cAr)} في ${MAR0[f.s.getMonth()]} ${f.s.getFullYear()} · ${esc(cEn)} in ${MEN0[f.s.getMonth()]} ${f.s.getFullYear()}</a>` : ''}</div>`;
   const ev = {
     '@context': 'https://schema.org', '@type': 'ExhibitionEvent', name: f.name, startDate: iso(f.s), endDate: iso(f.e),
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
@@ -321,7 +328,7 @@ for (const w of W) {
     url,
     body: `<p class="mut"><a href="/">الرئيسية</a></p><div class="card"><h1>معارض ${esc(cAr)}<br><span class="en" style="font-size:20px">Exhibitions in ${esc(cEn)}</span></h1><p>${total} معرض قادم في ${cities.length} مدن · ${total} upcoming</p><a class="cta" href="/#c-${w.k}">افتح في الموقع · Open in Expo Atlas</a></div>
 <div class="card"><h2>المدن · Cities</h2><ul class="l">${cities.map(c => `<li><a href="/city/${c.ci}/"><b>${esc(ar(CITY[c.ci]))}</b> · ${esc(en(CITY[c.ci]))}</a> <small>— ${c.n} قادم</small></li>`).join('')}</ul></div>
-${(() => { const L2 = TYPE.map((T, ti) => [ti, IC[ti + '|' + w.k]]).filter(a => a[1]); return L2.length ? `<div class="card"><h2>حسب القطاع · By industry</h2><ul class="chips">${L2.map(([ti, A]) => `<li><a href="${icUrl(ti, w.k)}">${esc(ar(TYPE[ti]))} · ${esc(en(TYPE[ti]))} (${A.length})</a></li>`).join('')}</ul></div>` : ''; })()}<div class="card"><h2>أقرب المعارض · Next exhibitions</h2>${list(up.slice(0, 40))}</div>`,
+${(() => { const L2 = TYPE.map((T, ti) => [ti, IC[ti + '|' + w.k]]).filter(a => a[1]); return L2.length ? `<div class="card"><h2>حسب القطاع · By industry</h2><ul class="chips">${L2.map(([ti, A]) => `<li><a href="${icUrl(ti, w.k)}">${esc(ar(TYPE[ti]))} · ${esc(en(TYPE[ti]))} (${A.length})</a></li>`).join('')}</ul></div>` : ''; })()}${(() => { const ms = MONTHS.filter(m => CM[w.k + '|' + m]); return ms.length ? `<div class="card"><h2>حسب الشهر · By month</h2><ul class="chips">${ms.map(m => `<li><a href="${cmUrl(w.k, m)}">${MAR0[+m.slice(5) - 1]} ${m.slice(0, 4)} · ${MEN0[+m.slice(5) - 1]} (${CM[w.k + '|' + m].length})</a></li>`).join('')}</ul></div>` : ''; })()}<div class="card"><h2>أقرب المعارض · Next exhibitions</h2>${list(up.slice(0, 40))}</div>`,
     jsonld: crumbsLD([['أطلس المعارض', '/'], [cAr, url]]),
   }));
   urls.push(url);
@@ -406,19 +413,57 @@ ${others.length ? `<div class="card"><h2>معارض ${esc(tAr)} في دول أخ
   }
   urls.push(url); indLinks.push(`<li><a href="${url}"><b>${esc(tAr)}</b> · ${esc(tEn)}</a> <small>— ${L.length}</small></li>`);
 });
-const months = [...new Set(up.map(f => `${f.s.getFullYear()}-${String(f.s.getMonth() + 1).padStart(2, '0')}`))].sort().slice(0, 14);
+const months = MONTHS;
 months.forEach(m => {
   const y = +m.slice(0, 4), mi = +m.slice(5) - 1, url = `/month/${m}/`;
   const L = up.filter(f => f.s.getFullYear() === y && f.s.getMonth() === mi);
   const cs = [...new Set(L.map(f => f.cc))];
+  const cms = cs.filter(cc => CM[cc + '|' + m]).sort((a, b) => CM[b + '|' + m].length - CM[a + '|' + m].length);
   out(url, page({
     title: `معارض ${MAR[mi]} ${y} حول العالم | Exhibitions in ${MEN[mi]} ${y} | أطلس المعارض`,
     desc: `${L.length} معرض في ${MAR[mi]} ${y} في ${cs.length} دولة: التواريخ والمدن والقطاعات. Trade shows and exhibitions in ${MEN[mi]} ${y}.`,
     url,
     body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="/guide/">دليل المعارض</a></p><div class="card"><h1>معارض ${MAR[mi]} ${y}<br><span class="en" style="font-size:20px">Exhibitions in ${MEN[mi]} ${y}</span></h1><p>${L.length} معرض في ${cs.length} دولة.</p></div>
+${cms.length ? `<div class="card"><h2>حسب الدولة · By country</h2><ul class="chips">${cms.map(cc => `<li><a href="${cmUrl(cc, m)}">${esc(ctryAr(cc))} · ${esc(ctryEn(cc))} (${CM[cc + '|' + m].length})</a></li>`).join('')}</ul></div>` : ''}
 ${TYPE.map((T, ti) => { const A = L.filter(f => f.ti === ti); return A.length ? `<div class="card"><h2>${esc(ar(T))} · ${esc(en(T))}</h2>${listW(A)}</div>` : ''; }).join('')}`,
   }));
   urls.push(url); monLinks.push(`<li><a href="${url}"><b>${MAR[mi]} ${y}</b> · ${MEN[mi]} ${y}</a> <small>— ${L.length}</small></li>`);
+  // Country × month pages (e.g. /month/2027-03/sa/) — exact dates only, ended fairs never listed.
+  for (const cc of cms) {
+    const A = CM[cc + '|' + m], u2 = cmUrl(cc, m), cAr = ctryAr(cc), cEn = ctryEn(cc);
+    const mAr = `${MAR[mi]} ${y}`, mEn = `${MEN[mi]} ${y}`;
+    const cis = [...new Set(A.map(f => f.ci))], cityN = cis.map(ci => ar(CITY[ci])), cityNe = cis.map(ci => en(CITY[ci]));
+    const tis = [...new Set(A.map(f => f.ti))];
+    const bigC = A.filter(f => f.x.vis).sort((a, b) => b.x.vis - a.x.vis)[0];
+    const free = A.filter(f => [0, 2].includes(f.x.fee)).length;
+    const sumAr = `${A.length} معرض ${A.length <= 10 ? 'تبدأ' : 'يبدأ'} في ${cAr} خلال ${mAr}، في ${cityN.length === 1 ? 'مدينة ' + cityN[0] : cityN.length === 2 ? 'مدينتين: ' + cityN.join(' و') : cityN.length + ' مدن: ' + cityN.slice(0, 6).join('، ')}، وفي ${tis.length} ${tis.length === 1 ? 'قطاع' : tis.length <= 10 ? 'قطاعات' : 'قطاعاً'}. أولها ${A[0].name} (${fmtAr(A[0].s)})${bigC ? `، وأكبرها حسب عدد الزوار ${bigC.name} (${num(bigC.x.vis)} زائر)` : ''}.`;
+    const sumEn = `${A.length} exhibitions start in ${cEn} in ${mEn}, in ${cityNe.slice(0, 6).join(', ')}. The first is ${A[0].name} (${fmtEn(A[0].s)})${bigC ? `; the largest by visitors is ${bigC.name} (${num(bigC.x.vis)} visitors)` : ''}.`;
+    const cmMs = MONTHS.filter(k => CM[cc + '|' + k]), pi = cmMs.indexOf(m), prevM = cmMs[pi - 1], nextM = cmMs[pi + 1];
+    const mLab = k => `${MAR[+k.slice(5) - 1]} ${k.slice(0, 4)} · ${MEN[+k.slice(5) - 1]}`;
+    const others = cms.filter(c => c !== cc).slice(0, 12);
+    const qa = [
+      [`كم معرض في ${cAr} في ${mAr}؟`, `How many exhibitions are in ${cEn} in ${mEn}?`, `${A.length} معرض مسجّل في أطلس المعارض تبدأ في ${mAr}، في ${cityN.join('، ')}.`, `Expo Atlas lists ${A.length} exhibitions starting in ${cEn} in ${mEn}, in ${cityNe.join(', ')}.`],
+      [`ما أول معرض في ${cAr} في ${mAr}؟`, `Which is the first exhibition in ${cEn} in ${mEn}?`, `${A[0].name} في ${ar(CITY[A[0].ci])} من ${fmtAr(A[0].s)} إلى ${fmtAr(A[0].e)}.`, `${A[0].name} in ${en(CITY[A[0].ci])}, ${fmtEn(A[0].s)} – ${fmtEn(A[0].e)}.`],
+      ...(bigC ? [[`ما أكبر معرض في ${cAr} في ${mAr}؟`, `Which is the largest exhibition in ${cEn} in ${mEn}?`, `حسب عدد الزوار المنشور: ${bigC.name} (${num(bigC.x.vis)} زائر) في ${ar(CITY[bigC.ci])}.`, `By published visitor numbers: ${bigC.name} (${num(bigC.x.vis)} visitors) in ${en(CITY[bigC.ci])}.`]] : []),
+      ...(free ? [[`هل فيه معارض دخولها مجاني؟`, `Are there free-entry exhibitions?`, `نعم، ${free} من معارض ${mAr} في ${cAr} دخولها مجاني أو مجاني مع تسجيل مسبق حسب بيانات المنظّم. افتح صفحة كل معرض للتفاصيل.`, `Yes — ${free} of them are free or free with pre-registration according to the organisers.`]] : []),
+    ];
+    out(u2, page({
+      title: `معارض ${cAr} في ${mAr} | Exhibitions in ${cEn} in ${mEn} | أطلس المعارض`,
+      desc: `${sumAr} ${sumEn}`.slice(0, 300),
+      url: u2,
+      body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="${url}">${esc(mAr)}</a> › <a href="/country/${cc}/">${esc(cAr)}</a></p><div class="card"><h1>معارض ${esc(cAr)} في ${esc(mAr)}<br><span class="en" style="font-size:20px">Exhibitions in ${esc(cEn)} in ${esc(mEn)}</span></h1><p>${esc(sumAr)}</p><p class="en">${esc(sumEn)}</p><p><small>كل التواريخ بالأيام من مصادر منشورة، والمعارض المنتهية ما تظهر هنا. · Exact dates from published sources; ended exhibitions are never listed.</small></p><a class="cta" href="/#c-${cc}">ابحث وفلتر في الموقع · Explore</a></div>
+<div class="card"><h2>المعارض بالترتيب · Exhibitions by date</h2>${listW(A)}</div>
+${tis.some(ti => icUrl(ti, cc)) ? `<div class="card"><h2>حسب القطاع في ${esc(cAr)} · By industry</h2><ul class="chips">${tis.filter(ti => icUrl(ti, cc)).map(ti => `<li><a href="${icUrl(ti, cc)}">${esc(ar(TYPE[ti]))} · ${esc(en(TYPE[ti]))}</a></li>`).join('')}</ul></div>` : ''}
+<div class="card"><h2>أسئلة شائعة · FAQ</h2>${qa.map(([qA, qE, aA, aE]) => `<h3>${esc(qA)} <span class="en mut" style="font-size:14px">${esc(qE)}</span></h3><p>${esc(aA)}</p><p class="en">${esc(aE)}</p>`).join('')}</div>
+<div class="card"><p>${prevM ? `→ <a href="${cmUrl(cc, prevM)}">${esc(cAr)}: ${esc(mLab(prevM))}</a>` : ''}${prevM && nextM ? ' · ' : ''}${nextM ? `<a href="${cmUrl(cc, nextM)}">${esc(cAr)}: ${esc(mLab(nextM))}</a> ←` : ''}</p>
+${others.length ? `<h2>دول أخرى في ${esc(mAr)} · Other countries in ${esc(mEn)}</h2><ul class="chips">${others.map(c => `<li><a href="${cmUrl(c, m)}">${esc(ctryAr(c))} · ${esc(ctryEn(c))} (${CM[c + '|' + m].length})</a></li>`).join('')}</ul>` : ''}
+<p><a href="/country/${cc}/">كل معارض ${esc(cAr)} · All exhibitions in ${esc(cEn)}</a> · <a href="${url}">كل معارض ${esc(mAr)} · All of ${esc(mEn)}</a></p></div>`,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: `Exhibitions in ${cEn} in ${mEn}`, itemListElement: A.slice(0, 100).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/fairs/${f.slug}/`, name: f.name })) },
+        { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa.map(([qA, qE, aA, aE]) => ({ '@type': 'Question', name: `${qA} · ${qE}`, acceptedAnswer: { '@type': 'Answer', text: `${aA} ${aE}` } })) },
+        crumbsLD([['أطلس المعارض', '/'], [mAr, url], [cAr, u2]])],
+    }));
+    urls.push(u2);
+  }
 });
 
 // ---------- This week: exhibitions running today + starting in the next 7 days (rebuilt daily by the Action) ----------
