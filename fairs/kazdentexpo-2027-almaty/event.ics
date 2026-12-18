@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kazdentexpo-2027-almaty@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:KazDentExpo 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazdentexpo-2027-almaty/
+DESCRIPTION:International dental exhibition at Atakent\, Almaty\, showing 
+ equipment\, materials and technologies for dental clinics and labs. — h
+ ttps://goexpoatlas.com/fairs/kazdentexpo-2027-almaty/
+END:VEVENT
+END:VCALENDAR

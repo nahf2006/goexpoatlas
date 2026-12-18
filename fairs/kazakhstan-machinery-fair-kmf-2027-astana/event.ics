@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kazakhstan-machinery-fair-kmf-2027-astana@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Kazakhstan Machinery Fair (KMF) 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazakhstan-machinery-fair-kmf-2027-astan
+ a/
+DESCRIPTION:Industrial machinery and engineering exhibition in Astana. —
+  https://goexpoatlas.com/fairs/kazakhstan-machinery-fair-kmf-2027-astana/
+END:VEVENT
+END:VCALENDAR

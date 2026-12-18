@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:central-asia-plast-world-2027-almaty@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Central Asia Plast World 2027
+LOCATION:Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-plast-world-2027-almaty/
+DESCRIPTION:Plastics and polymer industry exhibition in Almaty for Central
+  Asian markets. — https://goexpoatlas.com/fairs/central-asia-plast-worl
+ d-2027-almaty/
+END:VEVENT
+END:VCALENDAR

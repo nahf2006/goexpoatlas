@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caravan-salon-budapest-2027-budapest@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Caravan Salon Budapest 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/caravan-salon-budapest-2027-budapest/
+DESCRIPTION:Caravan and motorhome salon at HUNGEXPO Budapest\, accompanyin
+ g Travel+ and the Boat Show on a shared ticket. — https://goexpoatlas.c
+ om/fairs/caravan-salon-budapest-2027-budapest/
+END:VEVENT
+END:VCALENDAR

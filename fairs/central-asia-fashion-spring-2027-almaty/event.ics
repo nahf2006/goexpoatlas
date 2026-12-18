@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:central-asia-fashion-spring-2027-almaty@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:Central Asia Fashion Spring 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-fashion-spring-2027-almaty/
+DESCRIPTION:Central Asia's largest fashion trade show\, spring edition at 
+ Atakent Almaty\, drawing buyers from Kazakhstan\, Uzbekistan\, Kyrgyzstan
+  and Russia. — https://goexpoatlas.com/fairs/central-asia-fashion-sprin
+ g-2027-almaty/
+END:VEVENT
+END:VCALENDAR

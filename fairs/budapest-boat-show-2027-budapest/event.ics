@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:budapest-boat-show-2027-budapest@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Budapest Boat Show 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/budapest-boat-show-2027-budapest/
+DESCRIPTION:Hungary's largest boat show at HUNGEXPO\, running alongside Tr
+ avel+\, the Caravan Salon and FeHoVa. The 2026 edition had 100 exhibitors
+ . — https://goexpoatlas.com/fairs/budapest-boat-show-2027-budapest/
+END:VEVENT
+END:VCALENDAR

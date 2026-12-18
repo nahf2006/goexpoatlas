@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:su-arnasy-water-expo-kazakhstan-2027-astana@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Su Arnasy – Water Expo Kazakhstan 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/su-arnasy-water-expo-kazakhstan-2027-ast
+ ana/
+DESCRIPTION:Water and wastewater exhibition in Astana for supply\, treatme
+ nt and water-infrastructure technologies. — https://goexpoatlas.com/fai
+ rs/su-arnasy-water-expo-kazakhstan-2027-astana/
+END:VEVENT
+END:VCALENDAR

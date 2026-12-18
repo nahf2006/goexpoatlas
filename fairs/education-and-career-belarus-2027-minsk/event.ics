@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:education-and-career-belarus-2027-minsk@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270214
+SUMMARY:Education and Career Belarus 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/education-and-career-belarus-2027-minsk/
+DESCRIPTION:Annual education and careers exhibition in Minsk for applicant
+ s\, students and employers. The 2025 edition drew more than 18\,000 visit
+ ors. — https://goexpoatlas.com/fairs/education-and-career-belarus-2027-
+ minsk/
+END:VEVENT
+END:VCALENDAR

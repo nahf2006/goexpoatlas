@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kazinterpower-2027-astana@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:KazInterPower 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazinterpower-2027-astana/
+DESCRIPTION:Power and electrical engineering exhibition in Astana\, held a
+ longside the water and machinery fairs on the same dates. — https://goe
+ xpoatlas.com/fairs/kazinterpower-2027-astana/
+END:VEVENT
+END:VCALENDAR

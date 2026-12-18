@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:conventa-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Conventa 2027
+LOCATION:Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/conventa-2027-ljubljana/
+DESCRIPTION:Meetings-industry (MICE) trade show for South-East European de
+ stinations in Ljubljana\, built on pre-arranged meetings between exhibito
+ rs and hosted buyers. The 2026 edition had 129 exhibitors and 192 buyers.
+  — https://goexpoatlas.com/fairs/conventa-2027-ljubljana/
+END:VEVENT
+END:VCALENDAR

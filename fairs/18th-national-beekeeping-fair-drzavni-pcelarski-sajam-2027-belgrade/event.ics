@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18th-national-beekeeping-fair-drzavni-pcelarski-sajam-2027-belgrade@go
+ expoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:18th National Beekeeping Fair (Državni pčelarski sajam) 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/18th-national-beekeeping-fair-drzavni-pc
+ elarski-sajam-2027-belgrade/
+DESCRIPTION:Serbia's national beekeeping fair at the Belgrade Fair\, organ
+ ised by the Union of Beekeeping Organisations of Serbia. — https://goex
+ poatlas.com/fairs/18th-national-beekeeping-fair-drzavni-pcelarski-sajam-2
+ 027-belgrade/
+END:VEVENT
+END:VCALENDAR

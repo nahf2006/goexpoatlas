@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:work-wear-minsk-2027-minsk@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Work Wear Minsk 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/work-wear-minsk-2027-minsk/
+DESCRIPTION:Workwear and personal protective equipment exhibition in Minsk
+ . — https://goexpoatlas.com/fairs/work-wear-minsk-2027-minsk/
+END:VEVENT
+END:VCALENDAR

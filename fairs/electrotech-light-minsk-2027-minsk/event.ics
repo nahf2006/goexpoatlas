@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:electrotech-light-minsk-2027-minsk@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Electrotech. Light Minsk 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/electrotech-light-minsk-2027-minsk/
+DESCRIPTION:Electrical engineering and lighting exhibition in Minsk\, part
+  of the Belarusian Energy and Environmental Protection Forum. — https:/
+ /goexpoatlas.com/fairs/electrotech-light-minsk-2027-minsk/
+END:VEVENT
+END:VCALENDAR
