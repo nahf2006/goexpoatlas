@@ -1,8 +1,87 @@
 {
- "for_day": "2026-12-17",
- "fetched_at_utc": "2026-12-17T21:59:36Z",
+ "for_day": "2026-12-18",
+ "fetched_at_utc": "2026-12-18T21:34:01Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-18",
+   "views": 28,
+   "visitors": 13,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 8,
+     "views": 15
+    },
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 7
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/mactech-2026-cairo/",
+     "views": 5
+    },
+    {
+     "path": "/",
+     "views": 5
+    },
+    {
+     "path": "/#add",
+     "views": 4
+    },
+    {
+     "path": "/city/ruh/",
+     "views": 2
+    },
+    {
+     "path": "/#f-mactech-2026-cairo",
+     "views": 2
+    },
+    {
+     "path": "/kontakty",
+     "views": 1
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 1
+    },
+    {
+     "path": "/country/ae/",
+     "views": 1
+    },
+    {
+     "path": "/contact",
+     "views": 1
+    },
+    {
+     "path": "/industry/books/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 11
+    },
+    {
+     "source": "aocr.org",
+     "visitors": 1
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1594
+  },
+  "day_before": {
    "day": "2026-12-17",
    "views": 24,
    "visitors": 9,
@@ -90,110 +169,16 @@
      "visitors": 4
     }
    ],
-   "total_all_time": 1582
-  },
-  "day_before": {
-   "day": "2026-12-16",
-   "views": 13,
-   "visitors": 11,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 4,
-     "views": 5
-    },
-    {
-     "country": "EG",
-     "visitors": 2,
-     "views": 2
-    },
-    {
-     "country": "SA",
-     "visitors": 2,
-     "views": 2
-    },
-    {
-     "country": "KW",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "PL",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "TR",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/fairs/oman-petroleum-and-energy-show-opes-2027-muscat/",
-     "views": 2
-    },
-    {
-     "path": "/#c-kw",
-     "views": 1
-    },
-    {
-     "path": "/venue/messemuc/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/world-future-energy-summit-2027-abu-dhabi/",
-     "views": 1
-    },
-    {
-     "path": "/country/kw/",
-     "views": 1
-    },
-    {
-     "path": "/#f-world-future-energy-summit-2027-abu-dhabi",
-     "views": 1
-    },
-    {
-     "path": "/country/sa/",
-     "views": 1
-    },
-    {
-     "path": "/country/mm/",
-     "views": 1
-    },
-    {
-     "path": "/country/ae/",
-     "views": 1
-    },
-    {
-     "path": "/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 6
-    },
-    {
-     "source": "google.com",
-     "visitors": 5
-    },
-    {
-     "source": "bing.com",
-     "visitors": 1
-    }
-   ],
-   "total_all_time": 1582
+   "total_all_time": 1594
   },
   "today_so_far": {
-   "day": "2026-12-18",
+   "day": "2026-12-19",
    "views": 0,
    "visitors": 0,
    "countries": [],
    "pages": [],
    "sources": [],
-   "total_all_time": 1582
+   "total_all_time": 1594
   }
  }
 }

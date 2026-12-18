@@ -1,0 +1,184 @@
+{
+ "for_day": "2026-12-18",
+ "fetched_at_utc": "2026-12-18T21:34:01Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-18",
+   "views": 28,
+   "visitors": 13,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 8,
+     "views": 15
+    },
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 7
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/mactech-2026-cairo/",
+     "views": 5
+    },
+    {
+     "path": "/",
+     "views": 5
+    },
+    {
+     "path": "/#add",
+     "views": 4
+    },
+    {
+     "path": "/city/ruh/",
+     "views": 2
+    },
+    {
+     "path": "/#f-mactech-2026-cairo",
+     "views": 2
+    },
+    {
+     "path": "/kontakty",
+     "views": 1
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 1
+    },
+    {
+     "path": "/country/ae/",
+     "views": 1
+    },
+    {
+     "path": "/contact",
+     "views": 1
+    },
+    {
+     "path": "/industry/books/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 11
+    },
+    {
+     "source": "aocr.org",
+     "visitors": 1
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1594
+  },
+  "day_before": {
+   "day": "2026-12-17",
+   "views": 24,
+   "visitors": 9,
+   "countries": [
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 4
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 8
+    },
+    {
+     "country": "GR",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "KW",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "SG",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/industry/real-estate-and-construction/eg/",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 4
+    },
+    {
+     "path": "/fairs/windoorex-egypt-2027-cairo/",
+     "views": 2
+    },
+    {
+     "path": "/industry/food-and-beverage/gr/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/tourism-fair-albania-tfa-2027-tirana/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/cityscape-global-2027-riyadh/",
+     "views": 1
+    },
+    {
+     "path": "/#explore",
+     "views": 1
+    },
+    {
+     "path": "/fairs/hvac-r-egypt-expo-2027-cairo/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/zootechnia-2027-thessaloniki/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/interior-design-and-furnishing-expo-idf-oman-2027-muscat/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 9
+    },
+    {
+     "source": "google.com",
+     "visitors": 4
+    }
+   ],
+   "total_all_time": 1594
+  },
+  "today_so_far": {
+   "day": "2026-12-19",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1594
+  }
+ }
+}
