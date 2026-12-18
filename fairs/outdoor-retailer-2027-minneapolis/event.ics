@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:outdoor-retailer-2027-minneapolis@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Outdoor Retailer 2027
+LOCATION:Minneapolis Convention Center\, Minneapolis\, United States
+URL:https://goexpoatlas.com/fairs/outdoor-retailer-2027-minneapolis/
+DESCRIPTION:North America's main trade show for the outdoor products indus
+ try\, opening with an Education Day on Aug 18 followed by the exhibit hal
+ l on Aug 19–20 in Minneapolis. — https://goexpoatlas.com/fairs/outdoo
+ r-retailer-2027-minneapolis/
+END:VEVENT
+END:VCALENDAR

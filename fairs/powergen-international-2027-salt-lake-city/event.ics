@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:powergen-international-2027-salt-lake-city@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270122
+SUMMARY:POWERGEN International 2027
+LOCATION:Salt Palace Convention Center\, Salt Lake City\, United States
+URL:https://goexpoatlas.com/fairs/powergen-international-2027-salt-lake-ci
+ ty/
+DESCRIPTION:North America's annual power generation show and conference\, 
+ bringing together generators\, utilities and solution providers at the Sa
+ lt Palace in Salt Lake City in 2027. — https://goexpoatlas.com/fairs/po
+ wergen-international-2027-salt-lake-city/
+END:VEVENT
+END:VCALENDAR
