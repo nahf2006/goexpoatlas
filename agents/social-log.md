@@ -12,3 +12,4 @@
 - 2026-12-13 | مقال: أهم معارض السعودية والخليج في يناير 2027 | https://goexpoatlas.com/guides/2026-12-13-saudi-gulf-exhibitions-january-2027/ | مجدول
 - 2026-12-16 | معرض World Future Energy Summit 2027 أبوظبي | https://goexpoatlas.com/fairs/world-future-energy-summit-2027-abu-dhabi/ | مجدول
 - 2026-12-17 | مقال: معارض العقار والبناء في السعودية والخليج 2027 | https://goexpoatlas.com/guides/2026-12-17-saudi-gulf-real-estate-construction-exhibitions-2027/ | مجدول
+- 2026-12-18 | معرض Intersec Global 2027 دبي | https://goexpoatlas.com/fairs/intersec-global-2027-dubai/ | مجدول
