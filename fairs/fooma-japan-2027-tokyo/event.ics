@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fooma-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:FOOMA JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/fooma-japan-2027-tokyo/
+DESCRIPTION:Asia's largest food-processing machinery and technology show\,
+  filling Tokyo Big Sight's East Halls. The 2026 edition set a record with
+  1\,056 exhibitors and about 68\,000 trade visitors. — https://goexpoat
+ las.com/fairs/fooma-japan-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

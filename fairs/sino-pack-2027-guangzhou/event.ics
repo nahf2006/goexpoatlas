@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sino-pack-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Sino-Pack 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/sino-pack-2027-guangzhou/
+DESCRIPTION:China's international packaging machinery and materials fair i
+ n Guangzhou\, held with PACKINNO and Printing South China in Area B of th
+ e Canton Fair Complex. — https://goexpoatlas.com/fairs/sino-pack-2027-g
+ uangzhou/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:infocomm-china-2027-beijing@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:InfoComm China 2027
+LOCATION:China National Convention Center (CNCC)\, Beijing\, Beijing\, Chi
+ na
+URL:https://goexpoatlas.com/fairs/infocomm-china-2027-beijing/
+DESCRIPTION:China's main pro-AV and integrated systems exhibition\, held a
+ t the China National Convention Center in Beijing. — https://goexpoatla
+ s.com/fairs/infocomm-china-2027-beijing/
+END:VEVENT
+END:VCALENDAR

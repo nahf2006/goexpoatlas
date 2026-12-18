@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-baby-show-auckland-2027-auckland@goexpoatlas.com
+DTSTAMP:20270821T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:The Baby Show Auckland 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/the-baby-show-auckland-2027-auckland/
+DESCRIPTION:Auckland consumer show for expectant and new parents\, coverin
+ g pregnancy\, baby and toddler products. — https://goexpoatlas.com/fair
+ s/the-baby-show-auckland-2027-auckland/
+END:VEVENT
+END:VCALENDAR

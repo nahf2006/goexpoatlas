@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:canterbury-home-show-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Canterbury Home Show 2027
+LOCATION:Wolfbrook Arena (formerly Horncastle Arena)\, Christchurch\, New 
+ Zealand
+URL:https://goexpoatlas.com/fairs/canterbury-home-show-2027-christchurch/
+DESCRIPTION:Christchurch home show for building\, renovating and outfittin
+ g homes\, aimed at Canterbury homeowners. — https://goexpoatlas.com/fai
+ rs/canterbury-home-show-2027-christchurch/
+END:VEVENT
+END:VCALENDAR

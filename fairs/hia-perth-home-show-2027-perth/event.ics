@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hia-perth-home-show-2027-perth@goexpoatlas.com
+DTSTAMP:20270702T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:HIA Perth Home Show 2027
+LOCATION:Perth Convention and Exhibition Centre\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/hia-perth-home-show-2027-perth/
+DESCRIPTION:Perth's HIA-backed home show for people building or renovating
+  in Western Australia. — https://goexpoatlas.com/fairs/hia-perth-home-s
+ how-2027-perth/
+END:VEVENT
+END:VCALENDAR

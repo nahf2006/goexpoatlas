@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ites-2027-shenzhen-international-industrial-manufacturing-technology-a
+ nd-equipme@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:ITES 2027 – Shenzhen International Industrial Manufacturing Tech
+ nology & Equipment Exhibition
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/ites-2027-shenzhen-international-industr
+ ial-manufacturing-technology-and-equipme/
+DESCRIPTION:Shenzhen's manufacturing technology fair focused on CNC machin
+ ing\, metal forming and smart manufacturing for the Pearl River Delta ind
+ ustrial base. — https://goexpoatlas.com/fairs/ites-2027-shenzhen-intern
+ ational-industrial-manufacturing-technology-and-equipme/
+END:VEVENT
+END:VCALENDAR

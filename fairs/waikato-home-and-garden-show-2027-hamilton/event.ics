@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:waikato-home-and-garden-show-2027-hamilton@goexpoatlas.com
+DTSTAMP:20271007T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Waikato Home & Garden Show 2027
+LOCATION:Claudelands Events Centre\, Hamilton\, Hamilton\, New Zealand
+URL:https://goexpoatlas.com/fairs/waikato-home-and-garden-show-2027-hamilt
+ on/
+DESCRIPTION:Hamilton's home and garden show for the Waikato region\, bring
+ ing together builders\, renovators and landscapers. — https://goexpoatl
+ as.com/fairs/waikato-home-and-garden-show-2027-hamilton/
+END:VEVENT
+END:VCALENDAR

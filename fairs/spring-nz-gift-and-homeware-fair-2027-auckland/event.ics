@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spring-nz-gift-and-homeware-fair-2027-auckland@goexpoatlas.com
+DTSTAMP:20270829T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270901
+SUMMARY:Spring NZ Gift & Homeware Fair 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/spring-nz-gift-and-homeware-fair-2027-au
+ ckland/
+DESCRIPTION:Spring trade edition of New Zealand's gift and homeware fair\,
+  where retailers place orders for the holiday season. — https://goexpoa
+ tlas.com/fairs/spring-nz-gift-and-homeware-fair-2027-auckland/
+END:VEVENT
+END:VCALENDAR
