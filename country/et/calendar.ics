@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Ethiopia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:16th-ethio-chamber-international-trade-fair-2027-addis-ababa@goexpoatl
+ as.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:16th Ethio-Chamber International Trade Fair 2027
+LOCATION:Addis Ababa Exhibition Centre\, Meskel Square\, Addis Ababa\, Eth
+ iopia
+URL:https://goexpoatlas.com/fairs/16th-ethio-chamber-international-trade-f
+ air-2027-addis-ababa/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/16th-ethio-
+ chamber-international-trade-fair-2027-addis-ababa/
+END:VEVENT
+BEGIN:VEVENT
+UID:hortiflora-expo-2027-addis-ababa@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:HortiFlora Expo 2027
+LOCATION:Addis International Convention Centre\, Addis Ababa\, Ethiopia
+URL:https://goexpoatlas.com/fairs/hortiflora-expo-2027-addis-ababa/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hortiflora-e
+ xpo-2027-addis-ababa/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-construct-ethiopia-2027-addis-ababa@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:Big 5 Construct Ethiopia 2027
+LOCATION:Addis International Convention Centre\, Addis Ababa\, Ethiopia
+URL:https://goexpoatlas.com/fairs/big-5-construct-ethiopia-2027-addis-abab
+ a/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-construct-ethiopia-2027-addis-ababa/
+END:VEVENT
+END:VCALENDAR

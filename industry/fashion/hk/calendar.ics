@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in Hong Kong SAR China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hktdc-hong-kong-watch-and-clock-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270912
+SUMMARY:HKTDC Hong Kong Watch & Clock Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-watch-and-clock-fair-202
+ 7-hong-kong/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/hktdc-hong-kong-watc
+ h-and-clock-fair-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:aplf-leather-and-materials-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:APLF Leather & Materials+ 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/aplf-leather-and-materials-2027-hong-kon
+ g/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/aplf-leather-and-mat
+ erials-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-jewellery-show-2027-hong-kong@goexpoatla
+ s.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270309
+SUMMARY:HKTDC Hong Kong International Jewellery Show 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-jewellery-
+ show-2027-hong-kong/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/hktdc-hong-kong-inte
+ rnational-jewellery-show-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-diamond-gem-and-pearl-show-2027-hong-kon
+ g@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270307
+SUMMARY:HKTDC Hong Kong International Diamond\, Gem & Pearl Show 2027
+LOCATION:AsiaWorld-Expo\, Hong Kong\, Hong Kong SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-diamond-ge
+ m-and-pearl-show-2027-hong-kong/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/hktdc-hong-kong-inte
+ rnational-diamond-gem-and-pearl-show-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:fashion-access-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Fashion Access 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/fashion-access-2027-hong-kong/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/fashion-access-2027-
+ hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:jewellery-and-gem-world-hong-kong-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270921
+SUMMARY:Jewellery & Gem WORLD Hong Kong 2027
+LOCATION:AsiaWorld-Expo\, Hong Kong\, Hong Kong SAR China
+URL:https://goexpoatlas.com/fairs/jewellery-and-gem-world-hong-kong-2027-h
+ ong-kong/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/jewellery-and-gem-wo
+ rld-hong-kong-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

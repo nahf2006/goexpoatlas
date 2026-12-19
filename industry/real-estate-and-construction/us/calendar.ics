@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in United States — E
+ xpo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:world-of-concrete-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:World of Concrete 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/world-of-concrete-2027-las-vegas/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ orld-of-concrete-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:kbis-and-ibs-2027-design-and-construction-week-las-vegas@goexpoatlas.c
+ om
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:KBIS & IBS 2027 (Design & Construction Week)
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/kbis-and-ibs-2027-design-and-constructio
+ n-week-las-vegas/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ bis-and-ibs-2027-design-and-construction-week-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:coverings-2027-orlando@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Coverings 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/coverings-2027-orlando/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ overings-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-roofing-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:International Roofing Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/international-roofing-expo-2027-las-vega
+ s/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nternational-roofing-expo-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-asphalt-and-agg1-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:World of Asphalt & AGG1 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/world-of-asphalt-and-agg1-2027-new-orlea
+ ns/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ orld-of-asphalt-and-agg1-2027-new-orleans/
+END:VEVENT
+END:VCALENDAR

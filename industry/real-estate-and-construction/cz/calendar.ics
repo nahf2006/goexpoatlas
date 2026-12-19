@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Czechia — Expo At
+ las
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:building-fair-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:Building Fair Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/building-fair-brno-2027-brno/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uilding-fair-brno-2027-brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:for-wood-2027-prague@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:FOR WOOD 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-wood-2027-prague/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ or-wood-2027-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:for-pasiv-2027-prague@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:FOR PASIV 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-pasiv-2027-prague/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ or-pasiv-2027-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:strechy-solar-remeslo-2027-prague@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:STŘECHY-SOLAR-ŘEMESLO 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/strechy-solar-remeslo-2027-prague/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ trechy-solar-remeslo-2027-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:for-therm-2027-prague@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:FOR THERM 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-therm-2027-prague/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ or-therm-2027-prague/
+END:VEVENT
+END:VCALENDAR

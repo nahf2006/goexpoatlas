@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Saudi Arabia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:automechanika-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:Automechanika Riyadh 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/automechanika-riyadh-2027-riyadh/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-riy
+ adh-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:move-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271114T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271116
+SUMMARY:MOVE Riyadh 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/move-riyadh-2027-riyadh/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/move-riyadh-2027-
+ riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-auto-show-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:EV Auto Show Riyadh 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/ev-auto-show-riyadh-2027-riyadh/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/ev-auto-show-riya
+ dh-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:evs-saudi-arabia-2027-jeddah@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:EVS Saudi Arabia 2027
+LOCATION:Jeddah Center for Exhibitions & Events\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/evs-saudi-arabia-2027-jeddah/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/evs-saudi-arabia-
+ 2027-jeddah/
+END:VEVENT
+END:VCALENDAR

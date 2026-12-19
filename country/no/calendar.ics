@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Norway — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:umami-arena-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:UMAMI Arena 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/umami-arena-2027-lillestr-m/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/umami-arena-
+ 2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
+UID:camp-villmark-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Camp Villmark 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/camp-villmark-2027-lillestr-m/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/camp-villma
+ rk-2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
+UID:sectech-norway-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Sectech Norway 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/sectech-norway-2027-lillestr-m/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/sectech-n
+ orway-2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
+UID:hagemessen-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:Hagemessen 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/hagemessen-2027-lillestr-m/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/hageme
+ ssen-2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
+UID:nor-shipping-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Nor-Shipping 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/nor-shipping-2027-lillestr-m/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nor-shippin
+ g-2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
+UID:aqua-nor-2027-trondheim@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Aqua Nor 2027
+LOCATION:Trondheim Spektrum\, Trondheim\, Norway
+URL:https://goexpoatlas.com/fairs/aqua-nor-2027-trondheim/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/aqua-nor-202
+ 7-trondheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:bygg-reis-deg-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Bygg Reis Deg 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/bygg-reis-deg-2027-lillestr-m/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ygg-reis-deg-2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroteknikk-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:Agroteknikk 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/agroteknikk-2027-lillestr-m/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroteknikk-
+ 2027-lillestr-m/
+END:VEVENT
+END:VCALENDAR

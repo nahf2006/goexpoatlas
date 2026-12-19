@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Morocco — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:siam-2027-meknes@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270428
+SUMMARY:SIAM 2027
+LOCATION:Bassin de l'Agdal (Sahrij Souani)\, Meknes\, Meknes\, Morocco
+URL:https://goexpoatlas.com/fairs/siam-2027-meknes/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/siam-2027-me
+ knes/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-halieutis-2027-agadir@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Salon Halieutis 2027
+LOCATION:Parc des Expositions d'Agadir\, Agadir\, Morocco
+URL:https://goexpoatlas.com/fairs/salon-halieutis-2027-agadir/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/salon-halieu
+ tis-2027-agadir/
+END:VEVENT
+BEGIN:VEVENT
+UID:morocco-siema-expo-2027-casablanca@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Morocco SIEMA Expo 2027
+LOCATION:Foire Internationale de Casablanca (OFEC)\, Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/morocco-siema-expo-2027-casablanca/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/morocco-siem
+ a-expo-2027-casablanca/
+END:VEVENT
+END:VCALENDAR

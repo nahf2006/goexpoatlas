@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Finland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:verkosto-2027-tampere@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270122
+SUMMARY:Verkosto 2027
+LOCATION:Tampere Exhibition and Sports Centre\, Tampere\, Finland
+URL:https://goexpoatlas.com/fairs/verkosto-2027-tampere/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/verkosto-2027-tampere
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:matka-nordic-travel-fair-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Matka Nordic Travel Fair 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/matka-nordic-travel-fair-2027-helsinki/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/matka-nordi
+ c-travel-fair-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:educa-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:Educa 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/educa-2027-helsinki/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/educa-2027-helsink
+ i/
+END:VEVENT
+BEGIN:VEVENT
+UID:vene-27-bat-helsinki-international-boat-show-2027-helsinki@goexpoatlas
+ .com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270222
+SUMMARY:Vene 27 Båt – Helsinki International Boat Show 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/vene-27-bat-helsinki-international-boat-
+ show-2027-helsinki/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/vene-27-bat
+ -helsinki-international-boat-show-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:helsinki-outdoor-and-hunting-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Helsinki Outdoor & Hunting Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/helsinki-outdoor-and-hunting-expo-2027-h
+ elsinki/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/helsinki-ou
+ tdoor-and-hunting-expo-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:nordic-marine-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Nordic Marine Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/nordic-marine-expo-2027-helsinki/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nordic-mari
+ ne-expo-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:kevatmessut-spring-fair-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Kevätmessut – Spring Fair 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/kevatmessut-spring-fair-2027-helsinki/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/kevatm
+ essut-spring-fair-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:golfmessut-golf-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Golfmessut – Golf Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/golfmessut-golf-expo-2027-helsinki/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/golfmessut-
+ golf-expo-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-fair-2027-ruokamessut-helsinki@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Food Fair 2027 (Ruokamessut)
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/food-fair-2027-ruokamessut-helsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-fair-20
+ 27-ruokamessut-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:tastepro-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:TastePro 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/tastepro-2027-helsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tastepro-202
+ 7-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:puumessut-wood-fair-2027-jyvaskyla@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Puumessut – Wood Fair 2027
+LOCATION:Jyväskylä Paviljonki\, Jyväskylä\, Finland
+URL:https://goexpoatlas.com/fairs/puumessut-wood-fair-2027-jyvaskyla/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/puumessut-w
+ ood-fair-2027-jyvaskyla/
+END:VEVENT
+BEGIN:VEVENT
+UID:alihankinta-subcontracting-fair-2027-tampere@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Alihankinta – Subcontracting Fair 2027
+LOCATION:Tampere Exhibition and Sports Centre\, Tampere\, Finland
+URL:https://goexpoatlas.com/fairs/alihankinta-subcontracting-fair-2027-tam
+ pere/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/alihankinta
+ -subcontracting-fair-2027-tampere/
+END:VEVENT
+BEGIN:VEVENT
+UID:helsinki-book-fair-2027-helsinki@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:Helsinki Book Fair 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/helsinki-book-fair-2027-helsinki/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/helsinki-book-fair-202
+ 7-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:teknologia-27-helsinki@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271112
+SUMMARY:Teknologia 27
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/teknologia-27-helsinki/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/teknologia-
+ 27-helsinki/
+END:VEVENT
+END:VCALENDAR

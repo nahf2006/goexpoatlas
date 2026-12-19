@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Greece — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:food-expo-2027-athens@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:FOOD EXPO 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/food-expo-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-expo-20
+ 27-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:zootechnia-2027-thessaloniki@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Zootechnia 2027
+LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
+ ece
+URL:https://goexpoatlas.com/fairs/zootechnia-2027-thessaloniki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/zootechnia-2
+ 027-thessaloniki/
+END:VEVENT
+BEGIN:VEVENT
+UID:agrothessaly-2027-larissa@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Agrothessaly 2027
+LOCATION:Neapolis Covered Market\, Larissa\, Larissa\, Greece
+URL:https://goexpoatlas.com/fairs/agrothessaly-2027-larissa/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrothessaly
+ -2027-larissa/
+END:VEVENT
+END:VCALENDAR

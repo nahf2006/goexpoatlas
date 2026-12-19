@@ -1,0 +1,193 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Singapore — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:singapore-motorshow-2027-singapore@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:Singapore Motorshow 2027
+LOCATION:Suntec Singapore Convention & Exhibition Centre\, Singapore\, Sin
+ gapore
+URL:https://goexpoatlas.com/fairs/singapore-motorshow-2027-singapore/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/singapore-motorsh
+ ow-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:art-sg-2027-singapore@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ART SG 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/art-sg-2027-singapore/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-sg-20
+ 27-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:asia-photonics-expo-ape-2027-singapore@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Asia Photonics Expo (APE) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/asia-photonics-expo-ape-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/asia-photoni
+ cs-expo-ape-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:tyrexpo-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:TyreXpo Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/tyrexpo-asia-2027-singapore/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tyrexpo-asia-2027
+ -singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:sea-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Sea Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/sea-asia-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sea-asia-20
+ 27-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:osea-2027-offshore-energy-week-singapore@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:OSEA 2027 – Offshore Energy Week
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/osea-2027-offshore-energy-week-singapore
+ /
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/osea-2027-offshore-en
+ ergy-week-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:fha-food-and-hospitality-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:FHA – Food & Hospitality Asia 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/fha-food-and-hospitality-asia-2027-singa
+ pore/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fha-food-and
+ -hospitality-asia-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:imdex-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:IMDEX Asia 2027
+LOCATION:Changi Exhibition Centre\, Singapore\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/imdex-asia-2027-singapore/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/imdex-asi
+ a-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:asia-tech-x-singapore-2027-singapore@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Asia Tech x Singapore 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/asia-tech-x-singapore-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/asia-tech-x-
+ singapore-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:industrial-transformation-asia-pacific-itap-2027-singapore@goexpoatlas
+ .com
+DTSTAMP:20270720T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:Industrial Transformation ASIA-PACIFIC (ITAP) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/industrial-transformation-asia-pacific-i
+ tap-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/industrial-
+ transformation-asia-pacific-itap-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-built-environment-week-ibew-2027-singapore@goexpoatlas.c
+ om
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:International Built Environment Week (IBEW) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/international-built-environment-week-ibe
+ w-2027-singapore/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nternational-built-environment-week-ibew-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:mro-asia-pacific-2027-singapore@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:MRO Asia-Pacific 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/mro-asia-pacific-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mro-asia-pa
+ cific-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:itb-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:ITB Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/itb-asia-2027-singapore/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/itb-asia-20
+ 27-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-international-energy-week-2027-singapore@goexpoatlas.com
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:Singapore International Energy Week 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/singapore-international-energy-week-2027
+ -singapore/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/singapore-internation
+ al-energy-week-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-fintech-festival-2027-singapore@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/singapore-fintech-festival-2027-singapor
+ e/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/singapore-fi
+ ntech-festival-2027-singapore/
+END:VEVENT
+END:VCALENDAR

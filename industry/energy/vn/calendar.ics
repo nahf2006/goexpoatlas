@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Vietnam — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vietnam-ete-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270724
+SUMMARY:Vietnam ETE 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-ete-2027-ho-chi-minh-city/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/vietnam-ete-2027-ho-c
+ hi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-energy-exhibition-and-congress-vietnam-2027-hanoi@goexpoatlas.c
+ om
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Global Energy Exhibition & Congress Vietnam 2027
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/global-energy-exhibition-and-congress-vi
+ etnam-2027-hanoi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/global-energy-exhibit
+ ion-and-congress-vietnam-2027-hanoi/
+END:VEVENT
+BEGIN:VEVENT
+UID:feex-2027-future-energy-expo-and-conference-hanoi@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:FEEX 2027 – Future Energy Expo & Conference
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/feex-2027-future-energy-expo-and-confere
+ nce-hanoi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/feex-2027-future-ener
+ gy-expo-and-conference-hanoi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Armenia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:building-and-reconstruction-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Building and Reconstruction EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/building-and-reconstruction-expo-2027-ye
+ revan/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uilding-and-reconstruction-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:education-and-career-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Education & Career EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/education-and-career-expo-2027-yerevan/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/education-and-care
+ er-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:armenia-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Armenia EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/armenia-expo-2027-yerevan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/armenia-exp
+ o-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-food-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Inter Food EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/inter-food-expo-2027-yerevan/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/inter-food-e
+ xpo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:health-service-and-pharmacy-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Health Service & Pharmacy EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/health-service-and-pharmacy-expo-2027-ye
+ revan/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/health-ser
+ vice-and-pharmacy-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:build-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Build EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/build-expo-2027-yerevan/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uild-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:furniture-salon-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Furniture Salon EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/furniture-salon-expo-2027-yerevan/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/furnit
+ ure-salon-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:industrial-armenia-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Industrial Armenia EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/industrial-armenia-expo-2027-yerevan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/industrial-
+ armenia-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:comp-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Comp EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/comp-expo-2027-yerevan/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/comp-expo-20
+ 27-yerevan/
+END:VEVENT
+END:VCALENDAR

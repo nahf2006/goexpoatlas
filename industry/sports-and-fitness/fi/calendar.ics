@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sports & Fitness exhibitions in Finland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vene-27-bat-helsinki-international-boat-show-2027-helsinki@goexpoatlas
+ .com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270222
+SUMMARY:Vene 27 Båt – Helsinki International Boat Show 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/vene-27-bat-helsinki-international-boat-
+ show-2027-helsinki/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/vene-27-bat
+ -helsinki-international-boat-show-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:helsinki-outdoor-and-hunting-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Helsinki Outdoor & Hunting Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/helsinki-outdoor-and-hunting-expo-2027-h
+ elsinki/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/helsinki-ou
+ tdoor-and-hunting-expo-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:golfmessut-golf-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Golfmessut – Golf Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/golfmessut-golf-expo-2027-helsinki/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/golfmessut-
+ golf-expo-2027-helsinki/
+END:VEVENT
+END:VCALENDAR

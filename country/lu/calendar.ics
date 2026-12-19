@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Luxembourg — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expo-creativ-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Expo Creativ Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/expo-creativ-luxembourg-2027-luxembourg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/expo-crea
+ tiv-luxembourg-2027-luxembourg/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-des-vins-de-bordeaux-et-d-aquitaine-2027-luxembourg@goexpoatlas.
+ com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:Salon des vins de Bordeaux et d'Aquitaine 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/salon-des-vins-de-bordeaux-et-d-aquitain
+ e-2027-luxembourg/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/salon-des-vi
+ ns-de-bordeaux-et-d-aquitaine-2027-luxembourg/
+END:VEVENT
+BEGIN:VEVENT
+UID:antiques-and-art-fair-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Antiques & Art Fair Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/antiques-and-art-fair-luxembourg-2027-lu
+ xembourg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/antiques-
+ and-art-fair-luxembourg-2027-luxembourg/
+END:VEVENT
+BEGIN:VEVENT
+UID:home-expo-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+SUMMARY:Home Expo 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/home-expo-2027-luxembourg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ ome-expo-2027-luxembourg/
+END:VEVENT
+END:VCALENDAR

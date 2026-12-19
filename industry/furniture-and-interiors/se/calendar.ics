@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Sweden — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:formex-january-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Formex January 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/formex-january-2027-stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formex
+ -january-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-furniture-fair-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270213
+SUMMARY:Stockholm Furniture Fair 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/stockholm-furniture-fair-2027-stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/stockh
+ olm-furniture-fair-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:formex-august-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Formex August 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/formex-august-2027-stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formex
+ -august-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:tradgardsmassan-nordiska-tradgardar-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Trädgårdsmässan Nordiska Trädgårdar 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/tradgardsmassan-nordiska-tradgardar-2027
+ -stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/tradga
+ rdsmassan-nordiska-tradgardar-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

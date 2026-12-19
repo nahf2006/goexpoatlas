@@ -1,0 +1,475 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Australia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aime-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:AIME 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/aime-2027-melbourne/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/aime-2027-m
+ elbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:royal-canberra-show-2027-canberra@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Royal Canberra Show 2027
+LOCATION:Exhibition Park in Canberra (EPIC)\, Canberra\, Australia
+URL:https://goexpoatlas.com/fairs/royal-canberra-show-2027-canberra/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/royal-canber
+ ra-show-2027-canberra/
+END:VEVENT
+BEGIN:VEVENT
+UID:reed-retail-fairs-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+SUMMARY:Reed Retail Fairs Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/reed-retail-fairs-sydney-2027-sydney/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/reed-r
+ etail-fairs-sydney-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:avalon-australian-international-airshow-2027-avalon@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270301
+SUMMARY:Avalon Australian International Airshow 2027
+LOCATION:Avalon Airport\, Avalon\, Australia
+URL:https://goexpoatlas.com/fairs/avalon-australian-international-airshow-
+ 2027-avalon/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/avalon-au
+ stralian-international-airshow-2027-avalon/
+END:VEVENT
+BEGIN:VEVENT
+UID:energy-exchange-australia-exa-2027-perth@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Energy Exchange Australia (EXA) 2027
+LOCATION:Perth Convention and Exhibition Centre\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/energy-exchange-australia-exa-2027-perth
+ /
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/energy-exchange-austr
+ alia-exa-2027-perth/
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-international-coffee-expo-mice-2027-melbourne@goexpoatlas.co
+ m
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Melbourne International Coffee Expo (MICE) 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/melbourne-international-coffee-expo-mice
+ -2027-melbourne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/melbourne-in
+ ternational-coffee-expo-mice-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-home-show-2027-sydney@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Sydney Home Show 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-home-show-2027-sydney/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/sydney
+ -home-show-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:appex-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:APPEX 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/appex-2027-melbourne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/appex-2027-
+ melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-international-flower-and-garden-show-2027-melbourne@goexpoat
+ las.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Melbourne International Flower & Garden Show 2027
+LOCATION:Royal Exhibition Building & Carlton Gardens\, Melbourne\, Austral
+ ia
+URL:https://goexpoatlas.com/fairs/melbourne-international-flower-and-garde
+ n-show-2027-melbourne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/melbou
+ rne-international-flower-and-garden-show-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-healthcare-week-2027-sydney@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Australian Healthcare Week 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/australian-healthcare-week-2027-sydney/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/australian
+ -healthcare-week-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-pharmacy-professional-conference-and-trade-exhibition-app-2
+ 027-gold-c@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Australian Pharmacy Professional Conference & Trade Exhibition (AP
+ P) 2027
+LOCATION:Gold Coast Convention and Exhibition Centre\, Gold Coast\, Austra
+ lia
+URL:https://goexpoatlas.com/fairs/australian-pharmacy-professional-confere
+ nce-and-trade-exhibition-app-2027-gold-c/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/australian
+ -pharmacy-professional-conference-and-trade-exhibition-app-2027-gold-c/
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-royal-easter-show-2027-sydney@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270331
+SUMMARY:Sydney Royal Easter Show 2027
+LOCATION:Sydney Olympic Park\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-royal-easter-show-2027-sydney/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sydney-royal
+ -easter-show-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-build-expo-2027-sydney@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:Sydney Build Expo 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-build-expo-2027-sydney/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ ydney-build-expo-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:restaurant-and-foodservice-show-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270505
+SUMMARY:Restaurant & Foodservice Show 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/restaurant-and-foodservice-show-2027-mel
+ bourne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/restaurant-a
+ nd-foodservice-show-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:beef-australia-2027-rockhampton@goexpoatlas.com
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270509
+SUMMARY:Beef Australia 2027
+LOCATION:Rockhampton Showgrounds\, Rockhampton\, Australia
+URL:https://goexpoatlas.com/fairs/beef-australia-2027-rockhampton/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/beef-austral
+ ia-2027-rockhampton/
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-manufacturing-week-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Australian Manufacturing Week 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/australian-manufacturing-week-2027-melbo
+ urne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/australian-
+ manufacturing-week-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:sanctuary-cove-international-boat-show-2027-gold-coast@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:Sanctuary Cove International Boat Show 2027
+LOCATION:Sanctuary Cove Marine Village\, Gold Coast\, Australia
+URL:https://goexpoatlas.com/fairs/sanctuary-cove-international-boat-show-2
+ 027-gold-coast/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/sanctuary-c
+ ove-international-boat-show-2027-gold-coast/
+END:VEVENT
+BEGIN:VEVENT
+UID:brisbane-truck-show-2027-brisbane@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:Brisbane Truck Show 2027
+LOCATION:Brisbane Convention & Exhibition Centre\, Brisbane\, Australia
+URL:https://goexpoatlas.com/fairs/brisbane-truck-show-2027-brisbane/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/brisbane-truck-sh
+ ow-2027-brisbane/
+END:VEVENT
+BEGIN:VEVENT
+UID:good-food-and-wine-show-melbourne-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Good Food & Wine Show Melbourne 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/good-food-and-wine-show-melbourne-2027-m
+ elbourne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/good-food-an
+ d-wine-show-melbourne-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:elders-farmfest-2027-toowoomba@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Elders FarmFest 2027
+LOCATION:Kingsthorpe Park\, Toowoomba\, Toowoomba\, Australia
+URL:https://goexpoatlas.com/fairs/elders-farmfest-2027-toowoomba/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/elders-farmf
+ est-2027-toowoomba/
+END:VEVENT
+BEGIN:VEVENT
+UID:hort-connections-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:Hort Connections 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/hort-connections-2027-melbourne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hort-connect
+ ions-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:good-food-and-wine-show-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270625T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Good Food & Wine Show Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/good-food-and-wine-show-sydney-2027-sydn
+ ey/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/good-food-an
+ d-wine-show-sydney-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:hia-perth-home-show-2027-perth@goexpoatlas.com
+DTSTAMP:20270702T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:HIA Perth Home Show 2027
+LOCATION:Perth Convention and Exhibition Centre\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/hia-perth-home-show-2027-perth/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/hia-pe
+ rth-home-show-2027-perth/
+END:VEVENT
+BEGIN:VEVENT
+UID:cemat-australia-2027-sydney@goexpoatlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:CeMAT Australia 2027
+LOCATION:Sydney Olympic Park\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/cemat-australia-2027-sydney/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cemat-austr
+ alia-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-international-boat-show-2027-sydney@goexpoatlas.com
+DTSTAMP:20270729T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Australian International Boat Show 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/australian-international-boat-show-2027-
+ sydney/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/australian-
+ international-boat-show-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:royal-queensland-show-ekka-2027-brisbane@goexpoatlas.com
+DTSTAMP:20270807T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270816
+SUMMARY:Royal Queensland Show (Ekka) 2027
+LOCATION:Brisbane Showgrounds\, Brisbane\, Australia
+URL:https://goexpoatlas.com/fairs/royal-queensland-show-ekka-2027-brisbane
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/royal-queens
+ land-show-ekka-2027-brisbane/
+END:VEVENT
+BEGIN:VEVENT
+UID:australasian-gaming-expo-age-2027-sydney@goexpoatlas.com
+DTSTAMP:20270810T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270813
+SUMMARY:Australasian Gaming Expo (AGE) 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/australasian-gaming-expo-age-2027-sydney
+ /
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/australasia
+ n-gaming-expo-age-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:agquip-2027-gunnedah@goexpoatlas.com
+DTSTAMP:20270817T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270820
+SUMMARY:AgQuip 2027
+LOCATION:AgQuip Field Days Site\, Gunnedah\, Gunnedah\, Australia
+URL:https://goexpoatlas.com/fairs/agquip-2027-gunnedah/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agquip-2027-
+ gunnedah/
+END:VEVENT
+BEGIN:VEVENT
+UID:good-food-and-wine-show-perth-2027-perth@goexpoatlas.com
+DTSTAMP:20270820T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:Good Food & Wine Show Perth 2027
+LOCATION:Perth Convention and Exhibition Centre\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/good-food-and-wine-show-perth-2027-perth
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/good-food-an
+ d-wine-show-perth-2027-perth/
+END:VEVENT
+BEGIN:VEVENT
+UID:royal-adelaide-show-2027-adelaide@goexpoatlas.com
+DTSTAMP:20270904T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270913
+SUMMARY:Royal Adelaide Show 2027
+LOCATION:Adelaide Showground\, Adelaide\, Australia
+URL:https://goexpoatlas.com/fairs/royal-adelaide-show-2027-adelaide/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/royal-adelai
+ de-show-2027-adelaide/
+END:VEVENT
+BEGIN:VEVENT
+UID:fine-food-australia-2027-sydney@goexpoatlas.com
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270910
+SUMMARY:Fine Food Australia 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/fine-food-australia-2027-sydney/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fine-food-au
+ stralia-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:novacancy-2027-sydney@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270917
+SUMMARY:NoVacancy 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/novacancy-2027-sydney/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/novacancy-2
+ 027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-royal-show-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20271004
+SUMMARY:Melbourne Royal Show 2027
+LOCATION:Melbourne Showgrounds\, Melbourne\, Australia
+URL:https://goexpoatlas.com/fairs/melbourne-royal-show-2027-melbourne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/melbourne-ro
+ yal-show-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:perth-royal-show-2027-perth@goexpoatlas.com
+DTSTAMP:20270925T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20271003
+SUMMARY:Perth Royal Show 2027
+LOCATION:Claremont Showground\, Perth\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/perth-royal-show-2027-perth/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/perth-royal-
+ show-2027-perth/
+END:VEVENT
+BEGIN:VEVENT
+UID:aimex-asia-pacific-s-international-mining-exhibition-2027-adelaide@goe
+ xpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:AIMEX – Asia-Pacific's International Mining Exhibition 2027
+LOCATION:Adelaide Showground\, Adelaide\, Australia
+URL:https://goexpoatlas.com/fairs/aimex-asia-pacific-s-international-minin
+ g-exhibition-2027-adelaide/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aimex-asia-
+ pacific-s-international-mining-exhibition-2027-adelaide/
+END:VEVENT
+BEGIN:VEVENT
+UID:imarc-2027-international-mining-and-resources-conference-expo-sydney@g
+ oexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:IMARC 2027 – International Mining and Resources Conference + Exp
+ o
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/imarc-2027-international-mining-and-reso
+ urces-conference-expo-sydney/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/imarc-2027-
+ international-mining-and-resources-conference-expo-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:good-food-and-wine-show-brisbane-2027-brisbane@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Good Food & Wine Show Brisbane 2027
+LOCATION:Brisbane Convention & Exhibition Centre\, Brisbane\, Australia
+URL:https://goexpoatlas.com/fairs/good-food-and-wine-show-brisbane-2027-br
+ isbane/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/good-food-an
+ d-wine-show-brisbane-2027-brisbane/
+END:VEVENT
+BEGIN:VEVENT
+UID:all-energy-australia-2027-melbourne@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:All-Energy Australia 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/all-energy-australia-2027-melbourne/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/all-energy-australia-
+ 2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:indo-pacific-2027-international-maritime-exposition-sydney@goexpoatlas
+ .com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Indo Pacific 2027 International Maritime Exposition
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/indo-pacific-2027-international-maritime
+ -exposition-sydney/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/indo-paci
+ fic-2027-international-maritime-exposition-sydney/
+END:VEVENT
+END:VCALENDAR

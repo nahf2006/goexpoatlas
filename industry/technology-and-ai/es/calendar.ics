@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in Spain — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ice-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:ICE Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/ice-barcelona-2027-barcelona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ice-barcelon
+ a-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:ise-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:ISE 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/ise-2027-barcelona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ise-2027-bar
+ celona/
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/mwc-barcelona-2027-barcelona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/mwc-barcelon
+ a-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:smart-city-expo-world-congress-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Smart City Expo World Congress 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/smart-city-expo-world-congress-2027-barc
+ elona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/smart-city-e
+ xpo-world-congress-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

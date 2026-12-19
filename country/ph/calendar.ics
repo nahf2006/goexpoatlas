@@ -1,0 +1,216 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Philippines — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wofex-drinks-bakes-2027-manila@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:WOFEX Drinks + Bakes 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/wofex-drinks-bakes-2027-manila/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wofex-drinks
+ -bakes-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:34th-ptaa-travel-tour-expo-2027-manila@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:34th PTAA Travel Tour Expo 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/34th-ptaa-travel-tour-expo-2027-manila/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/34th-ptaa-t
+ ravel-tour-expo-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:propak-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:ProPak Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/propak-philippines-2027-manila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-phil
+ ippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:philippine-international-furniture-show-pifs-2027-manila@goexpoatlas.c
+ om
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Philippine International Furniture Show (PIFS) 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/philippine-international-furniture-show-
+ pifs-2027-manila/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/philip
+ pine-international-furniture-show-pifs-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:worldbex-2027-manila@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:WORLDBEX 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/worldbex-2027-manila/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ orldbex-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:water-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Water Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/water-philippines-2027-manila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/water-phili
+ ppines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:manila-international-auto-show-2027-manila@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Manila International Auto Show 2027
+LOCATION:SMX Center for International Trade and Exhibitions (SMXCITE)\, Pa
+ say\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/manila-international-auto-show-2027-mani
+ la/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/manila-internatio
+ nal-auto-show-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:philbex-davao-2027-davao-city@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:PHILBEX Davao 2027
+LOCATION:SMX Convention Center Davao (SM Lanang)\, Davao City\, Philippine
+ s
+URL:https://goexpoatlas.com/fairs/philbex-davao-2027-davao-city/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/p
+ hilbex-davao-2027-davao-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:solar-and-storage-live-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:Solar & Storage Live Philippines 2027
+LOCATION:SMX Center for International Trade and Exhibitions (SMXCITE)\, Pa
+ say\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-philippines-2027-
+ manila/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-and-storage-liv
+ e-philippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifex-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:IFEX Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/ifex-philippines-2027-manila/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ifex-philipp
+ ines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmobeaute-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Cosmobeauté Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/cosmobeaute-philippines-2027-manila/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmobeaute
+ -philippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:philmarine-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:PHILMARINE 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/philmarine-2027-manila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/philmarine-
+ 2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:livestock-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Livestock Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/livestock-philippines-2027-manila/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/livestock-ph
+ ilippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquaculture-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Aquaculture Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/aquaculture-philippines-2027-manila/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/aquaculture-
+ philippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-and-gas-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Oil & Gas Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/oil-and-gas-philippines-2027-manila/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/oil-and-gas-philippin
+ es-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:wire-and-cable-show-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Wire & Cable Show Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/wire-and-cable-show-philippines-2027-man
+ ila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wire-and-ca
+ ble-show-philippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:wofex-manila-2027-manila@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:WOFEX Manila 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/wofex-manila-2027-manila/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wofex-manila
+ -2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:MEDICAL Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/medical-philippines-2027-manila/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medical-ph
+ ilippines-2027-manila/
+END:VEVENT
+END:VCALENDAR

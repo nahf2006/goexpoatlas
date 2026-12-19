@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in South Africa — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:meetings-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:Meetings Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/meetings-africa-2027-johannesburg/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/meetings-af
+ rica-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:africa-s-travel-indaba-2027-durban@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Africa's Travel Indaba 2027
+LOCATION:Durban International Convention Centre (Durban ICC)\, Durban\, So
+ uth Africa
+URL:https://goexpoatlas.com/fairs/africa-s-travel-indaba-2027-durban/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/africa-s-tr
+ avel-indaba-2027-durban/
+END:VEVENT
+BEGIN:VEVENT
+UID:wtm-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:WTM Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/wtm-africa-2027-cape-town/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/wtm-africa-
+ 2027-cape-town/
+END:VEVENT
+END:VCALENDAR

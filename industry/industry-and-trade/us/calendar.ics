@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nrf-2027-retail-s-big-show-new-york@goexpoatlas.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/nrf-2027-retail-s-big-show-new-york/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nrf-2027-re
+ tail-s-big-show-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:ahr-expo-2027-chicago@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:AHR Expo 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/ahr-expo-2027-chicago/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ahr-expo-20
+ 27-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:promat-2027-chicago@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:ProMat 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/promat-2027-chicago/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/promat-2027
+ -chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:toy-fair-new-york-2027-new-york@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+SUMMARY:Toy Fair New York 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/toy-fair-new-york-2027-new-york/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/toy-fair-ne
+ w-york-2027-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:pack-expo-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270930
+SUMMARY:PACK EXPO Las Vegas 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/pack-expo-las-vegas-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pack-expo-l
+ as-vegas-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-pet-expo-2027-orlando@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Global Pet Expo 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/global-pet-expo-2027-orlando/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/global-pet-
+ expo-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:brand-licensing-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brand Licensing Expo 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/brand-licensing-expo-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/brand-licen
+ sing-expo-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:npe2027-the-plastics-show-orlando@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:NPE2027: The Plastics Show
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/npe2027-the-plastics-show-orlando/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/npe2027-the
+ -plastics-show-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:fabtech-2027-chicago@goexpoatlas.com
+DTSTAMP:20270913T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270917
+SUMMARY:FABTECH 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/fabtech-2027-chicago/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fabtech-202
+ 7-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:automate-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Automate 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/automate-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automate-20
+ 27-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:mro-americas-2027-orlando@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:MRO Americas 2027
+LOCATION:Orlando\, United States
+URL:https://goexpoatlas.com/fairs/mro-americas-2027-orlando/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mro-america
+ s-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:verticon-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:VERTICON 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/verticon-2027-anaheim/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/verticon-20
+ 27-anaheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:nbaa-bace-2027-nbaa-business-aviation-convention-and-exhibition-las-ve
+ gas@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:NBAA-BACE 2027 (NBAA Business Aviation Convention & Exhibition)
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/nbaa-bace-2027-nbaa-business-aviation-co
+ nvention-and-exhibition-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nbaa-bace-2
+ 027-nbaa-business-aviation-convention-and-exhibition-las-vegas/
+END:VEVENT
+END:VCALENDAR

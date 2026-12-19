@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Japan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:supermarket-trade-show-2027-chiba@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Supermarket Trade Show 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/supermarket-trade-show-2027-chiba/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/supermarket-
+ trade-show-2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodex-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:FOODEX JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/foodex-japan-2027-tokyo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodex-japan
+ -2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:fooma-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:FOOMA JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/fooma-japan-2027-tokyo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fooma-japan-
+ 2027-tokyo/
+END:VEVENT
+END:VCALENDAR

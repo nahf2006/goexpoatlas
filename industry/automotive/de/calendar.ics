@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Germany — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iaa-mobility-2027-munich@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:IAA MOBILITY 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/iaa-mobility-2027-munich/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/iaa-mobility-2027
+ -munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:intermot-2027-cologne@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:INTERMOT 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/intermot-2027-cologne/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/intermot-2027-col
+ ogne/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravan-salon-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270906
+SUMMARY:CARAVAN SALON 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/caravan-salon-2027-dusseldorf/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravan-salon-202
+ 7-dusseldorf/
+END:VEVENT
+END:VCALENDAR

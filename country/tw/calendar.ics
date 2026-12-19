@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Taiwan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:taipei-game-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Taipei Game Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-game-show-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/taipei-game-
+ show-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:taipei-international-book-exhibition-2027-taipei@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270222
+SUMMARY:Taipei International Book Exhibition 2027
+LOCATION:Taipei World Trade Center (TWTC) Exhibition Hall 1\, Taipei\, Tai
+ wan
+URL:https://goexpoatlas.com/fairs/taipei-international-book-exhibition-202
+ 7-taipei/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/taipei-international-b
+ ook-exhibition-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:timtos-2027-taipei@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270307
+SUMMARY:TIMTOS 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/timtos-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/timtos-2027
+ -taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:taipei-international-bakery-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Taipei International Bakery Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-international-bakery-show-2027-ta
+ ipei/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/taipei-inter
+ national-bakery-show-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:tairex-2027-taipei@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:TAIREX 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/tairex-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tairex-2027-
+ taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:taipei-cycle-2027-taipei@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:Taipei Cycle 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-cycle-2027-taipei/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/taipei-cycl
+ e-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:taipei-ampa-and-e-mobility-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:TAIPEI AMPA & E-Mobility Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-ampa-and-e-mobility-taiwan-2027-t
+ aipei/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/taipei-ampa-and-e
+ -mobility-taiwan-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:touch-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Touch Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/touch-taiwan-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/touch-taiwan
+ -2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:chan-chao-taipei-international-wine-and-spirits-festival-spring-2027-t
+ aipei@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270427
+SUMMARY:Chan Chao Taipei International Wine & Spirits Festival Spring 2027
+LOCATION:Taipei World Trade Center (TWTC) Exhibition Hall 1\, Taipei\, Tai
+ wan
+URL:https://goexpoatlas.com/fairs/chan-chao-taipei-international-wine-and-
+ spirits-festival-spring-2027-taipei/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/chan-chao-ta
+ ipei-international-wine-and-spirits-festival-spring-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlife-2027-taipei@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:ATLife 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/atlife-2027-taipei/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/atlife-202
+ 7-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:computex-2027-taipei@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:COMPUTEX 2027
+LOCATION:Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/computex-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/computex-202
+ 7-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-taipei-mega-shows-2027-taipei@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Food Taipei Mega Shows 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/food-taipei-mega-shows-2027-taipei/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-taipei-
+ mega-shows-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:chan-chao-taipei-pets-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20270702T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270706
+SUMMARY:Chan Chao Taipei Pets Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/chan-chao-taipei-pets-show-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/chan-chao-t
+ aipei-pets-show-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:bio-asia-taiwan-exhibition-2027-taipei@goexpoatlas.com
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270801
+SUMMARY:BIO Asia–Taiwan Exhibition 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/bio-asia-taiwan-exhibition-2027-taipei/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/bio-asia-t
+ aiwan-exhibition-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:automation-taipei-2027-taipei@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Automation Taipei 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/automation-taipei-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automation-
+ taipei-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:tairos-2027-taiwan-automation-intelligence-and-robot-show-taipei@goexp
+ oatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:TAIROS 2027 – Taiwan Automation Intelligence and Robot Show
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/tairos-2027-taiwan-automation-intelligen
+ ce-and-robot-show-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tairos-2027
+ -taiwan-automation-intelligence-and-robot-show-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:laser-and-photonics-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Laser & Photonics Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/laser-and-photonics-taiwan-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/laser-and-ph
+ otonics-taiwan-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:semicon-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:SEMICON Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/semicon-taiwan-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/semicon-taiw
+ an-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:tadte-2027-taipei@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:TADTE 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/tadte-2027-taipei/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/tadte-202
+ 7-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:taipei-photography-and-video-device-exhibition-2027-taipei@goexpoatlas
+ .com
+DTSTAMP:20271001T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271005
+SUMMARY:Taipei Photography & Video Device Exhibition 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-photography-and-video-device-exhi
+ bition-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/taipei-photo
+ graphy-and-video-device-exhibition-2027-taipei/
+END:VEVENT
+END:VCALENDAR

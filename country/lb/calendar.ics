@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Lebanon — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rawmec-2027-beirut@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:RAWMEC 2027
+LOCATION:Seaside Arena Beirut\, Beirut\, Lebanon
+URL:https://goexpoatlas.com/fairs/rawmec-2027-beirut/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/rawmec-2027-beirut/
+END:VEVENT
+END:VCALENDAR

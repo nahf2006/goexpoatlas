@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in India — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iijs-bharat-signature-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270112
+SUMMARY:IIJS Bharat Signature 2027
+LOCATION:Jio World Convention Centre\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/iijs-bharat-signature-2027-mumbai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/iijs-bharat-signatur
+ e-2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gartex-texprocess-india-mumbai-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Gartex Texprocess India Mumbai 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/gartex-texprocess-india-mumbai-2027-mumb
+ ai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/gartex-texprocess-in
+ dia-mumbai-2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gartex-texprocess-india-delhi-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270805T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270808
+SUMMARY:Gartex Texprocess India Delhi 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/gartex-texprocess-india-delhi-2027-new-d
+ elhi/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/gartex-texprocess-in
+ dia-delhi-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-tex-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Bharat Tex 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-tex-2027-new-delhi/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bharat-tex-2027-new-
+ delhi/
+END:VEVENT
+END:VCALENDAR

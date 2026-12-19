@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in France — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:retromobile-2027-paris@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Rétromobile 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/retromobile-2027-paris/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/retromobile-2027-
+ paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:equip-auto-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271017
+SUMMARY:EQUIP AUTO Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/equip-auto-paris-2027-paris/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/equip-auto-paris-
+ 2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:solutrans-2027-lyon@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271121
+SUMMARY:SOLUTRANS 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/solutrans-2027-lyon/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/solutrans-2027-ly
+ on/
+END:VEVENT
+END:VCALENDAR

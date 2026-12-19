@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in Russia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:inlegmash-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:INLEGMASH 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/inlegmash-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/inlegmash-2027-mosco
+ w/
+END:VEVENT
+BEGIN:VEVENT
+UID:leshow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:LeShow 2027
+LOCATION:Expocentre Fairgrounds\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/leshow-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/leshow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:cpm-collection-premiere-moscow-spring-2027-moscow@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:CPM Collection Première Moscow Spring 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cpm-collection-premiere-moscow-spring-20
+ 27-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cpm-collection-premi
+ ere-moscow-spring-2027-moscow/
+END:VEVENT
+END:VCALENDAR

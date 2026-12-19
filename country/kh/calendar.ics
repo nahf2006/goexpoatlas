@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Cambodia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lab-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:LAB Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/lab-cambodia-2027-phnom-penh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/lab-cambod
+ ia-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
+UID:phar-med-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Phar-Med Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/phar-med-cambodia-2027-phnom-penh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/phar-med-c
+ ambodia-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodex-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:FoodEx Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/foodex-cambodia-2027-phnom-penh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodex-cambo
+ dia-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
+UID:livestock-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Livestock Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/livestock-cambodia-2027-phnom-penh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/livestock-ca
+ mbodia-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
+UID:cambuild-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:CamBuild 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/cambuild-2027-phnom-penh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ ambuild-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
+UID:camfood-and-camhotel-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:CAMFOOD & CAMHOTEL 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/camfood-and-camhotel-2027-phnom-penh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/camfood-and-
+ camhotel-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Culture & Heritage exhibitions in Saudi Arabia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:merath-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Merath Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/merath-expo-2027-riyadh/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/merath-ex
+ po-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:sea-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:SEA Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/sea-expo-2027-riyadh/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/sea-expo-
+ 2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-light-and-sound-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Saudi Light & Sound Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-light-and-sound-expo-2027-riyadh/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/saudi-lig
+ ht-and-sound-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

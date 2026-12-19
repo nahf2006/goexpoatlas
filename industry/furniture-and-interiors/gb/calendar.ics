@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in United Kingdom — Expo 
+ Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:spring-fair-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270211
+SUMMARY:Spring Fair 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/spring-fair-2027-birmingham/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/spring
+ -fair-2027-birmingham/
+END:VEVENT
+BEGIN:VEVENT
+UID:ideal-home-show-2027-london@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270412
+SUMMARY:Ideal Home Show 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/ideal-home-show-2027-london/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ideal-
+ home-show-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:autumn-fair-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270905T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270909
+SUMMARY:Autumn Fair 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/autumn-fair-2027-birmingham/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/autumn
+ -fair-2027-birmingham/
+END:VEVENT
+BEGIN:VEVENT
+UID:rhs-chelsea-flower-show-2027-london@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270523
+SUMMARY:RHS Chelsea Flower Show 2027
+LOCATION:Royal Hospital Chelsea\, London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/rhs-chelsea-flower-show-2027-london/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/rhs-ch
+ elsea-flower-show-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:clerkenwell-design-week-2027-london@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Clerkenwell Design Week 2027
+LOCATION:London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/clerkenwell-design-week-2027-london/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/clerke
+ nwell-design-week-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:top-drawer-london-january-2027-london@goexpoatlas.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:Top Drawer London January 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/top-drawer-london-january-2027-london/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/top-dr
+ awer-london-january-2027-london/
+END:VEVENT
+END:VCALENDAR

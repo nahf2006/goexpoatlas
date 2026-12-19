@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in South Africa — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:africa-energy-indaba-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Africa Energy Indaba 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/africa-energy-indaba-2027-cape-town/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/africa-energy-indaba-
+ 2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:enlit-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Enlit Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/enlit-africa-2027-cape-town/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/enlit-africa-2027-cap
+ e-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:solar-and-storage-live-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Solar & Storage Live Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-africa-2027-johan
+ nesburg/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-and-storage-liv
+ e-africa-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

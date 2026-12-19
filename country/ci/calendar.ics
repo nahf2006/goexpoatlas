@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Côte d’Ivoire — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:africa-ceo-forum-2027-abidjan@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270505
+SUMMARY:Africa CEO Forum 2027
+LOCATION:Abidjan\, Côte d’Ivoire
+URL:https://goexpoatlas.com/fairs/africa-ceo-forum-2027-abidjan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/africa-ceo-
+ forum-2027-abidjan/
+END:VEVENT
+BEGIN:VEVENT
+UID:archibat-2027-abidjan@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271019
+SUMMARY:Archibat 2027
+LOCATION:Parc des Expositions d'Abidjan\, Abidjan\, Côte d’Ivoire
+URL:https://goexpoatlas.com/fairs/archibat-2027-abidjan/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ rchibat-2027-abidjan/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Books exhibitions in Türkiye — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:istanbul-book-fair-2026-istanbul@goexpoatlas.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261221
+SUMMARY:Istanbul Book Fair 2026
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-book-fair-2026-istanbul/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/istanbul-book-fair-202
+ 6-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:cukurova-book-fair-2027-adana@goexpoatlas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+SUMMARY:Çukurova Book Fair 2027
+LOCATION:Tüyap Adana International Exhibition and Congress Center\, Adana
+ \, Türkiye
+URL:https://goexpoatlas.com/fairs/cukurova-book-fair-2027-adana/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/cukurova-book-fair-202
+ 7-adana/
+END:VEVENT
+BEGIN:VEVENT
+UID:bursa-book-fair-2027-bursa@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Bursa Book Fair 2027
+LOCATION:Merinos Atatürk Culture Center\, Bursa\, Bursa\, Türkiye
+URL:https://goexpoatlas.com/fairs/bursa-book-fair-2027-bursa/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/bursa-book-fair-2027-b
+ ursa/
+END:VEVENT
+END:VCALENDAR

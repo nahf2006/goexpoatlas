@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Bosnia & Herzegovina — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:international-economy-fair-mostar-2027-mostar@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:International Economy Fair Mostar 2027
+LOCATION:Mostar Fair (Mostarski sajam)\, Rodoč\, Mostar\, Bosnia & Herzeg
+ ovina
+URL:https://goexpoatlas.com/fairs/international-economy-fair-mostar-2027-m
+ ostar/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ al-economy-fair-mostar-2027-mostar/
+END:VEVENT
+BEGIN:VEVENT
+UID:ekobis-2027-bihac@goexpoatlas.com
+DTSTAMP:20270902T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270906
+SUMMARY:EKOBIS 2027
+LOCATION:Bihać\, Bosnia & Herzegovina
+URL:https://goexpoatlas.com/fairs/ekobis-2027-bihac/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ekobis-2027-bihac/
+END:VEVENT
+BEGIN:VEVENT
+UID:zeps-2027-zenica@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:ZEPS 2027
+LOCATION:Kamberovića polje Fairground\, Zenica\, Zenica\, Bosnia & Herzeg
+ ovina
+URL:https://goexpoatlas.com/fairs/zeps-2027-zenica/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/zeps-2027-z
+ enica/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Ireland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:showcase-ireland-2027-dublin@goexpoatlas.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270120
+SUMMARY:Showcase Ireland 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/showcase-ireland-2027-dublin/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/showcase-
+ ireland-2027-dublin/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-world-show-dublin-2027-dublin@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Holiday World Show Dublin 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/holiday-world-show-dublin-2027-dublin/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/holiday-wor
+ ld-show-dublin-2027-dublin/
+END:VEVENT
+BEGIN:VEVENT
+UID:european-motor-show-2027-dublin@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:European Motor Show 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/european-motor-show-2027-dublin/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/european-motor-sh
+ ow-2027-dublin/
+END:VEVENT
+BEGIN:VEVENT
+UID:catex-2027-dublin@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:CATEX 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/catex-2027-dublin/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/catex-2027-d
+ ublin/
+END:VEVENT
+BEGIN:VEVENT
+UID:ptsb-ideal-home-show-spring-2027-dublin@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:PTSB Ideal Home Show Spring 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/ptsb-ideal-home-show-spring-2027-dublin/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ptsb-i
+ deal-home-show-spring-2027-dublin/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-ploughing-championships-2027-rathangan@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:National Ploughing Championships 2027
+LOCATION:Rathangan\, Ireland
+URL:https://goexpoatlas.com/fairs/national-ploughing-championships-2027-ra
+ thangan/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/national-plo
+ ughing-championships-2027-rathangan/
+END:VEVENT
+END:VCALENDAR

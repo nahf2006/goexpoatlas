@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in Türkiye — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:istanbul-jewelry-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:Istanbul Jewelry Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-jewelry-show-2027-istanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/istanbul-jewelry-sho
+ w-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-istanbul-yarn-fair-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:International Istanbul Yarn Fair 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/international-istanbul-yarn-fair-2027-is
+ tanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/international-istanb
+ ul-yarn-fair-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:if-wedding-fashion-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:IF Wedding Fashion İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/if-wedding-fashion-izmir-2027-izmir/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/if-wedding-fashion-i
+ zmir-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifco-istanbul-fashion-connection-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:IFCO Istanbul Fashion Connection 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ifco-istanbul-fashion-connection-2027-is
+ tanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/ifco-istanbul-fashio
+ n-connection-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:texhibition-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Texhibition Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/texhibition-istanbul-2027-istanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/texhibition-istanbul
+ -2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in United Arab Emirates — Expo 
+ Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cabsat-2027-dubai@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:CABSAT 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/cabsat-2027-dubai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cabsat-2027-
+ dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gisec-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:GISEC Global 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/gisec-global-2027-dubai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gisec-global
+ -2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Seamless Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/seamless-middle-east-2027-dubai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/seamless-mid
+ dle-east-2027-dubai/
+END:VEVENT
+END:VCALENDAR

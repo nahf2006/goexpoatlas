@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Pakistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:karachi-world-book-fair-2026-karachi@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261222
+SUMMARY:Karachi World Book Fair 2026
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/karachi-world-book-fair-2026-karachi/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/karachi-world-book-fai
+ r-2026-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:beauty-asia-2026-karachi@goexpoatlas.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:Beauty Asia 2026
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/beauty-asia-2026-karachi/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-asia
+ -2026-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:printpak-2027-karachi@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:PrintPak 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/printpak-2027-karachi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printpak-20
+ 27-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:itcn-asia-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:ITCN Asia Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/itcn-asia-lahore-2027-lahore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/itcn-asia-la
+ hore-2027-lahore/
+END:VEVENT
+BEGIN:VEVENT
+UID:build-asia-2027-karachi@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Build Asia 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/build-asia-2027-karachi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uild-asia-2027-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:pharma-asia-2027-karachi@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:Pharma Asia 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/pharma-asia-2027-karachi/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pharma-asi
+ a-2027-karachi/
+END:VEVENT
+END:VCALENDAR

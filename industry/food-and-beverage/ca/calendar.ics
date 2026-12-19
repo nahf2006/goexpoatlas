@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Canada — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rc-show-2027-mississauga@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:RC Show 2027
+LOCATION:The International Centre\, Mississauga\, Mississauga\, Canada
+URL:https://goexpoatlas.com/fairs/rc-show-2027-mississauga/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/rc-show-2027
+ -mississauga/
+END:VEVENT
+BEGIN:VEVENT
+UID:sial-canada-2027-toronto@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:SIAL Canada 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/sial-canada-2027-toronto/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sial-canada-
+ 2027-toronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:canada-s-farm-show-2027-regina@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Canada's Farm Show 2027
+LOCATION:REAL District\, Regina\, Regina\, Canada
+URL:https://goexpoatlas.com/fairs/canada-s-farm-show-2027-regina/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/canada-s-far
+ m-show-2027-regina/
+END:VEVENT
+END:VCALENDAR

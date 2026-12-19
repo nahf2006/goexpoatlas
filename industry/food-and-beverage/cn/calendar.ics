@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:biofach-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:BIOFACH China 2027
+LOCATION:Shanghai World Expo Exhibition & Convention Center\, Shanghai\, C
+ hina
+URL:https://goexpoatlas.com/fairs/biofach-china-2027-shanghai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/biofach-chin
+ a-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:sial-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:SIAL China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/sial-china-2027-shanghai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sial-china-2
+ 027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:cac-2027-china-international-agrochemical-and-crop-protection-exhibiti
+ on-shangha@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:CAC 2027 – China International Agrochemical & Crop Protection Ex
+ hibition
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/cac-2027-china-international-agrochemica
+ l-and-crop-protection-exhibition-shangha/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/cac-2027-chi
+ na-international-agrochemical-and-crop-protection-exhibition-shangha/
+END:VEVENT
+BEGIN:VEVENT
+UID:prowine-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:ProWine Shanghai 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/prowine-shanghai-2027-shanghai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prowine-shan
+ ghai-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakery-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270523
+SUMMARY:Bakery China 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/bakery-china-2027-shanghai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/bakery-china
+ -2027-shanghai/
+END:VEVENT
+END:VCALENDAR

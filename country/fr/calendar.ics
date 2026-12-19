@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in France — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:maison-and-objet-paris-january-2027-paris@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270119
+SUMMARY:MAISON&OBJET Paris January 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/maison-and-objet-paris-january-2027-pari
+ s/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/maison
+ -and-objet-paris-january-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-international-de-la-lingerie-2027-paris@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270119
+SUMMARY:Salon International de la Lingerie 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-international-de-la-lingerie-2027-
+ paris/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/salon-international-
+ de-la-lingerie-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:who-s-next-paris-january-2027-paris@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270119
+SUMMARY:Who's Next Paris January 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/who-s-next-paris-january-2027-paris/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/who-s-next-paris-jan
+ uary-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:sirha-lyon-2027-lyon@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270126
+SUMMARY:Sirha Lyon 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/sirha-lyon-2027-lyon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sirha-lyon-2
+ 027-lyon/
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-vision-paris-january-2027-paris@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Première Vision Paris January 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/premiere-vision-paris-january-2027-paris
+ /
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/premiere-vision-pari
+ s-january-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:pharmapack-europe-2027-paris@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Pharmapack Europe 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/pharmapack-europe-2027-paris/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pharmapack
+ -europe-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:retromobile-2027-paris@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Rétromobile 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/retromobile-2027-paris/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/retromobile-2027-
+ paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:wine-paris-and-vinexpo-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:Wine Paris & Vinexpo Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/wine-paris-and-vinexpo-paris-2027-paris/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wine-paris-a
+ nd-vinexpo-paris-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-international-de-l-agriculture-2027-paris@goexpoatlas.com
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270308
+SUMMARY:Salon International de l'Agriculture 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-international-de-l-agriculture-202
+ 7-paris/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/salon-intern
+ ational-de-l-agriculture-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:jec-world-2027-paris@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:JEC World 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/jec-world-2027-paris/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/jec-world-2
+ 027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-mondial-du-tourisme-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Salon Mondial du Tourisme Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-mondial-du-tourisme-paris-2027-par
+ is/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/salon-mondi
+ al-du-tourisme-paris-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:mipim-2027-cannes@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:MIPIM 2027
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+URL:https://goexpoatlas.com/fairs/mipim-2027-cannes/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ ipim-2027-cannes/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-industrie-2027-lyon@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Global Industrie 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/global-industrie-2027-lyon/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/global-indu
+ strie-2027-lyon/
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-du-livre-de-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:Festival du Livre de Paris 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/festival-du-livre-de-paris-2027-paris/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/festival-du-livre-de-p
+ aris-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:intermat-2027-paris@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270425
+SUMMARY:INTERMAT 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/intermat-2027-paris/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ ntermat-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:foire-de-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270511
+SUMMARY:Foire de Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/foire-de-paris-2027-paris/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/foire-
+ de-paris-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-air-show-2027-paris@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+SUMMARY:Paris Air Show 2027
+LOCATION:Paris Le Bourget Exhibition Centre\, Paris\, France
+URL:https://goexpoatlas.com/fairs/paris-air-show-2027-paris/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/paris-air-s
+ how-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:vivatech-2027-paris@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:VivaTech 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/vivatech-2027-paris/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/vivatech-202
+ 7-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:cannes-yachting-festival-2027-cannes@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:Cannes Yachting Festival 2027
+LOCATION:Cannes\, France
+URL:https://goexpoatlas.com/fairs/cannes-yachting-festival-2027-cannes/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/cannes-yach
+ ting-festival-2027-cannes/
+END:VEVENT
+BEGIN:VEVENT
+UID:aps-2027-paris@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:APS 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/aps-2027-paris/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/aps-2027-
+ paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:equip-auto-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271017
+SUMMARY:EQUIP AUTO Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/equip-auto-paris-2027-paris/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/equip-auto-paris-
+ 2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:pollutec-2027-lyon@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271016
+SUMMARY:Pollutec 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/pollutec-2027-lyon/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/pollutec-2027-lyon/
+END:VEVENT
+BEGIN:VEVENT
+UID:mipcom-cannes-2027-cannes@goexpoatlas.com
+DTSTAMP:20271018T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:MIPCOM Cannes 2027
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+URL:https://goexpoatlas.com/fairs/mipcom-cannes-2027-cannes/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/mipcom-ca
+ nnes-2027-cannes/
+END:VEVENT
+BEGIN:VEVENT
+UID:milipol-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:Milipol Paris 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/milipol-paris-2027-paris/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/milipol-p
+ aris-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:solutrans-2027-lyon@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271121
+SUMMARY:SOLUTRANS 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/solutrans-2027-lyon/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/solutrans-2027-ly
+ on/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-nuclear-exhibition-2027-paris@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:World Nuclear Exhibition 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/world-nuclear-exhibition-2027-paris/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-nuclear-exhibit
+ ion-2027-paris/
+END:VEVENT
+END:VCALENDAR

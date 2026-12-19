@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Germany — Expo At
+ las
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bau-2027-munich@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:BAU 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/bau-2027-munich/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ au-2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:ish-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:ISH 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/ish-2027-frankfurt/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ sh-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-real-2027-munich@goexpoatlas.com
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271007
+SUMMARY:EXPO REAL 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/expo-real-2027-munich/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xpo-real-2027-munich/
+END:VEVENT
+END:VCALENDAR

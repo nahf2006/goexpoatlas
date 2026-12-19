@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Uganda — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:african-fine-coffees-conference-and-exhibition-2027-kampala@goexpoatla
+ s.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:African Fine Coffees Conference & Exhibition 2027
+LOCATION:Speke Resort Munyonyo\, Kampala\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/african-fine-coffees-conference-and-exhi
+ bition-2027-kampala/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/african-fine
+ -coffees-conference-and-exhibition-2027-kampala/
+END:VEVENT
+BEGIN:VEVENT
+UID:uganda-pharma-and-healthcare-2027-kampala@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Uganda Pharma & Healthcare 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/uganda-pharma-and-healthcare-2027-kampal
+ a/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/uganda-pha
+ rma-and-healthcare-2027-kampala/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodpack-east-africa-2027-kampala@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Foodpack East Africa 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/foodpack-east-africa-2027-kampala/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodpack-eas
+ t-africa-2027-kampala/
+END:VEVENT
+BEGIN:VEVENT
+UID:uganda-buildcon-international-expo-2027-kampala@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270807
+SUMMARY:Uganda Buildcon International Expo 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/uganda-buildcon-international-expo-2027-
+ kampala/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/u
+ ganda-buildcon-international-expo-2027-kampala/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:polagra-premiery-2027-poznan@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:POLAGRA PREMIERY 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/polagra-premiery-2027-poznan/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/polagra-prem
+ iery-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-food-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Warsaw Food Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-food-expo-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/warsaw-food-
+ expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:agrotech-2027-kielce@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:AGROTECH 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/agrotech-2027-kielce/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrotech-202
+ 7-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:tsw-2027-kielce@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270116
+SUMMARY:TSW 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/tsw-2027-kielce/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tsw-2027-kie
+ lce/
+END:VEVENT
+END:VCALENDAR

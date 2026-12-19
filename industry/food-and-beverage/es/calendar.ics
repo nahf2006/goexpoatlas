@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Spain — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:seafood-expo-global-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Seafood Expo Global 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/seafood-expo-global-2027-barcelona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/seafood-expo
+ -global-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitafoods-europe-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Vitafoods Europe 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/vitafoods-europe-2027-barcelona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vitafoods-eu
+ rope-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:madrid-fusion-2027-madrid@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:Madrid Fusión 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/madrid-fusion-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/madrid-fusio
+ n-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:fruit-attraction-2027-madrid@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Fruit Attraction 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/fruit-attraction-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fruit-attrac
+ tion-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-gourmets-2027-madrid@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Salón Gourmets 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/salon-gourmets-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/salon-gourme
+ ts-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:anuga-select-iberica-2027-madrid@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Anuga Select Ibérica 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/anuga-select-iberica-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-select
+ -iberica-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-wine-week-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Barcelona Wine Week 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-wine-week-2027-barcelona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/barcelona-wi
+ ne-week-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

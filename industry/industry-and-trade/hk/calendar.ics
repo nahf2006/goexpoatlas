@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Hong Kong SAR China — Expo 
+ Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hktdc-hong-kong-toys-and-games-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:HKTDC Hong Kong Toys & Games Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-toys-and-games-fair-2027
+ -hong-kong/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
+ kong-toys-and-games-fair-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-gifts-and-premium-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:HKTDC Hong Kong Gifts & Premium Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-gifts-and-premium-fair-2
+ 027-hong-kong/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
+ kong-gifts-and-premium-fair-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-baby-products-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:HKTDC Hong Kong Baby Products Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-baby-products-fair-2027-
+ hong-kong/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
+ kong-baby-products-fair-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-international-stationery-and-school-supplies-fair-2027-hong-
+ kong@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:Hong Kong International Stationery & School Supplies Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hong-kong-international-stationery-and-s
+ chool-supplies-fair-2027-hong-kong/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hong-kong-i
+ nternational-stationery-and-school-supplies-fair-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-printing-and-packaging-fair-2027-hong-ko
+ ng@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:HKTDC Hong Kong International Printing & Packaging Fair 2027
+LOCATION:AsiaWorld-Expo\, Hong Kong\, Hong Kong SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-printing-a
+ nd-packaging-fair-2027-hong-kong/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
+ kong-international-printing-and-packaging-fair-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

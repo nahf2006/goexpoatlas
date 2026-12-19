@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Bahrain — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-autumn-fair-2027-manama@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Autumn Fair 2027
+LOCATION:Exhibition World Bahrain\, Sakhir\, Manama\, Bahrain
+URL:https://goexpoatlas.com/fairs/the-autumn-fair-2027-manama/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/the-autumn-
+ fair-2027-manama/
+END:VEVENT
+BEGIN:VEVENT
+UID:bahrain-international-garden-show-2027-manama@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270329
+SUMMARY:Bahrain International Garden Show 2027
+LOCATION:Exhibition World Bahrain\, Sakhir\, Manama\, Bahrain
+URL:https://goexpoatlas.com/fairs/bahrain-international-garden-show-2027-m
+ anama/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/bahrain-inte
+ rnational-garden-show-2027-manama/
+END:VEVENT
+BEGIN:VEVENT
+UID:meos-geo-2027-manama@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:MEOS GEO 2027
+LOCATION:Exhibition World Bahrain\, Sakhir\, Manama\, Bahrain
+URL:https://goexpoatlas.com/fairs/meos-geo-2027-manama/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/meos-geo-2027-manama/
+END:VEVENT
+END:VCALENDAR

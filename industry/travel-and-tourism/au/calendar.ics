@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Australia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:australasian-gaming-expo-age-2027-sydney@goexpoatlas.com
+DTSTAMP:20270810T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270813
+SUMMARY:Australasian Gaming Expo (AGE) 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/australasian-gaming-expo-age-2027-sydney
+ /
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/australasia
+ n-gaming-expo-age-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:novacancy-2027-sydney@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270917
+SUMMARY:NoVacancy 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/novacancy-2027-sydney/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/novacancy-2
+ 027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:aime-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:AIME 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/aime-2027-melbourne/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/aime-2027-m
+ elbourne/
+END:VEVENT
+END:VCALENDAR

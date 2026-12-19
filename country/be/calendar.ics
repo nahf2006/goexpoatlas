@@ -1,0 +1,176 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Belgium — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brussels-motor-show-2027-brussels@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270118
+SUMMARY:Brussels Motor Show 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/brussels-motor-show-2027-brussels/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/brussels-motor-sh
+ ow-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:agriflanders-2027-ghent@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Agriflanders 2027
+LOCATION:Flanders Expo\, Ghent\, Belgium
+URL:https://goexpoatlas.com/fairs/agriflanders-2027-ghent/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agriflanders
+ -2027-ghent/
+END:VEVENT
+BEGIN:VEVENT
+UID:bilt-antwerpen-2027-antwerp@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:BILT Antwerpen 2027
+LOCATION:Antwerp Expo\, Antwerp\, Belgium
+URL:https://goexpoatlas.com/fairs/bilt-antwerpen-2027-antwerp/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ilt-antwerpen-2027-antwerp/
+END:VEVENT
+BEGIN:VEVENT
+UID:velofollies-2027-kortrijk@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Velofollies 2027
+LOCATION:Kortrijk Xpo\, Kortrijk\, Belgium
+URL:https://goexpoatlas.com/fairs/velofollies-2027-kortrijk/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/velofollies
+ -2027-kortrijk/
+END:VEVENT
+BEGIN:VEVENT
+UID:brafa-art-fair-2027-brussels@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270201
+SUMMARY:BRAFA Art Fair 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/brafa-art-fair-2027-brussels/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/brafa-art
+ -fair-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:batibouw-2027-brussels@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270222
+SUMMARY:Batibouw 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/batibouw-2027-brussels/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ atibouw-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:foire-du-livre-de-bruxelles-2027-brussels@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Foire du Livre de Bruxelles 2027
+LOCATION:Tour & Taxis\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/foire-du-livre-de-bruxelles-2027-brussel
+ s/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/foire-du-livre-de-brux
+ elles-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:machineering-2027-brussels@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Machineering 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/machineering-2027-brussels/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/machineerin
+ g-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:art-brussels-2027-brussels@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Art Brussels 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/art-brussels-2027-brussels/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-bruss
+ els-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:transformit-europe-2027-brussels@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:TransformIT Europe 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/transformit-europe-2027-brussels/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/transformit-
+ europe-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:cybersec-europe-2027-brussels@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Cybersec Europe 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/cybersec-europe-2027-brussels/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cybersec-eur
+ ope-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:textiles-recycling-expo-2027-brussels@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Textiles Recycling Expo 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/textiles-recycling-expo-2027-brussels/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textiles-recycling-e
+ xpo-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:estetika-2027-brussels@goexpoatlas.com
+DTSTAMP:20270925T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270928
+SUMMARY:Estetika 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/estetika-2027-brussels/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/estetika-20
+ 27-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:antwerpxl-2027-antwerp@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:AntwerpXL 2027
+LOCATION:Antwerp Expo\, Antwerp\, Belgium
+URL:https://goexpoatlas.com/fairs/antwerpxl-2027-antwerp/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/antwerpxl-2
+ 027-antwerp/
+END:VEVENT
+BEGIN:VEVENT
+UID:agribex-2027-brussels@goexpoatlas.com
+DTSTAMP:20271208T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271213
+SUMMARY:Agribex 2027
+LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
+URL:https://goexpoatlas.com/fairs/agribex-2027-brussels/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agribex-2027
+ -brussels/
+END:VEVENT
+END:VCALENDAR

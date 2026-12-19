@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Iran — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iran-telecom-2027-tehran@goexpoatlas.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270109
+SUMMARY:Iran Telecom 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-telecom-2027-tehran/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/iran-telecom
+ -2027-tehran/
+END:VEVENT
+BEGIN:VEVENT
+UID:iran-cerafair-2027-tehran@goexpoatlas.com
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270109
+SUMMARY:Iran Cerafair 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-cerafair-2027-tehran/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ ran-cerafair-2027-tehran/
+END:VEVENT
+BEGIN:VEVENT
+UID:tehran-international-tourism-exhibition-2027-tehran@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Tehran International Tourism Exhibition 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/tehran-international-tourism-exhibition-
+ 2027-tehran/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tehran-inte
+ rnational-tourism-exhibition-2027-tehran/
+END:VEVENT
+BEGIN:VEVENT
+UID:iran-agrofood-2027-tehran@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Iran Agrofood 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-agrofood-2027-tehran/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/iran-agrofoo
+ d-2027-tehran/
+END:VEVENT
+END:VCALENDAR

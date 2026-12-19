@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Spain — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:advanced-factories-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Advanced Factories 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/advanced-factories-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/advanced-fa
+ ctories-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:rail-live-2027-madrid@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:RAIL Live 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/rail-live-2027-madrid/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/rail-live-2
+ 027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:hispack-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:Hispack 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/hispack-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hispack-202
+ 7-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:graphispag-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:Graphispag 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/graphispag-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/graphispag-
+ 2027-barcelona/
+END:VEVENT
+END:VCALENDAR

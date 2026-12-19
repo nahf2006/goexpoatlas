@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Italy — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vinitaly-2027-verona@goexpoatlas.com
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270415
+SUMMARY:Vinitaly 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/vinitaly-2027-verona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vinitaly-202
+ 7-verona/
+END:VEVENT
+BEGIN:VEVENT
+UID:marca-by-bolognafiere-2027-bologna@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270115
+SUMMARY:Marca by BolognaFiere 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/marca-by-bolognafiere-2027-bologna/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/marca-by-bol
+ ognafiere-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigep-world-2027-rimini@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270128
+SUMMARY:Sigep World 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/sigep-world-2027-rimini/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sigep-world-
+ 2027-rimini/
+END:VEVENT
+END:VCALENDAR

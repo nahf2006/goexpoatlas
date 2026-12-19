@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Norway — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aqua-nor-2027-trondheim@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Aqua Nor 2027
+LOCATION:Trondheim Spektrum\, Trondheim\, Norway
+URL:https://goexpoatlas.com/fairs/aqua-nor-2027-trondheim/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/aqua-nor-202
+ 7-trondheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:umami-arena-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:UMAMI Arena 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/umami-arena-2027-lillestr-m/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/umami-arena-
+ 2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroteknikk-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:Agroteknikk 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/agroteknikk-2027-lillestr-m/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroteknikk-
+ 2027-lillestr-m/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Mongolia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:beauty-expo-2027-ulaanbaatar@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Beauty Expo 2027
+LOCATION:Buyant Ukhaa Sport Palace\, Ulaanbaatar\, Mongolia
+URL:https://goexpoatlas.com/fairs/beauty-expo-2027-ulaanbaatar/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-expo
+ -2027-ulaanbaatar/
+END:VEVENT
+BEGIN:VEVENT
+UID:barilga-expo-2027-ulaanbaatar@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Barilga Expo 2027
+LOCATION:Buyant Ukhaa Sport Palace\, Ulaanbaatar\, Mongolia
+URL:https://goexpoatlas.com/fairs/barilga-expo-2027-ulaanbaatar/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ arilga-expo-2027-ulaanbaatar/
+END:VEVENT
+BEGIN:VEVENT
+UID:mongolia-mining-2027-ulaanbaatar@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Mongolia Mining 2027
+LOCATION:Buyant Ukhaa Sport Palace\, Ulaanbaatar\, Mongolia
+URL:https://goexpoatlas.com/fairs/mongolia-mining-2027-ulaanbaatar/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mongolia-mi
+ ning-2027-ulaanbaatar/
+END:VEVENT
+END:VCALENDAR

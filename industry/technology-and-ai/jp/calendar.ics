@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in Japan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nepcon-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:NEPCON JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/nepcon-japan-2027-tokyo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/nepcon-japan
+ -2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-game-show-2027-chiba@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270921
+SUMMARY:TOKYO GAME SHOW 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-game-show-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tokyo-game-s
+ how-2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-it-week-spring-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Japan IT Week Spring 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-it-week-spring-2027-tokyo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/japan-it-wee
+ k-spring-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:interop-tokyo-2027-chiba@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Interop Tokyo 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/interop-tokyo-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/interop-toky
+ o-2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:ceatec-2027-chiba@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:CEATEC 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/ceatec-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ceatec-2027-
+ chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:retailtech-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:RETAILTECH JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/retailtech-japan-2027-tokyo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/retailtech-j
+ apan-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-drone-2027-chiba@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Japan Drone 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/japan-drone-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/japan-drone-
+ 2027-chiba/
+END:VEVENT
+END:VCALENDAR

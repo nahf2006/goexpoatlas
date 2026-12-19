@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Saudi Arabia — Expo At
+ las
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:orgatec-workspace-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270911T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:ORGATEC WORKSPACE Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/orgatec-workspace-saudi-arabia-2027-riya
+ dh/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/orgate
+ c-workspace-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:gifts-and-homeware-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270913T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Gifts & Homeware Expo Saudi Arabia 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/gifts-and-homeware-expo-saudi-arabia-202
+ 7-riyadh/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/gifts-
+ and-homeware-expo-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-wood-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270913T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Saudi Wood Expo 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-wood-expo-2027-riyadh/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/saudi-
+ wood-expo-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:index-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270911T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:INDEX Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/index-saudi-arabia-2027-riyadh/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/index-
+ saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-woodshow-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:Saudi WoodShow 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-woodshow-2027-riyadh/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/saudi-
+ woodshow-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

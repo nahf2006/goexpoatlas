@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Brazil — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agrishow-2027-ribeirao-preto@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:Agrishow 2027
+LOCATION:Ribeirão Preto\, Brazil
+URL:https://goexpoatlas.com/fairs/agrishow-2027-ribeirao-preto/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrishow-202
+ 7-ribeirao-preto/
+END:VEVENT
+BEGIN:VEVENT
+UID:fispal-food-service-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:Fispal Food Service 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fispal-food-service-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fispal-food-
+ service-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:apas-show-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:APAS Show 2027
+LOCATION:São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/apas-show-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/apas-show-20
+ 27-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:expointer-2027-esteio@goexpoatlas.com
+DTSTAMP:20270828T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270906
+SUMMARY:Expointer 2027
+LOCATION:Esteio\, Brazil
+URL:https://goexpoatlas.com/fairs/expointer-2027-esteio/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expointer-20
+ 27-esteio/
+END:VEVENT
+BEGIN:VEVENT
+UID:fispal-tecnologia-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:Fispal Tecnologia 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fispal-tecnologia-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fispal-tecno
+ logia-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:show-rural-coopavel-2027-cascavel@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Show Rural Coopavel 2027
+LOCATION:Cascavel\, Brazil
+URL:https://goexpoatlas.com/fairs/show-rural-coopavel-2027-cascavel/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/show-rural-c
+ oopavel-2027-cascavel/
+END:VEVENT
+BEGIN:VEVENT
+UID:fruit-attraction-sao-paulo-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Fruit Attraction São Paulo 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fruit-attraction-sao-paulo-2027-sao-paul
+ o/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fruit-attrac
+ tion-sao-paulo-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:expodireto-cotrijal-2027-nao-me-toque@goexpoatlas.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:Expodireto Cotrijal 2027
+LOCATION:Não-Me-Toque\, Brazil
+URL:https://goexpoatlas.com/fairs/expodireto-cotrijal-2027-nao-me-toque/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expodireto-c
+ otrijal-2027-nao-me-toque/
+END:VEVENT
+BEGIN:VEVENT
+UID:tecnoshow-comigo-2027-rio-verde@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tecnoshow Comigo 2027
+LOCATION:Rio Verde\, Brazil
+URL:https://goexpoatlas.com/fairs/tecnoshow-comigo-2027-rio-verde/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tecnoshow-co
+ migo-2027-rio-verde/
+END:VEVENT
+BEGIN:VEVENT
+UID:bahia-farm-show-2027-luis-eduardo-magalhaes@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270613
+SUMMARY:Bahia Farm Show 2027
+LOCATION:Luís Eduardo Magalhães\, Brazil
+URL:https://goexpoatlas.com/fairs/bahia-farm-show-2027-luis-eduardo-magalh
+ aes/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/bahia-farm-s
+ how-2027-luis-eduardo-magalhaes/
+END:VEVENT
+END:VCALENDAR

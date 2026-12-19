@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Brazil — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:intersolar-south-america-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Intersolar South America 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/intersolar-south-america-2027-sao-paulo/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/intersolar-south-amer
+ ica-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:fenasucro-and-agrocana-2027-sertaozinho@goexpoatlas.com
+DTSTAMP:20270810T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270814
+SUMMARY:Fenasucro & Agrocana 2027
+LOCATION:Centro de Eventos Zanini\, Sertãozinho\, Sertãozinho\, Brazil
+URL:https://goexpoatlas.com/fairs/fenasucro-and-agrocana-2027-sertaozinho/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/fenasucro-and-agrocan
+ a-2027-sertaozinho/
+END:VEVENT
+BEGIN:VEVENT
+UID:fiee-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:FIEE 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in France — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:salon-international-de-la-lingerie-2027-paris@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270119
+SUMMARY:Salon International de la Lingerie 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-international-de-la-lingerie-2027-
+ paris/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/salon-international-
+ de-la-lingerie-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-vision-paris-january-2027-paris@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Première Vision Paris January 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/premiere-vision-paris-january-2027-paris
+ /
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/premiere-vision-pari
+ s-january-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:who-s-next-paris-january-2027-paris@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270119
+SUMMARY:Who's Next Paris January 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/who-s-next-paris-january-2027-paris/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/who-s-next-paris-jan
+ uary-2027-paris/
+END:VEVENT
+END:VCALENDAR

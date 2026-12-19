@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cioe-2027-china-international-optoelectronic-exposition-shenzhen@goexp
+ oatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:CIOE 2027 – China International Optoelectronic Exposition
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/cioe-2027-china-international-optoelectr
+ onic-exposition-shenzhen/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cioe-2027-ch
+ ina-international-optoelectronic-exposition-shenzhen/
+END:VEVENT
+BEGIN:VEVENT
+UID:laser-world-of-photonics-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:LASER World of PHOTONICS CHINA 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/laser-world-of-photonics-china-2027-shan
+ ghai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/laser-world-
+ of-photonics-china-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:electronica-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:electronica China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/electronica-china-2027-shanghai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/electronica-
+ china-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:prolight-sound-guangzhou-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Prolight + Sound Guangzhou 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/prolight-sound-guangzhou-2027-guangzhou/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/prolight-sou
+ nd-guangzhou-2027-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:awe-2027-appliance-and-electronics-world-expo-shanghai@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:AWE 2027 – Appliance & Electronics World Expo
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/awe-2027-appliance-and-electronics-world
+ -expo-shanghai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/awe-2027-app
+ liance-and-electronics-world-expo-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:infocomm-china-2027-beijing@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:InfoComm China 2027
+LOCATION:China National Convention Center (CNCC)\, Beijing\, Beijing\, Chi
+ na
+URL:https://goexpoatlas.com/fairs/infocomm-china-2027-beijing/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/infocomm-chi
+ na-2027-beijing/
+END:VEVENT
+END:VCALENDAR

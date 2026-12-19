@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Argentina — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expoagro-2027-san-nicolas-de-los-arroyos@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:Expoagro 2027
+LOCATION:Predio Ferial y Autódromo de San Nicolás\, San Nicolás de los 
+ Arroyos\, Argentina
+URL:https://goexpoatlas.com/fairs/expoagro-2027-san-nicolas-de-los-arroyos
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expoagro-202
+ 7-san-nicolas-de-los-arroyos/
+END:VEVENT
+BEGIN:VEVENT
+UID:emitex-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Emitex 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/emitex-2027-buenos-aires/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/emitex-2027-buenos-a
+ ires/
+END:VEVENT
+BEGIN:VEVENT
+UID:feria-internacional-del-libro-de-buenos-aires-2027-buenos-aires@goexpo
+ atlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270511
+SUMMARY:Feria Internacional del Libro de Buenos Aires 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/feria-internacional-del-libro-de-buenos-
+ aires-2027-buenos-aires/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/feria-internacional-de
+ l-libro-de-buenos-aires-2027-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:arminera-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Arminera 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/arminera-2027-buenos-aires/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/arminera-20
+ 27-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroactiva-2027-armstrong@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:Agroactiva 2027
+LOCATION:Armstrong\, Argentina
+URL:https://goexpoatlas.com/fairs/agroactiva-2027-armstrong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroactiva-2
+ 027-armstrong/
+END:VEVENT
+BEGIN:VEVENT
+UID:caminos-y-sabores-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270708T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:Caminos y Sabores 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/caminos-y-sabores-2027-buenos-aires/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/caminos-y-sa
+ bores-2027-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:hotelga-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Hotelga 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/hotelga-2027-buenos-aires/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hotelga-202
+ 7-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:argentina-oil-and-gas-expo-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:Argentina Oil & Gas Expo 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/argentina-oil-and-gas-expo-2027-buenos-a
+ ires/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/argentina-oil-and-gas
+ -expo-2027-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:biel-light-building-buenos-aires-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:BIEL Light + Building Buenos Aires 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/biel-light-building-buenos-aires-2027-bu
+ enos-aires/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ iel-light-building-buenos-aires-2027-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:expoferretera-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:ExpoFerretera 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/expoferretera-2027-buenos-aires/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xpoferretera-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

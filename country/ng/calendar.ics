@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Nigeria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:saipec-2027-sub-saharan-africa-international-petroleum-exhibition-and-
+ conference@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:SAIPEC 2027 – Sub-Saharan Africa International Petroleum Exhibit
+ ion & Conference
+LOCATION:Eko Convention Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/saipec-2027-sub-saharan-africa-internati
+ onal-petroleum-exhibition-and-conference/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/saipec-2027-sub-sahar
+ an-africa-international-petroleum-exhibition-and-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:nigeria-agrofood-2027-lagos@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Nigeria Agrofood 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-agrofood-2027-lagos/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/nigeria-agro
+ food-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:west-africa-warehousing-and-logistics-expo-2027-lagos@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:West Africa Warehousing & Logistics Expo 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/west-africa-warehousing-and-logistics-ex
+ po-2027-lagos/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/west-africa
+ -warehousing-and-logistics-expo-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:west-africa-automotive-show-waas-2027-lagos@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:West Africa Automotive Show (WAAS) 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/west-africa-automotive-show-waas-2027-la
+ gos/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/west-africa-autom
+ otive-show-waas-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:whx-lagos-2027-lagos@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:WHX Lagos 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/whx-lagos-2027-lagos/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-lagos-
+ 2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-and-beverage-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Food & Beverage West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/food-and-beverage-west-africa-2027-lagos
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-bev
+ erage-west-africa-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:nog-energy-week-2027-abuja@goexpoatlas.com
+DTSTAMP:20270629T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:NOG Energy Week 2027
+LOCATION:Bola Ahmed Tinubu International Conference Centre\, Abuja\, Abuja
+ \, Nigeria
+URL:https://goexpoatlas.com/fairs/nog-energy-week-2027-abuja/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/nog-energy-week-2027-
+ abuja/
+END:VEVENT
+BEGIN:VEVENT
+UID:propak-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Propak West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/propak-west-africa-2027-lagos/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-west
+ -africa-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-big-5-construct-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:The Big 5 Construct Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/the-big-5-construct-nigeria-2027-lagos/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
+ he-big-5-construct-nigeria-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:intra-african-trade-fair-2027-iatf2027-lagos@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271112
+SUMMARY:Intra-African Trade Fair 2027 (IATF2027)
+LOCATION:Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/intra-african-trade-fair-2027-iatf2027-l
+ agos/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/intra-afric
+ an-trade-fair-2027-iatf2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:beauty-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Beauty West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/beauty-west-africa-2027-lagos/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-west
+ -africa-2027-lagos/
+END:VEVENT
+END:VCALENDAR

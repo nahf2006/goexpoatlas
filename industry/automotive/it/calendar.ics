@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Italy — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:autopromotec-2027-bologna@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:Autopromotec 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/autopromotec-2027-bologna/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/autopromotec-2027
+ -bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:eicma-2027-milan@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271115
+SUMMARY:EICMA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/eicma-2027-milan/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/eicma-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:motor-bike-expo-2027-verona@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Motor Bike Expo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/motor-bike-expo-2027-verona/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motor-bike-expo-2
+ 027-verona/
+END:VEVENT
+END:VCALENDAR

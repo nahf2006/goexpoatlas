@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Portugal — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:world-of-coffee-lisbon-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270617T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270620
+SUMMARY:World of Coffee Lisbon 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/world-of-coffee-lisbon-2027-lisbon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
+ fee-lisbon-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:lisbon-food-affair-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:Lisbon Food Affair 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/lisbon-food-affair-2027-lisbon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/lisbon-food-
+ affair-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:sagalexpo-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Sagalexpo 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/sagalexpo-2027-lisbon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sagalexpo-20
+ 27-lisbon/
+END:VEVENT
+END:VCALENDAR

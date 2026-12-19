@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Security & Defence exhibitions in Germany — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:a-a-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:A+A 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/a-a-2027-dusseldorf/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/a-a-2027-
+ dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:enforce-tac-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Enforce Tac 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/enforce-tac-2027-nuremberg/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/enforce-t
+ ac-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:it-sa-expo-and-congress-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:it-sa Expo&Congress 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/it-sa-expo-and-congress-2027-nuremberg/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/it-sa-exp
+ o-and-congress-2027-nuremberg/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Serbia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agro-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:Agro Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/agro-belgrade-2027-belgrade/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agro-belgrad
+ e-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:18th-national-beekeeping-fair-drzavni-pcelarski-sajam-2027-belgrade@go
+ expoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:18th National Beekeeping Fair (Državni pčelarski sajam) 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/18th-national-beekeeping-fair-drzavni-pc
+ elarski-sajam-2027-belgrade/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/18th-nationa
+ l-beekeeping-fair-drzavni-pcelarski-sajam-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:tourism-fair-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Tourism Fair Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/tourism-fair-belgrade-2027-belgrade/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tourism-fai
+ r-belgrade-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:belgrade-international-motor-show-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270324
+SUMMARY:Belgrade International Motor Show 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/belgrade-international-motor-show-2027-b
+ elgrade/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/belgrade-internat
+ ional-motor-show-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:seebbe-building-trade-fair-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:SEEBBE Building Trade Fair 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/seebbe-building-trade-fair-2027-belgrade
+ /
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ eebbe-building-trade-fair-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-fair-of-technics-and-technical-achievements-2027-belgrad
+ e@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:International Fair of Technics and Technical Achievements 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/international-fair-of-technics-and-techn
+ ical-achievements-2027-belgrade/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ al-fair-of-technics-and-technical-achievements-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-2027-belgrade-play-for-humanity-sport-and-music-for-all-belgrade@
+ goexpoatlas.com
+DTSTAMP:20270515T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270816
+SUMMARY:Expo 2027 Belgrade – Play for Humanity: Sport and Music for All
+LOCATION:Expo 2027 Site\, Surčin\, Belgrade\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/expo-2027-belgrade-play-for-humanity-spo
+ rt-and-music-for-all-belgrade/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/expo-2027
+ -belgrade-play-for-humanity-sport-and-music-for-all-belgrade/
+END:VEVENT
+END:VCALENDAR

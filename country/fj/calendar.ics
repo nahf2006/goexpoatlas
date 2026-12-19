@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Fiji — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:south-pacific-tourism-exchange-2027-nadi@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:South Pacific Tourism Exchange 2027
+LOCATION:Crowne Plaza Fiji Nadi Bay Resort & Spa\, Nadi\, Fiji
+URL:https://goexpoatlas.com/fairs/south-pacific-tourism-exchange-2027-nadi
+ /
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/south-pacif
+ ic-tourism-exchange-2027-nadi/
+END:VEVENT
+BEGIN:VEVENT
+UID:fiji-tourism-exchange-2027-nadi@goexpoatlas.com
+DTSTAMP:20270507T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270509
+SUMMARY:Fiji Tourism Exchange 2027
+LOCATION:Nadi\, Fiji
+URL:https://goexpoatlas.com/fairs/fiji-tourism-exchange-2027-nadi/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fiji-touris
+ m-exchange-2027-nadi/
+END:VEVENT
+END:VCALENDAR

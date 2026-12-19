@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Japan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:manufacturing-world-nagoya-2027-nagoya@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Manufacturing World Nagoya 2027
+LOCATION:Port Messe Nagoya\, Nagoya\, Japan
+URL:https://goexpoatlas.com/fairs/manufacturing-world-nagoya-2027-nagoya/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/manufacturi
+ ng-world-nagoya-2027-nagoya/
+END:VEVENT
+BEGIN:VEVENT
+UID:factory-innovation-week-osaka-2027-osaka@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Factory Innovation Week Osaka 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/factory-innovation-week-osaka-2027-osaka
+ /
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/factory-inn
+ ovation-week-osaka-2027-osaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-robot-exhibition-irex-2027-tokyo@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:International Robot Exhibition (iREX) 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/international-robot-exhibition-irex-2027
+ -tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ al-robot-exhibition-irex-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:interpets-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Interpets Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interpets-tokyo-2027-tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/interpets-t
+ okyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-int-l-franchise-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:JAPAN Int'l FRANCHISE SHOW 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-int-l-franchise-show-2027-tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/japan-int-l
+ -franchise-show-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:techno-frontier-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:TECHNO-FRONTIER 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/techno-frontier-2027-tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/techno-fron
+ tier-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

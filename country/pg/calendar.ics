@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Papua New Guinea — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:png-expo-2027-port-moresby@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:PNG Expo 2027
+LOCATION:Sheraton Port Moresby Stanley Hotel & Suites\, Port Moresby\, Pap
+ ua New Guinea
+URL:https://goexpoatlas.com/fairs/png-expo-2027-port-moresby/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/png-expo-20
+ 27-port-moresby/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Portugal — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lisbon-food-affair-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:Lisbon Food Affair 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/lisbon-food-affair-2027-lisbon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/lisbon-food-
+ affair-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:gift-paper-2027-porto@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:Gift Paper 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/gift-paper-2027-porto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/gift-paper-
+ 2027-porto/
+END:VEVENT
+BEGIN:VEVENT
+UID:portugal-print-2027-porto@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Portugal Print 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/portugal-print-2027-porto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/portugal-pr
+ int-2027-porto/
+END:VEVENT
+BEGIN:VEVENT
+UID:btl-better-tourism-lisbon-travel-market-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:BTL Better Tourism Lisbon Travel Market 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/btl-better-tourism-lisbon-travel-market-
+ 2027-lisbon/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/btl-better-
+ tourism-lisbon-travel-market-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:qualifica-2027-porto@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:Qualifica 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/qualifica-2027-porto/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/qualifica-2027-por
+ to/
+END:VEVENT
+BEGIN:VEVENT
+UID:futuralia-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:Futurália 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/futuralia-2027-lisbon/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/futuralia-2027-lis
+ bon/
+END:VEVENT
+BEGIN:VEVENT
+UID:nauticampo-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nauticampo 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/nauticampo-2027-lisbon/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/nauticampo-
+ 2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:sagalexpo-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Sagalexpo 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/sagalexpo-2027-lisbon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sagalexpo-20
+ 27-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:tektonica-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Tektónica 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/tektonica-2027-lisbon/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
+ ektonica-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:sil-salao-imobiliario-de-portugal-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:SIL Salão Imobiliário de Portugal 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/sil-salao-imobiliario-de-portugal-2027-l
+ isbon/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ il-salao-imobiliario-de-portugal-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:itf-intertex-portugal-2027-porto@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:ITF Intertex Portugal 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/itf-intertex-portugal-2027-porto/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/itf-intertex-portuga
+ l-2027-porto/
+END:VEVENT
+BEGIN:VEVENT
+UID:emaf-2027-porto@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:EMAF 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/emaf-2027-porto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/emaf-2027-p
+ orto/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-coffee-lisbon-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270617T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270620
+SUMMARY:World of Coffee Lisbon 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/world-of-coffee-lisbon-2027-lisbon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
+ fee-lisbon-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-lisboa-feira-internacional-de-artesanato-2027-lisbon@goexpoatlas.c
+ om
+DTSTAMP:20270626T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270705
+SUMMARY:FIA Lisboa Feira Internacional de Artesanato 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/fia-lisboa-feira-internacional-de-artesa
+ nato-2027-lisbon/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/fia-lisbo
+ a-feira-internacional-de-artesanato-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

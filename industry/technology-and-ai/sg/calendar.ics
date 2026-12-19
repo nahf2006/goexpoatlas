@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in Singapore — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:asia-tech-x-singapore-2027-singapore@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Asia Tech x Singapore 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/asia-tech-x-singapore-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/asia-tech-x-
+ singapore-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-fintech-festival-2027-singapore@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/singapore-fintech-festival-2027-singapor
+ e/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/singapore-fi
+ ntech-festival-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:asia-photonics-expo-ape-2027-singapore@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Asia Photonics Expo (APE) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/asia-photonics-expo-ape-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/asia-photoni
+ cs-expo-ape-2027-singapore/
+END:VEVENT
+END:VCALENDAR

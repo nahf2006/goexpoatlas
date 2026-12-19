@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in South Korea — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:koplas-2027-goyang@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:KOPLAS 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/koplas-2027-goyang/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/koplas-2027
+ -goyang/
+END:VEVENT
+BEGIN:VEVENT
+UID:smart-factory-automation-world-aw-2027-seoul@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Smart Factory + Automation World (AW) 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/smart-factory-automation-world-aw-2027-s
+ eoul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/smart-facto
+ ry-automation-world-aw-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
+UID:korea-pack-2027-goyang@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:KOREA PACK 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-pack-2027-goyang/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/korea-pack-
+ 2027-goyang/
+END:VEVENT
+BEGIN:VEVENT
+UID:korea-mat-2027-goyang@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:Korea Mat 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-mat-2027-goyang/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/korea-mat-2
+ 027-goyang/
+END:VEVENT
+BEGIN:VEVENT
+UID:butech-2027-busan@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:BUTECH 2027
+LOCATION:BEXCO Busan\, Busan\, South Korea
+URL:https://goexpoatlas.com/fairs/butech-2027-busan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/butech-2027
+ -busan/
+END:VEVENT
+BEGIN:VEVENT
+UID:kormarine-2027-busan@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:KORMARINE 2027
+LOCATION:BEXCO Busan\, Busan\, South Korea
+URL:https://goexpoatlas.com/fairs/kormarine-2027-busan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kormarine-2
+ 027-busan/
+END:VEVENT
+BEGIN:VEVENT
+UID:korea-lab-2027-goyang@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:KOREA LAB 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-lab-2027-goyang/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/korea-lab-2
+ 027-goyang/
+END:VEVENT
+END:VCALENDAR

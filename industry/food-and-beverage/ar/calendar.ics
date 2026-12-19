@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Argentina — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expoagro-2027-san-nicolas-de-los-arroyos@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:Expoagro 2027
+LOCATION:Predio Ferial y Autódromo de San Nicolás\, San Nicolás de los 
+ Arroyos\, Argentina
+URL:https://goexpoatlas.com/fairs/expoagro-2027-san-nicolas-de-los-arroyos
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expoagro-202
+ 7-san-nicolas-de-los-arroyos/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroactiva-2027-armstrong@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:Agroactiva 2027
+LOCATION:Armstrong\, Argentina
+URL:https://goexpoatlas.com/fairs/agroactiva-2027-armstrong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroactiva-2
+ 027-armstrong/
+END:VEVENT
+BEGIN:VEVENT
+UID:caminos-y-sabores-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270708T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:Caminos y Sabores 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/caminos-y-sabores-2027-buenos-aires/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/caminos-y-sa
+ bores-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

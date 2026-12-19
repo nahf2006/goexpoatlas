@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Netherlands — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:europort-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:Europort 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/europort-2027-rotterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/europort-20
+ 27-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:metstrade-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:METSTRADE 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/metstrade-2027-amsterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metstrade-2
+ 027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatech-amsterdam-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:Aquatech Amsterdam 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/aquatech-amsterdam-2027-amsterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aquatech-am
+ sterdam-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:maintenance-next-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Maintenance NEXT 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/maintenance-next-2027-rotterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/maintenance
+ -next-2027-rotterdam/
+END:VEVENT
+END:VCALENDAR

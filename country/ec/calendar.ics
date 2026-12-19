@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Ecuador — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expominas-2027-quito@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Expominas 2027
+LOCATION:Centro de Convenciones Metropolitano\, Quito\, Quito\, Ecuador
+URL:https://goexpoatlas.com/fairs/expominas-2027-quito/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expominas-2
+ 027-quito/
+END:VEVENT
+END:VCALENDAR

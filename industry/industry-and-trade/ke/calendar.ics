@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Kenya — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:propak-east-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Propak East Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/propak-east-africa-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-east
+ -africa-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:air-cargo-africa-and-transport-logistic-africa-2027-nairobi@goexpoatla
+ s.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:air cargo Africa & transport logistic Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/air-cargo-africa-and-transport-logistic-
+ africa-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/air-cargo-a
+ frica-and-transport-logistic-africa-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:minexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Minexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/minexpo-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/minexpo-ken
+ ya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:watertech-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Watertech Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/watertech-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/watertech-k
+ enya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

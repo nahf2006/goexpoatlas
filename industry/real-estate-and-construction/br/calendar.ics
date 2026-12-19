@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Brazil — Expo Atl
+ as
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:feicon-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:FEICON 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/feicon-2027-sao-paulo/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ eicon-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-revestir-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+SUMMARY:Expo Revestir 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/expo-revestir-2027-sao-paulo/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xpo-revestir-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:m-and-t-expo-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:M&T Expo 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/m-and-t-expo-2027-sao-paulo/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ -and-t-expo-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:concrete-show-south-america-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270817T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270820
+SUMMARY:Concrete Show South America 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/concrete-show-south-america-2027-sao-pau
+ lo/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ oncrete-show-south-america-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

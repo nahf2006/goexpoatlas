@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:warsaw-gift-and-deco-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Warsaw Gift & Deco 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-gift-and-deco-2027-warsaw/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/warsaw
+ -gift-and-deco-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:meble-polska-2027-poznan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:MEBLE POLSKA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/meble-polska-2027-poznan/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/meble-
+ polska-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-home-and-contract-2027-warsaw@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:Warsaw Home & Contract 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-home-and-contract-2027-warsaw/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/warsaw
+ -home-and-contract-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

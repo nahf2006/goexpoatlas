@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:itm-industry-europe-2027-poznan@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:ITM Industry Europe 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/itm-industry-europe-2027-poznan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/itm-industr
+ y-europe-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-pack-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Warsaw Pack 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-pack-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/warsaw-pack
+ -2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:plastpol-2027-kielce@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:PLASTPOL 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/plastpol-2027-kielce/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastpol-20
+ 27-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-industry-week-2027-warsaw@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Warsaw Industry Week 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-industry-week-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/warsaw-indu
+ stry-week-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltexpo-2027-gdansk@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:BALTEXPO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/baltexpo-2027-gdansk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/baltexpo-20
+ 27-gdansk/
+END:VEVENT
+BEGIN:VEVENT
+UID:stom-tool-2027-industrial-spring-kielce@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:STOM-TOOL 2027 (Industrial Spring)
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/stom-tool-2027-industrial-spring-kielce/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/stom-tool-2
+ 027-industrial-spring-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:trako-2027-gdansk@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:TRAKO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/trako-2027-gdansk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/trako-2027-
+ gdansk/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,490 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in India — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:acetech-new-delhi-2026-new-delhi@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY:ACETECH New Delhi 2026
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/acetech-new-delhi-2026-new-delhi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ cetech-new-delhi-2026-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:iijs-bharat-signature-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270112
+SUMMARY:IIJS Bharat Signature 2027
+LOCATION:Jio World Convention Centre\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/iijs-bharat-signature-2027-mumbai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/iijs-bharat-signatur
+ e-2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:indusfood-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Indusfood 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/indusfood-2027-greater-noida/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/indusfood-20
+ 27-greater-noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:vibrant-gujarat-global-trade-show-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270114
+SUMMARY:Vibrant Gujarat Global Trade Show 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/vibrant-gujarat-global-trade-show-2027-g
+ andhinagar/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/vibrant-guj
+ arat-global-trade-show-2027-gandhinagar/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-delhi-world-book-fair-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:New Delhi World Book Fair 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/new-delhi-world-book-fair-2027-new-delhi
+ /
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/new-delhi-world-book-f
+ air-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:satte-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:SATTE 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/satte-2027-new-delhi/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/satte-2027-
+ new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:imtex-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270128
+SUMMARY:IMTEX 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/imtex-2027-bengaluru/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/imtex-2027-
+ bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:plastivision-india-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plastivision India 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/plastivision-india-2027-mumbai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastivisio
+ n-india-2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-kolkata-book-fair-2027-kolkata@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270204
+SUMMARY:International Kolkata Book Fair 2027
+LOCATION:Central Park Boimela Prangan\, Salt Lake\, Kolkata\, Kolkata\, In
+ dia
+URL:https://goexpoatlas.com/fairs/international-kolkata-book-fair-2027-kol
+ kata/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/international-kolkata-
+ book-fair-2027-kolkata/
+END:VEVENT
+BEGIN:VEVENT
+UID:acetech-hyderabad-2027-hyderabad@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ACETECH Hyderabad 2027
+LOCATION:HITEX Exhibition Centre\, Hyderabad\, Hyderabad\, India
+URL:https://goexpoatlas.com/fairs/acetech-hyderabad-2027-hyderabad/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ cetech-hyderabad-2027-hyderabad/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-energy-week-2027-kolkata@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:India Energy Week 2027
+LOCATION:New Town Convention Centre\, Kolkata\, Kolkata\, India
+URL:https://goexpoatlas.com/fairs/india-energy-week-2027-kolkata/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/india-energy-week-202
+ 7-kolkata/
+END:VEVENT
+BEGIN:VEVENT
+UID:printpack-india-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270204
+SUMMARY:PRINTPACK INDIA 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/printpack-india-2027-greater-noida/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printpack-i
+ ndia-2027-greater-noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:otm-mumbai-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:OTM Mumbai 2027
+LOCATION:Jio World Convention Centre\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/otm-mumbai-2027-mumbai/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/otm-mumbai-
+ 2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-mobility-global-expo-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270210
+SUMMARY:Bharat Mobility Global Expo 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-mobility-global-expo-2027-new-del
+ hi/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/bharat-mobility-g
+ lobal-expo-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-art-fair-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:India Art Fair 2027
+LOCATION:NSIC Exhibition Grounds\, Okhla\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/india-art-fair-2027-new-delhi/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/india-art
+ -fair-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:kisan-hyderabad-2027-hyderabad@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:KISAN Hyderabad 2027
+LOCATION:HITEX Exhibition Centre\, Hyderabad\, Hyderabad\, India
+URL:https://goexpoatlas.com/fairs/kisan-hyderabad-2027-hyderabad/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/kisan-hydera
+ bad-2027-hyderabad/
+END:VEVENT
+BEGIN:VEVENT
+UID:aero-india-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Aero India 2027
+LOCATION:Air Force Station Yelahanka\, Bengaluru\, India
+URL:https://goexpoatlas.com/fairs/aero-india-2027-bengaluru/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/aero-indi
+ a-2027-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-tex-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Bharat Tex 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-tex-2027-new-delhi/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bharat-tex-2027-new-
+ delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:elecrama-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270225
+SUMMARY:ELECRAMA 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/elecrama-2027-greater-noida/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/elecrama-2027-greater
+ -noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:aahar-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270307
+SUMMARY:AAHAR 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/aahar-2027-new-delhi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/aahar-2027-n
+ ew-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:indiawood-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:INDIAWOOD 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/indiawood-2027-greater-noida/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/indiawood-2
+ 027-greater-noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:ceramics-india-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ceramics India 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/ceramics-india-2027-gandhinagar/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ eramics-india-2027-gandhinagar/
+END:VEVENT
+BEGIN:VEVENT
+UID:kids-india-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Kids India 2027
+LOCATION:Jio World Convention Centre\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/kids-india-2027-mumbai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kids-india-
+ 2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:intersolar-india-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Intersolar India 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/intersolar-india-2027-gandhinagar/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/intersolar-india-2027
+ -gandhinagar/
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-fair-india-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Medical Fair India 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/medical-fair-india-2027-new-delhi/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medical-fa
+ ir-india-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:63rd-ihgf-delhi-fair-spring-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:63rd IHGF Delhi Fair (Spring) 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/63rd-ihgf-delhi-fair-spring-2027-greater
+ -noida/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/63rd-i
+ hgf-delhi-fair-spring-2027-greater-noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:convergence-india-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Convergence India 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/convergence-india-2027-new-delhi/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/convergence-
+ india-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-electronics-expo-indelxpo-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:India Electronics Expo (INDELXPO) 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/india-electronics-expo-indelxpo-2027-new
+ -delhi/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/india-electr
+ onics-expo-indelxpo-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-foodtech-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Inter FoodTech 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/inter-foodtech-2027-mumbai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/inter-foodte
+ ch-2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifat-delhi-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:IFAT Delhi 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/ifat-delhi-2027-new-delhi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifat-delhi-
+ 2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:electronica-india-and-productronica-india-2027-greater-noida-greater-n
+ oida@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:electronica India & productronica India 2027 (Greater Noida)
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/electronica-india-and-productronica-indi
+ a-2027-greater-noida-greater-noida/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/electronica-
+ india-and-productronica-india-2027-greater-noida-greater-noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:gartex-texprocess-india-mumbai-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Gartex Texprocess India Mumbai 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/gartex-texprocess-india-mumbai-2027-mumb
+ ai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/gartex-texprocess-in
+ dia-mumbai-2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-food-pro-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:Global Food Pro 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/global-food-pro-2027-bengaluru/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/global-food-
+ pro-2027-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-machine-tools-show-imtos-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270514T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270518
+SUMMARY:India Machine Tools Show (IMTOS) 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/india-machine-tools-show-imtos-2027-new-
+ delhi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/india-machi
+ ne-tools-show-imtos-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:plastasia-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:PLASTASIA 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/plastasia-2027-new-delhi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastasia-2
+ 027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-buildcon-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Bharat Buildcon 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-buildcon-2027-new-delhi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ harat-buildcon-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:iplas-2027-chennai@goexpoatlas.com
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270615
+SUMMARY:IPLAS 2027
+LOCATION:Chennai Trade Centre\, Chennai\, India
+URL:https://goexpoatlas.com/fairs/iplas-2027-chennai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/iplas-2027-
+ chennai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gartex-texprocess-india-delhi-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270805T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270808
+SUMMARY:Gartex Texprocess India Delhi 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/gartex-texprocess-india-delhi-2027-new-d
+ elhi/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/gartex-texprocess-in
+ dia-delhi-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:electronica-india-and-productronica-india-2027-bengaluru-bengaluru@goe
+ xpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:electronica India & productronica India 2027 (Bengaluru)
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/electronica-india-and-productronica-indi
+ a-2027-bengaluru-bengaluru/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/electronica-
+ india-and-productronica-india-2027-bengaluru-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:cphi-and-pmec-india-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271127
+SUMMARY:CPHI & PMEC India 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/cphi-and-pmec-india-2027-new-delhi/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/cphi-and-p
+ mec-india-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:engimach-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271206
+SUMMARY:Engimach 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/engimach-2027-gandhinagar/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/engimach-20
+ 27-gandhinagar/
+END:VEVENT
+BEGIN:VEVENT
+UID:excon-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271212
+SUMMARY:EXCON 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/excon-2027-bengaluru/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xcon-2027-bengaluru/
+END:VEVENT
+END:VCALENDAR

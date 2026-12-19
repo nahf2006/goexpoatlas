@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Zimbabwe — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zimbabwe-international-trade-fair-zitf-2027-bulawayo@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270502
+SUMMARY:Zimbabwe International Trade Fair (ZITF) 2027
+LOCATION:Zimbabwe International Conference & Exhibition Smart City (ZICES)
+ \, Bulawayo\, Zimbabwe
+URL:https://goexpoatlas.com/fairs/zimbabwe-international-trade-fair-zitf-2
+ 027-bulawayo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/zimbabwe-in
+ ternational-trade-fair-zitf-2027-bulawayo/
+END:VEVENT
+BEGIN:VEVENT
+UID:mine-entra-2027-bulawayo@goexpoatlas.com
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270731
+SUMMARY:Mine Entra 2027
+LOCATION:Zimbabwe International Conference & Exhibition Smart City (ZICES)
+ \, Bulawayo\, Zimbabwe
+URL:https://goexpoatlas.com/fairs/mine-entra-2027-bulawayo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mine-entra-
+ 2027-bulawayo/
+END:VEVENT
+END:VCALENDAR

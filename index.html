@@ -107,7 +107,7 @@ form.in button{min-height:46px;border:0;border-radius:12px;background:var(--cora
 @media(max-width:600px){.scene{border-radius:20px}.scene:after{width:56px;height:56px}.scene .sc-t{inset-inline-end:16px;top:16px;max-width:80%}}
 @media(max-width:600px){header{padding:8px 12px}header .wrap{gap:8px}header label>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}header select{min-height:38px;font-size:14px;padding:0 8px;max-width:130px}.logo{font-size:18px}.logo i{width:34px;height:34px}.joinbtn,.addbtn.expbtn{min-height:38px!important;font-size:14px!important;padding:0 12px!important}.hero .wrap{gap:8px}.fig{min-height:200px;order:-1}.orb{width:min(220px,60%)}}
 </style>
-<!--SEO:HEAD--><script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"أطلس المعارض · Expo Atlas","alternateName":"Expo Atlas","url":"https://goexpoatlas.com/","inLanguage":["ar","en"]},{"@context":"https://schema.org","@type":"Organization","name":"Expo Atlas","url":"https://goexpoatlas.com/","logo":"https://goexpoatlas.com/icon-512.png","email":"hello@goexpoatlas.com","sameAs":["https://x.com/goexpoatlas","https://www.linkedin.com/company/goexpoatlas"]}]</script><!--/SEO:HEAD-->
+<!--SEO:HEAD--><link rel="alternate" hreflang="ar" href="https://goexpoatlas.com/"><link rel="alternate" hreflang="en" href="https://goexpoatlas.com/en/"><link rel="alternate" hreflang="x-default" href="https://goexpoatlas.com/"><script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"أطلس المعارض · Expo Atlas","alternateName":"Expo Atlas","url":"https://goexpoatlas.com/","inLanguage":["ar","en"]},{"@context":"https://schema.org","@type":"Organization","name":"Expo Atlas","url":"https://goexpoatlas.com/","logo":"https://goexpoatlas.com/icon-512.png","email":"hello@goexpoatlas.com","sameAs":["https://x.com/goexpoatlas","https://www.linkedin.com/company/goexpoatlas"]}]</script><!--/SEO:HEAD-->
 </head>
 <body>
 <header><div class="wrap">
@@ -315,7 +315,7 @@ const dt=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const now=new Date();now.setHours(0,0,0,0);
 const YEARS=[now.getFullYear()-1,now.getFullYear(),now.getFullYear()+1];
 let year=0,lang='ar',cur=null;
-try{const s=localStorage.getItem('expoLang');if(D[s])lang=s;else{const n=(navigator.language||'').slice(0,2);if(D[n])lang=n}}catch(e){}
+try{const q=new URLSearchParams(location.search).get('lang');if(D[q]){lang=q;history.replaceState(null,'',location.pathname+location.hash);localStorage.setItem('expoLang',q)}else{const s=localStorage.getItem('expoLang');if(D[s])lang=s;else{const n=(navigator.language||'').slice(0,2);if(D[n])lang=n}}}catch(e){}
 const RTL=()=>lang==='ar'||lang==='ur';
 const LI=()=>LANGS.findIndex(l=>l[0]===lang);
 const SUPA=(window.EXPO_CONFIG||{});

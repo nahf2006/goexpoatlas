@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Health & Medicine exhibitions in Germany — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ids-2027-cologne@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270321
+SUMMARY:IDS 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/ids-2027-cologne/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/ids-2027-c
+ ologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:medica-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:MEDICA 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/medica-2027-dusseldorf/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medica-202
+ 7-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:compamed-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:COMPAMED 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/compamed-2027-dusseldorf/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/compamed-2
+ 027-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:dmea-2027-munich@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:DMEA 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/dmea-2027-munich/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dmea-2027-
+ munich/
+END:VEVENT
+END:VCALENDAR

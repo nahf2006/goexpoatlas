@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Denmark — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:formland-spring-2027-herning@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270203
+SUMMARY:Formland Spring 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/formland-spring-2027-herning/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formla
+ nd-spring-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
+UID:ciff-copenhagen-international-fashion-fair-2027-copenhagen@goexpoatlas
+ .com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:CIFF – Copenhagen International Fashion Fair 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/ciff-copenhagen-international-fashion-fa
+ ir-2027-copenhagen/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/ciff-copenhagen-inte
+ rnational-fashion-fair-2027-copenhagen/
+END:VEVENT
+BEGIN:VEVENT
+UID:ferie-for-alle-2027-herning@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ferie for Alle 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/ferie-for-alle-2027-herning/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ferie-for-a
+ lle-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
+UID:horse-and-rider-2027-herning@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Horse & Rider 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/horse-and-rider-2027-herning/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/horse-and-r
+ ider-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
+UID:health-and-rehab-scandinavia-2027-copenhagen@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Health & Rehab Scandinavia 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/health-and-rehab-scandinavia-2027-copenh
+ agen/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/health-and
+ -rehab-scandinavia-2027-copenhagen/
+END:VEVENT
+BEGIN:VEVENT
+UID:transport-2027-herning@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:Transport 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/transport-2027-herning/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/transport-2027-he
+ rning/
+END:VEVENT
+BEGIN:VEVENT
+UID:windeurope-annual-event-2027-copenhagen@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:WindEurope Annual Event 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/windeurope-annual-event-2027-copenhagen/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/windeurope-annual-eve
+ nt-2027-copenhagen/
+END:VEVENT
+BEGIN:VEVENT
+UID:hi-tech-and-industry-scandinavia-2027-herning@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:hi Tech & Industry Scandinavia 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/hi-tech-and-industry-scandinavia-2027-he
+ rning/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hi-tech-and
+ -industry-scandinavia-2027-herning/
+END:VEVENT
+END:VCALENDAR

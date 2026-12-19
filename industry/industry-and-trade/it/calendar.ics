@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Italy — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mecspe-2027-bologna@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:MECSPE 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/mecspe-2027-bologna/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mecspe-2027
+ -bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:lamiera-2027-milan@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:LAMIERA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/lamiera-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/lamiera-202
+ 7-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:print4all-2027-milan@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:Print4All 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/print4all-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/print4all-2
+ 027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-ferroviaria-2027-milan@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:EXPO Ferroviaria 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/expo-ferroviaria-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-ferrov
+ iaria-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:emo-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:EMO Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/emo-milano-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/emo-milano-
+ 2027-milan/
+END:VEVENT
+END:VCALENDAR

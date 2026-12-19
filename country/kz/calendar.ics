@@ -1,0 +1,203 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Kazakhstan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agritek-farmtek-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:AgriTek / FarmTek Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/agritek-farmtek-astana-2027-astana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agritek-farm
+ tek-astana-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:central-asia-fashion-spring-2027-almaty@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:Central Asia Fashion Spring 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-fashion-spring-2027-almaty/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/central-asia-fashion
+ -spring-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:central-asia-plast-world-2027-almaty@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Central Asia Plast World 2027
+LOCATION:Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-plast-world-2027-almaty/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/central-asi
+ a-plast-world-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:kazinterpower-2027-astana@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:KazInterPower 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazinterpower-2027-astana/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/kazinterpower-2027-as
+ tana/
+END:VEVENT
+BEGIN:VEVENT
+UID:su-arnasy-water-expo-kazakhstan-2027-astana@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Su Arnasy – Water Expo Kazakhstan 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/su-arnasy-water-expo-kazakhstan-2027-ast
+ ana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/su-arnasy-w
+ ater-expo-kazakhstan-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:kazakhstan-machinery-fair-kmf-2027-astana@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Kazakhstan Machinery Fair (KMF) 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazakhstan-machinery-fair-kmf-2027-astan
+ a/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kazakhstan-
+ machinery-fair-kmf-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:automechanika-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Automechanika Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/automechanika-astana-2027-astana/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-ast
+ ana-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:kitf-2027-almaty@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:KITF 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kitf-2027-almaty/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/kitf-2027-a
+ lmaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:astanabuild-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:AstanaBuild 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/astanabuild-2027-astana/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ stanabuild-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:kazdentexpo-2027-almaty@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:KazDentExpo 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazdentexpo-2027-almaty/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/kazdentexp
+ o-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:kihe-2027-almaty@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:KIHE 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kihe-2027-almaty/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/kihe-2027-
+ almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:kazbuild-2027-almaty@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:KazBuild 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/kazbuild-2027-almaty/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ azbuild-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatherm-almaty-2027-almaty@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Aquatherm Almaty 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/aquatherm-almaty-2027-almaty/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ quatherm-almaty-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:mining-and-metals-central-asia-2027-almaty@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Mining and Metals Central Asia 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/mining-and-metals-central-asia-2027-alma
+ ty/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mining-and-
+ metals-central-asia-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:translogistica-kazakhstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:TransLogistica Kazakhstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/translogistica-kazakhstan-2027-almaty/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/translogist
+ ica-kazakhstan-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:powerexpo-almaty-2027-almaty@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:Powerexpo Almaty 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/powerexpo-almaty-2027-almaty/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/powerexpo-almaty-2027
+ -almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodexpo-qazaqstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:FoodExpo Qazaqstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/foodexpo-qazaqstan-2027-almaty/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodexpo-qaz
+ aqstan-2027-almaty/
+END:VEVENT
+END:VCALENDAR

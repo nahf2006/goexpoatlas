@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in United Arab Emirates — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:world-utilities-congress-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:World Utilities Congress 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-utilities-congress-2027-abu-dhabi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-utilities-congr
+ ess-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-east-energy-2027-dubai@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Middle East Energy 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/middle-east-energy-2027-dubai/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/middle-east-energy-20
+ 27-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-future-energy-summit-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:World Future Energy Summit 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-future-energy-summit-2027-abu-dhab
+ i/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-future-energy-s
+ ummit-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:adipec-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/adipec-2027-abu-dhabi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/adipec-2027-abu-dhabi
+ /
+END:VEVENT
+END:VCALENDAR

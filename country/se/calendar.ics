@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Sweden — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:formex-january-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Formex January 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/formex-january-2027-stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formex
+ -january-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-furniture-fair-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270213
+SUMMARY:Stockholm Furniture Fair 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/stockholm-furniture-fair-2027-stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/stockh
+ olm-furniture-fair-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:elmia-solar-and-energy-solutions-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Elmia Solar & Energy Solutions 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-solar-and-energy-solutions-2027-jo
+ nkoping/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/elmia-solar-and-energ
+ y-solutions-2027-jonkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:sy-and-hantverksfestivalen-stockholm-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sy- & Hantverksfestivalen Stockholm 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/sy-and-hantverksfestivalen-stockholm-202
+ 7-stockholm/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/sy-and-hantverksfest
+ ivalen-stockholm-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:antikmassan-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Antikmässan 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/antikmassan-2027-stockholm/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/antikmass
+ an-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:tradgardsmassan-nordiska-tradgardar-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Trädgårdsmässan Nordiska Trädgårdar 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/tradgardsmassan-nordiska-tradgardar-2027
+ -stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/tradga
+ rdsmassan-nordiska-tradgardar-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:sportfiskemassan-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Sportfiskemässan 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/sportfiskemassan-2027-stockholm/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/sportfiskem
+ assan-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:elmia-wood-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:Elmia Wood 2027
+LOCATION:Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-wood-2027-jonkoping/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/elmia-wood-2
+ 027-jonkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:formex-august-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Formex August 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/formex-august-2027-stockholm/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formex
+ -august-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:elmia-husvagn-husbil-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270913
+SUMMARY:Elmia Husvagn Husbil 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-husvagn-husbil-2027-jonkoping/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/elmia-husvagn-hus
+ bil-2027-jonkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:bokmassan-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:Bokmässan 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/bokmassan-2027-gothenburg/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/bokmassan-2027-gothenb
+ urg/
+END:VEVENT
+BEGIN:VEVENT
+UID:totalforsvarsmassan-2027-stockholm@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Totalförsvarsmässan 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/totalforsvarsmassan-2027-stockholm/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/totalfors
+ varsmassan-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:sectech-sweden-2027-stockholm@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:Sectech Sweden 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/sectech-sweden-2027-stockholm/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/sectech-s
+ weden-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:elmia-subcontractor-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Elmia Subcontractor 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-subcontractor-2027-jonkoping/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/elmia-subco
+ ntractor-2027-jonkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:odontologisk-riksstamma-and-swedental-2027-stockholm@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Odontologisk Riksstämma & Swedental 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/odontologisk-riksstamma-and-swedental-20
+ 27-stockholm/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/odontologi
+ sk-riksstamma-and-swedental-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

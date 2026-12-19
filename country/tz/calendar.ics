@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Tanzania — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agro-and-poultry-africa-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Agro & Poultry Africa 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/agro-and-poultry-africa-2027-dar-es-sala
+ am/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agro-and-pou
+ ltry-africa-2027-dar-es-salaam/
+END:VEVENT
+BEGIN:VEVENT
+UID:grains-africa-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Grains Africa 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/grains-africa-2027-dar-es-salaam/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/grains-afric
+ a-2027-dar-es-salaam/
+END:VEVENT
+BEGIN:VEVENT
+UID:paper-and-tissue-africa-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Paper & Tissue Africa 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/paper-and-tissue-africa-2027-dar-es-sala
+ am/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/paper-and-t
+ issue-africa-2027-dar-es-salaam/
+END:VEVENT
+BEGIN:VEVENT
+UID:karibu-kilifair-2027-arusha@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Karibu-KiliFair 2027
+LOCATION:Magereza Ground\, Arusha\, Arusha\, Tanzania
+URL:https://goexpoatlas.com/fairs/karibu-kilifair-2027-arusha/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/karibu-kili
+ fair-2027-arusha/
+END:VEVENT
+BEGIN:VEVENT
+UID:tanzania-dental-expo-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:Tanzania Dental Expo 2027
+LOCATION:Mlimani City Conference Centre\, Dar es Salaam\, Dar es Salaam\, 
+ Tanzania
+URL:https://goexpoatlas.com/fairs/tanzania-dental-expo-2027-dar-es-salaam/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/tanzania-d
+ ental-expo-2027-dar-es-salaam/
+END:VEVENT
+END:VCALENDAR

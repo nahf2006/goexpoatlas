@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Security & Defence exhibitions in United Arab Emirates — Ex
+ po Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:intersec-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Intersec Global 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/intersec-global-2027-dubai/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/intersec-
+ global-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:idex-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:IDEX 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/idex-2027-abu-dhabi/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/idex-2027
+ -abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-airshow-2027-dubai@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:Dubai Airshow 2027
+LOCATION:Dubai Airshow Site\, Dubai World Central (DWC)\, Dubai\, United A
+ rab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-airshow-2027-dubai/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/dubai-air
+ show-2027-dubai/
+END:VEVENT
+END:VCALENDAR

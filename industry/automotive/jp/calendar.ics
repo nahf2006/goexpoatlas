@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Japan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:japan-mobility-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271108
+SUMMARY:Japan Mobility Show 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-mobility-show-2027-tokyo/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/japan-mobility-sh
+ ow-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-auto-salon-2027-chiba@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:Tokyo Auto Salon 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-auto-salon-2027-chiba/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tokyo-auto-salon-
+ 2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:automotive-world-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:AUTOMOTIVE WORLD 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/automotive-world-2027-tokyo/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automotive-world-
+ 2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-motorcycle-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Tokyo Motorcycle Show 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-motorcycle-show-2027-tokyo/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tokyo-motorcycle-
+ show-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka-motorcycle-show-2027-osaka@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:Osaka Motorcycle Show 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/osaka-motorcycle-show-2027-osaka/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/osaka-motorcycle-
+ show-2027-osaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:automotive-world-nagoya-2027-nagoya@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:AUTOMOTIVE WORLD Nagoya 2027
+LOCATION:Port Messe Nagoya\, Nagoya\, Japan
+URL:https://goexpoatlas.com/fairs/automotive-world-nagoya-2027-nagoya/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automotive-world-
+ nagoya-2027-nagoya/
+END:VEVENT
+END:VCALENDAR

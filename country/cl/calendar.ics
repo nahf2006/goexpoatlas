@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Chile — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expovivienda-2027-santiago@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:ExpoVivienda 2027
+LOCATION:Centro Cultural Estación Mapocho\, Santiago\, Santiago\, Chile
+URL:https://goexpoatlas.com/fairs/expovivienda-2027-santiago/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xpovivienda-2027-santiago/
+END:VEVENT
+BEGIN:VEVENT
+UID:expomin-2027-santiago@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270425
+SUMMARY:Expomin 2027
+LOCATION:Espacio Riesco Convention Center\, Santiago\, Santiago\, Chile
+URL:https://goexpoatlas.com/fairs/expomin-2027-santiago/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expomin-202
+ 7-santiago/
+END:VEVENT
+BEGIN:VEVENT
+UID:motortec-chile-2027-santiago@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:Motortec Chile 2027
+LOCATION:Espacio Riesco Convention Center\, Santiago\, Santiago\, Chile
+URL:https://goexpoatlas.com/fairs/motortec-chile-2027-santiago/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motortec-chile-20
+ 27-santiago/
+END:VEVENT
+END:VCALENDAR

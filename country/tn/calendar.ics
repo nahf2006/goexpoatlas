@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Tunisia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dardeco-2026-tunis@goexpoatlas.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Dardéco 2026
+LOCATION:Parc des Expositions du Kram\, Tunis\, Tunisia
+URL:https://goexpoatlas.com/fairs/dardeco-2026-tunis/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dardec
+ o-2026-tunis/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-du-meuble-de-tunis-2027-tunis@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270201
+SUMMARY:Salon du Meuble de Tunis 2027
+LOCATION:Parc des Expositions du Kram\, Tunis\, Tunisia
+URL:https://goexpoatlas.com/fairs/salon-du-meuble-de-tunis-2027-tunis/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/salon-
+ du-meuble-de-tunis-2027-tunis/
+END:VEVENT
+BEGIN:VEVENT
+UID:foire-internationale-du-livre-de-tunis-2027-tunis@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270503
+SUMMARY:Foire Internationale du Livre de Tunis 2027
+LOCATION:Parc des Expositions du Kram\, Tunis\, Tunisia
+URL:https://goexpoatlas.com/fairs/foire-internationale-du-livre-de-tunis-2
+ 027-tunis/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/foire-internationale-d
+ u-livre-de-tunis-2027-tunis/
+END:VEVENT
+END:VCALENDAR

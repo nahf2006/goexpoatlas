@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Australia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:melbourne-international-flower-and-garden-show-2027-melbourne@goexpoat
+ las.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Melbourne International Flower & Garden Show 2027
+LOCATION:Royal Exhibition Building & Carlton Gardens\, Melbourne\, Austral
+ ia
+URL:https://goexpoatlas.com/fairs/melbourne-international-flower-and-garde
+ n-show-2027-melbourne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/melbou
+ rne-international-flower-and-garden-show-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:reed-retail-fairs-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+SUMMARY:Reed Retail Fairs Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/reed-retail-fairs-sydney-2027-sydney/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/reed-r
+ etail-fairs-sydney-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-home-show-2027-sydney@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Sydney Home Show 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-home-show-2027-sydney/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/sydney
+ -home-show-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:hia-perth-home-show-2027-perth@goexpoatlas.com
+DTSTAMP:20270702T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:HIA Perth Home Show 2027
+LOCATION:Perth Convention and Exhibition Centre\, Perth\, Australia
+URL:https://goexpoatlas.com/fairs/hia-perth-home-show-2027-perth/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/hia-pe
+ rth-home-show-2027-perth/
+END:VEVENT
+END:VCALENDAR

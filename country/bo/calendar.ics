@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Bolivia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expoauto-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:Expoauto 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/expoauto-2027-santa-cruz-de-la-sierra/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expoauto-2027-san
+ ta-cruz-de-la-sierra/
+END:VEVENT
+BEGIN:VEVENT
+UID:ficad-expoforest-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:FICAD – Expoforest 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/ficad-expoforest-2027-santa-cruz-de-la-s
+ ierra/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ icad-expoforest-2027-santa-cruz-de-la-sierra/
+END:VEVENT
+BEGIN:VEVENT
+UID:agropecruz-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:Agropecruz 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/agropecruz-2027-santa-cruz-de-la-sierra/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agropecruz-2
+ 027-santa-cruz-de-la-sierra/
+END:VEVENT
+BEGIN:VEVENT
+UID:specialty-coffee-expo-bolivia-2027-santa-cruz-de-la-sierra@goexpoatlas
+ .com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:Specialty Coffee Expo Bolivia 2027
+LOCATION:Santa Cruz de la Sierra\, Bolivia
+URL:https://goexpoatlas.com/fairs/specialty-coffee-expo-bolivia-2027-santa
+ -cruz-de-la-sierra/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/specialty-co
+ ffee-expo-bolivia-2027-santa-cruz-de-la-sierra/
+END:VEVENT
+BEGIN:VEVENT
+UID:exporunning-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270715T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270718
+SUMMARY:Exporunning 2027
+LOCATION:Santa Cruz de la Sierra\, Bolivia
+URL:https://goexpoatlas.com/fairs/exporunning-2027-santa-cruz-de-la-sierra
+ /
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/exporunning
+ -2027-santa-cruz-de-la-sierra/
+END:VEVENT
+BEGIN:VEVENT
+UID:expocruz-2027-santa-cruz-de-la-sierra@goexpoatlas.com
+DTSTAMP:20270917T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270927
+SUMMARY:Expocruz 2027
+LOCATION:Fexpocruz Fairgrounds\, Santa Cruz\, Santa Cruz de la Sierra\, Bo
+ livia
+URL:https://goexpoatlas.com/fairs/expocruz-2027-santa-cruz-de-la-sierra/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expocruz-20
+ 27-santa-cruz-de-la-sierra/
+END:VEVENT
+END:VCALENDAR

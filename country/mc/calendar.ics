@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Monaco — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-future-of-refit-2027-monaco@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:The Future of Refit 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/the-future-of-refit-2027-monaco/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/the-future-
+ of-refit-2027-monaco/
+END:VEVENT
+BEGIN:VEVENT
+UID:top-marques-monaco-2027-monaco@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Top Marques Monaco 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/top-marques-monaco-2027-monaco/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/top-marques-monac
+ o-2027-monaco/
+END:VEVENT
+BEGIN:VEVENT
+UID:monaco-yacht-show-2027-monaco@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270926
+SUMMARY:Monaco Yacht Show 2027
+LOCATION:Port Hercule\, Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/monaco-yacht-show-2027-monaco/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/monaco-yach
+ t-show-2027-monaco/
+END:VEVENT
+BEGIN:VEVENT
+UID:luxe-pack-world-2027-monaco@goexpoatlas.com
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271007
+SUMMARY:LUXE PACK WORLD 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/luxe-pack-world-2027-monaco/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/luxe-pack-w
+ orld-2027-monaco/
+END:VEVENT
+END:VCALENDAR

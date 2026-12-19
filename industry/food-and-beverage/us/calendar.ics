@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:natural-products-expo-west-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Natural Products Expo West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/natural-products-expo-west-2027-anaheim/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/natural-prod
+ ucts-expo-west-2027-anaheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-restaurant-association-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270522T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270526
+SUMMARY:National Restaurant Association Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/national-restaurant-association-show-202
+ 7-chicago/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/national-res
+ taurant-association-show-2027-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:ift-first-2027-chicago@goexpoatlas.com
+DTSTAMP:20270711T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270715
+SUMMARY:IFT FIRST 2027
+LOCATION:Chicago\, United States
+URL:https://goexpoatlas.com/fairs/ift-first-2027-chicago/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ift-first-20
+ 27-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-fancy-food-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270725T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270728
+SUMMARY:Summer Fancy Food Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/summer-fancy-food-show-2027-new-york/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/summer-fancy
+ -food-show-2027-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:ippe-2027-international-production-and-processing-expo-atlanta@goexpoa
+ tlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:IPPE 2027 – International Production & Processing Expo
+LOCATION:Georgia World Congress Center\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/ippe-2027-international-production-and-p
+ rocessing-expo-atlanta/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ippe-2027-in
+ ternational-production-and-processing-expo-atlanta/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-fancyfaire-2027-san-francisco@goexpoatlas.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270120
+SUMMARY:Winter FancyFaire 2027
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/winter-fancyfaire-2027-san-francisco/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/winter-fancy
+ faire-2027-san-francisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-ag-expo-2027-tulare@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:World Ag Expo 2027
+LOCATION:Tulare\, United States
+URL:https://goexpoatlas.com/fairs/world-ag-expo-2027-tulare/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-ag-exp
+ o-2027-tulare/
+END:VEVENT
+BEGIN:VEVENT
+UID:seafood-expo-north-america-2027-boston@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:Seafood Expo North America 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, Boston
+ \, United States
+URL:https://goexpoatlas.com/fairs/seafood-expo-north-america-2027-boston/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/seafood-expo
+ -north-america-2027-boston/
+END:VEVENT
+BEGIN:VEVENT
+UID:sweets-and-snacks-expo-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Sweets & Snacks Expo 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/sweets-and-snacks-expo-2027-indianapolis
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sweets-and-s
+ nacks-expo-2027-indianapolis/
+END:VEVENT
+BEGIN:VEVENT
+UID:commodity-classic-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Commodity Classic 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/commodity-classic-2027-new-orleans/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/commodity-cl
+ assic-2027-new-orleans/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in Russia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:photonics-2027-world-of-lasers-and-optics-moscow@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:Photonics 2027 – World of Lasers and Optics
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/photonics-2027-world-of-lasers-and-optic
+ s-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/photonics-20
+ 27-world-of-lasers-and-optics-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:navitech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:NAVITECH 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/navitech-2027-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/navitech-202
+ 7-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:sviaz-2027-moscow@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Sviaz 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/sviaz-2027-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/sviaz-2027-m
+ oscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:expoelectronica-2027-moscow@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:ExpoElectronica 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/expoelectronica-2027-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/expoelectron
+ ica-2027-moscow/
+END:VEVENT
+END:VCALENDAR

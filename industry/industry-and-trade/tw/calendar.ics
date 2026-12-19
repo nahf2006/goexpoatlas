@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Taiwan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:timtos-2027-taipei@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270307
+SUMMARY:TIMTOS 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/timtos-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/timtos-2027
+ -taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:automation-taipei-2027-taipei@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Automation Taipei 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/automation-taipei-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automation-
+ taipei-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:chan-chao-taipei-pets-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20270702T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270706
+SUMMARY:Chan Chao Taipei Pets Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/chan-chao-taipei-pets-show-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/chan-chao-t
+ aipei-pets-show-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:tairos-2027-taiwan-automation-intelligence-and-robot-show-taipei@goexp
+ oatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:TAIROS 2027 – Taiwan Automation Intelligence and Robot Show
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/tairos-2027-taiwan-automation-intelligen
+ ce-and-robot-show-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tairos-2027
+ -taiwan-automation-intelligence-and-robot-show-taipei/
+END:VEVENT
+END:VCALENDAR

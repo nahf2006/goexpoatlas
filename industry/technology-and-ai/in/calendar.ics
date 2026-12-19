@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in India — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:convergence-india-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Convergence India 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/convergence-india-2027-new-delhi/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/convergence-
+ india-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-electronics-expo-indelxpo-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:India Electronics Expo (INDELXPO) 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/india-electronics-expo-indelxpo-2027-new
+ -delhi/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/india-electr
+ onics-expo-indelxpo-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:electronica-india-and-productronica-india-2027-bengaluru-bengaluru@goe
+ xpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:electronica India & productronica India 2027 (Bengaluru)
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/electronica-india-and-productronica-indi
+ a-2027-bengaluru-bengaluru/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/electronica-
+ india-and-productronica-india-2027-bengaluru-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:electronica-india-and-productronica-india-2027-greater-noida-greater-n
+ oida@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:electronica India & productronica India 2027 (Greater Noida)
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/electronica-india-and-productronica-indi
+ a-2027-greater-noida-greater-noida/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/electronica-
+ india-and-productronica-india-2027-greater-noida-greater-noida/
+END:VEVENT
+END:VCALENDAR

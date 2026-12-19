@@ -1,0 +1,801 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ces-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/ces-2027-las-vegas/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ces-2027-las
+ -vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:surf-expo-january-2027-orlando@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270109
+SUMMARY:Surf Expo January 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/surf-expo-january-2027-orlando/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/surf-expo-j
+ anuary-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-2027-retail-s-big-show-new-york@goexpoatlas.com
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/nrf-2027-retail-s-big-show-new-york/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nrf-2027-re
+ tail-s-big-show-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-market-january-2027-winter-atlanta-market-atlanta@goexpoatlas.
+ com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270118
+SUMMARY:Atlanta Market January 2027 (Winter Atlanta Market)
+LOCATION:AmericasMart Atlanta\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/atlanta-market-january-2027-winter-atlan
+ ta-market-atlanta/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/atlant
+ a-market-january-2027-winter-atlanta-market-atlanta/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-auto-show-2027-detroit@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270125
+SUMMARY:Detroit Auto Show 2027
+LOCATION:Huntington Place\, Detroit\, Detroit\, United States
+URL:https://goexpoatlas.com/fairs/detroit-auto-show-2027-detroit/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/detroit-auto-show
+ -2027-detroit/
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-fancyfaire-2027-san-francisco@goexpoatlas.com
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270120
+SUMMARY:Winter FancyFaire 2027
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/winter-fancyfaire-2027-san-francisco/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/winter-fancy
+ faire-2027-san-francisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:powergen-international-2027-salt-lake-city@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270122
+SUMMARY:POWERGEN International 2027
+LOCATION:Salt Palace Convention Center\, Salt Lake City\, United States
+URL:https://goexpoatlas.com/fairs/powergen-international-2027-salt-lake-ci
+ ty/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/powergen-internationa
+ l-2027-salt-lake-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-concrete-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:World of Concrete 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/world-of-concrete-2027-las-vegas/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ orld-of-concrete-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:shot-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:SHOT Show 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/shot-show-2027-las-vegas/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/shot-show
+ -2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-market-winter-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270129
+SUMMARY:Las Vegas Market Winter 2027
+LOCATION:World Market Center Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/las-vegas-market-winter-2027-las-vegas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/las-ve
+ gas-market-winter-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:ahr-expo-2027-chicago@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:AHR Expo 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/ahr-expo-2027-chicago/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ahr-expo-20
+ 27-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-show-2027-orlando@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:PGA Show 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/pga-show-2027-orlando/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/pga-show-20
+ 27-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:ippe-2027-international-production-and-processing-expo-atlanta@goexpoa
+ tlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:IPPE 2027 – International Production & Processing Expo
+LOCATION:Georgia World Congress Center\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/ippe-2027-international-production-and-p
+ rocessing-expo-atlanta/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ippe-2027-in
+ ternational-production-and-processing-expo-atlanta/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmoprof-north-america-miami-2027-miami@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Cosmoprof North America Miami 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/cosmoprof-north-america-miami-2027-miami
+ /
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmoprof-n
+ orth-america-miami-2027-miami/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-namm-show-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270131
+SUMMARY:The NAMM Show 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/the-namm-show-2027-anaheim/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/the-namm-
+ show-2027-anaheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:spie-photonics-west-2027-san-francisco@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270205
+SUMMARY:SPIE Photonics West 2027
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/spie-photonics-west-2027-san-francisco/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/spie-photoni
+ cs-west-2027-san-francisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:kbis-and-ibs-2027-design-and-construction-week-las-vegas@goexpoatlas.c
+ om
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:KBIS & IBS 2027 (Design & Construction Week)
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/kbis-and-ibs-2027-design-and-constructio
+ n-week-las-vegas/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ bis-and-ibs-2027-design-and-construction-week-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-ag-expo-2027-tulare@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:World Ag Expo 2027
+LOCATION:Tulare\, United States
+URL:https://goexpoatlas.com/fairs/world-ag-expo-2027-tulare/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-ag-exp
+ o-2027-tulare/
+END:VEVENT
+BEGIN:VEVENT
+UID:md-and-m-west-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:MD&M West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/md-and-m-west-2027-anaheim/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/md-and-m-w
+ est-2027-anaheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:discover-boating-miami-international-boat-show-2027-miami@goexpoatlas.
+ com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:Discover Boating Miami International Boat Show 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/discover-boating-miami-international-boa
+ t-show-2027-miami/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/discover-bo
+ ating-miami-international-boat-show-2027-miami/
+END:VEVENT
+BEGIN:VEVENT
+UID:chicago-auto-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270222
+SUMMARY:Chicago Auto Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/chicago-auto-show-2027-chicago/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/chicago-auto-show
+ -2027-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:magic-las-vegas-february-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:MAGIC Las Vegas February 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/magic-las-vegas-february-2027-las-vegas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/magic-las-vegas-febr
+ uary-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-roofing-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:International Roofing Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/international-roofing-expo-2027-las-vega
+ s/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nternational-roofing-expo-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:nada-show-2027-orlando@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:NADA Show 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/nada-show-2027-orlando/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/nada-show-2027-or
+ lando/
+END:VEVENT
+BEGIN:VEVENT
+UID:toy-fair-new-york-2027-new-york@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+SUMMARY:Toy Fair New York 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/toy-fair-new-york-2027-new-york/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/toy-fair-ne
+ w-york-2027-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:dtech-2027-distributech-international-atlanta@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:DTECH 2027 (DISTRIBUTECH International)
+LOCATION:Georgia World Congress Center\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/dtech-2027-distributech-international-at
+ lanta/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/dtech-2027-distribute
+ ch-international-atlanta/
+END:VEVENT
+BEGIN:VEVENT
+UID:natural-products-expo-west-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Natural Products Expo West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/natural-products-expo-west-2027-anaheim/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/natural-prod
+ ucts-expo-west-2027-anaheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:commodity-classic-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Commodity Classic 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/commodity-classic-2027-new-orleans/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/commodity-cl
+ assic-2027-new-orleans/
+END:VEVENT
+BEGIN:VEVENT
+UID:seafood-expo-north-america-2027-boston@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:Seafood Expo North America 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, Boston
+ \, United States
+URL:https://goexpoatlas.com/fairs/seafood-expo-north-america-2027-boston/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/seafood-expo
+ -north-america-2027-boston/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-inspired-home-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:The Inspired Home Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/the-inspired-home-show-2027-chicago/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/the-in
+ spired-home-show-2027-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:verticon-2027-anaheim@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:VERTICON 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, United States
+URL:https://goexpoatlas.com/fairs/verticon-2027-anaheim/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/verticon-20
+ 27-anaheim/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-asphalt-and-agg1-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:World of Asphalt & AGG1 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/world-of-asphalt-and-agg1-2027-new-orlea
+ ns/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ orld-of-asphalt-and-agg1-2027-new-orleans/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-pet-expo-2027-orlando@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Global Pet Expo 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/global-pet-expo-2027-orlando/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/global-pet-
+ expo-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:mid-america-trucking-show-2027-mats-louisville@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Mid-America Trucking Show 2027 (MATS)
+LOCATION:Kentucky Exposition Center\, Louisville\, Louisville\, United Sta
+ tes
+URL:https://goexpoatlas.com/fairs/mid-america-trucking-show-2027-mats-loui
+ sville/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/mid-america-truck
+ ing-show-2027-mats-louisville/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-international-auto-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270405
+SUMMARY:New York International Auto Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/new-york-international-auto-show-2027-ne
+ w-york/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/new-york-internat
+ ional-auto-show-2027-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:semicon-west-2027-phoenix@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:SEMICON West 2027
+LOCATION:Phoenix Convention Center\, Phoenix\, United States
+URL:https://goexpoatlas.com/fairs/semicon-west-2027-phoenix/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/semicon-west
+ -2027-phoenix/
+END:VEVENT
+BEGIN:VEVENT
+UID:nab-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270408
+SUMMARY:NAB Show 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/nab-show-2027-las-vegas/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/nab-show-202
+ 7-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:rsac-2027-conference-san-francisco@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:RSAC 2027 Conference
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/rsac-2027-conference-san-francisco/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/rsac-2027-co
+ nference-san-francisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:isc-west-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:ISC West 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/isc-west-2027-las-vegas/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/isc-west-
+ 2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:himss27-global-health-conference-and-exhibition-chicago@goexpoatlas.co
+ m
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:HIMSS27 Global Health Conference & Exhibition
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/himss27-global-health-conference-and-exh
+ ibition-chicago/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/himss27-gl
+ obal-health-conference-and-exhibition-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:coverings-2027-orlando@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Coverings 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/coverings-2027-orlando/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ overings-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:high-point-market-spring-2027-high-point@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270415
+SUMMARY:High Point Market Spring 2027
+LOCATION:High Point\, United States
+URL:https://goexpoatlas.com/fairs/high-point-market-spring-2027-high-point
+ /
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/high-p
+ oint-market-spring-2027-high-point/
+END:VEVENT
+BEGIN:VEVENT
+UID:interphex-2027-new-york@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:INTERPHEX 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/interphex-2027-new-york/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/interphex-
+ 2027-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:mro-americas-2027-orlando@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:MRO Americas 2027
+LOCATION:Orlando\, United States
+URL:https://goexpoatlas.com/fairs/mro-americas-2027-orlando/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mro-america
+ s-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:promat-2027-chicago@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:ProMat 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/promat-2027-chicago/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/promat-2027
+ -chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:pittcon-2027-conference-expo-pittsburgh@goexpoatlas.com
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270429
+SUMMARY:Pittcon 2027 Conference + Expo
+LOCATION:David L. Lawrence Convention Center\, Pittsburgh\, United States
+URL:https://goexpoatlas.com/fairs/pittcon-2027-conference-expo-pittsburgh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pittcon-20
+ 27-conference-expo-pittsburgh/
+END:VEVENT
+BEGIN:VEVENT
+UID:otc-2027-offshore-technology-conference-houston@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:OTC 2027 – Offshore Technology Conference
+LOCATION:NRG Park\, Houston\, Houston\, United States
+URL:https://goexpoatlas.com/fairs/otc-2027-offshore-technology-conference-
+ houston/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/otc-2027-offshore-tec
+ hnology-conference-houston/
+END:VEVENT
+BEGIN:VEVENT
+UID:wasteexpo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:WasteExpo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/wasteexpo-2027-las-vegas/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/wasteexpo-2027-las-ve
+ gas/
+END:VEVENT
+BEGIN:VEVENT
+UID:npe2027-the-plastics-show-orlando@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:NPE2027: The Plastics Show
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/npe2027-the-plastics-show-orlando/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/npe2027-the
+ -plastics-show-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:automate-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Automate 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/automate-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automate-20
+ 27-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:sweets-and-snacks-expo-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Sweets & Snacks Expo 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/sweets-and-snacks-expo-2027-indianapolis
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sweets-and-s
+ nacks-expo-2027-indianapolis/
+END:VEVENT
+BEGIN:VEVENT
+UID:national-restaurant-association-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270522T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270526
+SUMMARY:National Restaurant Association Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/national-restaurant-association-show-202
+ 7-chicago/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/national-res
+ taurant-association-show-2027-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:brand-licensing-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brand Licensing Expo 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/brand-licensing-expo-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/brand-licen
+ sing-expo-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:jck-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270604T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270608
+SUMMARY:JCK Las Vegas 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/jck-las-vegas-2027-las-vegas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/jck-las-vegas-2027-l
+ as-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:bio-international-convention-2027-philadelphia@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:BIO International Convention 2027
+LOCATION:Philadelphia\, United States
+URL:https://goexpoatlas.com/fairs/bio-international-convention-2027-philad
+ elphia/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/bio-intern
+ ational-convention-2027-philadelphia/
+END:VEVENT
+BEGIN:VEVENT
+UID:infocomm-2027-orlando@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:InfoComm 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/infocomm-2027-orlando/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/infocomm-202
+ 7-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:whx-miami-2027-world-health-expo-formerly-fime-miami@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:WHX Miami 2027 (World Health Expo\, formerly FIME)
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/whx-miami-2027-world-health-expo-formerl
+ y-fime-miami/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-miami-
+ 2027-world-health-expo-formerly-fime-miami/
+END:VEVENT
+BEGIN:VEVENT
+UID:ift-first-2027-chicago@goexpoatlas.com
+DTSTAMP:20270711T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270715
+SUMMARY:IFT FIRST 2027
+LOCATION:Chicago\, United States
+URL:https://goexpoatlas.com/fairs/ift-first-2027-chicago/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ift-first-20
+ 27-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmoprof-north-america-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270716
+SUMMARY:Cosmoprof North America Las Vegas 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/cosmoprof-north-america-las-vegas-2027-l
+ as-vegas/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmoprof-n
+ orth-america-las-vegas-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-fancy-food-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270725T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270728
+SUMMARY:Summer Fancy Food Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/summer-fancy-food-show-2027-new-york/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/summer-fancy
+ -food-show-2027-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:outdoor-retailer-2027-minneapolis@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Outdoor Retailer 2027
+LOCATION:Minneapolis Convention Center\, Minneapolis\, United States
+URL:https://goexpoatlas.com/fairs/outdoor-retailer-2027-minneapolis/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/outdoor-ret
+ ailer-2027-minneapolis/
+END:VEVENT
+BEGIN:VEVENT
+UID:fabtech-2027-chicago@goexpoatlas.com
+DTSTAMP:20270913T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270917
+SUMMARY:FABTECH 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/fabtech-2027-chicago/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fabtech-202
+ 7-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:pack-expo-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270930
+SUMMARY:PACK EXPO Las Vegas 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/pack-expo-las-vegas-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pack-expo-l
+ as-vegas-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:nbaa-bace-2027-nbaa-business-aviation-convention-and-exhibition-las-ve
+ gas@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:NBAA-BACE 2027 (NBAA Business Aviation Convention & Exhibition)
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/nbaa-bace-2027-nbaa-business-aviation-co
+ nvention-and-exhibition-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nbaa-bace-2
+ 027-nbaa-business-aviation-convention-and-exhibition-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:sema-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:SEMA Show 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/sema-show-2027-las-vegas/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/sema-show-2027-la
+ s-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:aapex-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:AAPEX 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/aapex-2027-las-vegas/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/aapex-2027-las-ve
+ gas/
+END:VEVENT
+BEGIN:VEVENT
+UID:rsna-2027-annual-meeting-of-the-radiological-society-of-north-america-
+ chicago@goexpoatlas.com
+DTSTAMP:20271114T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271119
+SUMMARY:RSNA 2027 – Annual Meeting of the Radiological Society of North 
+ America
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/rsna-2027-annual-meeting-of-the-radiolog
+ ical-society-of-north-america-chicago/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/rsna-2027-
+ annual-meeting-of-the-radiological-society-of-north-america-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:iaapa-expo-2027-orlando@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:IAAPA Expo 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/iaapa-expo-2027-orlando/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/iaapa-expo-
+ 2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:re-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:RE+ 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/re-2027-las-vegas/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/re-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

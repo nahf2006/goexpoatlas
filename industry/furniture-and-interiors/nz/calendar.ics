@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in New Zealand — Expo Atl
+ as
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:auckland-home-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Auckland Home Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/auckland-home-show-2027-auckland/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/auckla
+ nd-home-show-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:autumn-nz-gift-and-homeware-fair-2027-auckland@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:Autumn NZ Gift & Homeware Fair 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/autumn-nz-gift-and-homeware-fair-2027-au
+ ckland/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/autumn
+ -nz-gift-and-homeware-fair-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:spring-nz-gift-and-homeware-fair-2027-auckland@goexpoatlas.com
+DTSTAMP:20270829T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270901
+SUMMARY:Spring NZ Gift & Homeware Fair 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/spring-nz-gift-and-homeware-fair-2027-au
+ ckland/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/spring
+ -nz-gift-and-homeware-fair-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:canterbury-home-show-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Canterbury Home Show 2027
+LOCATION:Wolfbrook Arena (formerly Horncastle Arena)\, Christchurch\, New 
+ Zealand
+URL:https://goexpoatlas.com/fairs/canterbury-home-show-2027-christchurch/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/canter
+ bury-home-show-2027-christchurch/
+END:VEVENT
+BEGIN:VEVENT
+UID:waikato-home-and-garden-show-2027-hamilton@goexpoatlas.com
+DTSTAMP:20271007T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Waikato Home & Garden Show 2027
+LOCATION:Claudelands Events Centre\, Hamilton\, Hamilton\, New Zealand
+URL:https://goexpoatlas.com/fairs/waikato-home-and-garden-show-2027-hamilt
+ on/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/waikat
+ o-home-and-garden-show-2027-hamilton/
+END:VEVENT
+END:VCALENDAR

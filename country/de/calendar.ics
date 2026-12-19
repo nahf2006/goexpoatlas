@@ -1,0 +1,726 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Germany — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bau-2027-munich@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:BAU 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/bau-2027-munich/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ au-2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:heimtextil-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Heimtextil 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/heimtextil-2027-frankfurt/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/heimte
+ xtil-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-green-week-2027-berlin@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270125
+SUMMARY:International Green Week 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/international-green-week-2027-berlin/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/internationa
+ l-green-week-2027-berlin/
+END:VEVENT
+BEGIN:VEVENT
+UID:cmt-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:CMT 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/cmt-2027-stuttgart/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/cmt-2027-st
+ uttgart/
+END:VEVENT
+BEGIN:VEVENT
+UID:boot-dusseldorf-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270201
+SUMMARY:boot Düsseldorf 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/boot-dusseldorf-2027-dusseldorf/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/boot-dussel
+ dorf-2027-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:ipm-essen-2027-essen@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:IPM Essen 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/ipm-essen-2027-essen/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ipm-essen-20
+ 27-essen/
+END:VEVENT
+BEGIN:VEVENT
+UID:ambiente-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270203
+SUMMARY:Ambiente 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/ambiente-2027-frankfurt/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ambien
+ te-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmasworld-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270203
+SUMMARY:Christmasworld 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/christmasworld-2027-frankfurt/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/christ
+ masworld-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:ism-snacks-and-sweets-2027-cologne@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270204
+SUMMARY:ISM Snacks & Sweets 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/ism-snacks-and-sweets-2027-cologne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ism-snacks-a
+ nd-sweets-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:spielwarenmesse-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270207
+SUMMARY:Spielwarenmesse 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/spielwarenmesse-2027-nuremberg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/spielwarenm
+ esse-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:fruit-logistica-2027-berlin@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270206
+SUMMARY:FRUIT LOGISTICA 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/fruit-logistica-2027-berlin/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fruit-logist
+ ica-2027-berlin/
+END:VEVENT
+BEGIN:VEVENT
+UID:biofach-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:BIOFACH 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/biofach-2027-nuremberg/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/biofach-2027
+ -nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocis-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:EuroCIS 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/eurocis-2027-dusseldorf/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/eurocis-2027
+ -dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:e-world-energy-and-water-2027-essen@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:E-world energy & water 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/e-world-energy-and-water-2027-essen/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/e-world-energy-and-wa
+ ter-2027-essen/
+END:VEVENT
+BEGIN:VEVENT
+UID:intermot-2027-cologne@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:INTERMOT 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/intermot-2027-cologne/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/intermot-2027-col
+ ogne/
+END:VEVENT
+BEGIN:VEVENT
+UID:didacta-2027-hanover@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:didacta 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/didacta-2027-hanover/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/didacta-2027-hanov
+ er/
+END:VEVENT
+BEGIN:VEVENT
+UID:enforce-tac-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Enforce Tac 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/enforce-tac-2027-nuremberg/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/enforce-t
+ ac-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:prowein-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:ProWein 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/prowein-2027-dusseldorf/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prowein-2027
+ -dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:ice-europe-2027-munich@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:ICE Europe 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/ice-europe-2027-munich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ice-europe-
+ 2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:internationale-handwerksmesse-ihm-2027-munich@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Internationale Handwerksmesse (IHM) 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/internationale-handwerksmesse-ihm-2027-m
+ unich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ ale-handwerksmesse-ihm-2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:internorga-2027-hamburg@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270317
+SUMMARY:INTERNORGA 2027
+LOCATION:Hamburg Messe\, Hamburg\, Germany
+URL:https://goexpoatlas.com/fairs/internorga-2027-hamburg/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/internorga-2
+ 027-hamburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:ish-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:ISH 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/ish-2027-frankfurt/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ sh-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:itb-berlin-2027-berlin@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:ITB Berlin 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/itb-berlin-2027-berlin/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/itb-berlin-
+ 2027-berlin/
+END:VEVENT
+BEGIN:VEVENT
+UID:embedded-world-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:embedded world 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/embedded-world-2027-nuremberg/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/embedded-wor
+ ld-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:logimat-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:LogiMAT 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/logimat-2027-stuttgart/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/logimat-202
+ 7-stuttgart/
+END:VEVENT
+BEGIN:VEVENT
+UID:ids-2027-cologne@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270321
+SUMMARY:IDS 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/ids-2027-cologne/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/ids-2027-c
+ ologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:leipziger-buchmesse-2027-leipzig@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Leipziger Buchmesse 2027
+LOCATION:Leipziger Messe\, Leipzig\, Germany
+URL:https://goexpoatlas.com/fairs/leipziger-buchmesse-2027-leipzig/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/leipziger-buchmesse-20
+ 27-leipzig/
+END:VEVENT
+BEGIN:VEVENT
+UID:equitana-2027-essen@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270325
+SUMMARY:EQUITANA 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/equitana-2027-essen/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/equitana-20
+ 27-essen/
+END:VEVENT
+BEGIN:VEVENT
+UID:hannover-messe-2027-hanover@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HANNOVER MESSE 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/hannover-messe-2027-hanover/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hannover-me
+ sse-2027-hanover/
+END:VEVENT
+BEGIN:VEVENT
+UID:fibo-2027-cologne@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:FIBO 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/fibo-2027-cologne/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fibo-2027-c
+ ologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:beauty-dusseldorf-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:BEAUTY DÜSSELDORF 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/beauty-dusseldorf-2027-dusseldorf/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-duss
+ eldorf-2027-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:dmea-2027-munich@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:DMEA 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/dmea-2027-munich/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dmea-2027-
+ munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:aero-2027-friedrichshafen@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270418
+SUMMARY:AERO 2027
+LOCATION:Messe Friedrichshafen\, Friedrichshafen\, Germany
+URL:https://goexpoatlas.com/fairs/aero-2027-friedrichshafen/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aero-2027-f
+ riedrichshafen/
+END:VEVENT
+BEGIN:VEVENT
+UID:transport-logistic-2027-munich@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:transport logistic 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/transport-logistic-2027-munich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/transport-l
+ ogistic-2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:ligna-2027-hanover@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270515
+SUMMARY:LIGNA 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/ligna-2027-hanover/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ligna-2027-
+ hanover/
+END:VEVENT
+BEGIN:VEVENT
+UID:interzum-2027-cologne@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:interzum 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/interzum-2027-cologne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interz
+ um-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:intersolar-europe-2027-munich@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Intersolar Europe 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/intersolar-europe-2027-munich/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/intersolar-europe-202
+ 7-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:achema-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:ACHEMA 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/achema-2027-frankfurt/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/achema-2027
+ -frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:spoga-gafa-2027-cologne@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:spoga+gafa 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/spoga-gafa-2027-cologne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/spoga-
+ gafa-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:gifa-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:GIFA 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/gifa-2027-dusseldorf/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/gifa-2027-d
+ usseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:metec-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:METEC 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/metec-2027-dusseldorf/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metec-2027-
+ dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:newcast-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:NEWCAST 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/newcast-2027-dusseldorf/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/newcast-202
+ 7-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:automatica-2027-munich@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:automatica 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/automatica-2027-munich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automatica-
+ 2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:laser-world-of-photonics-2027-munich@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:LASER World of PHOTONICS 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/laser-world-of-photonics-2027-munich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/laser-world
+ -of-photonics-2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurobike-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:EUROBIKE 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/eurobike-2027-frankfurt/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/eurobike-20
+ 27-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:gamescom-2027-cologne@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270830
+SUMMARY:gamescom 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/gamescom-2027-cologne/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gamescom-202
+ 7-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravan-salon-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270906
+SUMMARY:CARAVAN SALON 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/caravan-salon-2027-dusseldorf/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravan-salon-202
+ 7-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifa-berlin-2027-berlin@goexpoatlas.com
+DTSTAMP:20270903T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270908
+SUMMARY:IFA Berlin 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/ifa-berlin-2027-berlin/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ifa-berlin-2
+ 027-berlin/
+END:VEVENT
+BEGIN:VEVENT
+UID:iaa-mobility-2027-munich@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:IAA MOBILITY 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/iaa-mobility-2027-munich/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/iaa-mobility-2027
+ -munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:itma-2027-hanover@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270923
+SUMMARY:ITMA 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/itma-2027-hanover/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/itma-2027-h
+ anover/
+END:VEVENT
+BEGIN:VEVENT
+UID:fachpack-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:FACHPACK 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/fachpack-2027-nuremberg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fachpack-20
+ 27-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-real-2027-munich@goexpoatlas.com
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271007
+SUMMARY:EXPO REAL 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/expo-real-2027-munich/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xpo-real-2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:it-sa-expo-and-congress-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:it-sa Expo&Congress 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/it-sa-expo-and-congress-2027-nuremberg/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/it-sa-exp
+ o-and-congress-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:frankfurt-book-fair-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20271006T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271011
+SUMMARY:Frankfurt Book Fair 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/frankfurt-book-fair-2027-frankfurt/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/frankfurt-book-fair-20
+ 27-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:anuga-2027-cologne@goexpoatlas.com
+DTSTAMP:20271009T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:Anuga 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/anuga-2027-cologne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-2027-c
+ ologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-airport-europe-2027-munich@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:inter airport Europe 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/inter-airport-europe-2027-munich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/inter-airpo
+ rt-europe-2027-munich/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-a-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:A+A 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/a-a-2027-dusseldorf/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/a-a-2027-
+ dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:iba-2027-munich@goexpoatlas.com
+DTSTAMP:20271024T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271029
+SUMMARY:iba 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/iba-2027-munich/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/iba-2027-mun
+ ich/
+END:VEVENT
+BEGIN:VEVENT
+UID:fsb-2027-cologne@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:FSB 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/fsb-2027-cologne/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fsb-2027-co
+ logne/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquanale-2027-cologne@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:aquanale 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/aquanale-2027-cologne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/aquana
+ le-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:formnext-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:Formnext 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/formnext-2027-frankfurt/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/formnext-20
+ 27-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:agritechnica-2027-hanover@goexpoatlas.com
+DTSTAMP:20271114T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271121
+SUMMARY:Agritechnica 2027
+LOCATION:Hannover Exhibition Centre\, Hanover\, Germany
+URL:https://goexpoatlas.com/fairs/agritechnica-2027-hanover/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agritechnica
+ -2027-hanover/
+END:VEVENT
+BEGIN:VEVENT
+UID:medica-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:MEDICA 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/medica-2027-dusseldorf/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medica-202
+ 7-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:compamed-2027-dusseldorf@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:COMPAMED 2027
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+URL:https://goexpoatlas.com/fairs/compamed-2027-dusseldorf/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/compamed-2
+ 027-dusseldorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:productronica-2027-munich@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:productronica 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/productronica-2027-munich/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/productronic
+ a-2027-munich/
+END:VEVENT
+END:VCALENDAR

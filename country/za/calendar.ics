@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in South Africa — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:investing-in-african-mining-indaba-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:Investing in African Mining Indaba 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/investing-in-african-mining-indaba-2027-
+ cape-town/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/investing-i
+ n-african-mining-indaba-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:investec-cape-town-art-fair-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Investec Cape Town Art Fair 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/investec-cape-town-art-fair-2027-cape-to
+ wn/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/investec-
+ cape-town-art-fair-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:meetings-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:Meetings Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/meetings-africa-2027-johannesburg/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/meetings-af
+ rica-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:africa-energy-indaba-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Africa Energy Indaba 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/africa-energy-indaba-2027-cape-town/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/africa-energy-indaba-
+ 2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:solar-and-storage-live-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Solar & Storage Live Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-africa-2027-johan
+ nesburg/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-and-storage-liv
+ e-africa-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-rand-show-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270330
+SUMMARY:The Rand Show 2027
+LOCATION:Johannesburg Expo Centre\, Nasrec\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/the-rand-show-2027-johannesburg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/the-rand-
+ show-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:wtm-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:WTM Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/wtm-africa-2027-cape-town/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/wtm-africa-
+ 2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:comic-con-cape-town-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270428
+SUMMARY:Comic Con Cape Town 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/comic-con-cape-town-2027-cape-town/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/comic-con
+ -cape-town-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:africa-s-travel-indaba-2027-durban@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Africa's Travel Indaba 2027
+LOCATION:Durban International Convention Centre (Durban ICC)\, Durban\, So
+ uth Africa
+URL:https://goexpoatlas.com/fairs/africa-s-travel-indaba-2027-durban/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/africa-s-tr
+ avel-indaba-2027-durban/
+END:VEVENT
+BEGIN:VEVENT
+UID:enlit-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Enlit Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/enlit-africa-2027-cape-town/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/enlit-africa-2027-cap
+ e-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:nampo-harvest-day-2027-bothaville@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:NAMPO Harvest Day 2027
+LOCATION:NAMPO Park\, Bothaville\, Bothaville\, South Africa
+URL:https://goexpoatlas.com/fairs/nampo-harvest-day-2027-bothaville/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/nampo-harves
+ t-day-2027-bothaville/
+END:VEVENT
+BEGIN:VEVENT
+UID:securex-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Securex Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/securex-africa-2027-johannesburg/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/securex-a
+ frica-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:decorex-cape-town-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Decorex Cape Town 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/decorex-cape-town-2027-cape-town/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/decore
+ x-cape-town-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-construct-south-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Big 5 Construct South Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/big-5-construct-south-africa-2027-johann
+ esburg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-construct-south-africa-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifat-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:IFAT Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/ifat-africa-2027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifat-africa
+ -2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:decorex-joburg-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270729T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Decorex Joburg 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/decorex-joburg-2027-johannesburg/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/decore
+ x-joburg-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-of-motoring-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festival of Motoring 2027
+LOCATION:Kyalami Grand Prix Circuit\, Midrand\, Johannesburg\, South Afric
+ a
+URL:https://goexpoatlas.com/fairs/festival-of-motoring-2027-johannesburg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/festival-of-motor
+ ing-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:whx-world-health-expo-johannesburg-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20271006T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+SUMMARY:WHX World Health Expo Johannesburg 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/whx-world-health-expo-johannesburg-2027-
+ johannesburg/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-world-
+ health-expo-johannesburg-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:automechanika-johannesburg-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Automechanika Johannesburg 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/automechanika-johannesburg-2027-johannes
+ burg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-joh
+ annesburg-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Senegal — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fidak-2026-foire-internationale-de-dakar-dakar@goexpoatlas.com
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270101
+SUMMARY:FIDAK 2026 – Foire Internationale de Dakar
+LOCATION:CICES – Centre International du Commerce Extérieur du Sénéga
+ l\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/fidak-2026-foire-internationale-de-dakar
+ -dakar/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fidak-2026-
+ foire-internationale-de-dakar-dakar/
+END:VEVENT
+BEGIN:VEVENT
+UID:sencon-2027-dakar@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:SENCON 2027
+LOCATION:Centre des Expositions de Diamniadio\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/sencon-2027-dakar/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ encon-2027-dakar/
+END:VEVENT
+BEGIN:VEVENT
+UID:senauto-2027-dakar@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:SENAUTO 2027
+LOCATION:Centre des Expositions de Diamniadio\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/senauto-2027-dakar/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/senauto-2027-daka
+ r/
+END:VEVENT
+BEGIN:VEVENT
+UID:senenergy-2027-dakar@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:SENENERGY 2027
+LOCATION:Centre des Expositions de Diamniadio\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/senenergy-2027-dakar/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/senenergy-2027-dakar/
+END:VEVENT
+BEGIN:VEVENT
+UID:sim-senegal-2027-senegal-international-mining-conference-and-exhibitio
+ n-dakar@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:SIM Senegal 2027 – Senegal International Mining Conference & Exh
+ ibition
+LOCATION:Centre des Expositions de Diamniadio\, Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/sim-senegal-2027-senegal-international-m
+ ining-conference-and-exhibition-dakar/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sim-senegal
+ -2027-senegal-international-mining-conference-and-exhibition-dakar/
+END:VEVENT
+END:VCALENDAR

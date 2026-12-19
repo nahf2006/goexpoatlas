@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Croatia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:beauty-and-hair-expo-zagreb-2027-zagreb@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Beauty & Hair Expo Zagreb 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/beauty-and-hair-expo-zagreb-2027-zagreb/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-and-
+ hair-expo-zagreb-2027-zagreb/
+END:VEVENT
+BEGIN:VEVENT
+UID:zagreb-hunting-fair-2027-zagreb@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Zagreb Hunting Fair 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/zagreb-hunting-fair-2027-zagreb/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/zagreb-hunt
+ ing-fair-2027-zagreb/
+END:VEVENT
+BEGIN:VEVENT
+UID:zagreb-boat-show-2027-zagreb@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270222
+SUMMARY:Zagreb Boat Show 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/zagreb-boat-show-2027-zagreb/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/zagreb-boat
+ -show-2027-zagreb/
+END:VEVENT
+BEGIN:VEVENT
+UID:dalmatia-boat-show-2027-seget-donji@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Dalmatia Boat Show 2027
+LOCATION:Marina Baotić\, Seget Donji\, Seget Donji\, Croatia
+URL:https://goexpoatlas.com/fairs/dalmatia-boat-show-2027-seget-donji/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/dalmatia-bo
+ at-show-2027-seget-donji/
+END:VEVENT
+BEGIN:VEVENT
+UID:interliber-2027-zagreb@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271115
+SUMMARY:Interliber 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/interliber-2027-zagreb/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/interliber-2027-zagreb
+ /
+END:VEVENT
+END:VCALENDAR

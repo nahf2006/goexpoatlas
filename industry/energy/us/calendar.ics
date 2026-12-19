@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:otc-2027-offshore-technology-conference-houston@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:OTC 2027 – Offshore Technology Conference
+LOCATION:NRG Park\, Houston\, Houston\, United States
+URL:https://goexpoatlas.com/fairs/otc-2027-offshore-technology-conference-
+ houston/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/otc-2027-offshore-tec
+ hnology-conference-houston/
+END:VEVENT
+BEGIN:VEVENT
+UID:dtech-2027-distributech-international-atlanta@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:DTECH 2027 (DISTRIBUTECH International)
+LOCATION:Georgia World Congress Center\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/dtech-2027-distributech-international-at
+ lanta/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/dtech-2027-distribute
+ ch-international-atlanta/
+END:VEVENT
+BEGIN:VEVENT
+UID:wasteexpo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:WasteExpo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/wasteexpo-2027-las-vegas/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/wasteexpo-2027-las-ve
+ gas/
+END:VEVENT
+BEGIN:VEVENT
+UID:re-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:RE+ 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/re-2027-las-vegas/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/re-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:powergen-international-2027-salt-lake-city@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270122
+SUMMARY:POWERGEN International 2027
+LOCATION:Salt Palace Convention Center\, Salt Lake City\, United States
+URL:https://goexpoatlas.com/fairs/powergen-international-2027-salt-lake-ci
+ ty/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/powergen-internationa
+ l-2027-salt-lake-city/
+END:VEVENT
+END:VCALENDAR

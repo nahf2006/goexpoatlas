@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Singapore — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sea-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Sea Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/sea-asia-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sea-asia-20
+ 27-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:mro-asia-pacific-2027-singapore@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:MRO Asia-Pacific 2027
+LOCATION:Singapore EXPO\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/mro-asia-pacific-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mro-asia-pa
+ cific-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:industrial-transformation-asia-pacific-itap-2027-singapore@goexpoatlas
+ .com
+DTSTAMP:20270720T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:Industrial Transformation ASIA-PACIFIC (ITAP) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/industrial-transformation-asia-pacific-i
+ tap-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/industrial-
+ transformation-asia-pacific-itap-2027-singapore/
+END:VEVENT
+END:VCALENDAR

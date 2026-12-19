@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Switzerland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:baumag-2027-lucerne@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:BAUMAG 2027
+LOCATION:Messe Luzern\, Lucerne\, Switzerland
+URL:https://goexpoatlas.com/fairs/baumag-2027-lucerne/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ aumag-2027-lucerne/
+END:VEVENT
+BEGIN:VEVENT
+UID:logistics-and-automation-zurich-2027-zurich@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:LOGISTICS & AUTOMATION Zürich 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/logistics-and-automation-zurich-2027-zur
+ ich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/logistics-a
+ nd-automation-zurich-2027-zurich/
+END:VEVENT
+BEGIN:VEVENT
+UID:fespo-and-golfmesse-2027-zurich@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:FESPO & Golfmesse 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/fespo-and-golfmesse-2027-zurich/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fespo-and-g
+ olfmesse-2027-zurich/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-du-livre-de-geneve-2027-geneva@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270301
+SUMMARY:Salon du livre de Genève 2027
+LOCATION:Palexpo Geneva\, Geneva\, Switzerland
+URL:https://goexpoatlas.com/fairs/salon-du-livre-de-geneve-2027-geneva/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/salon-du-livre-de-gene
+ ve-2027-geneva/
+END:VEVENT
+BEGIN:VEVENT
+UID:tier-and-technik-2027-st-gallen@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Tier&Technik 2027
+LOCATION:Olma Messen Areal\, St. Gallen\, Switzerland
+URL:https://goexpoatlas.com/fairs/tier-and-technik-2027-st-gallen/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tier-and-tec
+ hnik-2027-st-gallen/
+END:VEVENT
+BEGIN:VEVENT
+UID:giardina-2027-zurich@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Giardina 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/giardina-2027-zurich/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/giardi
+ na-2027-zurich/
+END:VEVENT
+BEGIN:VEVENT
+UID:watches-and-wonders-geneva-2027-geneva@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270412
+SUMMARY:Watches and Wonders Geneva 2027
+LOCATION:Palexpo Geneva\, Geneva\, Switzerland
+URL:https://goexpoatlas.com/fairs/watches-and-wonders-geneva-2027-geneva/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/watches-and-wonders-
+ geneva-2027-geneva/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-exhibition-of-inventions-geneva-2027-geneva@goexpoatlas.
+ com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270503
+SUMMARY:International Exhibition of Inventions Geneva 2027
+LOCATION:Palexpo Geneva\, Geneva\, Switzerland
+URL:https://goexpoatlas.com/fairs/international-exhibition-of-inventions-g
+ eneva-2027-geneva/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/internationa
+ l-exhibition-of-inventions-geneva-2027-geneva/
+END:VEVENT
+BEGIN:VEVENT
+UID:bea-2027-bern@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270510
+SUMMARY:BEA 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/bea-2027-bern/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/bea-2027-be
+ rn/
+END:VEVENT
+BEGIN:VEVENT
+UID:ephj-2027-geneva@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:EPHJ 2027
+LOCATION:Palexpo Geneva\, Geneva\, Switzerland
+URL:https://goexpoatlas.com/fairs/ephj-2027-geneva/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ephj-2027-g
+ eneva/
+END:VEVENT
+BEGIN:VEVENT
+UID:art-basel-2027-basel@goexpoatlas.com
+DTSTAMP:20270617T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:Art Basel 2027
+LOCATION:Messe Basel\, Basel\, Switzerland
+URL:https://goexpoatlas.com/fairs/art-basel-2027-basel/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-basel
+ -2027-basel/
+END:VEVENT
+BEGIN:VEVENT
+UID:ornaris-bern-2027-bern@goexpoatlas.com
+DTSTAMP:20270822T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270825
+SUMMARY:ORNARIS Bern 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/ornaris-bern-2027-bern/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ornari
+ s-bern-2027-bern/
+END:VEVENT
+BEGIN:VEVENT
+UID:bauen-and-modernisieren-2027-zurich@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:Bauen & Modernisieren 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/bauen-and-modernisieren-2027-zurich/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ auen-and-modernisieren-2027-zurich/
+END:VEVENT
+BEGIN:VEVENT
+UID:olma-2027-st-gallen@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271025
+SUMMARY:OLMA 2027
+LOCATION:Olma Messen Areal\, St. Gallen\, Switzerland
+URL:https://goexpoatlas.com/fairs/olma-2027-st-gallen/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/olma-2027-st
+ -gallen/
+END:VEVENT
+BEGIN:VEVENT
+UID:igeho-2027-basel@goexpoatlas.com
+DTSTAMP:20271113T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271118
+SUMMARY:Igeho 2027
+LOCATION:Messe Basel\, Basel\, Switzerland
+URL:https://goexpoatlas.com/fairs/igeho-2027-basel/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/igeho-2027-
+ basel/
+END:VEVENT
+END:VCALENDAR

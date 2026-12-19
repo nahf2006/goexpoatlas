@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Iraq — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:baghdad-international-fair-2027-baghdad@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270130
+SUMMARY:Baghdad International Fair 2027
+LOCATION:Baghdad International Fairground\, Baghdad\, Iraq
+URL:https://goexpoatlas.com/fairs/baghdad-international-fair-2027-baghdad/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/baghdad-int
+ ernational-fair-2027-baghdad/
+END:VEVENT
+BEGIN:VEVENT
+UID:iraq-energy-expo-and-conference-2027-baghdad@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Iraq Energy Expo & Conference 2027
+LOCATION:Baghdad International Fairground\, Baghdad\, Iraq
+URL:https://goexpoatlas.com/fairs/iraq-energy-expo-and-conference-2027-bag
+ hdad/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/iraq-energy-expo-and-
+ conference-2027-baghdad/
+END:VEVENT
+BEGIN:VEVENT
+UID:erbil-autoshow-2027-erbil@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Erbil Autoshow 2027
+LOCATION:Erbil International Fairground\, Erbil\, Iraq
+URL:https://goexpoatlas.com/fairs/erbil-autoshow-2027-erbil/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/erbil-autoshow-20
+ 27-erbil/
+END:VEVENT
+BEGIN:VEVENT
+UID:iqdex-2027-baghdad@goexpoatlas.com
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270421
+SUMMARY:IQDEX 2027
+LOCATION:Baghdad International Fairground\, Baghdad\, Iraq
+URL:https://goexpoatlas.com/fairs/iqdex-2027-baghdad/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/iqdex-202
+ 7-baghdad/
+END:VEVENT
+BEGIN:VEVENT
+UID:erbil-build-expo-2027-erbil@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Erbil Build Expo 2027
+LOCATION:Erbil International Fairground\, Erbil\, Iraq
+URL:https://goexpoatlas.com/fairs/erbil-build-expo-2027-erbil/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ rbil-build-expo-2027-erbil/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in United Arab Emirate
+ s — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:big-5-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Big 5 Global 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/big-5-global-2027-dubai/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-global-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:light-intelligent-building-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Light + Intelligent Building Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/light-intelligent-building-middle-east-2
+ 027-dubai/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/l
+ ight-intelligent-building-middle-east-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:acres-sharjah-real-estate-exhibition-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:ACRES Sharjah Real Estate Exhibition 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/acres-sharjah-real-estate-exhibition-202
+ 7-sharjah/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ cres-sharjah-real-estate-exhibition-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-property-show-ips-2027-dubai@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:International Property Show (IPS) 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/international-property-show-ips-2027-dub
+ ai/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nternational-property-show-ips-2027-dubai/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Lithuania — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:life-sciences-baltics-2027-kaunas@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Life Sciences Baltics 2027
+LOCATION:Kaunas\, Lithuania
+URL:https://goexpoatlas.com/fairs/life-sciences-baltics-2027-kaunas/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/life-scien
+ ces-baltics-2027-kaunas/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltic-days-of-dentistry-2027-vilnius@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271024
+SUMMARY:Baltic Days of Dentistry 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/baltic-days-of-dentistry-2027-vilnius/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/baltic-day
+ s-of-dentistry-2027-vilnius/
+END:VEVENT
+BEGIN:VEVENT
+UID:resta-2028-vilnius@goexpoatlas.com
+DTSTAMP:20280426T000000Z
+DTSTART;VALUE=DATE:20280426
+DTEND;VALUE=DATE:20280429
+SUMMARY:RESTA 2028
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/resta-2028-vilnius/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ esta-2028-vilnius/
+END:VEVENT
+END:VCALENDAR

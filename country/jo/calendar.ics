@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Jordan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jimex-2027-amman@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:JIMEX 2027
+LOCATION:Jordan International Exhibition Center (JIEC)\, Amman\, Jordan
+URL:https://goexpoatlas.com/fairs/jimex-2027-amman/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/jimex-2027-
+ amman/
+END:VEVENT
+BEGIN:VEVENT
+UID:sonex-2027-solar-near-east-exhibition-amman@goexpoatlas.com
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:SONEX 2027 – Solar Near East Exhibition
+LOCATION:Jordan International Exhibition Center (JIEC)\, Amman\, Jordan
+URL:https://goexpoatlas.com/fairs/sonex-2027-solar-near-east-exhibition-am
+ man/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/sonex-2027-solar-near
+ -east-exhibition-amman/
+END:VEVENT
+BEGIN:VEVENT
+UID:interbuild-near-east-2027-and-stone-jo-amman@goexpoatlas.com
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270910
+SUMMARY:INTERBUILD Near East 2027 & STONE-JO
+LOCATION:Jordan International Exhibition Center (JIEC)\, Amman\, Jordan
+URL:https://goexpoatlas.com/fairs/interbuild-near-east-2027-and-stone-jo-a
+ mman/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nterbuild-near-east-2027-and-stone-jo-amman/
+END:VEVENT
+END:VCALENDAR

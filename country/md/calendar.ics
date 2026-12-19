@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Moldova — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tourism-and-travel-expo-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tourism & Travel Expo 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/tourism-and-travel-expo-2027-chisinau/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tourism-and
+ -travel-expo-2027-chisinau/
+END:VEVENT
+BEGIN:VEVENT
+UID:moldconstruct-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Moldconstruct 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/moldconstruct-2027-chisinau/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ oldconstruct-2027-chisinau/
+END:VEVENT
+BEGIN:VEVENT
+UID:moldenergy-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Moldenergy 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/moldenergy-2027-chisinau/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/moldenergy-2027-chisi
+ nau/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-and-drinks-moldova-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Food & Drinks Moldova 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/food-and-drinks-moldova-2027-chisinau/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-dri
+ nks-moldova-2027-chisinau/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in United Arab Emirates — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jewels-of-emirates-show-al-ain-2027-al-ain@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:Jewels of Emirates Show Al Ain 2027
+LOCATION:ADNEC Centre Al Ain\, Al Ain\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/jewels-of-emirates-show-al-ain-2027-al-a
+ in/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/jewels-of-emirates-s
+ how-al-ain-2027-al-ain/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-and-jewellery-middle-east-show-2027-59th-edition-sharjah@goexpoa
+ tlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270503
+SUMMARY:Watch & Jewellery Middle East Show 2027 (59th edition)
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/watch-and-jewellery-middle-east-show-202
+ 7-59th-edition-sharjah/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/watch-and-jewellery-
+ middle-east-show-2027-59th-edition-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-and-jewellery-middle-east-show-2027-60th-edition-sharjah@goexpoa
+ tlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:Watch & Jewellery Middle East Show 2027 (60th edition)
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/watch-and-jewellery-middle-east-show-202
+ 7-60th-edition-sharjah/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/watch-and-jewellery-
+ middle-east-show-2027-60th-edition-sharjah/
+END:VEVENT
+END:VCALENDAR

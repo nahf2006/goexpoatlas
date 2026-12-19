@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Culture & Heritage exhibitions in South Africa — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:investec-cape-town-art-fair-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Investec Cape Town Art Fair 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/investec-cape-town-art-fair-2027-cape-to
+ wn/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/investec-
+ cape-town-art-fair-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-rand-show-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270330
+SUMMARY:The Rand Show 2027
+LOCATION:Johannesburg Expo Centre\, Nasrec\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/the-rand-show-2027-johannesburg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/the-rand-
+ show-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:comic-con-cape-town-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270428
+SUMMARY:Comic Con Cape Town 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/comic-con-cape-town-2027-cape-town/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/comic-con
+ -cape-town-2027-cape-town/
+END:VEVENT
+END:VCALENDAR

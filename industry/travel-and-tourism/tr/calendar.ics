@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Türkiye — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:atrax-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:ATRAX 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/atrax-2027-istanbul/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/atrax-2027-
+ istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:emitt-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:EMITT 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/emitt-2027-istanbul/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/emitt-2027-
+ istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:anfas-hotel-equipment-2027-antalya@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Anfaş Hotel Equipment 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-hotel-equipment-2027-antalya/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/anfas-hotel
+ -equipment-2027-antalya/
+END:VEVENT
+END:VCALENDAR

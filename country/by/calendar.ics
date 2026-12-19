@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Belarus — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:education-and-career-belarus-2027-minsk@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270214
+SUMMARY:Education and Career Belarus 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/education-and-career-belarus-2027-minsk/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/education-and-care
+ er-belarus-2027-minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:cleanness-and-hygiene-minsk-2027-minsk@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Cleanness and Hygiene Minsk 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/cleanness-and-hygiene-minsk-2027-minsk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cleanness-a
+ nd-hygiene-minsk-2027-minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:work-wear-minsk-2027-minsk@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Work Wear Minsk 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/work-wear-minsk-2027-minsk/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/work-wear-minsk-2027
+ -minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:automation-electronics-electro-2027-minsk@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Automation. Electronics. Electro 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/automation-electronics-electro-2027-mins
+ k/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automation-
+ electronics-electro-2027-minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:electrotech-light-minsk-2027-minsk@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Electrotech. Light Minsk 2027
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/electrotech-light-minsk-2027-minsk/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/electrotech-light-min
+ sk-2027-minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:milex-2027-minsk@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270523
+SUMMARY:MILEX 2027
+LOCATION:Minsk International Exhibition Centre (MIEC)\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/milex-2027-minsk/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/milex-202
+ 7-minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:belagro-2027-minsk@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270613
+SUMMARY:Belagro 2027
+LOCATION:Minsk International Exhibition Centre (MIEC)\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/belagro-2027-minsk/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/belagro-2027
+ -minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-industry-minsk-2027-minsk@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270613
+SUMMARY:Food Industry Minsk 2027
+LOCATION:Minsk International Exhibition Centre (MIEC)\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/food-industry-minsk-2027-minsk/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-industr
+ y-minsk-2027-minsk/
+END:VEVENT
+END:VCALENDAR

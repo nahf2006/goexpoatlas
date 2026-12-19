@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Israel — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cybertech-global-tlv-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Cybertech Global TLV 2027
+LOCATION:Expo Tel Aviv (Israel Trade Fairs & Convention Center)\, Tel Aviv
+ \, Israel
+URL:https://goexpoatlas.com/fairs/cybertech-global-tlv-2027-tel-aviv/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cybertech-gl
+ obal-tlv-2027-tel-aviv/
+END:VEVENT
+BEGIN:VEVENT
+UID:imtm-2027-international-mediterranean-tourism-market-tel-aviv@goexpoat
+ las.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:IMTM 2027 – International Mediterranean Tourism Market
+LOCATION:Expo Tel Aviv (Israel Trade Fairs & Convention Center)\, Tel Aviv
+ \, Israel
+URL:https://goexpoatlas.com/fairs/imtm-2027-international-mediterranean-to
+ urism-market-tel-aviv/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/imtm-2027-i
+ nternational-mediterranean-tourism-market-tel-aviv/
+END:VEVENT
+BEGIN:VEVENT
+UID:rax-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:RAX 2027
+LOCATION:Expo Tel Aviv (Israel Trade Fairs & Convention Center)\, Tel Aviv
+ \, Israel
+URL:https://goexpoatlas.com/fairs/rax-2027-tel-aviv/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/rax-2027-te
+ l-aviv/
+END:VEVENT
+BEGIN:VEVENT
+UID:newaclima-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:NEWACLIMA 2027
+LOCATION:Expo Tel Aviv (Israel Trade Fairs & Convention Center)\, Tel Aviv
+ \, Israel
+URL:https://goexpoatlas.com/fairs/newaclima-2027-tel-aviv/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/newaclima-2
+ 027-tel-aviv/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,262 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Thailand — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bangkok-gems-and-jewelry-fair-february-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bangkok Gems & Jewelry Fair (February 2027)
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/bangkok-gems-and-jewelry-fair-february-2
+ 027-bangkok/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bangkok-gems-and-jew
+ elry-fair-february-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:thaifex-horec-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:THAIFEX – HOREC Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/thaifex-horec-asia-2027-bangkok/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/thaifex-hor
+ ec-asia-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:viv-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:VIV Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/viv-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-asia-202
+ 7-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:automation-thailand-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Automation Thailand 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/automation-thailand-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automation-
+ thailand-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:thailand-industrial-fair-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Thailand Industrial Fair 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/thailand-industrial-fair-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/thailand-in
+ dustrial-fair-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:asee-asean-smart-energy-and-energy-storage-expo-2027-bangkok@goexpoatl
+ as.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:ASEE – ASEAN Smart Energy & Energy Storage Expo 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/asee-asean-smart-energy-and-energy-stora
+ ge-expo-2027-bangkok/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/asee-asean-smart-ener
+ gy-and-energy-storage-expo-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:arhc-asean-rhvac-and-cleanroom-industry-expo-2027-bangkok@goexpoatlas.
+ com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:ARHC – ASEAN RHVAC & Cleanroom Industry Expo 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/arhc-asean-rhvac-and-cleanroom-industry-
+ expo-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/arhc-asean-
+ rhvac-and-cleanroom-industry-expo-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:bangkok-international-motor-show-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270405
+SUMMARY:Bangkok International Motor Show 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/bangkok-international-motor-show-2027-ba
+ ngkok/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/bangkok-internati
+ onal-motor-show-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:55th-national-book-fair-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270405
+SUMMARY:55th National Book Fair 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/55th-national-book-fair-2027-bangkok/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/55th-national-book-fai
+ r-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:architect-27-architect-expo-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+SUMMARY:Architect'27 – Architect Expo 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/architect-27-architect-expo-2027-bangkok
+ /
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ rchitect-27-architect-expo-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:intermach-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270516
+SUMMARY:INTERMACH 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/intermach-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/intermach-2
+ 027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:thaifex-anuga-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270530
+SUMMARY:THAIFEX – Anuga Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/thaifex-anuga-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/thaifex-anug
+ a-asia-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:propak-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:ProPak Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/propak-asia-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-asia
+ -2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:manufacturing-expo-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:Manufacturing Expo 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/manufacturing-expo-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/manufacturi
+ ng-expo-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmoprof-cbe-asean-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:Cosmoprof CBE ASEAN 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/cosmoprof-cbe-asean-2027-bangkok/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmoprof-c
+ be-asean-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:asean-sustainable-energy-week-asew-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:ASEAN Sustainable Energy Week (ASEW) 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/asean-sustainable-energy-week-asew-2027-
+ bangkok/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/asean-sustainable-ene
+ rgy-week-asew-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:tilog-logistix-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:TILOG-LOGISTIX 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/tilog-logistix-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tilog-logis
+ tix-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-fair-thailand-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Medical Fair Thailand 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/medical-fair-thailand-2027-bangkok/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medical-fa
+ ir-thailand-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:metec-southeast-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:METEC Southeast Asia 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/metec-southeast-asia-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metec-south
+ east-asia-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:pack-print-international-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:PACK PRINT INTERNATIONAL 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/pack-print-international-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pack-print-
+ international-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalex-2027-bangkok@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271121
+SUMMARY:METALEX 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/metalex-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalex-202
+ 7-bangkok/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,217 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Bangladesh — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dtg-2026-dhaka-international-textile-and-garment-machinery-exhibition-
+ dhaka@goexpoatlas.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261220
+SUMMARY:DTG 2026 – Dhaka International Textile & Garment Machinery Exhib
+ ition
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/dtg-2026-dhaka-international-textile-and
+ -garment-machinery-exhibition-dhaka/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dtg-2026-dhaka-inter
+ national-textile-and-garment-machinery-exhibition-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:31st-dhaka-international-trade-fair-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:31st Dhaka International Trade Fair 2027
+LOCATION:Bangladesh-China Friendship Exhibition Centre (BCFEC)\, Purbachal
+ \, Dhaka\, Bangladesh
+URL:https://goexpoatlas.com/fairs/31st-dhaka-international-trade-fair-2027
+ -dhaka/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/31st-dhaka-
+ international-trade-fair-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:amar-ekushey-book-fair-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270207
+SUMMARY:Amar Ekushey Book Fair 2027
+LOCATION:Dhaka\, Bangladesh
+URL:https://goexpoatlas.com/fairs/amar-ekushey-book-fair-2027-dhaka/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/amar-ekushey-book-fair
+ -2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:asia-pharma-expo-and-asia-lab-expo-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Asia Pharma Expo & Asia Lab Expo 2027
+LOCATION:Bangladesh-China Friendship Exhibition Centre (BCFEC)\, Purbachal
+ \, Dhaka\, Bangladesh
+URL:https://goexpoatlas.com/fairs/asia-pharma-expo-and-asia-lab-expo-2027-
+ dhaka/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/asia-pharm
+ a-expo-and-asia-lab-expo-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:ipf-bangladesh-2027-bangladesh-international-plastics-printing-and-pac
+ kaging-ind@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:IPF Bangladesh 2027 – Bangladesh International Plastics\, Printi
+ ng & Packaging Industry Fair
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/ipf-bangladesh-2027-bangladesh-internati
+ onal-plastics-printing-and-packaging-ind/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ipf-banglad
+ esh-2027-bangladesh-international-plastics-printing-and-packaging-ind/
+END:VEVENT
+BEGIN:VEVENT
+UID:buildex-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:BUILDEX Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/buildex-bangladesh-2027-dhaka/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uildex-bangladesh-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:bplx-bangladesh-power-and-lighting-expo-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:BPLX – Bangladesh Power & Lighting Expo 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/bplx-bangladesh-power-and-lighting-expo-
+ 2027-dhaka/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/bplx-bangladesh-power
+ -and-lighting-expo-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:renex-renewable-energy-show-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:RENEX – Renewable Energy Show Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/renex-renewable-energy-show-bangladesh-2
+ 027-dhaka/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/renex-renewable-energ
+ y-show-bangladesh-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:waterex-water-management-show-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:WaterEx – Water Management Show Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/waterex-water-management-show-bangladesh
+ -2027-dhaka/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/waterex-wat
+ er-management-show-bangladesh-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:dhaka-motor-show-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Dhaka Motor Show 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/dhaka-motor-show-2027-dhaka/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/dhaka-motor-show-
+ 2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:meditex-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Meditex Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/meditex-bangladesh-2027-dhaka/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/meditex-ba
+ ngladesh-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-bangladesh-international-expo-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Food Bangladesh International Expo 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/food-bangladesh-international-expo-2027-
+ dhaka/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-banglad
+ esh-international-expo-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:agro-bangladesh-international-expo-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Agro Bangladesh International Expo 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/agro-bangladesh-international-expo-2027-
+ dhaka/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agro-banglad
+ esh-international-expo-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-poultry-and-livestock-bangladesh-expo-2027-dhaka@goexpoa
+ tlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:International Poultry & Livestock Bangladesh Expo 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/international-poultry-and-livestock-bang
+ ladesh-expo-2027-dhaka/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/internationa
+ l-poultry-and-livestock-bangladesh-expo-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:safe-hvac-r-and-cold-chain-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:Safe HVAC-R & Cold Chain Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/safe-hvac-r-and-cold-chain-bangladesh-20
+ 27-dhaka/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/safe-hvac-r
+ -and-cold-chain-bangladesh-2027-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:intex-south-asia-bangladesh-2027-dhaka@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Intex South Asia – Bangladesh 2027
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/intex-south-asia-bangladesh-2027-dhaka/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/intex-south-asia-ban
+ gladesh-2027-dhaka/
+END:VEVENT
+END:VCALENDAR

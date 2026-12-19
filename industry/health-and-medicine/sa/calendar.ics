@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Health & Medicine exhibitions in Saudi Arabia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:arablab-live-ksa-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:ARABLAB LIVE KSA 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/arablab-live-ksa-2027-riyadh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/arablab-li
+ ve-ksa-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:optivision-x-silmo-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:OptiVision x SILMO Riyadh 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/optivision-x-silmo-riyadh-2027-riyadh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/optivision
+ -x-silmo-riyadh-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:sidc-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:SIDC Riyadh 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/sidc-riyadh-2027-riyadh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/sidc-riyad
+ h-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:cphi-middle-east-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:CPhI Middle East 2027
+LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi A
+ rabia
+URL:https://goexpoatlas.com/fairs/cphi-middle-east-2027-riyadh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/cphi-middl
+ e-east-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-health-exhibition-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271029
+SUMMARY:Global Health Exhibition 2027
+LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi A
+ rabia
+URL:https://goexpoatlas.com/fairs/global-health-exhibition-2027-riyadh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/global-hea
+ lth-exhibition-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-international-pharma-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271129T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271202
+SUMMARY:Saudi International Pharma Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-international-pharma-expo-2027-riy
+ adh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/saudi-inte
+ rnational-pharma-expo-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-international-medlab-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271129T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271202
+SUMMARY:Saudi International Medlab Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-international-medlab-expo-2027-riy
+ adh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/saudi-inte
+ rnational-medlab-expo-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-rehab-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271129T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271202
+SUMMARY:Saudi Rehab Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/saudi-rehab-expo-2027-riyadh/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/saudi-reha
+ b-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

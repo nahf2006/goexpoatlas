@@ -1,0 +1,438 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Japan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tokyo-auto-salon-2027-chiba@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:Tokyo Auto Salon 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-auto-salon-2027-chiba/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tokyo-auto-salon-
+ 2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:ijt-2027-international-jewellery-tokyo-chiba@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:IJT 2027 – International Jewellery Tokyo
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/ijt-2027-international-jewellery-tokyo-c
+ hiba/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/ijt-2027-internation
+ al-jewellery-tokyo-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:nepcon-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:NEPCON JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/nepcon-japan-2027-tokyo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/nepcon-japan
+ -2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:supermarket-trade-show-2027-chiba@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Supermarket Trade Show 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/supermarket-trade-show-2027-chiba/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/supermarket-
+ trade-show-2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:automotive-world-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:AUTOMOTIVE WORLD 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/automotive-world-2027-tokyo/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automotive-world-
+ 2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosme-week-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:COSME Week TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/cosme-week-tokyo-2027-tokyo/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosme-week-
+ tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-international-gift-show-spring-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Tokyo International Gift Show Spring 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-international-gift-show-spring-202
+ 7-tokyo/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/tokyo-
+ international-gift-show-spring-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-shop-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:JAPAN SHOP 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-shop-2027-tokyo/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/j
+ apan-shop-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:retailtech-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:RETAILTECH JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/retailtech-japan-2027-tokyo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/retailtech-j
+ apan-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:security-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:SECURITY SHOW 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/security-show-2027-tokyo/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/security-
+ show-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:lighting-and-home-appliance-fair-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:LIGHTING & HOME APPLIANCE FAIR 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/lighting-and-home-appliance-fair-2027-to
+ kyo/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/lighti
+ ng-and-home-appliance-fair-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:architecture-construction-materials-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:ARCHITECTURE + CONSTRUCTION MATERIALS 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/architecture-construction-materials-2027
+ -tokyo/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ rchitecture-construction-materials-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-int-l-franchise-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:JAPAN Int'l FRANCHISE SHOW 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-int-l-franchise-show-2027-tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/japan-int-l
+ -franchise-show-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodex-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:FOODEX JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/foodex-japan-2027-tokyo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodex-japan
+ -2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:hcj-2027-hoteres-japan-caterex-japan-japan-food-service-equipment-show
+ -tokyo@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:HCJ 2027 (HOTERES JAPAN\, CATEREX JAPAN\, JAPAN FOOD SERVICE EQUIP
+ MENT SHOW)
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/hcj-2027-hoteres-japan-caterex-japan-jap
+ an-food-service-equipment-show-tokyo/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hcj-2027-ho
+ teres-japan-caterex-japan-japan-food-service-equipment-show-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-international-boat-show-2027-yokohama@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Japan International Boat Show 2027
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/japan-international-boat-show-2027-yokoh
+ ama/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/japan-inter
+ national-boat-show-2027-yokohama/
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka-motorcycle-show-2027-osaka@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:Osaka Motorcycle Show 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/osaka-motorcycle-show-2027-osaka/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/osaka-motorcycle-
+ show-2027-osaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:smart-energy-week-spring-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:SMART ENERGY WEEK Spring 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/smart-energy-week-spring-2027-tokyo/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/smart-energy-week-spr
+ ing-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-motorcycle-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Tokyo Motorcycle Show 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-motorcycle-show-2027-tokyo/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tokyo-motorcycle-
+ show-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:animejapan-2027-osaka@goexpoatlas.com
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:AnimeJapan 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/animejapan-2027-osaka/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/animejapa
+ n-2027-osaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:interpets-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Interpets Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interpets-tokyo-2027-tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/interpets-t
+ okyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:manufacturing-world-nagoya-2027-nagoya@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Manufacturing World Nagoya 2027
+LOCATION:Port Messe Nagoya\, Nagoya\, Japan
+URL:https://goexpoatlas.com/fairs/manufacturing-world-nagoya-2027-nagoya/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/manufacturi
+ ng-world-nagoya-2027-nagoya/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-it-week-spring-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Japan IT Week Spring 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-it-week-spring-2027-tokyo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/japan-it-wee
+ k-spring-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:factory-innovation-week-osaka-2027-osaka@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Factory Innovation Week Osaka 2027
+LOCATION:INTEX Osaka\, Osaka\, Japan
+URL:https://goexpoatlas.com/fairs/factory-innovation-week-osaka-2027-osaka
+ /
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/factory-inn
+ ovation-week-osaka-2027-osaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:beautyworld-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:Beautyworld Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/beautyworld-tokyo-2027-tokyo/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beautyworld
+ -tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-japan-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:MEDICAL JAPAN TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/medical-japan-tokyo-2027-tokyo/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medical-ja
+ pan-tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-drone-2027-chiba@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Japan Drone 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/japan-drone-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/japan-drone-
+ 2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:fooma-japan-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:FOOMA JAPAN 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/fooma-japan-2027-tokyo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fooma-japan-
+ 2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:interop-tokyo-2027-chiba@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Interop Tokyo 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/interop-tokyo-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/interop-toky
+ o-2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:interior-lifestyle-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:Interior Lifestyle Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interior-lifestyle-tokyo-2027-tokyo/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interi
+ or-lifestyle-tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:interphex-week-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:INTERPHEX Week Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interphex-week-tokyo-2027-tokyo/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/interphex-
+ week-tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:techno-frontier-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:TECHNO-FRONTIER 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/techno-frontier-2027-tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/techno-fron
+ tier-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-game-show-2027-chiba@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270921
+SUMMARY:TOKYO GAME SHOW 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-game-show-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tokyo-game-s
+ how-2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:ceatec-2027-chiba@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:CEATEC 2027
+LOCATION:Makuhari Messe\, Chiba\, Japan
+URL:https://goexpoatlas.com/fairs/ceatec-2027-chiba/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ceatec-2027-
+ chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:automotive-world-nagoya-2027-nagoya@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:AUTOMOTIVE WORLD Nagoya 2027
+LOCATION:Port Messe Nagoya\, Nagoya\, Japan
+URL:https://goexpoatlas.com/fairs/automotive-world-nagoya-2027-nagoya/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automotive-world-
+ nagoya-2027-nagoya/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-mobility-show-2027-tokyo@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271108
+SUMMARY:Japan Mobility Show 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-mobility-show-2027-tokyo/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/japan-mobility-sh
+ ow-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-robot-exhibition-irex-2027-tokyo@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:International Robot Exhibition (iREX) 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/international-robot-exhibition-irex-2027
+ -tokyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ al-robot-exhibition-irex-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-build-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20271208T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271211
+SUMMARY:JAPAN BUILD TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/japan-build-tokyo-2027-tokyo/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/j
+ apan-build-tokyo-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

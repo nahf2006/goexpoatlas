@@ -1,0 +1,224 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Netherlands — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-getaway-by-vakantiebeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:The GetAway by Vakantiebeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/the-getaway-by-vakantiebeurs-2027-utrech
+ t/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/the-getaway
+ -by-vakantiebeurs-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:horecava-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:Horecava 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/horecava-2027-amsterdam/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horecava-20
+ 27-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:infratech-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:InfraTech 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/infratech-2027-rotterdam/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nfratech-2027-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:interclassics-maastricht-2027-maastricht@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:InterClassics Maastricht 2027
+LOCATION:MECC Maastricht\, Maastricht\, Netherlands
+URL:https://goexpoatlas.com/fairs/interclassics-maastricht-2027-maastricht
+ /
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/interclassics-maa
+ stricht-2027-maastricht/
+END:VEVENT
+BEGIN:VEVENT
+UID:bouwbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:BouwBeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/bouwbeurs-2027-utrecht/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ouwbeurs-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:negenmaandenbeurs-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Negenmaandenbeurs 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/negenmaandenbeurs-2027-amsterdam/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/negenmaand
+ enbeurs-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:motorbeurs-utrecht-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:MOTORbeurs Utrecht 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/motorbeurs-utrecht-2027-utrecht/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motorbeurs-utrech
+ t-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:huishoudbeurs-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270228
+SUMMARY:Huishoudbeurs 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/huishoudbeurs-2027-amsterdam/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/huisho
+ udbeurs-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatech-amsterdam-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:Aquatech Amsterdam 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/aquatech-amsterdam-2027-amsterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aquatech-am
+ sterdam-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:tefaf-maastricht-2027-maastricht@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270319
+SUMMARY:TEFAF Maastricht 2027
+LOCATION:MECC Maastricht\, Maastricht\, Netherlands
+URL:https://goexpoatlas.com/fairs/tefaf-maastricht-2027-maastricht/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/tefaf-maa
+ stricht-2027-maastricht/
+END:VEVENT
+BEGIN:VEVENT
+UID:art-rotterdam-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Art Rotterdam 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/art-rotterdam-2027-rotterdam/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-rotte
+ rdam-2027-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:maintenance-next-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Maintenance NEXT 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/maintenance-next-2027-rotterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/maintenance
+ -next-2027-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-hydrogen-summit-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:World Hydrogen Summit 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/world-hydrogen-summit-2027-rotterdam/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-hydrogen-summit
+ -2027-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:plma-world-of-private-label-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:PLMA World of Private Label 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/plma-world-of-private-label-2027-amsterd
+ am/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/plma-world-o
+ f-private-label-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:greentech-amsterdam-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:GreenTech Amsterdam 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/greentech-amsterdam-2027-amsterdam/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/greentech-am
+ sterdam-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:ibc2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270914
+SUMMARY:IBC2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/ibc2027-amsterdam/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ibc2027-amst
+ erdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:europort-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:Europort 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/europort-2027-rotterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/europort-20
+ 27-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:metstrade-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:METSTRADE 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/metstrade-2027-amsterdam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metstrade-2
+ 027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:offshore-energy-exhibition-and-conference-oeec-2027-amsterdam@goexpoat
+ las.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:Offshore Energy Exhibition & Conference (OEEC) 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/offshore-energy-exhibition-and-conferenc
+ e-oeec-2027-amsterdam/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/offshore-energy-exhib
+ ition-and-conference-oeec-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Greece — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zootechnia-2027-thessaloniki@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Zootechnia 2027
+LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
+ ece
+URL:https://goexpoatlas.com/fairs/zootechnia-2027-thessaloniki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/zootechnia-2
+ 027-thessaloniki/
+END:VEVENT
+BEGIN:VEVENT
+UID:horeca-2027-athens@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270216
+SUMMARY:HORECA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/horeca-2027-athens/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horeca-2027
+ -athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:athens-international-jewellery-show-2027-athens@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270302
+SUMMARY:Athens International Jewellery Show 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/athens-international-jewellery-show-2027
+ -athens/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/athens-international
+ -jewellery-show-2027-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:agrothessaly-2027-larissa@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Agrothessaly 2027
+LOCATION:Neapolis Covered Market\, Larissa\, Larissa\, Greece
+URL:https://goexpoatlas.com/fairs/agrothessaly-2027-larissa/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrothessaly
+ -2027-larissa/
+END:VEVENT
+BEGIN:VEVENT
+UID:infacoma-2027-thessaloniki@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Infacoma 2027
+LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
+ ece
+URL:https://goexpoatlas.com/fairs/infacoma-2027-thessaloniki/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nfacoma-2027-thessaloniki/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-expo-2027-athens@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:FOOD EXPO 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/food-expo-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-expo-20
+ 27-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:defea-2027-athens@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:DEFEA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/defea-2027-athens/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/defea-202
+ 7-athens/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Türkiye — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:foteg-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:FOTEG Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/foteg-istanbul-2027-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foteg-istanb
+ ul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:viv-turkey-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:VIV Turkey 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/viv-turkey-2027-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-turkey-2
+ 027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroexpo-2027-izmir@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270207
+SUMMARY:AGROEXPO 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/agroexpo-2027-izmir/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroexpo-202
+ 7-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:anfas-foodproduct-2027-antalya@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Anfaş FoodProduct 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-foodproduct-2027-antalya/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anfas-foodpr
+ oduct-2027-antalya/
+END:VEVENT
+BEGIN:VEVENT
+UID:konya-agriculture-fair-2027-konya@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270411
+SUMMARY:Konya Agriculture Fair 2027
+LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
+URL:https://goexpoatlas.com/fairs/konya-agriculture-fair-2027-konya/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/konya-agricu
+ lture-fair-2027-konya/
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-east-food-fair-mff-2027-gaziantep@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Middle East Food Fair (MFF) 2027
+LOCATION:Gaziantep Middle East Exhibition Center\, Gaziantep\, Türkiye
+URL:https://goexpoatlas.com/fairs/middle-east-food-fair-mff-2027-gaziantep
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/middle-east-
+ food-fair-mff-2027-gaziantep/
+END:VEVENT
+END:VCALENDAR

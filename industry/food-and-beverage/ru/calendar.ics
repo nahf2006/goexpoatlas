@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Russia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:prodexpo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:PRODEXPO 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/prodexpo-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prodexpo-202
+ 7-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:worldfood-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:WorldFood Moscow 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/worldfood-moscow-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-mo
+ scow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:agravia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:AGRAVIA 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/agravia-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agravia-2027
+ -moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:dairytech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:DairyTech 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/dairytech-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/dairytech-20
+ 27-moscow/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Libya — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:libya-food-expo-2027-tripoli@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Libya Food Expo 2027
+LOCATION:Tripoli International Fairground\, Tripoli\, Libya
+URL:https://goexpoatlas.com/fairs/libya-food-expo-2027-tripoli/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/libya-food-e
+ xpo-2027-tripoli/
+END:VEVENT
+BEGIN:VEVENT
+UID:libya-build-2027-benghazi@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:Libya Build 2027
+LOCATION:Benghazi International Conference and Exhibition Center\, Benghaz
+ i\, Libya
+URL:https://goexpoatlas.com/fairs/libya-build-2027-benghazi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/l
+ ibya-build-2027-benghazi/
+END:VEVENT
+END:VCALENDAR

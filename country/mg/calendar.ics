@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Madagascar — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:grande-braderie-de-madagascar-2026-antananarivo@goexpoatlas.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Grande Braderie de Madagascar 2026
+LOCATION:CCI Ivato (Centre de Conférences Internationales d'Ivato)\, Anta
+ nanarivo\, Antananarivo\, Madagascar
+URL:https://goexpoatlas.com/fairs/grande-braderie-de-madagascar-2026-antan
+ anarivo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/grande-brad
+ erie-de-madagascar-2026-antananarivo/
+END:VEVENT
+END:VCALENDAR

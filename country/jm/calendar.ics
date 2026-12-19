@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Jamaica — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expo-jamaica-2027-kingston@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Expo Jamaica 2027
+LOCATION:National Arena & National Indoor Sports Centre\, Kingston\, Jamai
+ ca
+URL:https://goexpoatlas.com/fairs/expo-jamaica-2027-kingston/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-jamaic
+ a-2027-kingston/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Uruguay — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agro-en-punta-2027-punta-del-este@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270206
+SUMMARY:Agro en Punta 2027
+LOCATION:Centro de Convenciones de Punta del Este\, Punta del Este\, Urugu
+ ay
+URL:https://goexpoatlas.com/fairs/agro-en-punta-2027-punta-del-este/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agro-en-punt
+ a-2027-punta-del-este/
+END:VEVENT
+BEGIN:VEVENT
+UID:expoactiva-nacional-2027-mercedes-soriano@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:Expoactiva Nacional 2027
+LOCATION:Mercedes (Soriano)\, Uruguay
+URL:https://goexpoatlas.com/fairs/expoactiva-nacional-2027-mercedes-sorian
+ o/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expoactiva-n
+ acional-2027-mercedes-soriano/
+END:VEVENT
+END:VCALENDAR

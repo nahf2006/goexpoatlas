@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Ghana — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mega-clima-ghana-hvac-r-expo-2027-accra@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Mega Clima Ghana HVAC-R Expo 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/mega-clima-ghana-hvac-r-expo-2027-accra/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mega-clima-
+ ghana-hvac-r-expo-2027-accra/
+END:VEVENT
+BEGIN:VEVENT
+UID:wampex-west-african-mining-and-power-exhibition-2027-accra@goexpoatlas
+ .com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:WAMPEX West African Mining & Power Exhibition 2027
+LOCATION:La Palm Royal Beach Hotel\, Accra\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/wampex-west-african-mining-and-power-exh
+ ibition-2027-accra/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wampex-west
+ -african-mining-and-power-exhibition-2027-accra/
+END:VEVENT
+BEGIN:VEVENT
+UID:africa-build-show-ghana-2027-accra@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:Africa Build Show Ghana 2027
+LOCATION:Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/africa-build-show-ghana-2027-accra/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ frica-build-show-ghana-2027-accra/
+END:VEVENT
+BEGIN:VEVENT
+UID:agrofood-west-africa-accra-2027-accra@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Agrofood West Africa Accra 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/agrofood-west-africa-accra-2027-accra/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrofood-wes
+ t-africa-accra-2027-accra/
+END:VEVENT
+END:VCALENDAR

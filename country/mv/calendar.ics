@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Maldives — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:techeng-maldives-2027-hulhumale@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:TechEng Maldives 2027
+LOCATION:Central Park\, Hulhumalé\, Hulhumalé\, Maldives
+URL:https://goexpoatlas.com/fairs/techeng-maldives-2027-hulhumale/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/techeng-mal
+ dives-2027-hulhumale/
+END:VEVENT
+END:VCALENDAR

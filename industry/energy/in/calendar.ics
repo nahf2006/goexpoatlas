@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in India — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:india-energy-week-2027-kolkata@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:India Energy Week 2027
+LOCATION:New Town Convention Centre\, Kolkata\, Kolkata\, India
+URL:https://goexpoatlas.com/fairs/india-energy-week-2027-kolkata/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/india-energy-week-202
+ 7-kolkata/
+END:VEVENT
+BEGIN:VEVENT
+UID:elecrama-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270225
+SUMMARY:ELECRAMA 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/elecrama-2027-greater-noida/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/elecrama-2027-greater
+ -noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:intersolar-india-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Intersolar India 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/intersolar-india-2027-gandhinagar/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/intersolar-india-2027
+ -gandhinagar/
+END:VEVENT
+END:VCALENDAR

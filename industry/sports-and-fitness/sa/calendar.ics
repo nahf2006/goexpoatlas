@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sports & Fitness exhibitions in Saudi Arabia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fsb-sports-show-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270613T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270616
+SUMMARY:FSB Sports Show Riyadh 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/fsb-sports-show-riyadh-2027-riyadh/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fsb-sports-
+ show-riyadh-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:fibo-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271006T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+SUMMARY:FIBO Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/fibo-arabia-2027-riyadh/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fibo-arabia
+ -2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:divex-saudi-arabia-2027-jeddah@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:DiveX Saudi Arabia 2027
+LOCATION:Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/divex-saudi-arabia-2027-jeddah/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/divex-saudi
+ -arabia-2027-jeddah/
+END:VEVENT
+END:VCALENDAR

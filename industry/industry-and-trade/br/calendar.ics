@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Brazil — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expomafe-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270509
+SUMMARY:EXPOMAFE 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/expomafe-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expomafe-20
+ 27-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:abf-franchising-expo-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270704
+SUMMARY:ABF Franchising Expo 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/abf-franchising-expo-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/abf-franchi
+ sing-expo-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:plastico-brasil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Plástico Brasil 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/plastico-brasil-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastico-br
+ asil-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:intermodal-south-america-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Intermodal South America 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/intermodal-south-america-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/intermodal-
+ south-america-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifat-brasil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:IFAT Brasil 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/ifat-brasil-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifat-brasil
+ -2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

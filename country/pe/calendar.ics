@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Peru — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tecnosalud-2027-lima@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Tecnosalud 2027
+LOCATION:Centro de Exposiciones Jockey\, Lima\, Lima\, Peru
+URL:https://goexpoatlas.com/fairs/tecnosalud-2027-lima/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/tecnosalud
+ -2027-lima/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-pesca-and-acuiperu-seafood-lima-2027-lima@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Expo Pesca & AcuiPerú – Seafood Lima 2027
+LOCATION:Centro de Exposiciones Jockey\, Lima\, Lima\, Peru
+URL:https://goexpoatlas.com/fairs/expo-pesca-and-acuiperu-seafood-lima-202
+ 7-lima/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expo-pesca-a
+ nd-acuiperu-seafood-lima-2027-lima/
+END:VEVENT
+BEGIN:VEVENT
+UID:perumin-38-convencion-minera-2027-arequipa@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:PERUMIN 38 Convención Minera 2027
+LOCATION:Campo Ferial Cerro Juli\, Arequipa\, Arequipa\, Peru
+URL:https://goexpoatlas.com/fairs/perumin-38-convencion-minera-2027-arequi
+ pa/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/perumin-38-
+ convencion-minera-2027-arequipa/
+END:VEVENT
+END:VCALENDAR

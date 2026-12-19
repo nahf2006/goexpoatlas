@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Macao SAR China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:macao-international-travel-industry-expo-2027-macau@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Macao International Travel (Industry) Expo 2027
+LOCATION:The Venetian Macao Cotai Expo\, Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/macao-international-travel-industry-expo
+ -2027-macau/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/macao-inter
+ national-travel-industry-expo-2027-macau/
+END:VEVENT
+BEGIN:VEVENT
+UID:g2e-asia-and-asian-ir-expo-2027-macau@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:G2E Asia & Asian IR Expo 2027
+LOCATION:The Venetian Macao Cotai Expo\, Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/g2e-asia-and-asian-ir-expo-2027-macau/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/g2e-asia-an
+ d-asian-ir-expo-2027-macau/
+END:VEVENT
+BEGIN:VEVENT
+UID:beyond-2027-beyond-expo-macau@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:BEYOND 2027 (BEYOND Expo)
+LOCATION:The Venetian Macao Cotai Expo\, Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/beyond-2027-beyond-expo-macau/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/beyond-2027-
+ beyond-expo-macau/
+END:VEVENT
+BEGIN:VEVENT
+UID:pata-travel-mart-ptm-2027-macau@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:PATA Travel Mart (PTM) 2027
+LOCATION:Macau\, Macao SAR China
+URL:https://goexpoatlas.com/fairs/pata-travel-mart-ptm-2027-macau/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/pata-travel
+ -mart-ptm-2027-macau/
+END:VEVENT
+END:VCALENDAR

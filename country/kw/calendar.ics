@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Kuwait — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:international-gold-and-jewellery-exhibition-2026-kuwait-city@goexpoatl
+ as.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261223
+SUMMARY:International Gold & Jewellery Exhibition 2026
+LOCATION:Kuwait International Fairground\, Mishref\, Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/international-gold-and-jewellery-exhibit
+ ion-2026-kuwait-city/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/international-gold-a
+ nd-jewellery-exhibition-2026-kuwait-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-invention-fair-in-the-middle-east-iifme-2027-kuwait-city
+ @goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270204
+SUMMARY:International Invention Fair in the Middle East (IIFME) 2027
+LOCATION:Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/international-invention-fair-in-the-midd
+ le-east-iifme-2027-kuwait-city/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/internationa
+ l-invention-fair-in-the-middle-east-iifme-2027-kuwait-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:horeca-kuwait-2027-kuwait-city@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:HORECA Kuwait 2027
+LOCATION:Kuwait International Fairground\, Mishref\, Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/horeca-kuwait-2027-kuwait-city/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horeca-kuwa
+ it-2027-kuwait-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:cityscape-kuwait-2027-kuwait-city@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Cityscape Kuwait 2027
+LOCATION:Kuwait International Fairground\, Mishref\, Kuwait City\, Kuwait
+URL:https://goexpoatlas.com/fairs/cityscape-kuwait-2027-kuwait-city/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ ityscape-kuwait-2027-kuwait-city/
+END:VEVENT
+END:VCALENDAR

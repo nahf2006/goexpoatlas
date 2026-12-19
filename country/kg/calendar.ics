@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Kyrgyzstan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bishkek-international-tourism-fair-bitf-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Bishkek International Tourism Fair (BITF) 2027
+LOCATION:Zhashtyk Arena\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/bishkek-international-tourism-fair-bitf-
+ 2027-bishkek/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/bishkek-int
+ ernational-tourism-fair-bitf-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:medexpo-kyrgyzstan-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:MedExpo Kyrgyzstan 2027
+LOCATION:Arena of KSAPES\, Bishkek\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/medexpo-kyrgyzstan-2027-bishkek/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medexpo-ky
+ rgyzstan-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:kyrgyzbuild-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:KyrgyzBuild 2027
+LOCATION:Arena of KSAPES\, Bishkek\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/kyrgyzbuild-2027-bishkek/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ yrgyzbuild-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:dental-expo-kyrgyzstan-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:DENTAL-EXPO Kyrgyzstan 2027
+LOCATION:Arena of KSAPES\, Bishkek\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/dental-expo-kyrgyzstan-2027-bishkek/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dental-exp
+ o-kyrgyzstan-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:bishkek-fashion-and-textile-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Bishkek Fashion & Textile 2027
+LOCATION:Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/bishkek-fashion-and-textile-2027-bishkek
+ /
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bishkek-fashion-and-
+ textile-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:kyrgyztranslogistic-2027-bishkek@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:KyrgyzTransLogistic 2027
+LOCATION:Bishkek Sports Palace\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/kyrgyztranslogistic-2027-bishkek/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kyrgyztrans
+ logistic-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

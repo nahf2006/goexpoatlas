@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sports & Fitness exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pga-show-2027-orlando@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:PGA Show 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/pga-show-2027-orlando/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/pga-show-20
+ 27-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:surf-expo-january-2027-orlando@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270109
+SUMMARY:Surf Expo January 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/surf-expo-january-2027-orlando/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/surf-expo-j
+ anuary-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:outdoor-retailer-2027-minneapolis@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Outdoor Retailer 2027
+LOCATION:Minneapolis Convention Center\, Minneapolis\, United States
+URL:https://goexpoatlas.com/fairs/outdoor-retailer-2027-minneapolis/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/outdoor-ret
+ ailer-2027-minneapolis/
+END:VEVENT
+END:VCALENDAR

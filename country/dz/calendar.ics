@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Algeria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:siphal-2027-algiers@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:SIPHAL 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/siphal-2027-algiers/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/siphal-202
+ 7-algiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:equip-auto-algeria-2027-algiers@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270402
+SUMMARY:Equip Auto Algeria 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/equip-auto-algeria-2027-algiers/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/equip-auto-algeri
+ a-2027-algiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:djazagro-2027-algiers@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:Djazagro 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/djazagro-2027-algiers/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/djazagro-202
+ 7-algiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:sipsa-filaha-and-agrofood-2027-algiers@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270604
+SUMMARY:SIPSA-FILAHA & AGROFOOD 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/sipsa-filaha-and-agrofood-2027-algiers/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sipsa-filaha
+ -and-agrofood-2027-algiers/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Uzbekistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tashkent-fashion-and-textile-expo-tft-expo-2027-tashkent@goexpoatlas.c
+ om
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Tashkent Fashion & Textile Expo (TFT Expo) 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/tashkent-fashion-and-textile-expo-tft-ex
+ po-2027-tashkent/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/tashkent-fashion-and
+ -textile-expo-tft-expo-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:uzbuild-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:UzBuild 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/uzbuild-2027-tashkent/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/u
+ zbuild-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroworld-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:AgroWorld Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/agroworld-uzbekistan-2027-tashkent/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroworld-uz
+ bekistan-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:uzfood-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:UzFood 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/uzfood-2027-tashkent/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/uzfood-2027-
+ tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:innoprom-central-asia-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:INNOPROM. Central Asia 2027
+LOCATION:Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/innoprom-central-asia-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/innoprom-ce
+ ntral-asia-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:tihe-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:TIHE 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/tihe-2027-tashkent/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/tihe-2027-
+ tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:beauty-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Beauty Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/beauty-uzbekistan-2027-tashkent/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-uzbe
+ kistan-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:woodtech-and-mebelexpo-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:WoodTech & MebelExpo Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/woodtech-and-mebelexpo-uzbekistan-2027-t
+ ashkent/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/woodte
+ ch-and-mebelexpo-uzbekistan-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:textileexpo-uzbekistan-spring-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:TextileExpo Uzbekistan Spring 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/textileexpo-uzbekistan-spring-2027-tashk
+ ent/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textileexpo-uzbekist
+ an-spring-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:ogu-2027-oil-and-gas-uzbekistan-tashkent@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:OGU 2027 – Oil & Gas Uzbekistan
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/ogu-2027-oil-and-gas-uzbekistan-tashkent
+ /
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ogu-2027-oil-and-gas-
+ uzbekistan-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:power-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Power Uzbekistan 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/power-uzbekistan-2027-tashkent/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/power-uzbekistan-2027
+ -tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:plastex-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Plastex Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/plastex-uzbekistan-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastex-uzb
+ ekistan-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatherm-tashkent-2027-tashkent@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Aquatherm Tashkent 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/aquatherm-tashkent-2027-tashkent/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ quatherm-tashkent-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

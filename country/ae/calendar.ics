@@ -1,0 +1,572 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in United Arab Emirates — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:steelfab-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:SteelFab 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/steelfab-2027-sharjah/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/steelfab-20
+ 27-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:intersec-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Intersec Global 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/intersec-global-2027-dubai/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/intersec-
+ global-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-future-energy-summit-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:World Future Energy Summit 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-future-energy-summit-2027-abu-dhab
+ i/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-future-energy-s
+ ummit-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:light-intelligent-building-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Light + Intelligent Building Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/light-intelligent-building-middle-east-2
+ 027-dubai/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/l
+ ight-intelligent-building-middle-east-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gulf-print-and-pack-2027-dubai@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Gulf Print & Pack 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/gulf-print-and-pack-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/gulf-print-
+ and-pack-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:aeedc-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:AEEDC Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/aeedc-dubai-2027-dubai/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/aeedc-duba
+ i-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:notes-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Notes Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/notes-dubai-2027-dubai/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/notes-dubai
+ -2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-health-expo-whx-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:World Health Expo (WHX) Dubai 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/world-health-expo-whx-dubai-2027-dubai/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/world-heal
+ th-expo-whx-dubai-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:idex-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:IDEX 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/idex-2027-abu-dhabi/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/idex-2027
+ -abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:jewels-of-emirates-show-al-ain-2027-al-ain@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:Jewels of Emirates Show Al Ain 2027
+LOCATION:ADNEC Centre Al Ain\, Al Ain\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/jewels-of-emirates-show-al-ain-2027-al-a
+ in/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/jewels-of-emirates-s
+ how-al-ain-2027-al-ain/
+END:VEVENT
+BEGIN:VEVENT
+UID:acres-sharjah-real-estate-exhibition-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:ACRES Sharjah Real Estate Exhibition 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/acres-sharjah-real-estate-exhibition-202
+ 7-sharjah/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ cres-sharjah-real-estate-exhibition-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:breakbulk-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:Breakbulk Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/breakbulk-middle-east-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/breakbulk-m
+ iddle-east-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:mro-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:MRO Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/mro-middle-east-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mro-middle-
+ east-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gulfood-2027-dubai@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gulfood 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/gulfood-2027-dubai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gulfood-2027
+ -dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:arabplast-2027-dubai@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:ArabPlast 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/arabplast-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/arabplast-2
+ 027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:sharjah-children-s-reading-festival-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270405
+SUMMARY:Sharjah Children's Reading Festival 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/sharjah-children-s-reading-festival-2027
+ -sharjah/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/sharjah-children-s-rea
+ ding-festival-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:duphat-2027-dubai@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:DUPHAT 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/duphat-2027-dubai/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/duphat-202
+ 7-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-derma-2027-dubai@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Dubai Derma 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-derma-2027-dubai/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dubai-derm
+ a-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-woodshow-2027-dubai@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Dubai WoodShow 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-woodshow-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/dubai-woods
+ how-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:iaapa-expo-middle-east-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:IAAPA Expo Middle East 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/iaapa-expo-middle-east-2027-abu-dhabi/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/iaapa-expo-
+ middle-east-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-property-show-ips-2027-dubai@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:International Property Show (IPS) 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/international-property-show-ips-2027-dub
+ ai/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nternational-property-show-ips-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-and-jewellery-middle-east-show-2027-59th-edition-sharjah@goexpoa
+ tlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270503
+SUMMARY:Watch & Jewellery Middle East Show 2027 (59th edition)
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/watch-and-jewellery-middle-east-show-202
+ 7-59th-edition-sharjah/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/watch-and-jewellery-
+ middle-east-show-2027-59th-edition-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:arabian-travel-market-atm-2027-dubai@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:Arabian Travel Market (ATM) 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/arabian-travel-market-atm-2027-dubai/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/arabian-tra
+ vel-market-atm-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:make-it-in-the-emirates-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:Make it in the Emirates 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/make-it-in-the-emirates-2027-abu-dhabi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/make-it-in-
+ the-emirates-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabsat-2027-dubai@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:CABSAT 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/cabsat-2027-dubai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cabsat-2027-
+ dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gisec-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:GISEC Global 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/gisec-global-2027-dubai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gisec-global
+ -2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-east-energy-2027-dubai@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Middle East Energy 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/middle-east-energy-2027-dubai/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/middle-east-energy-20
+ 27-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-airport-show-2027-dubai@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:The Airport Show 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/the-airport-show-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/the-airport
+ -show-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-utilities-congress-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:World Utilities Congress 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-utilities-congress-2027-abu-dhabi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-utilities-congr
+ ess-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Seamless Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/seamless-middle-east-2027-dubai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/seamless-mid
+ dle-east-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:railx-2027-dubai@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:RailX 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/railx-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/railx-2027-
+ dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-hotel-show-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:The Hotel Show Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/the-hotel-show-dubai-2027-dubai/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/the-hotel-s
+ how-dubai-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:index-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:INDEX Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/index-dubai-2027-dubai/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/index-
+ dubai-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:hive-furniture-show-2027-sharjah@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:HIVE Furniture Show 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/hive-furniture-show-2027-sharjah/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/hive-f
+ urniture-show-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:adihex-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270906
+SUMMARY:ADIHEX 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/adihex-2027-abu-dhabi/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/adihex-20
+ 27-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:paperworld-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Paperworld Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/paperworld-middle-east-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/paperworld-
+ middle-east-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-and-jewellery-middle-east-show-2027-60th-edition-sharjah@goexpoa
+ tlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:Watch & Jewellery Middle East Show 2027 (60th edition)
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/watch-and-jewellery-middle-east-show-202
+ 7-60th-edition-sharjah/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/watch-and-jewellery-
+ middle-east-show-2027-60th-edition-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:emirates-perfumes-and-oud-exhibition-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271018
+SUMMARY:Emirates Perfumes and Oud Exhibition 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/emirates-perfumes-and-oud-exhibition-202
+ 7-sharjah/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/emirates-pe
+ rfumes-and-oud-exhibition-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-east-cosmetics-show-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271018
+SUMMARY:Middle East Cosmetics Show 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/middle-east-cosmetics-show-2027-sharjah/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/middle-east
+ -cosmetics-show-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:beautyworld-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Beautyworld Dubai 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/beautyworld-dubai-2027-dubai/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beautyworld
+ -dubai-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:adipec-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/adipec-2027-abu-dhabi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/adipec-2027-abu-dhabi
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:gulfood-manufacturing-2027-dubai@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:Gulfood Manufacturing 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/gulfood-manufacturing-2027-dubai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gulfood-manu
+ facturing-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:sharjah-international-book-fair-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271115
+SUMMARY:Sharjah International Book Fair 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/sharjah-international-book-fair-2027-sha
+ rjah/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/sharjah-international-
+ book-fair-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-international-boat-show-2027-dubai@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271108
+SUMMARY:Dubai International Boat Show 2027
+LOCATION:Dubai Harbour\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-international-boat-show-2027-dubai
+ /
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/dubai-inter
+ national-boat-show-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:automechanika-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271112
+SUMMARY:Automechanika Dubai 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/automechanika-dubai-2027-dubai/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-dub
+ ai-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:dubai-airshow-2027-dubai@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:Dubai Airshow 2027
+LOCATION:Dubai Airshow Site\, Dubai World Central (DWC)\, Dubai\, United A
+ rab Emirates
+URL:https://goexpoatlas.com/fairs/dubai-airshow-2027-dubai/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/dubai-air
+ show-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-global-2027-dubai@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Big 5 Global 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/big-5-global-2027-dubai/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-global-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:viv-mea-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:VIV MEA 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/viv-mea-2027-abu-dhabi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-mea-2027
+ -abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:evolve-future-mobility-show-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271128
+SUMMARY:Evolve Future Mobility Show 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/evolve-future-mobility-show-2027-sharjah
+ /
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/evolve-future-mob
+ ility-show-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

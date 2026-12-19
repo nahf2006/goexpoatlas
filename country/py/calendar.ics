@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Paraguay — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:innovar-2027-yguazu@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Innovar 2027
+LOCATION:Cetapar Agricultural Technology Centre\, Yguazú\, Paraguay
+URL:https://goexpoatlas.com/fairs/innovar-2027-yguazu/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/innovar-2027
+ -yguazu/
+END:VEVENT
+END:VCALENDAR

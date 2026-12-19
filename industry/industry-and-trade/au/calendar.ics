@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Australia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:australian-manufacturing-week-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Australian Manufacturing Week 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/australian-manufacturing-week-2027-melbo
+ urne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/australian-
+ manufacturing-week-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:aimex-asia-pacific-s-international-mining-exhibition-2027-adelaide@goe
+ xpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:AIMEX – Asia-Pacific's International Mining Exhibition 2027
+LOCATION:Adelaide Showground\, Adelaide\, Australia
+URL:https://goexpoatlas.com/fairs/aimex-asia-pacific-s-international-minin
+ g-exhibition-2027-adelaide/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aimex-asia-
+ pacific-s-international-mining-exhibition-2027-adelaide/
+END:VEVENT
+BEGIN:VEVENT
+UID:appex-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:APPEX 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/appex-2027-melbourne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/appex-2027-
+ melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:cemat-australia-2027-sydney@goexpoatlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:CeMAT Australia 2027
+LOCATION:Sydney Olympic Park\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/cemat-australia-2027-sydney/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cemat-austr
+ alia-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:imarc-2027-international-mining-and-resources-conference-expo-sydney@g
+ oexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:IMARC 2027 – International Mining and Resources Conference + Exp
+ o
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/imarc-2027-international-mining-and-reso
+ urces-conference-expo-sydney/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/imarc-2027-
+ international-mining-and-resources-conference-expo-sydney/
+END:VEVENT
+END:VCALENDAR

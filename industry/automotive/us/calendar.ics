@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:detroit-auto-show-2027-detroit@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270125
+SUMMARY:Detroit Auto Show 2027
+LOCATION:Huntington Place\, Detroit\, Detroit\, United States
+URL:https://goexpoatlas.com/fairs/detroit-auto-show-2027-detroit/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/detroit-auto-show
+ -2027-detroit/
+END:VEVENT
+BEGIN:VEVENT
+UID:chicago-auto-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270222
+SUMMARY:Chicago Auto Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/chicago-auto-show-2027-chicago/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/chicago-auto-show
+ -2027-chicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-international-auto-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270405
+SUMMARY:New York International Auto Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/new-york-international-auto-show-2027-ne
+ w-york/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/new-york-internat
+ ional-auto-show-2027-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:sema-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:SEMA Show 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/sema-show-2027-las-vegas/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/sema-show-2027-la
+ s-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:nada-show-2027-orlando@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:NADA Show 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/nada-show-2027-orlando/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/nada-show-2027-or
+ lando/
+END:VEVENT
+BEGIN:VEVENT
+UID:mid-america-trucking-show-2027-mats-louisville@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Mid-America Trucking Show 2027 (MATS)
+LOCATION:Kentucky Exposition Center\, Louisville\, Louisville\, United Sta
+ tes
+URL:https://goexpoatlas.com/fairs/mid-america-trucking-show-2027-mats-loui
+ sville/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/mid-america-truck
+ ing-show-2027-mats-louisville/
+END:VEVENT
+BEGIN:VEVENT
+UID:aapex-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:AAPEX 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/aapex-2027-las-vegas/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/aapex-2027-las-ve
+ gas/
+END:VEVENT
+END:VCALENDAR

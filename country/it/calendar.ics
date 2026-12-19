@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Italy — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pitti-uomo-january-2027-florence@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Pitti Uomo January 2027
+LOCATION:Fortezza da Basso\, Florence\, Italy
+URL:https://goexpoatlas.com/fairs/pitti-uomo-january-2027-florence/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-uomo-january-2
+ 027-florence/
+END:VEVENT
+BEGIN:VEVENT
+UID:marca-by-bolognafiere-2027-bologna@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270115
+SUMMARY:Marca by BolognaFiere 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/marca-by-bolognafiere-2027-bologna/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/marca-by-bol
+ ognafiere-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:vicenzaoro-january-2027-vicenza@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270120
+SUMMARY:Vicenzaoro January 2027
+LOCATION:Vicenza Expo Centre\, Vicenza\, Italy
+URL:https://goexpoatlas.com/fairs/vicenzaoro-january-2027-vicenza/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/vicenzaoro-january-2
+ 027-vicenza/
+END:VEVENT
+BEGIN:VEVENT
+UID:milano-home-january-2027-milan@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Milano Home January 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/milano-home-january-2027-milan/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/milano
+ -home-january-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:motor-bike-expo-2027-verona@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Motor Bike Expo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/motor-bike-expo-2027-verona/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motor-bike-expo-2
+ 027-verona/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigep-world-2027-rimini@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270128
+SUMMARY:Sigep World 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/sigep-world-2027-rimini/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sigep-world-
+ 2027-rimini/
+END:VEVENT
+BEGIN:VEVENT
+UID:arte-fiera-2027-bologna@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Arte Fiera 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/arte-fiera-2027-bologna/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/arte-fier
+ a-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:mido-2027-milan@goexpoatlas.com
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
+SUMMARY:MIDO 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/mido-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/mido-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:bit-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:BIT Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/bit-milano-2027-milan/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/bit-milano-
+ 2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:micam-milano-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:MICAM Milano February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/micam-milano-february-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/micam-milano-februar
+ y-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:lineapelle-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Lineapelle February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/lineapelle-february-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/lineapelle-february-
+ 2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:mecspe-2027-bologna@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:MECSPE 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/mecspe-2027-bologna/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mecspe-2027
+ -bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:key-the-energy-transition-expo-2027-rimini@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:KEY – The Energy Transition Expo 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/key-the-energy-transition-expo-2027-rimi
+ ni/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/key-the-energy-transi
+ tion-expo-2027-rimini/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmoprof-worldwide-bologna-2027-bologna@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Cosmoprof Worldwide Bologna 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/cosmoprof-worldwide-bologna-2027-bologna
+ /
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmoprof-w
+ orldwide-bologna-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:bologna-children-s-book-fair-2027-bologna@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:Bologna Children's Book Fair 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/bologna-children-s-book-fair-2027-bologn
+ a/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/bologna-children-s-boo
+ k-fair-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:miart-2027-milan@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:miart 2027
+LOCATION:Allianz MiCo Milano\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/miart-2027-milan/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/miart-202
+ 7-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:vinitaly-2027-verona@goexpoatlas.com
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270415
+SUMMARY:Vinitaly 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/vinitaly-2027-verona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vinitaly-202
+ 7-verona/
+END:VEVENT
+BEGIN:VEVENT
+UID:salone-internazionale-del-mobile-2027-milan@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270419
+SUMMARY:Salone Internazionale del Mobile 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/salone-internazionale-del-mobile-2027-mi
+ lan/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/salone
+ -internazionale-del-mobile-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:euroluce-2027-milan@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270419
+SUMMARY:Euroluce 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/euroluce-2027-milan/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/eurolu
+ ce-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:cosmofarma-2027-bologna@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Cosmofarma 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/cosmofarma-2027-bologna/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/cosmofarma
+ -2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:lamiera-2027-milan@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:LAMIERA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/lamiera-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/lamiera-202
+ 7-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:salone-internazionale-del-libro-di-torino-2027-turin@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270518
+SUMMARY:Salone Internazionale del Libro di Torino 2027
+LOCATION:Turin\, Italy
+URL:https://goexpoatlas.com/fairs/salone-internazionale-del-libro-di-torin
+ o-2027-turin/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/salone-internazionale-
+ del-libro-di-torino-2027-turin/
+END:VEVENT
+BEGIN:VEVENT
+UID:print4all-2027-milan@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:Print4All 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/print4all-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/print4all-2
+ 027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:autopromotec-2027-bologna@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:Autopromotec 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/autopromotec-2027-bologna/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/autopromotec-2027
+ -bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:rimini-wellness-2027-rimini@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Rimini Wellness 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/rimini-wellness-2027-rimini/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/rimini-well
+ ness-2027-rimini/
+END:VEVENT
+BEGIN:VEVENT
+UID:pitti-uomo-june-2027-florence@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:Pitti Uomo June 2027
+LOCATION:Florence\, Italy
+URL:https://goexpoatlas.com/fairs/pitti-uomo-june-2027-florence/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-uomo-june-2027
+ -florence/
+END:VEVENT
+BEGIN:VEVENT
+UID:cersaie-2027-bologna@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271002
+SUMMARY:CERSAIE 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/cersaie-2027-bologna/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ ersaie-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-ferroviaria-2027-milan@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:EXPO Ferroviaria 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/expo-ferroviaria-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-ferrov
+ iaria-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:marmomac-2027-verona@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271002
+SUMMARY:Marmomac 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/marmomac-2027-verona/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ armomac-2027-verona/
+END:VEVENT
+BEGIN:VEVENT
+UID:emo-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:EMO Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/emo-milano-2027-milan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/emo-milano-
+ 2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:ttg-travel-experience-2027-rimini@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:TTG Travel Experience 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/ttg-travel-experience-2027-rimini/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ttg-travel-
+ experience-2027-rimini/
+END:VEVENT
+BEGIN:VEVENT
+UID:host-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271027
+SUMMARY:HOST Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/host-milano-2027-milan/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/host-milano
+ -2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:eicma-2027-milan@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271115
+SUMMARY:EICMA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/eicma-2027-milan/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/eicma-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecomondo-2027-rimini@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Ecomondo 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/ecomondo-2027-rimini/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ecomondo-2027-rimini/
+END:VEVENT
+BEGIN:VEVENT
+UID:made-expo-2027-milan@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271121
+SUMMARY:MADE Expo 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/made-expo-2027-milan/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ ade-expo-2027-milan/
+END:VEVENT
+END:VCALENDAR

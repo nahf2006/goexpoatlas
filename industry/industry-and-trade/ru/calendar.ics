@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Russia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:world-of-glass-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:World of Glass 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/world-of-glass-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/world-of-gl
+ ass-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:interlakokraska-2027-moscow@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Interlakokraska 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/interlakokraska-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/interlakokr
+ aska-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalloobrabotka-2027-moscow@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Metalloobrabotka 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/metalloobrabotka-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalloobra
+ botka-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:printech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:Printech 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/printech-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printech-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:rosupack-2027-moscow@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:RosUpack 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/rosupack-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/rosupack-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:transrussia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:TransRussia 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/transrussia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/transrussia
+ -2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:ruplastica-2027-moscow@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:RUPLASTICA 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/ruplastica-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ruplastica-
+ 2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:neva-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:NEVA 2027
+LOCATION:Saint Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/neva-2027-saint-petersburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/neva-2027-s
+ aint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:innoprom-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270709
+SUMMARY:INNOPROM 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/innoprom-2027-yekaterinburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/innoprom-20
+ 27-yekaterinburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:miningworld-russia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:MiningWorld Russia 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/miningworld-russia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/miningworld
+ -russia-2027-moscow/
+END:VEVENT
+END:VCALENDAR

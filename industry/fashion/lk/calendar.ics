@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in Sri Lanka — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:facets-sri-lanka-2027-colombo@goexpoatlas.com
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270107
+SUMMARY:FACETS Sri Lanka 2027
+LOCATION:Cinnamon Life at City of Dreams Sri Lanka\, Colombo\, Sri Lanka
+URL:https://goexpoatlas.com/fairs/facets-sri-lanka-2027-colombo/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/facets-sri-lanka-202
+ 7-colombo/
+END:VEVENT
+BEGIN:VEVENT
+UID:textech-sri-lanka-2027-colombo@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Textech Sri Lanka 2027
+LOCATION:Sri Lanka Exhibition & Convention Centre (SLECC)\, Colombo\, Sri 
+ Lanka
+URL:https://goexpoatlas.com/fairs/textech-sri-lanka-2027-colombo/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textech-sri-lanka-20
+ 27-colombo/
+END:VEVENT
+BEGIN:VEVENT
+UID:intex-south-asia-sri-lanka-2027-colombo@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270807
+SUMMARY:Intex South Asia – Sri Lanka 2027
+LOCATION:Bandaranaike Memorial International Conference Hall (BMICH)\, Col
+ ombo\, Sri Lanka
+URL:https://goexpoatlas.com/fairs/intex-south-asia-sri-lanka-2027-colombo/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/intex-south-asia-sri
+ -lanka-2027-colombo/
+END:VEVENT
+END:VCALENDAR

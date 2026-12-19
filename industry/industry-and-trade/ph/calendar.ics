@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Philippines — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:philmarine-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:PHILMARINE 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/philmarine-2027-manila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/philmarine-
+ 2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:propak-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:ProPak Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/propak-philippines-2027-manila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-phil
+ ippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:water-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Water Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/water-philippines-2027-manila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/water-phili
+ ppines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:wire-and-cable-show-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Wire & Cable Show Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/wire-and-cable-show-philippines-2027-man
+ ila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wire-and-ca
+ ble-show-philippines-2027-manila/
+END:VEVENT
+END:VCALENDAR

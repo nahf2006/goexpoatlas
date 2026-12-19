@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in South Korea — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:semicon-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:SEMICON Korea 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/semicon-korea-2027-seoul/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/semicon-kore
+ a-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-it-show-2027-seoul@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:World IT Show 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/world-it-show-2027-seoul/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/world-it-sho
+ w-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
+UID:nano-korea-2027-goyang@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:NANO KOREA 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/nano-korea-2027-goyang/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/nano-korea-2
+ 027-goyang/
+END:VEVENT
+BEGIN:VEVENT
+UID:smart-tech-korea-stk-2027-seoul@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Smart Tech Korea (STK) 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/smart-tech-korea-stk-2027-seoul/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/smart-tech-k
+ orea-stk-2027-seoul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Italy — Expo Atla
+ s
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:made-expo-2027-milan@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271121
+SUMMARY:MADE Expo 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/made-expo-2027-milan/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ ade-expo-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:marmomac-2027-verona@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271002
+SUMMARY:Marmomac 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/marmomac-2027-verona/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ armomac-2027-verona/
+END:VEVENT
+BEGIN:VEVENT
+UID:cersaie-2027-bologna@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271002
+SUMMARY:CERSAIE 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/cersaie-2027-bologna/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ ersaie-2027-bologna/
+END:VEVENT
+END:VCALENDAR

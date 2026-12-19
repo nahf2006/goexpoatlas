@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Kenya — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:air-cargo-africa-and-transport-logistic-africa-2027-nairobi@goexpoatla
+ s.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:air cargo Africa & transport logistic Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/air-cargo-africa-and-transport-logistic-
+ africa-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/air-cargo-a
+ frica-and-transport-logistic-africa-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:propak-east-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Propak East Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/propak-east-africa-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-east
+ -africa-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:gulfood360-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Gulfood360 Kenya 2027
+LOCATION:Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/gulfood360-kenya-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gulfood360-k
+ enya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:medexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Medexpo Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/medexpo-kenya-2027-nairobi/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medexpo-ke
+ nya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:iftex-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:IFTEX 2027
+LOCATION:Visa Oshwal Centre\, Parklands\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/iftex-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/iftex-2027-n
+ airobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:agritec-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Agritec Africa 2027
+LOCATION:Kenyatta International Convention Centre (KICC)\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/agritec-africa-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agritec-afri
+ ca-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:power-and-energy-africa-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Power & Energy Africa Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/power-and-energy-africa-kenya-2027-nairo
+ bi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/power-and-energy-afri
+ ca-kenya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:buildexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Buildexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/buildexpo-kenya-2027-nairobi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uildexpo-kenya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:minexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Minexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/minexpo-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/minexpo-ken
+ ya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:watertech-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Watertech Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/watertech-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/watertech-k
+ enya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-and-beverages-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Food & Beverages Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/food-and-beverages-africa-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-bev
+ erages-africa-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:whx-nairobi-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:WHX Nairobi 2027
+LOCATION:Kenyatta International Convention Centre (KICC)\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/whx-nairobi-2027-nairobi/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-nairob
+ i-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-construct-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:Big 5 Construct Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/big-5-construct-kenya-2027-nairobi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-construct-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

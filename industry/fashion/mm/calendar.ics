@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in Myanmar (Burma) — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:myanmar-international-textile-and-garment-industry-exhibition-mtg-2027
+ -yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar International Textile & Garment Industry Exhibition (MTG) 
+ 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-international-textile-and-garmen
+ t-industry-exhibition-mtg-2027-yangon/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/myanmar-internationa
+ l-textile-and-garment-industry-exhibition-mtg-2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:mitatex-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:MitaTex 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/mitatex-2027-yangon/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/mitatex-2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:myanmar-texprint-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar TexPrint 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-texprint-2027-yangon/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/myanmar-texprint-202
+ 7-yangon/
+END:VEVENT
+END:VCALENDAR

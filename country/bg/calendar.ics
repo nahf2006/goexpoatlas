@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Bulgaria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sihre-2027-sofia@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:SIHRE 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/sihre-2027-sofia/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/sihre-2027-
+ sofia/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-and-spa-expo-2027-sofia@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:Holiday & SPA Expo 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/holiday-and-spa-expo-2027-sofia/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/holiday-and
+ -spa-expo-2027-sofia/
+END:VEVENT
+BEGIN:VEVENT
+UID:agra-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:AGRA 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/agra-2027-plovdiv/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agra-2027-pl
+ ovdiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:vinaria-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:VINARIA 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/vinaria-2027-plovdiv/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vinaria-2027
+ -plovdiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodtech-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270228
+SUMMARY:FOODTECH 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/foodtech-2027-plovdiv/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodtech-202
+ 7-plovdiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:architectural-building-week-2027-sofia@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:Architectural Building Week 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/architectural-building-week-2027-sofia/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ rchitectural-building-week-2027-sofia/
+END:VEVENT
+BEGIN:VEVENT
+UID:nature-hunting-fishing-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270405
+SUMMARY:Nature\, Hunting\, Fishing 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/nature-hunting-fishing-2027-plovdiv/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/nature-hunt
+ ing-fishing-2027-plovdiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:flower-spring-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270405
+SUMMARY:Flower Spring 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/flower-spring-2027-plovdiv/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/flower-sprin
+ g-2027-plovdiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:expomebel-interior-and-design-2027-sofia@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Expomebel – Interior & Design 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/expomebel-interior-and-design-2027-sofia
+ /
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/expome
+ bel-interior-and-design-2027-sofia/
+END:VEVENT
+BEGIN:VEVENT
+UID:arena-of-beauty-professional-2027-sofia@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Arena of Beauty Professional 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/arena-of-beauty-professional-2027-sofia/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/arena-of-be
+ auty-professional-2027-sofia/
+END:VEVENT
+BEGIN:VEVENT
+UID:bulmedica-buldental-2027-sofia@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:Bulmedica / Buldental 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/bulmedica-buldental-2027-sofia/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/bulmedica-
+ buldental-2027-sofia/
+END:VEVENT
+END:VCALENDAR

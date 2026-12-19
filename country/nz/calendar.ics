@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in New Zealand — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:northland-field-days-2027-dargaville@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Northland Field Days 2027
+LOCATION:Northland Field Days Site\, Awakino Point\, Dargaville\, New Zeal
+ and
+URL:https://goexpoatlas.com/fairs/northland-field-days-2027-dargaville/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/northland-fi
+ eld-days-2027-dargaville/
+END:VEVENT
+BEGIN:VEVENT
+UID:autumn-nz-gift-and-homeware-fair-2027-auckland@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:Autumn NZ Gift & Homeware Fair 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/autumn-nz-gift-and-homeware-fair-2027-au
+ ckland/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/autumn
+ -nz-gift-and-homeware-fair-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:central-districts-field-days-2027-feilding@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Central Districts Field Days 2027
+LOCATION:Manfeild Park\, Feilding\, Feilding\, New Zealand
+URL:https://goexpoatlas.com/fairs/central-districts-field-days-2027-feildi
+ ng/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/central-dist
+ ricts-field-days-2027-feilding/
+END:VEVENT
+BEGIN:VEVENT
+UID:canterbury-home-show-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Canterbury Home Show 2027
+LOCATION:Wolfbrook Arena (formerly Horncastle Arena)\, Christchurch\, New 
+ Zealand
+URL:https://goexpoatlas.com/fairs/canterbury-home-show-2027-christchurch/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/canter
+ bury-home-show-2027-christchurch/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-easter-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270330
+SUMMARY:The Easter Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/the-easter-show-2027-auckland/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/the-easter-s
+ how-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:auckland-boat-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Auckland Boat Show 2027
+LOCATION:Viaduct Events Centre\, Auckland\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/auckland-boat-show-2027-auckland/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/auckland-bo
+ at-show-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-food-show-christchurch-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:The Food Show Christchurch 2027
+LOCATION:Wolfbrook Arena (formerly Horncastle Arena)\, Christchurch\, New 
+ Zealand
+URL:https://goexpoatlas.com/fairs/the-food-show-christchurch-2027-christch
+ urch/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/the-food-sho
+ w-christchurch-2027-christchurch/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenz-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:TRENZ 2027
+LOCATION:Te Pae Christchurch Convention Centre\, Christchurch\, New Zealan
+ d
+URL:https://goexpoatlas.com/fairs/trenz-2027-christchurch/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/trenz-2027-
+ christchurch/
+END:VEVENT
+BEGIN:VEVENT
+UID:hutchwilco-new-zealand-boat-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Hutchwilco New Zealand Boat Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/hutchwilco-new-zealand-boat-show-2027-au
+ ckland/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/hutchwilco-
+ new-zealand-boat-show-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:southmach-2027-christchurch@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:SouthMACH 2027
+LOCATION:Wolfbrook Arena (formerly Horncastle Arena)\, Christchurch\, New 
+ Zealand
+URL:https://goexpoatlas.com/fairs/southmach-2027-christchurch/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/southmach-2
+ 027-christchurch/
+END:VEVENT
+BEGIN:VEVENT
+UID:fieldays-2027-hamilton@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:Fieldays 2027
+LOCATION:Mystery Creek Events Centre\, Hamilton\, New Zealand
+URL:https://goexpoatlas.com/fairs/fieldays-2027-hamilton/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fieldays-202
+ 7-hamilton/
+END:VEVENT
+BEGIN:VEVENT
+UID:fine-food-new-zealand-2027-auckland@goexpoatlas.com
+DTSTAMP:20270620T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270623
+SUMMARY:Fine Food New Zealand 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/fine-food-new-zealand-2027-auckland/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fine-food-ne
+ w-zealand-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:buildnz-2027-auckland@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:BuildNZ 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/buildnz-2027-auckland/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uildnz-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-national-safety-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:The National Safety Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/the-national-safety-show-2027-auckland/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/the-natio
+ nal-safety-show-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:facilities-integrate-2027-auckland@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
+SUMMARY:Facilities Integrate 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/facilities-integrate-2027-auckland/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ acilities-integrate-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-food-show-auckland-2027-auckland@goexpoatlas.com
+DTSTAMP:20270729T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:The Food Show Auckland 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/the-food-show-auckland-2027-auckland/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/the-food-sho
+ w-auckland-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-baby-show-auckland-2027-auckland@goexpoatlas.com
+DTSTAMP:20270821T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:The Baby Show Auckland 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/the-baby-show-auckland-2027-auckland/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/the-baby-s
+ how-auckland-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-food-show-wellington-2027-wellington@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:The Food Show Wellington 2027
+LOCATION:Hnry Stadium (formerly Sky Stadium)\, Wellington\, Wellington\, N
+ ew Zealand
+URL:https://goexpoatlas.com/fairs/the-food-show-wellington-2027-wellington
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/the-food-sho
+ w-wellington-2027-wellington/
+END:VEVENT
+BEGIN:VEVENT
+UID:spring-nz-gift-and-homeware-fair-2027-auckland@goexpoatlas.com
+DTSTAMP:20270829T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270901
+SUMMARY:Spring NZ Gift & Homeware Fair 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/spring-nz-gift-and-homeware-fair-2027-au
+ ckland/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/spring
+ -nz-gift-and-homeware-fair-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:auckland-home-show-2027-auckland@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Auckland Home Show 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/auckland-home-show-2027-auckland/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/auckla
+ nd-home-show-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodtech-packtech-2027-auckland@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Foodtech Packtech 2027
+LOCATION:Auckland Showgrounds\, Auckland\, New Zealand
+URL:https://goexpoatlas.com/fairs/foodtech-packtech-2027-auckland/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/foodtech-pa
+ cktech-2027-auckland/
+END:VEVENT
+BEGIN:VEVENT
+UID:waikato-home-and-garden-show-2027-hamilton@goexpoatlas.com
+DTSTAMP:20271007T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Waikato Home & Garden Show 2027
+LOCATION:Claudelands Events Centre\, Hamilton\, Hamilton\, New Zealand
+URL:https://goexpoatlas.com/fairs/waikato-home-and-garden-show-2027-hamilt
+ on/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/waikat
+ o-home-and-garden-show-2027-hamilton/
+END:VEVENT
+END:VCALENDAR

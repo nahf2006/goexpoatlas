@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Azerbaijan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:interfood-azerbaijan-2027-baku@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270523
+SUMMARY:InterFood Azerbaijan 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/interfood-azerbaijan-2027-baku/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/interfood-az
+ erbaijan-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:caspian-agro-week-2027-baku@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270523
+SUMMARY:Caspian Agro Week 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/caspian-agro-week-2027-baku/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/caspian-agro
+ -week-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:caspian-oil-and-gas-2027-baku@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Caspian Oil & Gas 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/caspian-oil-and-gas-2027-baku/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/caspian-oil-and-gas-2
+ 027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:translogistica-caspian-2027-baku@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:TransLogistica Caspian 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/translogistica-caspian-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/translogist
+ ica-caspian-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:caspian-power-2027-baku@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Caspian Power 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/caspian-power-2027-baku/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/caspian-power-2027-ba
+ ku/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakubuild-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:BakuBuild 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/bakubuild-2027-baku/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ akubuild-2027-baku/
+END:VEVENT
+END:VCALENDAR

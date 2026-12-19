@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Japan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tokyo-international-gift-show-spring-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Tokyo International Gift Show Spring 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-international-gift-show-spring-202
+ 7-tokyo/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/tokyo-
+ international-gift-show-spring-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:lighting-and-home-appliance-fair-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:LIGHTING & HOME APPLIANCE FAIR 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/lighting-and-home-appliance-fair-2027-to
+ kyo/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/lighti
+ ng-and-home-appliance-fair-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:interior-lifestyle-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:Interior Lifestyle Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interior-lifestyle-tokyo-2027-tokyo/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interi
+ or-lifestyle-tokyo-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Slovenia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:informativa-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+SUMMARY:Informativa 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/informativa-2027-ljubljana/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/informativa-2027-l
+ jubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:intronika-slovenia-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:INTRONIKA Slovenia 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/intronika-slovenia-2027-ljubljana/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/intronika-sl
+ ovenia-2027-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:robotics-slovenia-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:ROBOTICS Slovenia 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/robotics-slovenia-2027-ljubljana/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/robotics-slo
+ venia-2027-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifam-slovenia-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:IFAM Slovenia 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/ifam-slovenia-2027-ljubljana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifam-sloven
+ ia-2027-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:alpe-adria-fair-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Alpe-Adria Fair 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/alpe-adria-fair-2027-ljubljana/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/alpe-adria-
+ fair-2027-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:gastexpo-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:GASTexpo 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/gastexpo-2027-ljubljana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gastexpo-202
+ 7-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:conventa-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Conventa 2027
+LOCATION:Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/conventa-2027-ljubljana/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/conventa-20
+ 27-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:home-fair-ljubljana-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Home Fair Ljubljana 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/home-fair-ljubljana-2027-ljubljana/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/home-f
+ air-ljubljana-2027-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:mos-2027-international-trade-and-business-fair-celje@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270920
+SUMMARY:MOS 2027 – International Trade and Business Fair
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/mos-2027-international-trade-and-busines
+ s-fair-celje/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mos-2027-in
+ ternational-trade-and-business-fair-celje/
+END:VEVENT
+END:VCALENDAR

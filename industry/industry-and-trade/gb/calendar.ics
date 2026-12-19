@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in United Kingdom — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:toy-fair-2027-london@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Toy Fair 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/toy-fair-2027-london/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/toy-fair-20
+ 27-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:packaging-innovations-and-empack-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+SUMMARY:Packaging Innovations & Empack 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/packaging-innovations-and-empack-2027-bi
+ rmingham/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/packaging-i
+ nnovations-and-empack-2027-birmingham/
+END:VEVENT
+BEGIN:VEVENT
+UID:seawork-2027-southampton@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:Seawork 2027
+LOCATION:Mayflower Park\, Southampton\, Southampton\, United Kingdom
+URL:https://goexpoatlas.com/fairs/seawork-2027-southampton/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/seawork-202
+ 7-southampton/
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-business-2027-southampton@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Ocean Business 2027
+LOCATION:National Oceanography Centre\, Southampton\, Southampton\, United
+  Kingdom
+URL:https://goexpoatlas.com/fairs/ocean-business-2027-southampton/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ocean-busin
+ ess-2027-southampton/
+END:VEVENT
+END:VCALENDAR

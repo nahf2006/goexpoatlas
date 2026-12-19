@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Syria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:buildex-syria-2027-damascus@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Buildex Syria 2027
+LOCATION:Damascus International Fairground\, Damascus\, Syria
+URL:https://goexpoatlas.com/fairs/buildex-syria-2027-damascus/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uildex-syria-2027-damascus/
+END:VEVENT
+END:VCALENDAR

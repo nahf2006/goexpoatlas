@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Saudi Arabia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:foodex-saudi-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Foodex Saudi 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/foodex-saudi-2027-riyadh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodex-saudi
+ -2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:simec-saudi-international-marine-exhibition-2027-riyadh@goexpoatlas.co
+ m
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+SUMMARY:SIMEC – Saudi International Marine Exhibition 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/simec-saudi-international-marine-exhibit
+ ion-2027-riyadh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/simec-saudi-
+ international-marine-exhibition-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:natural-world-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270407
+SUMMARY:Natural World Expo Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/natural-world-expo-saudi-arabia-2027-riy
+ adh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/natural-worl
+ d-expo-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-east-poultry-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270613T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270616
+SUMMARY:Middle East Poultry Expo 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/middle-east-poultry-expo-2027-riyadh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/middle-east-
+ poultry-expo-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-agriculture-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271018T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Saudi Agriculture 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-agriculture-2027-riyadh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/saudi-agricu
+ lture-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:livestock-future-expo-and-conference-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+SUMMARY:Livestock Future Expo & Conference 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/livestock-future-expo-and-conference-202
+ 7-riyadh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/livestock-fu
+ ture-expo-and-conference-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

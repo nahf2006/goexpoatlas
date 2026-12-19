@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Spain — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ice-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:ICE Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/ice-barcelona-2027-barcelona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ice-barcelon
+ a-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:fitur-2027-madrid@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270125
+SUMMARY:FITUR 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/fitur-2027-madrid/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fitur-2027-
+ madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:madrid-fusion-2027-madrid@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:Madrid Fusión 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/madrid-fusion-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/madrid-fusio
+ n-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:ise-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:ISE 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/ise-2027-barcelona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ise-2027-bar
+ celona/
+END:VEVENT
+BEGIN:VEVENT
+UID:intergift-2027-madrid@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Intergift 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/intergift-2027-madrid/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interg
+ ift-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:momad-february-2027-madrid@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:MOMAD February 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/momad-february-2027-madrid/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/momad-february-2027-
+ madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-wine-week-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Barcelona Wine Week 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-wine-week-2027-barcelona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/barcelona-wi
+ ne-week-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:anuga-select-iberica-2027-madrid@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Anuga Select Ibérica 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/anuga-select-iberica-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-select
+ -iberica-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-2027-madrid@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270222
+SUMMARY:AULA 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/aula-2027-madrid/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/aula-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/mwc-barcelona-2027-barcelona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/mwc-barcelon
+ a-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:arcomadrid-2027-madrid@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:ARCOmadrid 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/arcomadrid-2027-madrid/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/arcomadri
+ d-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:rebuild-2027-madrid@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:REBUILD 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/rebuild-2027-madrid/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ ebuild-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:advanced-factories-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Advanced Factories 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/advanced-factories-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/advanced-fa
+ ctories-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:in-cosmetics-global-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:in-cosmetics Global 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/in-cosmetics-global-2027-barcelona/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/in-cosmetic
+ s-global-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:motortec-automechanika-madrid-2027-madrid@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:Motortec Automechanika Madrid 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/motortec-automechanika-madrid-2027-madri
+ d/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motortec-automech
+ anika-madrid-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:automobile-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Automobile Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/automobile-barcelona-2027-barcelona/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automobile-barcel
+ ona-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-bridal-fashion-week-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270419
+SUMMARY:Barcelona Bridal Fashion Week 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-bridal-fashion-week-2027-barce
+ lona/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/barcelona-bridal-fas
+ hion-week-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:seafood-expo-global-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Seafood Expo Global 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/seafood-expo-global-2027-barcelona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/seafood-expo
+ -global-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-gourmets-2027-madrid@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:Salón Gourmets 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/salon-gourmets-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/salon-gourme
+ ts-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:hispack-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:Hispack 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/hispack-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hispack-202
+ 7-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:graphispag-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:Graphispag 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/graphispag-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/graphispag-
+ 2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitafoods-europe-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Vitafoods Europe 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/vitafoods-europe-2027-barcelona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vitafoods-eu
+ rope-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:feindef-2027-madrid@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:FEINDEF 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/feindef-2027-madrid/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/feindef-2
+ 027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-building-construmat-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Barcelona Building Construmat 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-building-construmat-2027-barce
+ lona/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ arcelona-building-construmat-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:fruit-attraction-2027-madrid@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Fruit Attraction 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/fruit-attraction-2027-madrid/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fruit-attrac
+ tion-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-nautico-internacional-de-barcelona-2027-barcelona@goexpoatlas.co
+ m
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:Salón Náutico Internacional de Barcelona 2027
+LOCATION:Port Vell\, Port of Barcelona\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/salon-nautico-internacional-de-barcelona
+ -2027-barcelona/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/salon-nauti
+ co-internacional-de-barcelona-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravaning-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271016T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271025
+SUMMARY:Caravaning 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/caravaning-2027-barcelona/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/caravaning-
+ 2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:smart-city-expo-world-congress-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Smart City Expo World Congress 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/smart-city-expo-world-congress-2027-barc
+ elona/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/smart-city-e
+ xpo-world-congress-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:piscina-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:Piscina Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/piscina-barcelona-2027-barcelona/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/piscin
+ a-barcelona-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:genera-2027-madrid@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Genera 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/genera-2027-madrid/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/genera-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:ibtm-world-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:IBTM World 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/ibtm-world-2027-barcelona/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ibtm-world-
+ 2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:rail-live-2027-madrid@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:RAIL Live 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/rail-live-2027-madrid/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/rail-live-2
+ 027-madrid/
+END:VEVENT
+END:VCALENDAR

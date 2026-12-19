@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:china-international-nonwovens-expo-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:China International Nonwovens Expo 2027
+LOCATION:Shanghai World Expo Exhibition & Convention Center\, Shanghai\, C
+ hina
+URL:https://goexpoatlas.com/fairs/china-international-nonwovens-expo-2027-
+ shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/china-inter
+ national-nonwovens-expo-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:141st-canton-fair-phase-1-guangzhou@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270420
+SUMMARY:141st Canton Fair – Phase 1
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/141st-canton-fair-phase-1-guangzhou/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/141st-canto
+ n-fair-phase-1-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:141st-canton-fair-phase-2-guangzhou@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270428
+SUMMARY:141st Canton Fair – Phase 2
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/141st-canton-fair-phase-2-guangzhou/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/141st-canto
+ n-fair-phase-2-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:141st-canton-fair-phase-3-guangzhou@goexpoatlas.com
+DTSTAMP:20270501T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:141st Canton Fair – Phase 3
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/141st-canton-fair-phase-3-guangzhou/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/141st-canto
+ n-fair-phase-3-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:chinaplas-2027-shenzhen@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:CHINAPLAS 2027
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/chinaplas-2027-shenzhen/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/chinaplas-2
+ 027-shenzhen/
+END:VEVENT
+BEGIN:VEVENT
+UID:china-international-import-expo-ciie-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271111
+SUMMARY:China International Import Expo (CIIE) 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/china-international-import-expo-ciie-202
+ 7-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/china-inter
+ national-import-expo-ciie-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:marintec-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271130T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271204
+SUMMARY:Marintec China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/marintec-china-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/marintec-ch
+ ina-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:automatica-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:automatica Shanghai 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/automatica-shanghai-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automatica-
+ shanghai-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:productronica-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:productronica China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/productronica-china-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/productroni
+ ca-china-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:cbme-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:CBME China 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/cbme-china-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cbme-china-
+ 2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:cimt-2027-china-international-machine-tool-show-beijing@goexpoatlas.co
+ m
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270425
+SUMMARY:CIMT 2027 – China International Machine Tool Show
+LOCATION:China International Exhibition Center (Shunyi Hall)\, Beijing\, B
+ eijing\, China
+URL:https://goexpoatlas.com/fairs/cimt-2027-china-international-machine-to
+ ol-show-beijing/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cimt-2027-c
+ hina-international-machine-tool-show-beijing/
+END:VEVENT
+BEGIN:VEVENT
+UID:ceramics-china-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Ceramics China 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/ceramics-china-2027-guangzhou/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ceramics-ch
+ ina-2027-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:dpes-sign-expo-china-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:DPES Sign Expo China 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/dpes-sign-expo-china-2027-guangzhou/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/dpes-sign-e
+ xpo-china-2027-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:china-refrigeration-expo-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:China Refrigeration Expo 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/china-refrigeration-expo-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/china-refri
+ geration-expo-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ptc-asia-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:PTC ASIA 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/ptc-asia-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ptc-asia-20
+ 27-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ie-expo-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:IE expo China 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/ie-expo-china-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ie-expo-chi
+ na-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ciif-2027-china-international-industry-fair-shanghai@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:CIIF 2027 – China International Industry Fair
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/ciif-2027-china-international-industry-f
+ air-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ciif-2027-c
+ hina-international-industry-fair-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:ites-2027-shenzhen-international-industrial-manufacturing-technology-a
+ nd-equipme@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:ITES 2027 – Shenzhen International Industrial Manufacturing Tech
+ nology & Equipment Exhibition
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/ites-2027-shenzhen-international-industr
+ ial-manufacturing-technology-and-equipme/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ites-2027-s
+ henzhen-international-industrial-manufacturing-technology-and-equipme/
+END:VEVENT
+BEGIN:VEVENT
+UID:sino-pack-2027-guangzhou@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Sino-Pack 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/sino-pack-2027-guangzhou/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sino-pack-2
+ 027-guangzhou/
+END:VEVENT
+END:VCALENDAR

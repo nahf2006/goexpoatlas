@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Qatar — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:doha-winter-trade-fair-2026-doha@goexpoatlas.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270109
+SUMMARY:Doha Winter Trade Fair 2026
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/doha-winter-trade-fair-2026-doha/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/doha-winter
+ -trade-fair-2026-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:agriteq-2027-doha@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270119
+SUMMARY:AgriteQ 2027
+LOCATION:Katara Cultural Village\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/agriteq-2027-doha/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agriteq-2027
+ -doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:art-basel-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:Art Basel Qatar 2027
+LOCATION:Msheireb Downtown Doha (M7 & Doha Design District)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/art-basel-qatar-2027-doha/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-basel
+ -qatar-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:qatar-perfume-and-oud-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270404
+SUMMARY:Qatar Perfume & Oud Exhibition 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-perfume-and-oud-exhibition-2027-do
+ ha/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/qatar-perfu
+ me-and-oud-exhibition-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:qatar-medicare-2027-doha@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Qatar Medicare 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-medicare-2027-doha/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/qatar-medi
+ care-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:doha-jewellery-and-watches-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270502
+SUMMARY:Doha Jewellery & Watches Exhibition 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/doha-jewellery-and-watches-exhibition-20
+ 27-doha/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/doha-jewellery-and-w
+ atches-exhibition-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:project-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:Project Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/project-qatar-2027-doha/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/p
+ roject-qatar-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:cityscape-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Cityscape Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/cityscape-qatar-2027-doha/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ ityscape-qatar-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:hospitality-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Hospitality Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/hospitality-qatar-2027-doha/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hospitality
+ -qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Türkiye — Expo A
+ tlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:asansor-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Asansör Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/asansor-istanbul-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ sansor-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:turkeybuild-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:TurkeyBuild Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/turkeybuild-istanbul-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
+ urkeybuild-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:marble-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:MARBLE İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/marble-izmir-2027-izmir/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ arble-izmir-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:beton-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:BETON 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/beton-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ eton-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

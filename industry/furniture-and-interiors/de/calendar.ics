@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Germany — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:heimtextil-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Heimtextil 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/heimtextil-2027-frankfurt/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/heimte
+ xtil-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:spoga-gafa-2027-cologne@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:spoga+gafa 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/spoga-gafa-2027-cologne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/spoga-
+ gafa-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquanale-2027-cologne@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:aquanale 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/aquanale-2027-cologne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/aquana
+ le-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:ambiente-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270203
+SUMMARY:Ambiente 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/ambiente-2027-frankfurt/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ambien
+ te-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmasworld-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270203
+SUMMARY:Christmasworld 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/christmasworld-2027-frankfurt/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/christ
+ masworld-2027-frankfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:interzum-2027-cologne@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:interzum 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/interzum-2027-cologne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interz
+ um-2027-cologne/
+END:VEVENT
+END:VCALENDAR

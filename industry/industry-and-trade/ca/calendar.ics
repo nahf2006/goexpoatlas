@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Canada — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pdac-2027-toronto@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270311
+SUMMARY:PDAC 2027
+LOCATION:Metro Toronto Convention Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/pdac-2027-toronto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pdac-2027-t
+ oronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:cmts-2027-canadian-manufacturing-technology-show-toronto@goexpoatlas.c
+ om
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:CMTS 2027 – Canadian Manufacturing Technology Show
+LOCATION:Toronto Congress Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/cmts-2027-canadian-manufacturing-technol
+ ogy-show-toronto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cmts-2027-c
+ anadian-manufacturing-technology-show-toronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:wms-2027-woodworking-machinery-and-supply-conference-and-expo-toronto@
+ goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:WMS 2027 – Woodworking Machinery & Supply Conference and Expo
+LOCATION:Toronto Congress Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/wms-2027-woodworking-machinery-and-suppl
+ y-conference-and-expo-toronto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wms-2027-wo
+ odworking-machinery-and-supply-conference-and-expo-toronto/
+END:VEVENT
+END:VCALENDAR

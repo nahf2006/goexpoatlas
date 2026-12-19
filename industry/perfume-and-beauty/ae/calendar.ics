@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Perfume & Beauty exhibitions in United Arab Emirates — Expo
+  Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:beautyworld-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Beautyworld Dubai 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/beautyworld-dubai-2027-dubai/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beautyworld
+ -dubai-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:notes-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Notes Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/notes-dubai-2027-dubai/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/notes-dubai
+ -2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:emirates-perfumes-and-oud-exhibition-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271018
+SUMMARY:Emirates Perfumes and Oud Exhibition 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/emirates-perfumes-and-oud-exhibition-202
+ 7-sharjah/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/emirates-pe
+ rfumes-and-oud-exhibition-2027-sharjah/
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-east-cosmetics-show-2027-sharjah@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271018
+SUMMARY:Middle East Cosmetics Show 2027
+LOCATION:Expo Centre Sharjah\, Sharjah\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/middle-east-cosmetics-show-2027-sharjah/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/middle-east
+ -cosmetics-show-2027-sharjah/
+END:VEVENT
+END:VCALENDAR

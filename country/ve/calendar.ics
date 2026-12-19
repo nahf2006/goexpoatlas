@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Venezuela — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:venezuela-energy-week-2027-caracas@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270226
+SUMMARY:Venezuela Energy Week 2027
+LOCATION:Simón Bolívar Convention Center (La Carlota)\, Caracas\, Venezu
+ ela
+URL:https://goexpoatlas.com/fairs/venezuela-energy-week-2027-caracas/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/venezuela-energy-week
+ -2027-caracas/
+END:VEVENT
+BEGIN:VEVENT
+UID:venezuela-gaming-expo-2027-caracas@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Venezuela Gaming Expo 2027
+LOCATION:Eurobuilding Hotel & Suites Caracas\, Caracas\, Venezuela
+URL:https://goexpoatlas.com/fairs/venezuela-gaming-expo-2027-caracas/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/venezuela-ga
+ ming-expo-2027-caracas/
+END:VEVENT
+END:VCALENDAR

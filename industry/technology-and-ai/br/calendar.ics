@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in Brazil — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:febraban-tech-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Febraban Tech 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/febraban-tech-2027-sao-paulo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/febraban-tec
+ h-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:futurecom-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Futurecom 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/futurecom-2027-sao-paulo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/futurecom-20
+ 27-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:gamescom-latam-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:gamescom latam 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/gamescom-latam-2027-sao-paulo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gamescom-lat
+ am-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

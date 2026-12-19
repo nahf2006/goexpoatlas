@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Italy — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bit-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:BIT Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/bit-milano-2027-milan/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/bit-milano-
+ 2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:host-milano-2027-milan@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271027
+SUMMARY:HOST Milano 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/host-milano-2027-milan/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/host-milano
+ -2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:ttg-travel-experience-2027-rimini@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:TTG Travel Experience 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/ttg-travel-experience-2027-rimini/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ttg-travel-
+ experience-2027-rimini/
+END:VEVENT
+END:VCALENDAR

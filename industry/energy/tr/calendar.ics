@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Türkiye — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:solarex-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:SolarEX Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/solarex-istanbul-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solarex-istanbul-2027
+ -istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:isk-sodex-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:ISK-SODEX Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/isk-sodex-istanbul-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/isk-sodex-istanbul-20
+ 27-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-charge-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:EV Charge Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ev-charge-show-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ev-charge-show-2027-i
+ stanbul/
+END:VEVENT
+END:VCALENDAR

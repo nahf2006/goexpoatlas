@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in India — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aahar-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270307
+SUMMARY:AAHAR 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/aahar-2027-new-delhi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/aahar-2027-n
+ ew-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:indusfood-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Indusfood 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/indusfood-2027-greater-noida/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/indusfood-20
+ 27-greater-noida/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-food-pro-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:Global Food Pro 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/global-food-pro-2027-bengaluru/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/global-food-
+ pro-2027-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-foodtech-2027-mumbai@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Inter FoodTech 2027
+LOCATION:Bombay Exhibition Centre (NESCO)\, Mumbai\, India
+URL:https://goexpoatlas.com/fairs/inter-foodtech-2027-mumbai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/inter-foodte
+ ch-2027-mumbai/
+END:VEVENT
+BEGIN:VEVENT
+UID:kisan-hyderabad-2027-hyderabad@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:KISAN Hyderabad 2027
+LOCATION:HITEX Exhibition Centre\, Hyderabad\, Hyderabad\, India
+URL:https://goexpoatlas.com/fairs/kisan-hyderabad-2027-hyderabad/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/kisan-hydera
+ bad-2027-hyderabad/
+END:VEVENT
+END:VCALENDAR

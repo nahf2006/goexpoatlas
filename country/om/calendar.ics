@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Oman — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:interior-design-and-furnishing-expo-idf-oman-2027-muscat@goexpoatlas.c
+ om
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Interior Design & Furnishing Expo (IDF Oman) 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/interior-design-and-furnishing-expo-idf-
+ oman-2027-muscat/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interi
+ or-design-and-furnishing-expo-idf-oman-2027-muscat/
+END:VEVENT
+BEGIN:VEVENT
+UID:oman-perfume-show-2027-muscat@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+SUMMARY:Oman Perfume Show 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-perfume-show-2027-muscat/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/oman-perfum
+ e-show-2027-muscat/
+END:VEVENT
+BEGIN:VEVENT
+UID:comex-2027-muscat@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:COMEX 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/comex-2027-muscat/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/comex-2027-m
+ uscat/
+END:VEVENT
+BEGIN:VEVENT
+UID:muscat-international-book-fair-2027-muscat@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270404
+SUMMARY:Muscat International Book Fair 2027
+LOCATION:Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/muscat-international-book-fair-2027-musc
+ at/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/muscat-international-b
+ ook-fair-2027-muscat/
+END:VEVENT
+BEGIN:VEVENT
+UID:ghedex-2027-muscat@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:GHEDEX 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/ghedex-2027-muscat/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/ghedex-2027-muscat
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:oman-design-and-build-week-2027-muscat@goexpoatlas.com
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270422
+SUMMARY:Oman Design & Build Week 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-design-and-build-week-2027-muscat/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/o
+ man-design-and-build-week-2027-muscat/
+END:VEVENT
+BEGIN:VEVENT
+UID:oman-petroleum-and-energy-show-opes-2027-muscat@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:Oman Petroleum & Energy Show (OPES) 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-petroleum-and-energy-show-opes-2027
+ -muscat/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/oman-petroleum-and-en
+ ergy-show-opes-2027-muscat/
+END:VEVENT
+END:VCALENDAR

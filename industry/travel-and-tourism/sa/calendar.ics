@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Saudi Arabia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wtm-spotlight-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:WTM Spotlight Riyadh 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/wtm-spotlight-riyadh-2027-riyadh/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/wtm-spotlig
+ ht-riyadh-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:hotel-and-hospitality-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270911T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270914
+SUMMARY:Hotel & Hospitality Expo Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/hotel-and-hospitality-expo-saudi-arabia-
+ 2027-riyadh/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hotel-and-h
+ ospitality-expo-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:voyager-2027-jeddah@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:VOYAGER 2027
+LOCATION:Jeddah Superdome\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/voyager-2027-jeddah/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/voyager-202
+ 7-jeddah/
+END:VEVENT
+BEGIN:VEVENT
+UID:dunes-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270124
+SUMMARY:DUNES Expo 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/dunes-expo-2027-riyadh/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/dunes-expo-
+ 2027-riyadh/
+END:VEVENT
+END:VCALENDAR

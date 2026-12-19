@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Kenya — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iftex-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:IFTEX 2027
+LOCATION:Visa Oshwal Centre\, Parklands\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/iftex-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/iftex-2027-n
+ airobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:agritec-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Agritec Africa 2027
+LOCATION:Kenyatta International Convention Centre (KICC)\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/agritec-africa-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agritec-afri
+ ca-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-and-beverages-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Food & Beverages Africa 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/food-and-beverages-africa-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-bev
+ erages-africa-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:gulfood360-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Gulfood360 Kenya 2027
+LOCATION:Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/gulfood360-kenya-2027-nairobi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gulfood360-k
+ enya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

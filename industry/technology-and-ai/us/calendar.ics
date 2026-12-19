@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ces-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/ces-2027-las-vegas/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ces-2027-las
+ -vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:nab-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270408
+SUMMARY:NAB Show 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/nab-show-2027-las-vegas/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/nab-show-202
+ 7-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:rsac-2027-conference-san-francisco@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:RSAC 2027 Conference
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/rsac-2027-conference-san-francisco/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/rsac-2027-co
+ nference-san-francisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:infocomm-2027-orlando@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:InfoComm 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/infocomm-2027-orlando/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/infocomm-202
+ 7-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:spie-photonics-west-2027-san-francisco@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270205
+SUMMARY:SPIE Photonics West 2027
+LOCATION:Moscone Center\, San Francisco\, San Francisco\, United States
+URL:https://goexpoatlas.com/fairs/spie-photonics-west-2027-san-francisco/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/spie-photoni
+ cs-west-2027-san-francisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:semicon-west-2027-phoenix@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:SEMICON West 2027
+LOCATION:Phoenix Convention Center\, Phoenix\, United States
+URL:https://goexpoatlas.com/fairs/semicon-west-2027-phoenix/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/semicon-west
+ -2027-phoenix/
+END:VEVENT
+END:VCALENDAR

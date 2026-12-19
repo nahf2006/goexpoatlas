@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Mexico — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fabtech-mexico-2027-monterrey@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:FABTECH Mexico 2027
+LOCATION:Cintermex\, Monterrey\, Monterrey\, Mexico
+URL:https://goexpoatlas.com/fairs/fabtech-mexico-2027-monterrey/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fabtech-mex
+ ico-2027-monterrey/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-nacional-ferretera-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270902T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+SUMMARY:Expo Nacional Ferretera 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-nacional-ferretera-2027-guadalajara
+ /
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-nacion
+ al-ferretera-2027-guadalajara/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-manufactura-2027-monterrey@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Expo Manufactura 2027
+LOCATION:Cintermex\, Monterrey\, Monterrey\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-manufactura-2027-monterrey/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-manufa
+ ctura-2027-monterrey/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-plasticos-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:Expo Plásticos 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-plasticos-2027-guadalajara/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-plasti
+ cos-2027-guadalajara/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-antad-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Expo ANTAD 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-antad-2027-guadalajara/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-antad-
+ 2027-guadalajara/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-pack-guadalajara-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:EXPO PACK Guadalajara 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-pack-guadalajara-2027-guadalajara/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-pack-g
+ uadalajara-2027-guadalajara/
+END:VEVENT
+BEGIN:VEVENT
+UID:intertraffic-americas-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Intertraffic Americas 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/intertraffic-americas-2027-mexico-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/intertraffi
+ c-americas-2027-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatech-mexico-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Aquatech Mexico 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/aquatech-mexico-2027-mexico-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aquatech-me
+ xico-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

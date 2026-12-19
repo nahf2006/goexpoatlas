@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:intertextile-shanghai-apparel-fabrics-spring-edition-2027-shanghai@goe
+ xpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Intertextile Shanghai Apparel Fabrics – Spring Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-apparel-fabrics-sp
+ ring-edition-2027-shanghai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/intertextile-shangha
+ i-apparel-fabrics-spring-edition-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:intertextile-shanghai-home-textiles-spring-edition-2027-shanghai@goexp
+ oatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Intertextile Shanghai Home Textiles – Spring Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-home-textiles-spri
+ ng-edition-2027-shanghai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/intertextile-shangha
+ i-home-textiles-spring-edition-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:yarn-expo-spring-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Yarn Expo Spring 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/yarn-expo-spring-2027-shanghai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/yarn-expo-spring-202
+ 7-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:intertextile-shanghai-apparel-fabrics-autumn-edition-2027-shanghai@goe
+ xpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:Intertextile Shanghai Apparel Fabrics – Autumn Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-apparel-fabrics-au
+ tumn-edition-2027-shanghai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/intertextile-shangha
+ i-apparel-fabrics-autumn-edition-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:chic-2027-spring-china-international-fashion-fair-shanghai@goexpoatlas
+ .com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:CHIC 2027 Spring – China International Fashion Fair
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/chic-2027-spring-china-international-fas
+ hion-fair-shanghai/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/chic-2027-spring-chi
+ na-international-fashion-fair-shanghai/
+END:VEVENT
+END:VCALENDAR

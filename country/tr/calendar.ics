@@ -1,0 +1,483 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Türkiye — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:istanbul-book-fair-2026-istanbul@goexpoatlas.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261221
+SUMMARY:Istanbul Book Fair 2026
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-book-fair-2026-istanbul/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/istanbul-book-fair-202
+ 6-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:icfe-international-carpet-and-flooring-expo-2027-istanbul@goexpoatlas.
+ com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:ICFE International Carpet and Flooring Expo 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/icfe-international-carpet-and-flooring-e
+ xpo-2027-istanbul/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/icfe-i
+ nternational-carpet-and-flooring-expo-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:cukurova-book-fair-2027-adana@goexpoatlas.com
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+SUMMARY:Çukurova Book Fair 2027
+LOCATION:Tüyap Adana International Exhibition and Congress Center\, Adana
+ \, Türkiye
+URL:https://goexpoatlas.com/fairs/cukurova-book-fair-2027-adana/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/cukurova-book-fair-202
+ 7-adana/
+END:VEVENT
+BEGIN:VEVENT
+UID:anfas-foodproduct-2027-antalya@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Anfaş FoodProduct 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-foodproduct-2027-antalya/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anfas-foodpr
+ oduct-2027-antalya/
+END:VEVENT
+BEGIN:VEVENT
+UID:anfas-hotel-equipment-2027-antalya@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Anfaş Hotel Equipment 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-hotel-equipment-2027-antalya/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/anfas-hotel
+ -equipment-2027-antalya/
+END:VEVENT
+BEGIN:VEVENT
+UID:iiff-istanbul-international-furniture-fair-2027-istanbul@goexpoatlas.c
+ om
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270124
+SUMMARY:IIFF Istanbul International Furniture Fair 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/iiff-istanbul-international-furniture-fa
+ ir-2027-istanbul/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/iiff-i
+ stanbul-international-furniture-fair-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:if-wedding-fashion-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:IF Wedding Fashion İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/if-wedding-fashion-izmir-2027-izmir/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/if-wedding-fashion-i
+ zmir-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:atrax-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:ATRAX 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/atrax-2027-istanbul/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/atrax-2027-
+ istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroexpo-2027-izmir@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270207
+SUMMARY:AGROEXPO 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/agroexpo-2027-izmir/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroexpo-202
+ 7-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:karavanist-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:KaravanIst 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/karavanist-2027-istanbul/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/karavanist-2027-i
+ stanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifco-istanbul-fashion-connection-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:IFCO Istanbul Fashion Connection 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ifco-istanbul-fashion-connection-2027-is
+ tanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/ifco-istanbul-fashio
+ n-connection-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:emitt-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:EMITT 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/emitt-2027-istanbul/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/emitt-2027-
+ istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:texhibition-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Texhibition Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/texhibition-istanbul-2027-istanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/texhibition-istanbul
+ -2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:artankara-2027-ankara@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:ARTANKARA 2027
+LOCATION:ATO Congresium Ankara\, Ankara\, Türkiye
+URL:https://goexpoatlas.com/fairs/artankara-2027-ankara/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/artankara
+ -2027-ankara/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-istanbul-yarn-fair-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:International Istanbul Yarn Fair 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/international-istanbul-yarn-fair-2027-is
+ tanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/international-istanb
+ ul-yarn-fair-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:izfurnex-izmir-furniture-fair-2027-izmir@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:İZFURNEX İzmir Furniture Fair 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/izfurnex-izmir-furniture-fair-2027-izmir
+ /
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/izfurn
+ ex-izmir-furniture-fair-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:franchise-istanbul-expo-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Franchise İstanbul Expo 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/franchise-istanbul-expo-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/franchise-i
+ stanbul-expo-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:automechanika-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:Automechanika Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/automechanika-istanbul-2027-istanbul/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-ist
+ anbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurasia-rail-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Eurasia Rail 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/eurasia-rail-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/eurasia-rai
+ l-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:pet-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:Pet İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/pet-izmir-2027-izmir/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pet-izmir-2
+ 027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:optic-world-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Optic World İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/optic-world-izmir-2027-izmir/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/optic-worl
+ d-izmir-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-jewelry-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:Istanbul Jewelry Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-jewelry-show-2027-istanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/istanbul-jewelry-sho
+ w-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:konya-agriculture-fair-2027-konya@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270411
+SUMMARY:Konya Agriculture Fair 2027
+LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
+URL:https://goexpoatlas.com/fairs/konya-agriculture-fair-2027-konya/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/konya-agricu
+ lture-fair-2027-konya/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarex-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:SolarEX Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/solarex-istanbul-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solarex-istanbul-2027
+ -istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:bursa-book-fair-2027-bursa@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Bursa Book Fair 2027
+LOCATION:Merinos Atatürk Culture Center\, Bursa\, Bursa\, Türkiye
+URL:https://goexpoatlas.com/fairs/bursa-book-fair-2027-bursa/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/bursa-book-fair-2027-b
+ ursa/
+END:VEVENT
+BEGIN:VEVENT
+UID:marble-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:MARBLE İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/marble-izmir-2027-izmir/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ arble-izmir-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:expomed-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:expoMED Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/expomed-eurasia-2027-istanbul/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/expomed-eu
+ rasia-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:turkeybuild-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:TurkeyBuild Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/turkeybuild-istanbul-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
+ urkeybuild-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:idef-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270510
+SUMMARY:IDEF 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/idef-2027-istanbul/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/idef-2027
+ -istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-east-food-fair-mff-2027-gaziantep@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Middle East Food Fair (MFF) 2027
+LOCATION:Gaziantep Middle East Exhibition Center\, Gaziantep\, Türkiye
+URL:https://goexpoatlas.com/fairs/middle-east-food-fair-mff-2027-gaziantep
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/middle-east-
+ food-fair-mff-2027-gaziantep/
+END:VEVENT
+BEGIN:VEVENT
+UID:asansor-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Asansör Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/asansor-istanbul-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ sansor-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:win-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:WIN EURASIA 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/win-eurasia-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/win-eurasia
+ -2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:beautyistanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:BEAUTYISTANBUL 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/beautyistanbul-2027-istanbul/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beautyistan
+ bul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:foteg-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:FOTEG Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/foteg-istanbul-2027-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foteg-istanb
+ ul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:viv-turkey-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:VIV Turkey 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/viv-turkey-2027-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-turkey-2
+ 027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:ttm-turkiye-textile-machinery-exhibition-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270905T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270908
+SUMMARY:TTM Türkiye Textile Machinery Exhibition 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ttm-turkiye-textile-machinery-exhibition
+ -2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ttm-turkiye
+ -textile-machinery-exhibition-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:woodtech-intermob-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271009T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:WOODTECH – INTERMOB 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/woodtech-intermob-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/woodtech-in
+ termob-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurasia-packaging-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Eurasia Packaging Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/eurasia-packaging-istanbul-2027-istanbul
+ /
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/eurasia-pac
+ kaging-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:isk-sodex-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:ISK-SODEX Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/isk-sodex-istanbul-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/isk-sodex-istanbul-20
+ 27-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-charge-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271114
+SUMMARY:EV Charge Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/ev-charge-show-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ev-charge-show-2027-i
+ stanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:turkcoat-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:Turkcoat 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/turkcoat-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/turkcoat-20
+ 27-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:beton-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:BETON 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/beton-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ eton-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

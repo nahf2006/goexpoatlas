@@ -1,0 +1,205 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Austria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ferien-messe-wien-2027-vienna@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ferien-Messe Wien 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/ferien-messe-wien-2027-vienna/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ferien-mess
+ e-wien-2027-vienna/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-drive-2027-vienna@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Vienna Drive 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/vienna-drive-2027-vienna/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/vienna-drive-2027
+ -vienna/
+END:VEVENT
+BEGIN:VEVENT
+UID:agrarmesse-alpen-adria-2027-klagenfurt@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:Agrarmesse Alpen-Adria 2027
+LOCATION:Kärntner Messen Klagenfurt\, Klagenfurt\, Austria
+URL:https://goexpoatlas.com/fairs/agrarmesse-alpen-adria-2027-klagenfurt/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrarmesse-a
+ lpen-adria-2027-klagenfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:hauslbauermesse-graz-2027-graz@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Häuslbauermesse Graz 2027
+LOCATION:Messe Congress Graz\, Graz\, Austria
+URL:https://goexpoatlas.com/fairs/hauslbauermesse-graz-2027-graz/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ auslbauermesse-graz-2027-graz/
+END:VEVENT
+BEGIN:VEVENT
+UID:bauen-wohnen-salzburg-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Bauen+Wohnen Salzburg 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/bauen-wohnen-salzburg-2027-salzburg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ auen-wohnen-salzburg-2027-salzburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:moto-austria-2027-wels@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:moto-austria 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/moto-austria-2027-wels/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/moto-austria-2027
+ -wels/
+END:VEVENT
+BEGIN:VEVENT
+UID:die-hohe-jagd-and-fischerei-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Die Hohe Jagd & Fischerei 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/die-hohe-jagd-and-fischerei-2027-salzbur
+ g/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/die-hohe-ja
+ gd-and-fischerei-2027-salzburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:hauslbauermesse-klagenfurt-2027-klagenfurt@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Häuslbauermesse Klagenfurt 2027
+LOCATION:Kärntner Messen Klagenfurt\, Klagenfurt\, Austria
+URL:https://goexpoatlas.com/fairs/hauslbauermesse-klagenfurt-2027-klagenfu
+ rt/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ auslbauermesse-klagenfurt-2027-klagenfurt/
+END:VEVENT
+BEGIN:VEVENT
+UID:austrian-boat-show-boot-tulln-2027-tulln@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Austrian Boat Show – BOOT TULLN 2027
+LOCATION:Messe Tulln\, Tulln\, Austria
+URL:https://goexpoatlas.com/fairs/austrian-boat-show-boot-tulln-2027-tulln
+ /
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/austrian-bo
+ at-show-boot-tulln-2027-tulln/
+END:VEVENT
+BEGIN:VEVENT
+UID:com-bau-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:com:bau 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/com-bau-2027-dornbirn/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ om-bau-2027-dornbirn/
+END:VEVENT
+BEGIN:VEVENT
+UID:energiesparmesse-wels-2027-wels@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:Energiesparmesse Wels 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/energiesparmesse-wels-2027-wels/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/energiesparmesse-wels
+ -2027-wels/
+END:VEVENT
+BEGIN:VEVENT
+UID:wohnen-and-interieur-x-bauen-and-exterieur-2027-vienna@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Wohnen & Interieur x Bauen & Exterieur 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/wohnen-and-interieur-x-bauen-and-exterie
+ ur-2027-vienna/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/wohnen
+ -and-interieur-x-bauen-and-exterieur-2027-vienna/
+END:VEVENT
+BEGIN:VEVENT
+UID:handwerk-wels-2027-wels@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:HANDWERK Wels 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/handwerk-wels-2027-wels/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/handwerk-we
+ ls-2027-wels/
+END:VEVENT
+BEGIN:VEVENT
+UID:schau-vorarlberger-fruhjahrsmesse-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:SCHAU! Vorarlberger Frühjahrsmesse 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/schau-vorarlberger-fruhjahrsmesse-2027-d
+ ornbirn/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/schau-vorar
+ lberger-fruhjahrsmesse-2027-dornbirn/
+END:VEVENT
+BEGIN:VEVENT
+UID:interalpin-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:INTERALPIN 2027
+LOCATION:Messe Innsbruck\, Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/interalpin-2027-innsbruck/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/interalpin-
+ 2027-innsbruck/
+END:VEVENT
+BEGIN:VEVENT
+UID:agro-alpin-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20271104T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:Agro Alpin 2027
+LOCATION:Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/agro-alpin-2027-innsbruck/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agro-alpin-2
+ 027-innsbruck/
+END:VEVENT
+BEGIN:VEVENT
+UID:alles-fur-den-gast-2027-salzburg@goexpoatlas.com
+DTSTAMP:20271106T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271110
+SUMMARY:Alles für den Gast 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/alles-fur-den-gast-2027-salzburg/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/alles-fur-d
+ en-gast-2027-salzburg/
+END:VEVENT
+END:VCALENDAR

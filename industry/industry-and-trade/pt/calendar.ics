@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Portugal — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:portugal-print-2027-porto@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Portugal Print 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/portugal-print-2027-porto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/portugal-pr
+ int-2027-porto/
+END:VEVENT
+BEGIN:VEVENT
+UID:emaf-2027-porto@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:EMAF 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/emaf-2027-porto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/emaf-2027-p
+ orto/
+END:VEVENT
+BEGIN:VEVENT
+UID:gift-paper-2027-porto@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:Gift Paper 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/gift-paper-2027-porto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/gift-paper-
+ 2027-porto/
+END:VEVENT
+END:VCALENDAR

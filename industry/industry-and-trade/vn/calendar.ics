@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Vietnam — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vietnam-expo-2027-hanoi@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:Vietnam Expo 2027
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-expo-2027-hanoi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/vietnam-exp
+ o-2027-hanoi/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietnam-international-industrial-fair-2027-hanoi@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Vietnam International Industrial Fair 2027
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-international-industrial-fair-20
+ 27-hanoi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/vietnam-int
+ ernational-industrial-fair-2027-hanoi/
+END:VEVENT
+BEGIN:VEVENT
+UID:propak-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:ProPak Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/propak-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-viet
+ nam-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

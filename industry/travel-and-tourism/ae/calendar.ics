@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in United Arab Emirates — Expo
+  Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iaapa-expo-middle-east-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:IAAPA Expo Middle East 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/iaapa-expo-middle-east-2027-abu-dhabi/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/iaapa-expo-
+ middle-east-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:arabian-travel-market-atm-2027-dubai@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:Arabian Travel Market (ATM) 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/arabian-travel-market-atm-2027-dubai/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/arabian-tra
+ vel-market-atm-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-hotel-show-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:The Hotel Show Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/the-hotel-show-dubai-2027-dubai/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/the-hotel-s
+ how-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

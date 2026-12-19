@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in United Arab Emirates — Expo 
+ Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gulfood-2027-dubai@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gulfood 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/gulfood-2027-dubai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gulfood-2027
+ -dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:gulfood-manufacturing-2027-dubai@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:Gulfood Manufacturing 2027
+LOCATION:Dubai Exhibition Centre\, Expo City Dubai\, Dubai\, United Arab E
+ mirates
+URL:https://goexpoatlas.com/fairs/gulfood-manufacturing-2027-dubai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gulfood-manu
+ facturing-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:viv-mea-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:VIV MEA 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/viv-mea-2027-abu-dhabi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-mea-2027
+ -abu-dhabi/
+END:VEVENT
+END:VCALENDAR

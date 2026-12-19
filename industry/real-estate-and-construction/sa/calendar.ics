@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Saudi Arabia — Ex
+ po Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jeddah-construct-2027-jeddah@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Jeddah Construct 2027
+LOCATION:Jeddah Centre for Forums & Events\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/jeddah-construct-2027-jeddah/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/j
+ eddah-construct-2027-jeddah/
+END:VEVENT
+BEGIN:VEVENT
+UID:futurescape-global-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:FutureScape Global 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/futurescape-global-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ uturescape-global-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-infrastructure-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Global Infrastructure Expo 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/global-infrastructure-expo-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/g
+ lobal-infrastructure-expo-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:lift-city-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Lift City Expo Saudi Arabia 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/lift-city-expo-saudi-arabia-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/l
+ ift-city-expo-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-construct-saudi-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270919T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:Big 5 Construct Saudi 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/big-5-construct-saudi-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-construct-saudi-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:fm-and-clean-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270919T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:FM & Clean Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/fm-and-clean-saudi-arabia-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
+ m-and-clean-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:concrete-and-facade-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:Concrete and Facade Saudi Arabia 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/concrete-and-facade-saudi-arabia-2027-ri
+ yadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ oncrete-and-facade-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:cityscape-global-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Cityscape Global 2027
+LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi A
+ rabia
+URL:https://goexpoatlas.com/fairs/cityscape-global-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ ityscape-global-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-doors-and-facades-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Windows Doors & Facades Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/windows-doors-and-facades-saudi-arabia-2
+ 027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ indows-doors-and-facades-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:marble-and-stone-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Marble & Stone Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/marble-and-stone-saudi-arabia-2027-riyad
+ h/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ arble-and-stone-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-projects-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:Saudi Projects 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-projects-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ audi-projects-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:hvac-r-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270919T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:HVAC R Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/hvac-r-saudi-arabia-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ vac-r-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-build-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:Saudi Build 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-build-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ audi-build-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:highways-ksa-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271114T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271116
+SUMMARY:Highways KSA 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/highways-ksa-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ ighways-ksa-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:restatex-riyadh-real-estate-exhibition-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:Restatex Riyadh Real Estate Exhibition 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/restatex-riyadh-real-estate-exhibition-2
+ 027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ estatex-riyadh-real-estate-exhibition-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:cityscape-west-ksa-2027-jeddah@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Cityscape West KSA 2027
+LOCATION:Jeddah Superdome\, Jeddah\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/cityscape-west-ksa-2027-jeddah/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ ityscape-west-ksa-2027-jeddah/
+END:VEVENT
+BEGIN:VEVENT
+UID:urban-design-and-landscape-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Urban Design & Landscape Saudi Arabia 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/urban-design-and-landscape-saudi-arabia-
+ 2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/u
+ rban-design-and-landscape-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:bauma-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270508T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270512
+SUMMARY:bauma SAUDI ARABIA 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/bauma-saudi-arabia-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ auma-saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-construct-saudi-may-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Big 5 Construct Saudi (May) 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/big-5-construct-saudi-may-2027-riyadh/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-construct-saudi-may-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

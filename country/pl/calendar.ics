@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tsw-2027-kielce@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270116
+SUMMARY:TSW 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/tsw-2027-kielce/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tsw-2027-kie
+ lce/
+END:VEVENT
+BEGIN:VEVENT
+UID:polagra-premiery-2027-poznan@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:POLAGRA PREMIERY 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/polagra-premiery-2027-poznan/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/polagra-prem
+ iery-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:budma-2027-poznan@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:BUDMA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/budma-2027-poznan/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ udma-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:meble-polska-2027-poznan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:MEBLE POLSKA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/meble-polska-2027-poznan/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/meble-
+ polska-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-build-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:World of Build Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/world-of-build-expo-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ orld-of-build-expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:labs-expo-2027-poznan@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:LABS EXPO 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/labs-expo-2027-poznan/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/labs-expo-
+ 2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:enex-2027-kielce@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:ENEX 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/enex-2027-kielce/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/enex-2027-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-gift-and-deco-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Warsaw Gift & Deco 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-gift-and-deco-2027-warsaw/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/warsaw
+ -gift-and-deco-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurogastro-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:EuroGastro 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/eurogastro-2027-warsaw/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/eurogastro-
+ 2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:amberif-spring-2027-gdansk@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:AMBERIF Spring 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/amberif-spring-2027-gdansk/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/amberif-spring-2027-
+ gdansk/
+END:VEVENT
+BEGIN:VEVENT
+UID:agrotech-2027-kielce@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:AGROTECH 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/agrotech-2027-kielce/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrotech-202
+ 7-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:stom-tool-2027-industrial-spring-kielce@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:STOM-TOOL 2027 (Industrial Spring)
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/stom-tool-2027-industrial-spring-kielce/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/stom-tool-2
+ 027-industrial-spring-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakdent-2027-krakow@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:KRAKDENT 2027
+LOCATION:EXPO Kraków\, Kraków\, Poland
+URL:https://goexpoatlas.com/fairs/krakdent-2027-krakow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/krakdent-2
+ 027-krakow/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-pack-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Warsaw Pack 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-pack-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/warsaw-pack
+ -2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:poznan-motor-show-2027-poznan@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Poznań Motor Show 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/poznan-motor-show-2027-poznan/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/poznan-motor-show
+ -2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:plastpol-2027-kielce@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:PLASTPOL 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/plastpol-2027-kielce/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastpol-20
+ 27-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:securex-2027-poznan@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:Securex 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/securex-2027-poznan/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/securex-2
+ 027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-food-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Warsaw Food Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-food-expo-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/warsaw-food-
+ expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:mspo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270831T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:MSPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/mspo-2027-kielce/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/mspo-2027
+ -kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:itm-industry-europe-2027-poznan@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:ITM Industry Europe 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/itm-industry-europe-2027-poznan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/itm-industr
+ y-europe-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:trako-2027-gdansk@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:TRAKO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/trako-2027-gdansk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/trako-2027-
+ gdansk/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltexpo-2027-gdansk@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:BALTEXPO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/baltexpo-2027-gdansk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/baltexpo-20
+ 27-gdansk/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-home-and-contract-2027-warsaw@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:Warsaw Home & Contract 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-home-and-contract-2027-warsaw/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/warsaw
+ -home-and-contract-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-industry-week-2027-warsaw@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Warsaw Industry Week 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-industry-week-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/warsaw-indu
+ stry-week-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

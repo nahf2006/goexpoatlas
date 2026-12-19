@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in India — Expo Atla
+ s
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:acetech-new-delhi-2026-new-delhi@goexpoatlas.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY:ACETECH New Delhi 2026
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/acetech-new-delhi-2026-new-delhi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ cetech-new-delhi-2026-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:excon-2027-bengaluru@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271212
+SUMMARY:EXCON 2027
+LOCATION:Bangalore International Exhibition Centre (BIEC)\, Bengaluru\, In
+ dia
+URL:https://goexpoatlas.com/fairs/excon-2027-bengaluru/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xcon-2027-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-buildcon-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Bharat Buildcon 2027
+LOCATION:Yashobhoomi (IICC)\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-buildcon-2027-new-delhi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ harat-buildcon-2027-new-delhi/
+END:VEVENT
+BEGIN:VEVENT
+UID:ceramics-india-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ceramics India 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/ceramics-india-2027-gandhinagar/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ eramics-india-2027-gandhinagar/
+END:VEVENT
+BEGIN:VEVENT
+UID:acetech-hyderabad-2027-hyderabad@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ACETECH Hyderabad 2027
+LOCATION:HITEX Exhibition Centre\, Hyderabad\, Hyderabad\, India
+URL:https://goexpoatlas.com/fairs/acetech-hyderabad-2027-hyderabad/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ cetech-hyderabad-2027-hyderabad/
+END:VEVENT
+END:VCALENDAR

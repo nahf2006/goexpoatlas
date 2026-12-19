@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Hungary — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agromashexpo-2027-budapest@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:AGROmashEXPO 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/agromashexpo-2027-budapest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agromashexpo
+ -2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:fehova-2027-fishing-hunting-and-arms-international-exhibition-budapest
+ @goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:FeHoVa 2027 – Fishing\, Hunting and Arms International Exhibitio
+ n
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/fehova-2027-fishing-hunting-and-arms-int
+ ernational-exhibition-budapest/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fehova-2027
+ -fishing-hunting-and-arms-international-exhibition-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:utazas-travel-international-tourism-exhibition-2027-budapest@goexpoatl
+ as.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Utazás – Travel+ International Tourism Exhibition 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/utazas-travel-international-tourism-exhi
+ bition-2027-budapest/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/utazas-trav
+ el-international-tourism-exhibition-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:budapest-boat-show-2027-budapest@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Budapest Boat Show 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/budapest-boat-show-2027-budapest/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/budapest-bo
+ at-show-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravan-salon-budapest-2027-budapest@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Caravan Salon Budapest 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/caravan-salon-budapest-2027-budapest/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravan-salon-bud
+ apest-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:construma-2027-budapest@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:CONSTRUMA 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/construma-2027-budapest/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ onstruma-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:automotive-hungary-2027-budapest@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:AUTOMOTIVE HUNGARY 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/automotive-hungary-2027-budapest/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automotive-hungar
+ y-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:industry-days-2027-international-industrial-trade-exhibition-budapest@
+ goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:INDUSTRY DAYS 2027 – International Industrial Trade Exhibition
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/industry-days-2027-international-industr
+ ial-trade-exhibition-budapest/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/industry-da
+ ys-2027-international-industrial-trade-exhibition-budapest/
+END:VEVENT
+END:VCALENDAR

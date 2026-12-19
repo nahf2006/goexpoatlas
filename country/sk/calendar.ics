@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Slovakia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aquatherm-nitra-2027-nitra@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:AquaTherm Nitra 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/aquatherm-nitra-2027-nitra/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ quatherm-nitra-2027-nitra/
+END:VEVENT
+BEGIN:VEVENT
+UID:gardenia-nitra-2027-nitra@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270426
+SUMMARY:GARDENIA Nitra 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/gardenia-nitra-2027-nitra/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gardenia-nit
+ ra-2027-nitra/
+END:VEVENT
+BEGIN:VEVENT
+UID:furniture-and-living-2027-nitra@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270426
+SUMMARY:Furniture and Living 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/furniture-and-living-2027-nitra/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/furnit
+ ure-and-living-2027-nitra/
+END:VEVENT
+BEGIN:VEVENT
+UID:autosalon-autoshow-nitra-2027-nitra@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+SUMMARY:Autosalon Autoshow Nitra 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/autosalon-autoshow-nitra-2027-nitra/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/autosalon-autosho
+ w-nitra-2027-nitra/
+END:VEVENT
+END:VCALENDAR

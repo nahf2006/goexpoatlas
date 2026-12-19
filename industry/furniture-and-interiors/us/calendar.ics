@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in United States — Expo A
+ tlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:atlanta-market-january-2027-winter-atlanta-market-atlanta@goexpoatlas.
+ com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270118
+SUMMARY:Atlanta Market January 2027 (Winter Atlanta Market)
+LOCATION:AmericasMart Atlanta\, Atlanta\, United States
+URL:https://goexpoatlas.com/fairs/atlanta-market-january-2027-winter-atlan
+ ta-market-atlanta/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/atlant
+ a-market-january-2027-winter-atlanta-market-atlanta/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-market-winter-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270129
+SUMMARY:Las Vegas Market Winter 2027
+LOCATION:World Market Center Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/las-vegas-market-winter-2027-las-vegas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/las-ve
+ gas-market-winter-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:high-point-market-spring-2027-high-point@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270415
+SUMMARY:High Point Market Spring 2027
+LOCATION:High Point\, United States
+URL:https://goexpoatlas.com/fairs/high-point-market-spring-2027-high-point
+ /
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/high-p
+ oint-market-spring-2027-high-point/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-inspired-home-show-2027-chicago@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:The Inspired Home Show 2027
+LOCATION:McCormick Place\, Chicago\, United States
+URL:https://goexpoatlas.com/fairs/the-inspired-home-show-2027-chicago/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/the-in
+ spired-home-show-2027-chicago/
+END:VEVENT
+END:VCALENDAR

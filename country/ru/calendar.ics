@@ -1,0 +1,440 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Russia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agravia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:AGRAVIA 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/agravia-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agravia-2027
+ -moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:ruplastica-2027-moscow@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:RUPLASTICA 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/ruplastica-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ruplastica-
+ 2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:dairytech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:DairyTech 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/dairytech-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/dairytech-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquaflame-2027-moscow@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Aquaflame 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/aquaflame-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ quaflame-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:artdom-2027-moscow@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:ARTDOM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/artdom-2027-moscow/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/artdom
+ -2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:moscow-boat-show-2027-moscow@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+SUMMARY:Moscow Boat Show 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/moscow-boat-show-2027-moscow/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/moscow-boat
+ -show-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:cpm-collection-premiere-moscow-spring-2027-moscow@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:CPM Collection Première Moscow Spring 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cpm-collection-premiere-moscow-spring-20
+ 27-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cpm-collection-premi
+ ere-moscow-spring-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-glass-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:World of Glass 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/world-of-glass-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/world-of-gl
+ ass-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:inlegmash-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:INLEGMASH 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/inlegmash-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/inlegmash-2027-mosco
+ w/
+END:VEVENT
+BEGIN:VEVENT
+UID:prodexpo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:PRODEXPO 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/prodexpo-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prodexpo-202
+ 7-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:interlakokraska-2027-moscow@goexpoatlas.com
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Interlakokraska 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/interlakokraska-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/interlakokr
+ aska-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:transrussia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:TransRussia 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/transrussia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/transrussia
+ -2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:beaunity-by-intercharm-2027-moscow@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:BEAUNITY by InterCHARM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/beaunity-by-intercharm-2027-moscow/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beaunity-by
+ -intercharm-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:mosbuild-2027-moscow@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:MosBuild 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mosbuild-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ osbuild-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:photonics-2027-world-of-lasers-and-optics-moscow@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:Photonics 2027 – World of Lasers and Optics
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/photonics-2027-world-of-lasers-and-optic
+ s-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/photonics-20
+ 27-world-of-lasers-and-optics-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:navitech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:NAVITECH 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/navitech-2027-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/navitech-202
+ 7-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:sviaz-2027-moscow@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Sviaz 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/sviaz-2027-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/sviaz-2027-m
+ oscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:tires-and-rubber-2027-moscow@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:Tires & Rubber 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/tires-and-rubber-2027-moscow/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tires-and-rubber-
+ 2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:neftegaz-2027-moscow@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:NEFTEGAZ 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/neftegaz-2027-moscow/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/neftegaz-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:mitt-2027-moscow@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:MITT 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mitt-2027-moscow/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/mitt-2027-m
+ oscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:expoelectronica-2027-moscow@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:ExpoElectronica 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/expoelectronica-2027-moscow/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/expoelectron
+ ica-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:interstroyexpo-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:InterStroyExpo 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/interstroyexpo-2027-saint-petersburg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nterstroyexpo-2027-saint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:securika-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Securika Moscow 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/securika-moscow-2027-moscow/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/securika-
+ moscow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:dental-salon-2027-moscow@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:DENTAL SALON 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/dental-salon-2027-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dental-sal
+ on-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:miningworld-russia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:MiningWorld Russia 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/miningworld-russia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/miningworld
+ -russia-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalloobrabotka-2027-moscow@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Metalloobrabotka 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/metalloobrabotka-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalloobra
+ botka-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:ctt-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:CTT Expo 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/ctt-expo-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ tt-expo-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:russian-elevator-week-2027-moscow@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:Russian Elevator Week 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/russian-elevator-week-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ ussian-elevator-week-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:elektro-2027-moscow@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:ELEKTRO 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/elektro-2027-moscow/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/elektro-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:leshow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:LeShow 2027
+LOCATION:Expocentre Fairgrounds\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/leshow-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/leshow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:printech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:Printech 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/printech-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printech-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:rosupack-2027-moscow@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:RosUpack 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/rosupack-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/rosupack-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:innoprom-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270709
+SUMMARY:INNOPROM 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/innoprom-2027-yekaterinburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/innoprom-20
+ 27-yekaterinburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:mims-automobility-2027-moscow@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270828
+SUMMARY:MIMS Automobility 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mims-automobility-2027-moscow/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/mims-automobility
+ -2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:worldfood-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:WorldFood Moscow 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/worldfood-moscow-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-mo
+ scow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:dental-expo-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:DENTAL-EXPO Moscow 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/dental-expo-moscow-2027-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dental-exp
+ o-moscow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:neva-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:NEVA 2027
+LOCATION:Saint Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/neva-2027-saint-petersburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/neva-2027-s
+ aint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:pir-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:PIR EXPO 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/pir-expo-2027-moscow/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/pir-expo-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:mebel-2027-moscow@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:MEBEL 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mebel-2027-moscow/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/mebel-
+ 2027-moscow/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:snec-pv-and-es-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:SNEC PV & ES 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/snec-pv-and-es-2027-shanghai/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/snec-pv-and-es-2027-s
+ hanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:guangzhou-international-lighting-exhibition-gile-2027-guangzhou@goexpo
+ atlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:Guangzhou International Lighting Exhibition (GILE) 2027
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/guangzhou-international-lighting-exhibit
+ ion-gile-2027-guangzhou/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/guangzhou-internation
+ al-lighting-exhibition-gile-2027-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:cibf-2027-china-international-battery-fair-shenzhen@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:CIBF 2027 – China International Battery Fair
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/cibf-2027-china-international-battery-fa
+ ir-shenzhen/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/cibf-2027-china-inter
+ national-battery-fair-shenzhen/
+END:VEVENT
+END:VCALENDAR

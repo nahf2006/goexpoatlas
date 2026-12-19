@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Myanmar (Burma) — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:myanmar-agrotek-foodtek-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar Agrotek Foodtek 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-agrotek-foodtek-2027-yangon/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/myanmar-agro
+ tek-foodtek-2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:myanmar-international-textile-and-garment-industry-exhibition-mtg-2027
+ -yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar International Textile & Garment Industry Exhibition (MTG) 
+ 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-international-textile-and-garmen
+ t-industry-exhibition-mtg-2027-yangon/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/myanmar-internationa
+ l-textile-and-garment-industry-exhibition-mtg-2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:myanmar-plas-print-pack-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar Plas Print Pack 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-plas-print-pack-2027-yangon/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/myanmar-pla
+ s-print-pack-2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalexpo-myanmar-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Metalexpo Myanmar 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/metalexpo-myanmar-2027-yangon/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalexpo-m
+ yanmar-2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:myanmarwood-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:MyanmarWood 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmarwood-2027-yangon/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/myanmarwood
+ -2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:mitatex-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:MitaTex 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/mitatex-2027-yangon/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/mitatex-2027-yangon/
+END:VEVENT
+BEGIN:VEVENT
+UID:myanmar-texprint-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar TexPrint 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-texprint-2027-yangon/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/myanmar-texprint-202
+ 7-yangon/
+END:VEVENT
+END:VCALENDAR
