@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:myanmar-texprint-2027-yangon@goexpoatlas.com
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271218
+SUMMARY:Myanmar TexPrint 2027
+LOCATION:Yangon Convention Centre\, Yangon\, Myanmar (Burma)
+URL:https://goexpoatlas.com/fairs/myanmar-texprint-2027-yangon/
+DESCRIPTION:Yangon exhibition for textile printing\, dyeing and finishing 
+ technology\, part of the December textile show cluster. — https://goexp
+ oatlas.com/fairs/myanmar-texprint-2027-yangon/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solar-and-storage-live-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:Solar & Storage Live Philippines 2027
+LOCATION:SMX Center for International Trade and Exhibitions (SMXCITE)\, Pa
+ say\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-philippines-2027-
+ manila/
+DESCRIPTION:The Philippines' largest solar and storage show\, moving to th
+ e new SMXCITE hall in 2027\, gathering developers and panel and battery s
+ uppliers. — https://goexpoatlas.com/fairs/solar-and-storage-live-philip
+ pines-2027-manila/
+END:VEVENT
+END:VCALENDAR

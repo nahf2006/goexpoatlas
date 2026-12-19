@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asee-asean-smart-energy-and-energy-storage-expo-2027-bangkok@goexpoatl
+ as.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:ASEE – ASEAN Smart Energy & Energy Storage Expo 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/asee-asean-smart-energy-and-energy-stora
+ ge-expo-2027-bangkok/
+DESCRIPTION:ASEAN show at IMPACT for solar\, battery and energy-storage su
+ ppliers\, held alongside the ARHC HVAC expo. — https://goexpoatlas.com/
+ fairs/asee-asean-smart-energy-and-energy-storage-expo-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

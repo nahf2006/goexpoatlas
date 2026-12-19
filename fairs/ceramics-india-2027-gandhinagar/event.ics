@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ceramics-india-2027-gandhinagar@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ceramics India 2027
+LOCATION:Helipad Exhibition Centre\, Gandhinagar\, Gandhinagar\, India
+URL:https://goexpoatlas.com/fairs/ceramics-india-2027-gandhinagar/
+DESCRIPTION:Ceramics\, tile and brick technology fair (formerly Indian Cer
+ amics Asia) in Gandhinagar near the Morbi cluster\, aimed at tile and san
+ itaryware plants. — https://goexpoatlas.com/fairs/ceramics-india-2027-g
+ andhinagar/
+END:VEVENT
+END:VCALENDAR

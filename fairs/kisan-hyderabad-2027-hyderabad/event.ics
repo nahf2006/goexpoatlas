@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kisan-hyderabad-2027-hyderabad@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:KISAN Hyderabad 2027
+LOCATION:HITEX Exhibition Centre\, Hyderabad\, Hyderabad\, India
+URL:https://goexpoatlas.com/fairs/kisan-hyderabad-2027-hyderabad/
+DESCRIPTION:Southern India edition of the KISAN farm show at HITEX\, showi
+ ng machinery\, irrigation and farm inputs to growers. — https://goexpoa
+ tlas.com/fairs/kisan-hyderabad-2027-hyderabad/
+END:VEVENT
+END:VCALENDAR

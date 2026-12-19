@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:itex-2027-international-invention-innovation-and-technology-exhibition
+ -kuala-lum@goexpoatlas.com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:ITEX 2027 – International Invention\, Innovation & Technology Ex
+ hibition
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/itex-2027-international-invention-innova
+ tion-and-technology-exhibition-kuala-lum/
+DESCRIPTION:Kuala Lumpur international inventions show where inventors and
+  universities present technologies to investors\, with a focus on commerc
+ ialising patents. — https://goexpoatlas.com/fairs/itex-2027-internation
+ al-invention-innovation-and-technology-exhibition-kuala-lum/
+END:VEVENT
+END:VCALENDAR

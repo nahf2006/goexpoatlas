@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asean-sustainable-energy-week-asew-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:ASEAN Sustainable Energy Week (ASEW) 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/asean-sustainable-energy-week-asew-2027-
+ bangkok/
+DESCRIPTION:Informa's ASEAN renewable energy and efficiency show at QSNCC\
+ , aimed at project developers\, factories and government buyers. — http
+ s://goexpoatlas.com/fairs/asean-sustainable-energy-week-asew-2027-bangkok
+ /
+END:VEVENT
+END:VCALENDAR

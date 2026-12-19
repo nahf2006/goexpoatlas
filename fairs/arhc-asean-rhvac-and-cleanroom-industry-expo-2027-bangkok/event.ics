@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arhc-asean-rhvac-and-cleanroom-industry-expo-2027-bangkok@goexpoatlas.
+ com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:ARHC – ASEAN RHVAC & Cleanroom Industry Expo 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/arhc-asean-rhvac-and-cleanroom-industry-
+ expo-2027-bangkok/
+DESCRIPTION:ASEAN trade expo at IMPACT Bangkok for HVAC-R and cleanroom te
+ chnology\, serving HVAC contractors and electronics and pharma plants. 
+ — https://goexpoatlas.com/fairs/arhc-asean-rhvac-and-cleanroom-industry
+ -expo-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:water-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Water Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/water-philippines-2027-manila/
+DESCRIPTION:The Philippines' main trade event for water and wastewater tre
+ atment\, desalination and water infrastructure. — https://goexpoatlas.c
+ om/fairs/water-philippines-2027-manila/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:osea-2027-offshore-energy-week-singapore@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:OSEA 2027 – Offshore Energy Week
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/osea-2027-offshore-energy-week-singapore
+ /
+DESCRIPTION:Singapore offshore energy exhibition (formerly Offshore South 
+ East Asia) covering offshore oil & gas and wind. Runs alongside Sea Asia 
+ during Singapore Maritime Week. — https://goexpoatlas.com/fairs/osea-20
+ 27-offshore-energy-week-singapore/
+END:VEVENT
+END:VCALENDAR

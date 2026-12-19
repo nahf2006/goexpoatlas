@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmobeaute-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Cosmobeauté Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/cosmobeaute-philippines-2027-manila/
+DESCRIPTION:Beauty and personal-care trade show in Manila within the Cosmo
+ prof network\, in its third edition. — https://goexpoatlas.com/fairs/co
+ smobeaute-philippines-2027-manila/
+END:VEVENT
+END:VCALENDAR

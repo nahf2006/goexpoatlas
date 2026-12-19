@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-kolkata-book-fair-2027-kolkata@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270204
+SUMMARY:International Kolkata Book Fair 2027
+LOCATION:Central Park Boimela Prangan\, Salt Lake\, Kolkata\, Kolkata\, In
+ dia
+URL:https://goexpoatlas.com/fairs/international-kolkata-book-fair-2027-kol
+ kata/
+DESCRIPTION:Kolkata's mass-audience book fair marks its 50th golden-jubile
+ e edition at Salt Lake\, with around 30 countries taking part. — https:
+ //goexpoatlas.com/fairs/international-kolkata-book-fair-2027-kolkata/
+END:VEVENT
+END:VCALENDAR

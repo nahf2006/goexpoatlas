@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:medical-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:MEDICAL Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/medical-philippines-2027-manila/
+DESCRIPTION:Philippine trade show at SMX Manila for medical equipment\, ho
+ spital supplies and healthcare technology. — https://goexpoatlas.com/fa
+ irs/medical-philippines-2027-manila/
+END:VEVENT
+END:VCALENDAR

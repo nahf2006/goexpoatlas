@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:propak-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:ProPak Philippines 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/propak-philippines-2027-manila/
+DESCRIPTION:Philippine trade show at WTC Metro Manila for processing and p
+ ackaging machinery and materials for food and beverage makers. — https:
+ //goexpoatlas.com/fairs/propak-philippines-2027-manila/
+END:VEVENT
+END:VCALENDAR

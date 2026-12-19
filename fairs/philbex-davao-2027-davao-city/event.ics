@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:philbex-davao-2027-davao-city@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:PHILBEX Davao 2027
+LOCATION:SMX Convention Center Davao (SM Lanang)\, Davao City\, Philippine
+ s
+URL:https://goexpoatlas.com/fairs/philbex-davao-2027-davao-city/
+DESCRIPTION:Worldbex's building and construction materials expo for Mindan
+ ao\, held in Davao by the WORLDBEX organiser. — https://goexpoatlas.com
+ /fairs/philbex-davao-2027-davao-city/
+END:VEVENT
+END:VCALENDAR

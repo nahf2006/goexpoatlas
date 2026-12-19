@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asia-photonics-expo-ape-2027-singapore@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Asia Photonics Expo (APE) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/asia-photonics-expo-ape-2027-singapore/
+DESCRIPTION:Singapore photonics show at Marina Bay Sands\, co-located with
+  semiconductor and embedded-electronics expos. Aimed at Southeast Asian m
+ anufacturing buyers. — https://goexpoatlas.com/fairs/asia-photonics-exp
+ o-ape-2027-singapore/
+END:VEVENT
+END:VCALENDAR

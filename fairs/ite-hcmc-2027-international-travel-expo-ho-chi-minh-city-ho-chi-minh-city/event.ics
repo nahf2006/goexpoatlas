@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ite-hcmc-2027-international-travel-expo-ho-chi-minh-city-ho-chi-minh-c
+ ity@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:ITE HCMC 2027 – International Travel Expo Ho Chi Minh City
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/ite-hcmc-2027-international-travel-expo-
+ ho-chi-minh-city-ho-chi-minh-city/
+DESCRIPTION:Vietnam's leading travel mart at SECC with hosted-buyer trade 
+ sessions followed by public hours\, bringing together Asian destinations\
+ , hotels and airlines. — https://goexpoatlas.com/fairs/ite-hcmc-2027-in
+ ternational-travel-expo-ho-chi-minh-city-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

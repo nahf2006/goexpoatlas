@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:imdex-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:IMDEX Asia 2027
+LOCATION:Changi Exhibition Centre\, Singapore\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/imdex-asia-2027-singapore/
+DESCRIPTION:Asia's biennial naval defence and maritime security show at Ch
+ angi Exhibition Centre\, featuring visiting warships. Trade and official 
+ delegations only. — https://goexpoatlas.com/fairs/imdex-asia-2027-singa
+ pore/
+END:VEVENT
+END:VCALENDAR

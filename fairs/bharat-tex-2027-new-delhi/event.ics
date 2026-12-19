@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bharat-tex-2027-new-delhi@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Bharat Tex 2027
+LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
+URL:https://goexpoatlas.com/fairs/bharat-tex-2027-new-delhi/
+DESCRIPTION:India's government-backed textile mega-show at Bharat Mandapam
+  covering the whole chain from fibre to fashion\, aimed at global buyers.
+  — https://goexpoatlas.com/fairs/bharat-tex-2027-new-delhi/
+END:VEVENT
+END:VCALENDAR
