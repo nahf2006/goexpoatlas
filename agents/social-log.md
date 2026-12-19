@@ -13,3 +13,4 @@
 - 2026-12-16 | معرض World Future Energy Summit 2027 أبوظبي | https://goexpoatlas.com/fairs/world-future-energy-summit-2027-abu-dhabi/ | مجدول
 - 2026-12-17 | مقال: معارض العقار والبناء في السعودية والخليج 2027 | https://goexpoatlas.com/guides/2026-12-17-saudi-gulf-real-estate-construction-exhibitions-2027/ | مجدول
 - 2026-12-18 | معرض Intersec Global 2027 دبي | https://goexpoatlas.com/fairs/intersec-global-2027-dubai/ | مجدول
+- 2026-12-19 | معارض الأسبوع الجاي: Doha Winter Trade Fair 2026 الدوحة، Beauty Asia 2026 كراتشي، Dardéco 2026 تونس، FIDAK 2026 داكار | https://goexpoatlas.com/#explore | مجدول
