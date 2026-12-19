@@ -1,0 +1,195 @@
+{
+ "for_day": "2026-12-19",
+ "fetched_at_utc": "2026-12-19T21:28:19Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-19",
+   "views": 12,
+   "visitors": 8,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 3,
+     "views": 5
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "BR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "CN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 2
+    },
+    {
+     "path": "/#f-mactech-2026-cairo",
+     "views": 2
+    },
+    {
+     "path": "/#explore",
+     "views": 1
+    },
+    {
+     "path": "/#c-sa",
+     "views": 1
+    },
+    {
+     "path": "/month/2027-03/sa/",
+     "views": 1
+    },
+    {
+     "path": "/#f-istanbul-book-fair-2026-istanbul",
+     "views": 1
+    },
+    {
+     "path": "/fairs/agquip-2027-gunnedah/",
+     "views": 1
+    },
+    {
+     "path": "/#f-riyadh-international-book-fair-2026-riyadh",
+     "views": 1
+    },
+    {
+     "path": "/#f-fidak-2026-foire-internationale-de-dakar-dakar",
+     "views": 1
+    },
+    {
+     "path": "/fairs/mactech-2026-cairo/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 7
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1602
+  },
+  "day_before": {
+   "day": "2026-12-18",
+   "views": 28,
+   "visitors": 13,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 8,
+     "views": 15
+    },
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 7
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/mactech-2026-cairo/",
+     "views": 5
+    },
+    {
+     "path": "/",
+     "views": 5
+    },
+    {
+     "path": "/#add",
+     "views": 4
+    },
+    {
+     "path": "/city/ruh/",
+     "views": 2
+    },
+    {
+     "path": "/#f-mactech-2026-cairo",
+     "views": 2
+    },
+    {
+     "path": "/kontakty",
+     "views": 1
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 1
+    },
+    {
+     "path": "/country/ae/",
+     "views": 1
+    },
+    {
+     "path": "/contact",
+     "views": 1
+    },
+    {
+     "path": "/industry/books/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 11
+    },
+    {
+     "source": "aocr.org",
+     "visitors": 1
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1602
+  },
+  "today_so_far": {
+   "day": "2026-12-20",
+   "views": 1,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "MX",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/fairs/tianguis-turistico-mexico-2027-puebla/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "google.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1602
+  }
+ }
+}

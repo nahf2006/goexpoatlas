@@ -1,8 +1,93 @@
 {
- "for_day": "2026-12-18",
- "fetched_at_utc": "2026-12-18T21:57:59Z",
+ "for_day": "2026-12-19",
+ "fetched_at_utc": "2026-12-19T21:28:19Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-19",
+   "views": 12,
+   "visitors": 8,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 3,
+     "views": 5
+    },
+    {
+     "country": "EG",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "BR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "CN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 2
+    },
+    {
+     "path": "/#f-mactech-2026-cairo",
+     "views": 2
+    },
+    {
+     "path": "/#explore",
+     "views": 1
+    },
+    {
+     "path": "/#c-sa",
+     "views": 1
+    },
+    {
+     "path": "/month/2027-03/sa/",
+     "views": 1
+    },
+    {
+     "path": "/#f-istanbul-book-fair-2026-istanbul",
+     "views": 1
+    },
+    {
+     "path": "/fairs/agquip-2027-gunnedah/",
+     "views": 1
+    },
+    {
+     "path": "/#f-riyadh-international-book-fair-2026-riyadh",
+     "views": 1
+    },
+    {
+     "path": "/#f-fidak-2026-foire-internationale-de-dakar-dakar",
+     "views": 1
+    },
+    {
+     "path": "/fairs/mactech-2026-cairo/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 7
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1602
+  },
+  "day_before": {
    "day": "2026-12-18",
    "views": 28,
    "visitors": 13,
@@ -79,126 +164,32 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1596
-  },
-  "day_before": {
-   "day": "2026-12-17",
-   "views": 24,
-   "visitors": 9,
-   "countries": [
-    {
-     "country": "SA",
-     "visitors": 3,
-     "views": 6
-    },
-    {
-     "country": "US",
-     "visitors": 2,
-     "views": 4
-    },
-    {
-     "country": "EG",
-     "visitors": 1,
-     "views": 8
-    },
-    {
-     "country": "GR",
-     "visitors": 1,
-     "views": 3
-    },
-    {
-     "country": "KW",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "SG",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/industry/real-estate-and-construction/eg/",
-     "views": 4
-    },
-    {
-     "path": "/",
-     "views": 4
-    },
-    {
-     "path": "/fairs/windoorex-egypt-2027-cairo/",
-     "views": 2
-    },
-    {
-     "path": "/industry/food-and-beverage/gr/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/tourism-fair-albania-tfa-2027-tirana/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/cityscape-global-2027-riyadh/",
-     "views": 1
-    },
-    {
-     "path": "/#explore",
-     "views": 1
-    },
-    {
-     "path": "/fairs/hvac-r-egypt-expo-2027-cairo/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/zootechnia-2027-thessaloniki/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/interior-design-and-furnishing-expo-idf-oman-2027-muscat/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 9
-    },
-    {
-     "source": "google.com",
-     "visitors": 4
-    }
-   ],
-   "total_all_time": 1596
+   "total_all_time": 1602
   },
   "today_so_far": {
-   "day": "2026-12-19",
-   "views": 3,
-   "visitors": 2,
+   "day": "2026-12-20",
+   "views": 1,
+   "visitors": 1,
    "countries": [
     {
-     "country": "EG",
-     "visitors": 2,
-     "views": 3
+     "country": "MX",
+     "visitors": 1,
+     "views": 1
     }
    ],
    "pages": [
     {
-     "path": "/#f-mactech-2026-cairo",
-     "views": 2
-    },
-    {
-     "path": "/fairs/mactech-2026-cairo/",
+     "path": "/fairs/tianguis-turistico-mexico-2027-puebla/",
      "views": 1
     }
    ],
    "sources": [
     {
-     "source": "direct",
-     "visitors": 2
+     "source": "google.com",
+     "visitors": 1
     }
    ],
-   "total_all_time": 1596
+   "total_all_time": 1602
   }
  }
 }
