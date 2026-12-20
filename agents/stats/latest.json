@@ -1,8 +1,93 @@
 {
- "for_day": "2026-12-19",
- "fetched_at_utc": "2026-12-19T21:54:53Z",
+ "for_day": "2026-12-20",
+ "fetched_at_utc": "2026-12-20T21:45:21Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-20",
+   "views": 19,
+   "visitors": 9,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 6
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 7
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "MX",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 5
+    },
+    {
+     "path": "/venue/eiec/",
+     "views": 3
+    },
+    {
+     "path": "/#c-sa",
+     "views": 2
+    },
+    {
+     "path": "/#f-istanbul-book-fair-2026-istanbul",
+     "views": 1
+    },
+    {
+     "path": "/fairs/world-health-expo-whx-dubai-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/venue/rfecc/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/afro-plast-2027-cairo/",
+     "views": 1
+    },
+    {
+     "path": "/guide/",
+     "views": 1
+    },
+    {
+     "path": "/this-week/",
+     "views": 1
+    },
+    {
+     "path": "/city/dkr/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 7
+    },
+    {
+     "source": "google.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1609
+  },
+  "day_before": {
    "day": "2026-12-19",
    "views": 12,
    "visitors": 8,
@@ -85,111 +170,16 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1602
-  },
-  "day_before": {
-   "day": "2026-12-18",
-   "views": 28,
-   "visitors": 13,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 8,
-     "views": 15
-    },
-    {
-     "country": "SA",
-     "visitors": 3,
-     "views": 6
-    },
-    {
-     "country": "EG",
-     "visitors": 2,
-     "views": 7
-    }
-   ],
-   "pages": [
-    {
-     "path": "/fairs/mactech-2026-cairo/",
-     "views": 5
-    },
-    {
-     "path": "/",
-     "views": 5
-    },
-    {
-     "path": "/#add",
-     "views": 4
-    },
-    {
-     "path": "/city/ruh/",
-     "views": 2
-    },
-    {
-     "path": "/#f-mactech-2026-cairo",
-     "views": 2
-    },
-    {
-     "path": "/kontakty",
-     "views": 1
-    },
-    {
-     "path": "/#c-sa-ruh",
-     "views": 1
-    },
-    {
-     "path": "/country/ae/",
-     "views": 1
-    },
-    {
-     "path": "/contact",
-     "views": 1
-    },
-    {
-     "path": "/industry/books/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 11
-    },
-    {
-     "source": "aocr.org",
-     "visitors": 1
-    },
-    {
-     "source": "bing.com",
-     "visitors": 1
-    }
-   ],
-   "total_all_time": 1602
+   "total_all_time": 1609
   },
   "today_so_far": {
-   "day": "2026-12-20",
-   "views": 1,
-   "visitors": 1,
-   "countries": [
-    {
-     "country": "MX",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/fairs/tianguis-turistico-mexico-2027-puebla/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "google.com",
-     "visitors": 1
-    }
-   ],
-   "total_all_time": 1602
+   "day": "2026-12-21",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1609
   }
  }
 }
