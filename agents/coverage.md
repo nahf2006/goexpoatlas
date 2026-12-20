@@ -949,3 +949,21 @@
 - 2026-12-20 | الشرق الأوسط وشمال أفريقيا | tn | لا إضافة: Plastic Expo وPack Print (15–18 يونيو) وصالون الإبداع الحرفي (مارس) من eventseye فقط، ومواقع fkram وplasticexpo لم تُفتح.
 - 2026-12-20 | الشرق الأوسط وشمال أفريقيا | dz | لا إضافة: Batimatec 2027 «مايو 2027» بلا أيام (الدورة 29).
 - 2026-12-20 | الشرق الأوسط وشمال أفريقيا | il | لا جديد: Israfood وHOTEX-KITEX وGym Israel 2027 بلا تواريخ في showsbee؛ RAX وNEWACLIMA وCybertech مطابقة.
+- 2026-12-20 | الأمريكتان | us | أُضيف 7 (OFC، G2E، SupplySide Global، ISSA Show، WWETT، World of Coffee نيو أورلينز، FDIC) من مواقعها الرسمية؛ دُقّق رسمياً Detroit وChicago Auto Show وAtlanta Market وFancyFaire وNAMM وPhotonics West وNADA وMiami Boat Show وPOWERGEN (chk). Surf Expo وMAGIC: المكان غير مؤكد رسمياً. Black Hat USA لم يُضف (فعالية مؤتمرية أساساً). National Hardware Show وICSC بلا مصدر رسمي.
+- 2026-12-20 | الأمريكتان | ca | أُضيف CHFA NOW فانكوفر وتورونتو وCPMA 2027؛ دُقّق رسمياً معرض مونتريال للسيارات (+170 ألف زائر) وIDS وToronto Boat Show وBUILDEX (chk). Grocery & Specialty Food West وVancouver Auto Show مرفوضان لتضارب/غياب المصدر الرسمي.
+- 2026-12-20 | الأمريكتان | mx | أُضيف GreenTech Americas 2027 (كيريتارو، رسمي) وFIL غوادالاخارا 2027 (مصدران صحفيان، المكان فارغ). Expo Mueble 2027 وIntermoda 86 لم يُؤكَّدا رسمياً (الموقعان لم يفتحا). Constructo وTecno Mueble 2027 بمصدر واحد.
+- 2026-12-20 | الأمريكتان | br | أُضيف 5 (LAAD، Febrava، TecnoCarne، Eletrolar Show، BFSHOW) رسمياً؛ CIOSP وABCASA مؤكدان من Expo Center Norte (chk). Expo Óptica (7–10 أبريل) بمصدر رسمي واحد. Show Rural لم يُفتح.
+- 2026-12-20 | الأمريكتان | ar | أُضيف Envase Alimentek 2027 رسمياً؛ Arminera 2027 مؤكد رسمياً (chk). Electronics & Home 2027 (28–30 يونيو) بلا مصدر رسمي.
+- 2026-12-20 | الأمريكتان | cl | ExpoVivienda 2027 مؤكد رسمياً (chk) وeventseye يعرض تاريخاً قديماً مختلفاً؛ لا جديد (Exponor 2028، Espacio Food بلا تواريخ 2027).
+- 2026-12-20 | الأمريكتان | pa | فحص شامل: Expocomer وZona Libre وFeria de David 2027 مؤكدة بلا تغيير. Latin Tyre & Auto Parts Expo (14–16 يوليو) في المجمّعات فقط، Expomaquina 2027 (25–28 فبراير) بمصدر مدفوع واحد؛ لم يُضافا.
+- 2026-12-20 | الأمريكتان | gy | دورة معرض الطاقة 2027 مؤكدة رسمياً (chk) مع الساعات والتسجيل ورسوم الحضور؛ Caribbean Energy Week 2027 بلا مكان ومعرض مؤكدين.
+- 2026-12-20 | الأمريكتان | tt | T&T Energy Conference: Atlantic Plaza مكتب غرفة الطاقة لا مكان المؤتمر، والمؤتمر في Hyatt Regency؛ أُبقي الصف بلا chk (الموقع الرسمي لم يفتح).
+- 2026-12-20 | الأمريكتان | pe | أُضيف Expoalimentaria 2027 (22–24 سبتمبر، جوكي) بمصدر صحفي + مجمّعات، بلا chk. Expo Foodtech 2027 مرفوض (تضارب المكان والشهر). PERUMIN 38 بلا تغيير.
+- 2026-12-20 | الأمريكتان | hn | Agromercados (13–14 مايو) وExpo Horeca (27–28 مايو) 2027 في موقعيهما الرسميين فقط بلا مصدر ثانٍ؛ لم يُضافا.
+- 2026-12-20 | الأمريكتان | jm | Expo Jamaica 2027 مؤكد من مصدرين (JIS)؛ عدد العارضين متضارب (300/330/350) فلم يُضف.
+- 2026-12-20 | الأمريكتان | ag | معرض أنتيغوا ليخوت التأجير 2027 (4–9 ديسمبر) في مجمّع واحد فقط والمنظم يقول «لم تحدد»؛ لم يُضف.
+- 2026-12-20 | الأمريكتان | kn | لا يوجد موثّق بمصدرين: Nevis Agri Expo 2027 (18–19 مارس) بمصدر صحفي واحد.
+- 2026-12-20 | الأمريكتان | bz | لا يوجد موثّق: NATS وMade in Belize 2027 بلا تواريخ.
+- 2026-12-20 | الأمريكتان | ht | لا يوجد موثّق: Livres en Folie 2027 بلا تواريخ، وDevExpo 2027 مؤتمر بمصدر واحد.
+- 2026-12-20 | الأمريكتان | dm | لا يوجد موثّق: لا معرض بتواريخ 2027.
+- 2026-12-20 | الأمريكتان | gd | لا يوجد موثّق: لا معرض بتواريخ 2027.
