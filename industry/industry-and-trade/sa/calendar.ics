@@ -254,4 +254,15 @@ URL:https://goexpoatlas.com/fairs/transport-logistic-middle-east-2027-riya
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/transport-l
  ogistic-middle-east-2027-riyadh/
 END:VEVENT
+BEGIN:VEVENT
+UID:saudi-franchise-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Saudi Franchise Expo 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-franchise-expo-2027-riyadh/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/saudi-franc
+ hise-expo-2027-riyadh/
+END:VEVENT
 END:VCALENDAR

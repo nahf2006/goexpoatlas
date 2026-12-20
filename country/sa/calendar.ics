@@ -8,18 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:riyadh-international-book-fair-2026-riyadh@goexpoatlas.com
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261220
-SUMMARY:Riyadh International Book Fair 2026
-LOCATION:King Saud University\, Riyadh\, Riyadh\, Saudi Arabia
-URL:https://goexpoatlas.com/fairs/riyadh-international-book-fair-2026-riya
- dh/
-DESCRIPTION:Books — https://goexpoatlas.com/fairs/riyadh-international-b
- ook-fair-2026-riyadh/
-END:VEVENT
-BEGIN:VEVENT
 UID:dunes-expo-2027-riyadh@goexpoatlas.com
 DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -41,6 +29,17 @@ LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
 URL:https://goexpoatlas.com/fairs/foodex-saudi-2027-riyadh/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodex-saudi
  -2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:saudi-franchise-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Saudi Franchise Expo 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-franchise-expo-2027-riyadh/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/saudi-franc
+ hise-expo-2027-riyadh/
 END:VEVENT
 BEGIN:VEVENT
 UID:cityscape-global-2027-riyadh@goexpoatlas.com

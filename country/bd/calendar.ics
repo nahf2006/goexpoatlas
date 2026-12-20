@@ -8,21 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:dtg-2026-dhaka-international-textile-and-garment-machinery-exhibition-
- dhaka@goexpoatlas.com
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261220
-SUMMARY:DTG 2026 – Dhaka International Textile & Garment Machinery Exhib
- ition
-LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
- , Bangladesh
-URL:https://goexpoatlas.com/fairs/dtg-2026-dhaka-international-textile-and
- -garment-machinery-exhibition-dhaka/
-DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dtg-2026-dhaka-inter
- national-textile-and-garment-machinery-exhibition-dhaka/
-END:VEVENT
-BEGIN:VEVENT
 UID:31st-dhaka-international-trade-fair-2027-dhaka@goexpoatlas.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101

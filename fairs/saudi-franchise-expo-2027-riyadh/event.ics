@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saudi-franchise-expo-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Saudi Franchise Expo 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/saudi-franchise-expo-2027-riyadh/
+DESCRIPTION:Saudi Arabia's international franchise exhibition in Riyadh\, 
+ where local and global brands pitch franchise concepts to Saudi investors
+ . Organised by Sunaidi Expo & Conferences on the same dates as Foodex Sau
+ di. — https://goexpoatlas.com/fairs/saudi-franchise-expo-2027-riyadh/
+END:VEVENT
+END:VCALENDAR
