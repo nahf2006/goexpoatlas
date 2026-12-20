@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/paris-air-show-2027-paris/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/paris-air-s
  how-2027-paris/
 END:VEVENT
+BEGIN:VEVENT
+UID:franchise-expo-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Franchise Expo Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/franchise-expo-paris-2027-paris/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/franchise-e
+ xpo-paris-2027-paris/
+END:VEVENT
 END:VCALENDAR

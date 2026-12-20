@@ -117,4 +117,15 @@ URL:https://goexpoatlas.com/fairs/international-green-week-2027-berlin/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/internationa
  l-green-week-2027-berlin/
 END:VEVENT
+BEGIN:VEVENT
+UID:braubeviale-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271112
+SUMMARY:BrauBeviale 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/braubeviale-2027-nuremberg/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/braubeviale-
+ 2027-nuremberg/
+END:VEVENT
 END:VCALENDAR

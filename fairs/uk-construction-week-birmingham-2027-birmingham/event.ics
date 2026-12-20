@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uk-construction-week-birmingham-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:UK Construction Week Birmingham 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/uk-construction-week-birmingham-2027-bir
+ mingham/
+DESCRIPTION:The Birmingham edition of UK Construction Week\, a three-day t
+ rade show at the NEC bringing contractors\, architects and specifiers tog
+ ether with suppliers of building products and construction technology. 
+ — https://goexpoatlas.com/fairs/uk-construction-week-birmingham-2027-bi
+ rmingham/
+END:VEVENT
+END:VCALENDAR

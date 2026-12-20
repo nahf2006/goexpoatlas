@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iwa-outdoorclassics-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:IWA OutdoorClassics 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/iwa-outdoorclassics-2027-nuremberg/
+DESCRIPTION:Trade-only international fair in Nuremberg for hunting and spo
+ rting arms\, outdoor equipment and civil security products. — https://g
+ oexpoatlas.com/fairs/iwa-outdoorclassics-2027-nuremberg/
+END:VEVENT
+END:VCALENDAR

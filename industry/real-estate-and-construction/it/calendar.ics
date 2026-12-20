@@ -41,4 +41,15 @@ URL:https://goexpoatlas.com/fairs/cersaie-2027-bologna/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
  ersaie-2027-bologna/
 END:VEVENT
+BEGIN:VEVENT
+UID:klimahouse-2027-bolzano@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:Klimahouse 2027
+LOCATION:Fiera Bolzano\, Bolzano\, Italy
+URL:https://goexpoatlas.com/fairs/klimahouse-2027-bolzano/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ limahouse-2027-bolzano/
+END:VEVENT
 END:VCALENDAR

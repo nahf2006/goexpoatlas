@@ -130,6 +130,19 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tastepro-202
  7-helsinki/
 END:VEVENT
 BEGIN:VEVENT
+UID:kuljetus-logistiikka-transport-logistics-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:Kuljetus-Logistiikka – Transport-Logistics 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/kuljetus-logistiikka-transport-logistics
+ -2027-helsinki/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kuljetus-lo
+ gistiikka-transport-logistics-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
 UID:puumessut-wood-fair-2027-jyvaskyla@goexpoatlas.com
 DTSTAMP:20270901T000000Z
 DTSTART;VALUE=DATE:20270901
@@ -139,6 +152,18 @@ LOCATION:Jyväskylä Paviljonki\, Jyväskylä\, Finland
 URL:https://goexpoatlas.com/fairs/puumessut-wood-fair-2027-jyvaskyla/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/puumessut-w
  ood-fair-2027-jyvaskyla/
+END:VEVENT
+BEGIN:VEVENT
+UID:habitare-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270913
+SUMMARY:Habitare 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/habitare-2027-helsinki/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/habita
+ re-2027-helsinki/
 END:VEVENT
 BEGIN:VEVENT
 UID:alihankinta-subcontracting-fair-2027-tampere@goexpoatlas.com

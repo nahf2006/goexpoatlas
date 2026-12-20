@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:r-t-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:R+T 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/r-t-2027-stuttgart/
+DESCRIPTION:The world's leading trade fair for roller shutters\, doors\, g
+ ates and sun-protection systems\, filling the entire Stuttgart exhibition
+  grounds for five days. — https://goexpoatlas.com/fairs/r-t-2027-stuttg
+ art/
+END:VEVENT
+END:VCALENDAR

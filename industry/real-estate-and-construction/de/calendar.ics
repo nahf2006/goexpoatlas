@@ -41,4 +41,15 @@ URL:https://goexpoatlas.com/fairs/expo-real-2027-munich/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
  xpo-real-2027-munich/
 END:VEVENT
+BEGIN:VEVENT
+UID:r-t-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:R+T 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/r-t-2027-stuttgart/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ -t-2027-stuttgart/
+END:VEVENT
 END:VCALENDAR

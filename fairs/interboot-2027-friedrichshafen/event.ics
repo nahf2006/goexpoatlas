@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interboot-2027-friedrichshafen@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270927
+SUMMARY:INTERBOOT 2027
+LOCATION:Messe Friedrichshafen\, Friedrichshafen\, Germany
+URL:https://goexpoatlas.com/fairs/interboot-2027-friedrichshafen/
+DESCRIPTION:International water-sports show on Lake Constance\, combining 
+ sail and motor boats with hands-on water activities in the adjacent harbo
+ ur. — https://goexpoatlas.com/fairs/interboot-2027-friedrichshafen/
+END:VEVENT
+END:VCALENDAR

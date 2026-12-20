@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:franchise-expo-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Franchise Expo Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/franchise-expo-paris-2027-paris/
+DESCRIPTION:France's largest franchising show\, held under the French Fran
+ chise Federation\, where franchise brands meet would-be entrepreneurs. In
+  2027 it moves to Pavilions 6 and 4 at Paris Expo Porte de Versailles. 
+ — https://goexpoatlas.com/fairs/franchise-expo-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR

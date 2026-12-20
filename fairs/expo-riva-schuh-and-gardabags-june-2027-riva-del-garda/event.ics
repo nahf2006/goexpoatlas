@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-riva-schuh-and-gardabags-june-2027-riva-del-garda@goexpoatlas.com
+DTSTAMP:20270612T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270616
+SUMMARY:Expo Riva Schuh & Gardabags June 2027
+LOCATION:Riva del Garda Exhibition Centre\, Riva del Garda\, Italy
+URL:https://goexpoatlas.com/fairs/expo-riva-schuh-and-gardabags-june-2027-
+ riva-del-garda/
+DESCRIPTION:The summer edition of the Riva del Garda footwear and bags fai
+ r\, where brands show next-season collections to international buyers. He
+ ld at the Riva del Garda exhibition centre. — https://goexpoatlas.com/f
+ airs/expo-riva-schuh-and-gardabags-june-2027-riva-del-garda/
+END:VEVENT
+END:VCALENDAR

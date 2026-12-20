@@ -51,4 +51,15 @@ URL:https://goexpoatlas.com/fairs/graphispag-2027-barcelona/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/graphispag-
  2027-barcelona/
 END:VEVENT
+BEGIN:VEVENT
+UID:sil-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:SIL Barcelona 2027
+LOCATION:Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/sil-barcelona-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sil-barcelo
+ na-2027-barcelona/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-riva-schuh-and-gardabags-january-2027-riva-del-garda@goexpoatlas.
+ com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270120
+SUMMARY:Expo Riva Schuh & Gardabags January 2027
+LOCATION:Riva del Garda Exhibition Centre\, Riva del Garda\, Italy
+URL:https://goexpoatlas.com/fairs/expo-riva-schuh-and-gardabags-january-20
+ 27-riva-del-garda/
+DESCRIPTION:International show for volume footwear and bags on Lake Garda\
+ , drawing retail-chain and wholesale buyers from around the world. Entry 
+ is free for trade professionals only\, with prior registration. — https
+ ://goexpoatlas.com/fairs/expo-riva-schuh-and-gardabags-january-2027-riva-
+ del-garda/
+END:VEVENT
+END:VCALENDAR

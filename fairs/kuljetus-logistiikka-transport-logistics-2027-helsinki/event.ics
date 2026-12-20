@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kuljetus-logistiikka-transport-logistics-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:Kuljetus-Logistiikka – Transport-Logistics 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/kuljetus-logistiikka-transport-logistics
+ -2027-helsinki/
+DESCRIPTION:Finland's transport and logistics show returns to the Helsinki
+  Expo and Convention Centre for the first time since 2019\, featuring tru
+ cks\, trailers\, material handling and warehouse automation. — https://
+ goexpoatlas.com/fairs/kuljetus-logistiikka-transport-logistics-2027-helsi
+ nki/
+END:VEVENT
+END:VCALENDAR

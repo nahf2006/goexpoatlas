@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Iceland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:icelandair-mid-atlantic-2027-reykjavik@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Icelandair Mid-Atlantic 2027
+LOCATION:Laugardalshöll\, Reykjavík\, Iceland
+URL:https://goexpoatlas.com/fairs/icelandair-mid-atlantic-2027-reykjavik/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/icelandair-
+ mid-atlantic-2027-reykjavik/
+END:VEVENT
+END:VCALENDAR

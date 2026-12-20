@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:japan-expo-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270708T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:Japan Expo Paris 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/japan-expo-paris-2027-paris/
+DESCRIPTION:Europe's biggest festival of Japanese culture\, manga and anim
+ e\, gathering exhibitors\, artists and fans at Villepinte. Its 26th editi
+ on honours Captain Tsubasa creator Yōichi Takahashi. — https://goexpoa
+ tlas.com/fairs/japan-expo-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:braubeviale-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271112
+SUMMARY:BrauBeviale 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/braubeviale-2027-nuremberg/
+DESCRIPTION:Trade fair covering the whole beverage production chain\, from
+  raw materials and brewing technology to filling and marketing\, with a s
+ trong focus on beer. — https://goexpoatlas.com/fairs/braubeviale-2027-n
+ uremberg/
+END:VEVENT
+END:VCALENDAR

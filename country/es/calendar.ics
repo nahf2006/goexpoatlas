@@ -274,6 +274,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  arcelona-building-construmat-2027-barcelona/
 END:VEVENT
 BEGIN:VEVENT
+UID:sil-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:SIL Barcelona 2027
+LOCATION:Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/sil-barcelona-2027-barcelona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sil-barcelo
+ na-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
 UID:fruit-attraction-2027-madrid@goexpoatlas.com
 DTSTAMP:20271005T000000Z
 DTSTART;VALUE=DATE:20271005
@@ -351,6 +362,18 @@ LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
 URL:https://goexpoatlas.com/fairs/ibtm-world-2027-barcelona/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ibtm-world-
  2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:c-and-r-2027-climatizacion-y-refrigeracion-madrid@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:C&R 2027 – Climatización y Refrigeración
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/c-and-r-2027-climatizacion-y-refrigeraci
+ on-madrid/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/c-and-r-2027-climatiz
+ acion-y-refrigeracion-madrid/
 END:VEVENT
 BEGIN:VEVENT
 UID:rail-live-2027-madrid@goexpoatlas.com

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sps-smart-production-solutions-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:SPS – smart production solutions 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/sps-smart-production-solutions-2027-nure
+ mberg/
+DESCRIPTION:Europe's key meeting place for industrial automation and digit
+ al manufacturing\, spread over 15 halls at the Nuremberg exhibition centr
+ e. — https://goexpoatlas.com/fairs/sps-smart-production-solutions-2027-
+ nuremberg/
+END:VEVENT
+END:VCALENDAR

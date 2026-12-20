@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:habitare-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270913
+SUMMARY:Habitare 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/habitare-2027-helsinki/
+DESCRIPTION:Finland's largest furniture and interior design fair\, showcas
+ ing Nordic design\, with the first morning reserved for trade before the 
+ public is admitted. — https://goexpoatlas.com/fairs/habitare-2027-helsi
+ nki/
+END:VEVENT
+END:VCALENDAR

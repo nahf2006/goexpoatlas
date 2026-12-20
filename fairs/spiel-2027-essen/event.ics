@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spiel-2027-essen@goexpoatlas.com
+DTSTAMP:20271021T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:SPIEL 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/spiel-2027-essen/
+DESCRIPTION:The world's largest public fair for board games\, where publis
+ hers launch thousands of new titles and visitors play them on the spot. 
+ — https://goexpoatlas.com/fairs/spiel-2027-essen/
+END:VEVENT
+END:VCALENDAR

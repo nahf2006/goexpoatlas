@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pitti-bimbo-january-2027-florence@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270122
+SUMMARY:Pitti Bimbo January 2027
+LOCATION:Fortezza da Basso\, Florence\, Italy
+URL:https://goexpoatlas.com/fairs/pitti-bimbo-january-2027-florence/
+DESCRIPTION:The leading international kidswear fair in Florence\; its 104t
+ h edition runs alongside Pitti Filati at the Fortezza da Basso. — https
+ ://goexpoatlas.com/fairs/pitti-bimbo-january-2027-florence/
+END:VEVENT
+END:VCALENDAR

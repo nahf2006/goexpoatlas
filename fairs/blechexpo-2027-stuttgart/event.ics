@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:blechexpo-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:Blechexpo 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/blechexpo-2027-stuttgart/
+DESCRIPTION:International fair for sheet-metal working\, held every two ye
+ ars in Stuttgart alongside the Schweisstec joining-technology show. — h
+ ttps://goexpoatlas.com/fairs/blechexpo-2027-stuttgart/
+END:VEVENT
+END:VCALENDAR

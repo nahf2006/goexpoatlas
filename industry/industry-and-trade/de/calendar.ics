@@ -206,4 +206,27 @@ URL:https://goexpoatlas.com/fairs/aero-2027-friedrichshafen/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aero-2027-f
  riedrichshafen/
 END:VEVENT
+BEGIN:VEVENT
+UID:sps-smart-production-solutions-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:SPS – smart production solutions 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/sps-smart-production-solutions-2027-nure
+ mberg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sps-smart-p
+ roduction-solutions-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:blechexpo-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:Blechexpo 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/blechexpo-2027-stuttgart/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/blechexpo-2
+ 027-stuttgart/
+END:VEVENT
 END:VCALENDAR

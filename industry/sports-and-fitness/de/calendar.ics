@@ -62,4 +62,26 @@ URL:https://goexpoatlas.com/fairs/equitana-2027-essen/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/equitana-20
  27-essen/
 END:VEVENT
+BEGIN:VEVENT
+UID:iwa-outdoorclassics-2027-nuremberg@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:IWA OutdoorClassics 2027
+LOCATION:Messe Nürnberg\, Nuremberg\, Germany
+URL:https://goexpoatlas.com/fairs/iwa-outdoorclassics-2027-nuremberg/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/iwa-outdoor
+ classics-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:interboot-2027-friedrichshafen@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270927
+SUMMARY:INTERBOOT 2027
+LOCATION:Messe Friedrichshafen\, Friedrichshafen\, Germany
+URL:https://goexpoatlas.com/fairs/interboot-2027-friedrichshafen/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/interboot-2
+ 027-friedrichshafen/
+END:VEVENT
 END:VCALENDAR

@@ -53,4 +53,15 @@ URL:https://goexpoatlas.com/fairs/ocean-business-2027-southampton/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ocean-busin
  ess-2027-southampton/
 END:VEVENT
+BEGIN:VEVENT
+UID:advanced-engineering-2027-birmingham@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271105
+SUMMARY:Advanced Engineering 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/advanced-engineering-2027-birmingham/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/advanced-en
+ gineering-2027-birmingham/
+END:VEVENT
 END:VCALENDAR

@@ -134,6 +134,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/salon-mondi
  al-du-tourisme-paris-2027-paris/
 END:VEVENT
 BEGIN:VEVENT
+UID:franchise-expo-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270316
+SUMMARY:Franchise Expo Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/franchise-expo-paris-2027-paris/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/franchise-e
+ xpo-paris-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
 UID:mipim-2027-cannes@goexpoatlas.com
 DTSTAMP:20270315T000000Z
 DTSTART;VALUE=DATE:20270315
@@ -209,6 +220,17 @@ LOCATION:Paris Expo Porte de Versailles\, Paris\, France
 URL:https://goexpoatlas.com/fairs/vivatech-2027-paris/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/vivatech-202
  7-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-expo-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270708T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:Japan Expo Paris 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/japan-expo-paris-2027-paris/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/japan-exp
+ o-paris-2027-paris/
 END:VEVENT
 BEGIN:VEVENT
 UID:cannes-yachting-festival-2027-cannes@goexpoatlas.com

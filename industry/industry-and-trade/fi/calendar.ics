@@ -54,4 +54,17 @@ URL:https://goexpoatlas.com/fairs/nordic-marine-expo-2027-helsinki/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nordic-mari
  ne-expo-2027-helsinki/
 END:VEVENT
+BEGIN:VEVENT
+UID:kuljetus-logistiikka-transport-logistics-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:Kuljetus-Logistiikka – Transport-Logistics 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/kuljetus-logistiikka-transport-logistics
+ -2027-helsinki/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kuljetus-lo
+ gistiikka-transport-logistics-2027-helsinki/
+END:VEVENT
 END:VCALENDAR

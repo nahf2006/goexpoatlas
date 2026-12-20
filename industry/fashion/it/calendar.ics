@@ -72,4 +72,51 @@ URL:https://goexpoatlas.com/fairs/pitti-uomo-june-2027-florence/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-uomo-june-2027
  -florence/
 END:VEVENT
+BEGIN:VEVENT
+UID:expo-riva-schuh-and-gardabags-january-2027-riva-del-garda@goexpoatlas.
+ com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270120
+SUMMARY:Expo Riva Schuh & Gardabags January 2027
+LOCATION:Riva del Garda Exhibition Centre\, Riva del Garda\, Italy
+URL:https://goexpoatlas.com/fairs/expo-riva-schuh-and-gardabags-january-20
+ 27-riva-del-garda/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/expo-riva-schuh-and-
+ gardabags-january-2027-riva-del-garda/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-riva-schuh-and-gardabags-june-2027-riva-del-garda@goexpoatlas.com
+DTSTAMP:20270612T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270616
+SUMMARY:Expo Riva Schuh & Gardabags June 2027
+LOCATION:Riva del Garda Exhibition Centre\, Riva del Garda\, Italy
+URL:https://goexpoatlas.com/fairs/expo-riva-schuh-and-gardabags-june-2027-
+ riva-del-garda/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/expo-riva-schuh-and-
+ gardabags-june-2027-riva-del-garda/
+END:VEVENT
+BEGIN:VEVENT
+UID:pitti-bimbo-january-2027-florence@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270122
+SUMMARY:Pitti Bimbo January 2027
+LOCATION:Fortezza da Basso\, Florence\, Italy
+URL:https://goexpoatlas.com/fairs/pitti-bimbo-january-2027-florence/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-bimbo-january-
+ 2027-florence/
+END:VEVENT
+BEGIN:VEVENT
+UID:pitti-filati-january-2027-florence@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Pitti Filati January 2027
+LOCATION:Florence\, Italy
+URL:https://goexpoatlas.com/fairs/pitti-filati-january-2027-florence/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-filati-january
+ -2027-florence/
+END:VEVENT
 END:VCALENDAR

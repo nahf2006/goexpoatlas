@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c-and-r-2027-climatizacion-y-refrigeracion-madrid@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:C&R 2027 – Climatización y Refrigeración
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/c-and-r-2027-climatizacion-y-refrigeraci
+ on-madrid/
+DESCRIPTION:Spain's leading biennial show for air-conditioning\, refrigera
+ tion\, heating and ventilation technology\, held at IFEMA MADRID. — htt
+ ps://goexpoatlas.com/fairs/c-and-r-2027-climatizacion-y-refrigeracion-mad
+ rid/
+END:VEVENT
+END:VCALENDAR
