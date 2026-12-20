@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tecnocarne-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:TecnoCarne 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/tecnocarne-2027-sao-paulo/
+DESCRIPTION:Trade fair for meat and animal-protein processing technology a
+ nd equipment\, running alongside Fispal Tecnologia at São Paulo Expo. No
+  entry for under-16s. — https://goexpoatlas.com/fairs/tecnocarne-2027-s
+ ao-paulo/
+END:VEVENT
+END:VCALENDAR

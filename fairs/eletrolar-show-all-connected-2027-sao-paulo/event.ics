@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eletrolar-show-all-connected-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Eletrolar Show All Connected 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/eletrolar-show-all-connected-2027-sao-pa
+ ulo/
+DESCRIPTION:Major trade fair for consumer electronics\, home appliances an
+ d mobile devices at Distrito Anhembi\, São Paulo. It connects manufactur
+ ers and brands with retail buyers. — https://goexpoatlas.com/fairs/elet
+ rolar-show-all-connected-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:g2e-2027-global-gaming-expo-las-vegas@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:G2E 2027 – Global Gaming Expo
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/g2e-2027-global-gaming-expo-las-vegas/
+DESCRIPTION:North America's main gaming-industry trade show\, bringing ope
+ rators\, suppliers and regulators together at The Venetian Expo. It cover
+ s slot machines\, betting systems and digital gaming technology. — http
+ s://goexpoatlas.com/fairs/g2e-2027-global-gaming-expo-las-vegas/
+END:VEVENT
+END:VCALENDAR

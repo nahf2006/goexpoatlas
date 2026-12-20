@@ -40,4 +40,16 @@ URL:https://goexpoatlas.com/fairs/gamescom-latam-2027-sao-paulo/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gamescom-lat
  am-2027-sao-paulo/
 END:VEVENT
+BEGIN:VEVENT
+UID:eletrolar-show-all-connected-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Eletrolar Show All Connected 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/eletrolar-show-all-connected-2027-sao-pa
+ ulo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/eletrolar-sh
+ ow-all-connected-2027-sao-paulo/
+END:VEVENT
 END:VCALENDAR

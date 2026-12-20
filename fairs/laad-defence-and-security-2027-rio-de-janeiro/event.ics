@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:laad-defence-and-security-2027-rio-de-janeiro@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:LAAD Defence & Security 2027
+LOCATION:Riocentro\, Rio de Janeiro\, Rio de Janeiro\, Brazil
+URL:https://goexpoatlas.com/fairs/laad-defence-and-security-2027-rio-de-ja
+ neiro/
+DESCRIPTION:Latin America's largest defence and security exhibition\, held
+  every two years at Riocentro in Rio de Janeiro. Entry is restricted to a
+ rmed forces\, police and validated sector professionals. — https://goex
+ poatlas.com/fairs/laad-defence-and-security-2027-rio-de-janeiro/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoalimentaria-2027-lima@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:Expoalimentaria 2027
+LOCATION:Centro de Exposiciones Jockey\, Lima\, Lima\, Peru
+URL:https://goexpoatlas.com/fairs/expoalimentaria-2027-lima/
+DESCRIPTION:Peru's largest international food and beverage fair\, organise
+ d by the exporters association ADEX\, linking Peruvian exporters with int
+ ernational buyers through business rounds at the Jockey centre in Lima. 
+ — https://goexpoatlas.com/fairs/expoalimentaria-2027-lima/
+END:VEVENT
+END:VCALENDAR

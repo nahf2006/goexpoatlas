@@ -66,6 +66,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tianguis-tu
  ristico-mexico-2027-puebla/
 END:VEVENT
 BEGIN:VEVENT
+UID:greentech-americas-2027-queretaro@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:GreenTech Americas 2027
+LOCATION:Querétaro Centro de Congresos\, Querétaro\, Mexico
+URL:https://goexpoatlas.com/fairs/greentech-americas-2027-queretaro/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/greentech-am
+ ericas-2027-queretaro/
+END:VEVENT
+BEGIN:VEVENT
 UID:sicon-mexico-2027-guadalajara@goexpoatlas.com
 DTSTAMP:20270420T000000Z
 DTSTART;VALUE=DATE:20270420
@@ -239,5 +250,18 @@ LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
 URL:https://goexpoatlas.com/fairs/expo-transporte-anpact-2027-guadalajara/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expo-transporte-a
  npact-2027-guadalajara/
+END:VEVENT
+BEGIN:VEVENT
+UID:fil-guadalajara-2027-feria-internacional-del-libro-guadalajara@goexpoa
+ tlas.com
+DTSTAMP:20271127T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271206
+SUMMARY:FIL Guadalajara 2027 – Feria Internacional del Libro
+LOCATION:Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/fil-guadalajara-2027-feria-internacional
+ -del-libro-guadalajara/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/fil-guadalajara-2027-f
+ eria-internacional-del-libro-guadalajara/
 END:VEVENT
 END:VCALENDAR

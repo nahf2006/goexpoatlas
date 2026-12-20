@@ -62,4 +62,15 @@ URL:https://goexpoatlas.com/fairs/ifat-brasil-2027-sao-paulo/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifat-brasil
  -2027-sao-paulo/
 END:VEVENT
+BEGIN:VEVENT
+UID:febrava-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Febrava 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/febrava-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/febrava-202
+ 7-sao-paulo/
+END:VEVENT
 END:VCALENDAR

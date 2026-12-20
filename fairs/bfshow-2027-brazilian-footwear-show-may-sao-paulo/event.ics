@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bfshow-2027-brazilian-footwear-show-may-sao-paulo@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:BFSHOW 2027 – Brazilian Footwear Show (May)
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/bfshow-2027-brazilian-footwear-show-may-
+ sao-paulo/
+DESCRIPTION:The Brazilian Footwear Show presents Brazilian shoe makers' co
+ llections to domestic and international buyers. It runs twice a year at D
+ istrito Anhembi\, São Paulo. — https://goexpoatlas.com/fairs/bfshow-20
+ 27-brazilian-footwear-show-may-sao-paulo/
+END:VEVENT
+END:VCALENDAR

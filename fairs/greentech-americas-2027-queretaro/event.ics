@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:greentech-americas-2027-queretaro@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:GreenTech Americas 2027
+LOCATION:Querétaro Centro de Congresos\, Querétaro\, Mexico
+URL:https://goexpoatlas.com/fairs/greentech-americas-2027-queretaro/
+DESCRIPTION:Latin America's horticulture technology show\, run by RAI Amst
+ erdam with Informa Markets in Querétaro. It focuses on controlled-enviro
+ nment production of high-value crops\, water and energy. — https://goex
+ poatlas.com/fairs/greentech-americas-2027-queretaro/
+END:VEVENT
+END:VCALENDAR

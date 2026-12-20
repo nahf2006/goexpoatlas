@@ -111,6 +111,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/canada-s-far
  m-show-2027-regina/
 END:VEVENT
 BEGIN:VEVENT
+UID:cpma-convention-and-trade-show-2027-vancouver@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:CPMA Convention & Trade Show 2027
+LOCATION:Vancouver Convention Centre\, Vancouver\, Canada
+URL:https://goexpoatlas.com/fairs/cpma-convention-and-trade-show-2027-vanc
+ ouver/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/cpma-convent
+ ion-and-trade-show-2027-vancouver/
+END:VEVENT
+BEGIN:VEVENT
 UID:sial-canada-2027-toronto@goexpoatlas.com
 DTSTAMP:20270427T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -120,6 +132,17 @@ LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
 URL:https://goexpoatlas.com/fairs/sial-canada-2027-toronto/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sial-canada-
  2027-toronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:chfa-now-vancouver-2027-vancouver@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:CHFA NOW Vancouver 2027
+LOCATION:Vancouver Convention Centre\, Vancouver\, Canada
+URL:https://goexpoatlas.com/fairs/chfa-now-vancouver-2027-vancouver/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/chfa-now-van
+ couver-2027-vancouver/
 END:VEVENT
 BEGIN:VEVENT
 UID:cansec-2027-ottawa@goexpoatlas.com
@@ -142,6 +165,17 @@ LOCATION:BMO Centre\, Calgary\, Calgary\, Canada
 URL:https://goexpoatlas.com/fairs/global-energy-show-canada-2027-calgary/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/global-energy-show-ca
  nada-2027-calgary/
+END:VEVENT
+BEGIN:VEVENT
+UID:chfa-now-toronto-2027-toronto@goexpoatlas.com
+DTSTAMP:20270924T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:CHFA NOW Toronto 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/chfa-now-toronto-2027-toronto/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/chfa-now-tor
+ onto-2027-toronto/
 END:VEVENT
 BEGIN:VEVENT
 UID:cmts-2027-canadian-manufacturing-technology-show-toronto@goexpoatlas.c

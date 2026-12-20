@@ -91,6 +91,18 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hotelga-202
  7-buenos-aires/
 END:VEVENT
 BEGIN:VEVENT
+UID:envase-alimentek-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Envase Alimentek 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/envase-alimentek-2027-buenos-aires/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/envase-alim
+ entek-2027-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
 UID:argentina-oil-and-gas-expo-2027-buenos-aires@goexpoatlas.com
 DTSTAMP:20270920T000000Z
 DTSTART;VALUE=DATE:20270920

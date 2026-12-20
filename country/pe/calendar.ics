@@ -42,4 +42,15 @@ URL:https://goexpoatlas.com/fairs/perumin-38-convencion-minera-2027-arequi
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/perumin-38-
  convencion-minera-2027-arequipa/
 END:VEVENT
+BEGIN:VEVENT
+UID:expoalimentaria-2027-lima@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:Expoalimentaria 2027
+LOCATION:Centro de Exposiciones Jockey\, Lima\, Lima\, Peru
+URL:https://goexpoatlas.com/fairs/expoalimentaria-2027-lima/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expoalimenta
+ ria-2027-lima/
+END:VEVENT
 END:VCALENDAR

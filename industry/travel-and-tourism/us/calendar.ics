@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iaapa-expo-2027-orlando@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:IAAPA Expo 2027
+LOCATION:Orange County Convention Center\, Orlando\, United States
+URL:https://goexpoatlas.com/fairs/iaapa-expo-2027-orlando/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/iaapa-expo-
+ 2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:discover-boating-miami-international-boat-show-2027-miami@goexpoatlas.
+ com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:Discover Boating Miami International Boat Show 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/discover-boating-miami-international-boa
+ t-show-2027-miami/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/discover-bo
+ ating-miami-international-boat-show-2027-miami/
+END:VEVENT
+BEGIN:VEVENT
+UID:g2e-2027-global-gaming-expo-las-vegas@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:G2E 2027 – Global Gaming Expo
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/g2e-2027-global-gaming-expo-las-vegas/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/g2e-2027-gl
+ obal-gaming-expo-las-vegas/
+END:VEVENT
+END:VCALENDAR

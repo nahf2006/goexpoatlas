@@ -152,4 +152,26 @@ URL:https://goexpoatlas.com/fairs/nbaa-bace-2027-nbaa-business-aviation-co
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nbaa-bace-2
  027-nbaa-business-aviation-convention-and-exhibition-las-vegas/
 END:VEVENT
+BEGIN:VEVENT
+UID:issa-show-north-america-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:ISSA Show North America 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/issa-show-north-america-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/issa-show-n
+ orth-america-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:wwett-show-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270226
+SUMMARY:WWETT Show 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/wwett-show-2027-indianapolis/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wwett-show-
+ 2027-indianapolis/
+END:VEVENT
 END:VCALENDAR

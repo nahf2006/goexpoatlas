@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fil-guadalajara-2027-feria-internacional-del-libro-guadalajara@goexpoa
+ tlas.com
+DTSTAMP:20271127T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271206
+SUMMARY:FIL Guadalajara 2027 – Feria Internacional del Libro
+LOCATION:Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/fil-guadalajara-2027-feria-internacional
+ -del-libro-guadalajara/
+DESCRIPTION:The 41st edition of the largest Spanish-language book fair\, w
+ ith Buenos Aires as guest of honour. It gathers publishers\, authors\, re
+ aders and rights professionals. — https://goexpoatlas.com/fairs/fil-gua
+ dalajara-2027-feria-internacional-del-libro-guadalajara/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:supplyside-global-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:SupplySide Global 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/supplyside-global-2027-las-vegas/
+DESCRIPTION:A global show for supplement\, functional food and personal-ca
+ re ingredients\, with five days of education and the expo hall open Nov 1
+ 7–19. Ingredient suppliers meet brand owners and contract manufacturers
+ . — https://goexpoatlas.com/fairs/supplyside-global-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

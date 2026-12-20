@@ -119,4 +119,15 @@ URL:https://goexpoatlas.com/fairs/bahia-farm-show-2027-luis-eduardo-magalh
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/bahia-farm-s
  how-2027-luis-eduardo-magalhaes/
 END:VEVENT
+BEGIN:VEVENT
+UID:tecnocarne-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:TecnoCarne 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/tecnocarne-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tecnocarne-2
+ 027-sao-paulo/
+END:VEVENT
 END:VCALENDAR

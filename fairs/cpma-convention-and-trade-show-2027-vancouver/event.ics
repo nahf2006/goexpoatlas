@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cpma-convention-and-trade-show-2027-vancouver@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:CPMA Convention & Trade Show 2027
+LOCATION:Vancouver Convention Centre\, Vancouver\, Canada
+URL:https://goexpoatlas.com/fairs/cpma-convention-and-trade-show-2027-vanc
+ ouver/
+DESCRIPTION:The Canadian Produce Marketing Association's annual convention
+  and trade show in Vancouver\, linking fruit and vegetable growers and su
+ ppliers with retail and foodservice buyers. — https://goexpoatlas.com/f
+ airs/cpma-convention-and-trade-show-2027-vancouver/
+END:VEVENT
+END:VCALENDAR

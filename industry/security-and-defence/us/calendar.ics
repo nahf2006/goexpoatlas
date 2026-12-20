@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Security & Defence exhibitions in United States — Expo Atla
+ s
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:shot-show-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:SHOT Show 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/shot-show-2027-las-vegas/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/shot-show
+ -2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:isc-west-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:ISC West 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/isc-west-2027-las-vegas/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/isc-west-
+ 2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:fdic-international-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270418
+SUMMARY:FDIC International 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/fdic-international-2027-indianapolis/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/fdic-inte
+ rnational-2027-indianapolis/
+END:VEVENT
+END:VCALENDAR

@@ -294,6 +294,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/toy-fair-ne
  w-york-2027-new-york/
 END:VEVENT
 BEGIN:VEVENT
+UID:wwett-show-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270226
+SUMMARY:WWETT Show 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/wwett-show-2027-indianapolis/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wwett-show-
+ 2027-indianapolis/
+END:VEVENT
+BEGIN:VEVENT
 UID:dtech-2027-distributech-international-atlanta@goexpoatlas.com
 DTSTAMP:20270301T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -339,6 +350,19 @@ LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, Boston
 URL:https://goexpoatlas.com/fairs/seafood-expo-north-america-2027-boston/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/seafood-expo
  -north-america-2027-boston/
+END:VEVENT
+BEGIN:VEVENT
+UID:ofc-2027-optical-fiber-communication-conference-and-exhibition-los-ang
+ eles@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270312
+SUMMARY:OFC 2027 – Optical Fiber Communication Conference and Exhibition
+LOCATION:Los Angeles Convention Center\, Los Angeles\, United States
+URL:https://goexpoatlas.com/fairs/ofc-2027-optical-fiber-communication-con
+ ference-and-exhibition-los-angeles/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ofc-2027-opt
+ ical-fiber-communication-conference-and-exhibition-los-angeles/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-inspired-home-show-2027-chicago@goexpoatlas.com
@@ -480,6 +504,19 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
  overings-2027-orlando/
 END:VEVENT
 BEGIN:VEVENT
+UID:world-of-coffee-new-orleans-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:World of Coffee New Orleans 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/world-of-coffee-new-orleans-2027-new-orl
+ eans/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
+ fee-new-orleans-2027-new-orleans/
+END:VEVENT
+BEGIN:VEVENT
 UID:high-point-market-spring-2027-high-point@goexpoatlas.com
 DTSTAMP:20270410T000000Z
 DTSTART;VALUE=DATE:20270410
@@ -490,6 +527,17 @@ URL:https://goexpoatlas.com/fairs/high-point-market-spring-2027-high-point
  /
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/high-p
  oint-market-spring-2027-high-point/
+END:VEVENT
+BEGIN:VEVENT
+UID:fdic-international-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270418
+SUMMARY:FDIC International 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/fdic-international-2027-indianapolis/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/fdic-inte
+ rnational-2027-indianapolis/
 END:VEVENT
 BEGIN:VEVENT
 UID:interphex-2027-new-york@goexpoatlas.com
@@ -729,6 +777,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pack-expo-l
  as-vegas-2027-las-vegas/
 END:VEVENT
 BEGIN:VEVENT
+UID:g2e-2027-global-gaming-expo-las-vegas@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:G2E 2027 – Global Gaming Expo
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/g2e-2027-global-gaming-expo-las-vegas/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/g2e-2027-gl
+ obal-gaming-expo-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
 UID:nbaa-bace-2027-nbaa-business-aviation-convention-and-exhibition-las-ve
  gas@goexpoatlas.com
 DTSTAMP:20271019T000000Z
@@ -764,6 +823,17 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/aapex-2027-las-ve
  gas/
 END:VEVENT
 BEGIN:VEVENT
+UID:issa-show-north-america-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:ISSA Show North America 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/issa-show-north-america-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/issa-show-n
+ orth-america-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
 UID:rsna-2027-annual-meeting-of-the-radiological-society-of-north-america-
  chicago@goexpoatlas.com
 DTSTAMP:20271114T000000Z
@@ -797,5 +867,16 @@ SUMMARY:RE+ 2027
 LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
 URL:https://goexpoatlas.com/fairs/re-2027-las-vegas/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/re-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:supplyside-global-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:SupplySide Global 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/supplyside-global-2027-las-vegas/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/supplyside-g
+ lobal-2027-las-vegas/
 END:VEVENT
 END:VCALENDAR

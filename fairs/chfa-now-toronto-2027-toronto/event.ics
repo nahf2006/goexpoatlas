@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chfa-now-toronto-2027-toronto@goexpoatlas.com
+DTSTAMP:20270924T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:CHFA NOW Toronto 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/chfa-now-toronto-2027-toronto/
+DESCRIPTION:Canada's largest natural and organic products trade show at Ex
+ hibition Place\, Toronto\, with a conference day on Sep 24 and two show d
+ ays for retailers. — https://goexpoatlas.com/fairs/chfa-now-toronto-202
+ 7-toronto/
+END:VEVENT
+END:VCALENDAR

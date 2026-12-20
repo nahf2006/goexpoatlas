@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdic-international-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270418
+SUMMARY:FDIC International 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/fdic-international-2027-indianapolis/
+DESCRIPTION:An annual fire-service training conference and exhibition in I
+ ndianapolis at the Indiana Convention Center and Lucas Oil Stadium. It sh
+ owcases fire apparatus\, protective gear and rescue equipment. — https:
+ //goexpoatlas.com/fairs/fdic-international-2027-indianapolis/
+END:VEVENT
+END:VCALENDAR

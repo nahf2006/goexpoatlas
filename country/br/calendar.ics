@@ -144,6 +144,18 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/wtm-latin-a
  merica-2027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
+UID:laad-defence-and-security-2027-rio-de-janeiro@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+SUMMARY:LAAD Defence & Security 2027
+LOCATION:Riocentro\, Rio de Janeiro\, Rio de Janeiro\, Brazil
+URL:https://goexpoatlas.com/fairs/laad-defence-and-security-2027-rio-de-ja
+ neiro/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/laad-defe
+ nce-and-security-2027-rio-de-janeiro/
+END:VEVENT
+BEGIN:VEVENT
 UID:automec-2027-sao-paulo@goexpoatlas.com
 DTSTAMP:20270420T000000Z
 DTSTART;VALUE=DATE:20270420
@@ -232,6 +244,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fispal-food-
  service-2027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
+UID:bfshow-2027-brazilian-footwear-show-may-sao-paulo@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:BFSHOW 2027 – Brazilian Footwear Show (May)
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/bfshow-2027-brazilian-footwear-show-may-
+ sao-paulo/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bfshow-2027-brazilia
+ n-footwear-show-may-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
 UID:bahia-farm-show-2027-luis-eduardo-magalhaes@goexpoatlas.com
 DTSTAMP:20270607T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -255,6 +279,18 @@ DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/exposec-2
  027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
+UID:eletrolar-show-all-connected-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Eletrolar Show All Connected 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/eletrolar-show-all-connected-2027-sao-pa
+ ulo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/eletrolar-sh
+ ow-all-connected-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
 UID:fispal-tecnologia-2027-sao-paulo@goexpoatlas.com
 DTSTAMP:20270622T000000Z
 DTSTART;VALUE=DATE:20270622
@@ -264,6 +300,17 @@ LOCATION:São Paulo Expo\, São Paulo\, Brazil
 URL:https://goexpoatlas.com/fairs/fispal-tecnologia-2027-sao-paulo/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fispal-tecno
  logia-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tecnocarne-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:TecnoCarne 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/tecnocarne-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tecnocarne-2
+ 027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
 UID:ifat-brasil-2027-sao-paulo@goexpoatlas.com
@@ -385,6 +432,17 @@ SUMMARY:FIEE 2027
 LOCATION:São Paulo Expo\, São Paulo\, Brazil
 URL:https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:febrava-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Febrava 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/febrava-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/febrava-202
+ 7-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
 UID:futurecom-2027-sao-paulo@goexpoatlas.com

@@ -73,4 +73,17 @@ URL:https://goexpoatlas.com/fairs/semicon-west-2027-phoenix/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/semicon-west
  -2027-phoenix/
 END:VEVENT
+BEGIN:VEVENT
+UID:ofc-2027-optical-fiber-communication-conference-and-exhibition-los-ang
+ eles@goexpoatlas.com
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270312
+SUMMARY:OFC 2027 – Optical Fiber Communication Conference and Exhibition
+LOCATION:Los Angeles Convention Center\, Los Angeles\, United States
+URL:https://goexpoatlas.com/fairs/ofc-2027-optical-fiber-communication-con
+ ference-and-exhibition-los-angeles/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ofc-2027-opt
+ ical-fiber-communication-conference-and-exhibition-los-angeles/
+END:VEVENT
 END:VCALENDAR

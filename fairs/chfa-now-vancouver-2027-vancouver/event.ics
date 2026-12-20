@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chfa-now-vancouver-2027-vancouver@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:CHFA NOW Vancouver 2027
+LOCATION:Vancouver Convention Centre\, Vancouver\, Canada
+URL:https://goexpoatlas.com/fairs/chfa-now-vancouver-2027-vancouver/
+DESCRIPTION:The Canadian Health Food Association's western trade show in V
+ ancouver\, connecting natural and organic brands with retailers. A confer
+ ence day on Apr 30 is followed by two trade-show days. — https://goexpo
+ atlas.com/fairs/chfa-now-vancouver-2027-vancouver/
+END:VEVENT
+END:VCALENDAR

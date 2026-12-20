@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:issa-show-north-america-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:ISSA Show North America 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/issa-show-north-america-2027-las-vegas/
+DESCRIPTION:North America's largest cleaning and hygiene industry show\, w
+ ith exhibits open Nov 9–11 after an education day. It features cleaning
+  equipment\, janitorial supplies and facility-maintenance solutions. — 
+ https://goexpoatlas.com/fairs/issa-show-north-america-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

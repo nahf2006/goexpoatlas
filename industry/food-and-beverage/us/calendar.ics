@@ -123,4 +123,28 @@ URL:https://goexpoatlas.com/fairs/commodity-classic-2027-new-orleans/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/commodity-cl
  assic-2027-new-orleans/
 END:VEVENT
+BEGIN:VEVENT
+UID:supplyside-global-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:SupplySide Global 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/supplyside-global-2027-las-vegas/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/supplyside-g
+ lobal-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-coffee-new-orleans-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:World of Coffee New Orleans 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/world-of-coffee-new-orleans-2027-new-orl
+ eans/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
+ fee-new-orleans-2027-new-orleans/
+END:VEVENT
 END:VCALENDAR

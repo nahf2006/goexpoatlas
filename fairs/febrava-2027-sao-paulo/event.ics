@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:febrava-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Febrava 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/febrava-2027-sao-paulo/
+DESCRIPTION:International fair for refrigeration\, air conditioning\, vent
+ ilation\, heating and air and water treatment at São Paulo Expo. Its 24t
+ h edition runs alongside FIEE at the same venue. — https://goexpoatlas.
+ com/fairs/febrava-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

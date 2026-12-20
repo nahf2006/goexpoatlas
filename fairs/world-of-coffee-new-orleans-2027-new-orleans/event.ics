@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-of-coffee-new-orleans-2027-new-orleans@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:World of Coffee New Orleans 2027
+LOCATION:Ernest N. Morial Convention Center\, New Orleans\, New Orleans\, 
+ United States
+URL:https://goexpoatlas.com/fairs/world-of-coffee-new-orleans-2027-new-orl
+ eans/
+DESCRIPTION:The Specialty Coffee Association's US trade show\, hosting the
+  2027 World Coffee Roasting Championship. It brings together roasters\, p
+ roducers and equipment suppliers. — https://goexpoatlas.com/fairs/world
+ -of-coffee-new-orleans-2027-new-orleans/
+END:VEVENT
+END:VCALENDAR

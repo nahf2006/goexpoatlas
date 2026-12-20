@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wwett-show-2027-indianapolis@goexpoatlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270226
+SUMMARY:WWETT Show 2027
+LOCATION:Indiana Convention Center\, Indianapolis\, United States
+URL:https://goexpoatlas.com/fairs/wwett-show-2027-indianapolis/
+DESCRIPTION:A specialist show for water and wastewater equipment\, transpo
+ rt and treatment in Indianapolis\, with the expo hall open Feb 23–25. I
+ t features vacuum trucks\, pipe-inspection gear and treatment solutions. 
+ — https://goexpoatlas.com/fairs/wwett-show-2027-indianapolis/
+END:VEVENT
+END:VCALENDAR
