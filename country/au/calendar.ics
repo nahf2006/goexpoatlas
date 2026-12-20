@@ -387,6 +387,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/novacancy-2
  027-sydney/
 END:VEVENT
 BEGIN:VEVENT
+UID:henty-machinery-field-days-2027-henty@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Henty Machinery Field Days 2027
+LOCATION:Henty Machinery Field Days Site\, Henty\, Australia
+URL:https://goexpoatlas.com/fairs/henty-machinery-field-days-2027-henty/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/henty-machin
+ ery-field-days-2027-henty/
+END:VEVENT
+BEGIN:VEVENT
 UID:melbourne-royal-show-2027-melbourne@goexpoatlas.com
 DTSTAMP:20270923T000000Z
 DTSTART;VALUE=DATE:20270923

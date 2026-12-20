@@ -108,6 +108,18 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/interbattery-2027-seo
  ul/
 END:VEVENT
 BEGIN:VEVENT
+UID:korea-international-boat-show-kibs-2027-goyang@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Korea International Boat Show (KIBS) 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-international-boat-show-kibs-2027-
+ goyang/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/korea-inter
+ national-boat-show-kibs-2027-goyang/
+END:VEVENT
+BEGIN:VEVENT
 UID:kimes-2027-seoul@goexpoatlas.com
 DTSTAMP:20270318T000000Z
 DTSTART;VALUE=DATE:20270318

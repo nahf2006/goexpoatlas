@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:henty-machinery-field-days-2027-henty@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Henty Machinery Field Days 2027
+LOCATION:Henty Machinery Field Days Site\, Henty\, Australia
+URL:https://goexpoatlas.com/fairs/henty-machinery-field-days-2027-henty/
+DESCRIPTION:One of Australia's largest farm machinery field days\, held on
+  a 105-hectare site in regional New South Wales with hundreds of millions
+  of dollars of machinery on show. — https://goexpoatlas.com/fairs/henty
+ -machinery-field-days-2027-henty/
+END:VEVENT
+END:VCALENDAR

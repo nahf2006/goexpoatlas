@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tokyo-international-gift-show-autumn-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Tokyo International Gift Show Autumn 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/tokyo-international-gift-show-autumn-202
+ 7-tokyo/
+DESCRIPTION:The 104th autumn edition of Tokyo's international gift fair\, 
+ held with LIFE×DESIGN and the Gourmet Show\, with around 3\,000 exhibiti
+ ng companies in gifts and lifestyle goods. — https://goexpoatlas.com/fa
+ irs/tokyo-international-gift-show-autumn-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

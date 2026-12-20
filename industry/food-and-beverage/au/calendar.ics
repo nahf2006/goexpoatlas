@@ -206,4 +206,15 @@ URL:https://goexpoatlas.com/fairs/good-food-and-wine-show-brisbane-2027-br
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/good-food-an
  d-wine-show-brisbane-2027-brisbane/
 END:VEVENT
+BEGIN:VEVENT
+UID:henty-machinery-field-days-2027-henty@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Henty Machinery Field Days 2027
+LOCATION:Henty Machinery Field Days Site\, Henty\, Australia
+URL:https://goexpoatlas.com/fairs/henty-machinery-field-days-2027-henty/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/henty-machin
+ ery-field-days-2027-henty/
+END:VEVENT
 END:VCALENDAR
