@@ -121,6 +121,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/watertech-k
  enya-2027-nairobi/
 END:VEVENT
 BEGIN:VEVENT
+UID:afriwood-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:AfriWood Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/afriwood-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/afriwood-ke
+ nya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
 UID:food-and-beverages-africa-2027-nairobi@goexpoatlas.com
 DTSTAMP:20270827T000000Z
 DTSTART;VALUE=DATE:20270827

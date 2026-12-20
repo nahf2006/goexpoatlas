@@ -92,6 +92,17 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/nog-energy-week-2027-
  abuja/
 END:VEVENT
 BEGIN:VEVENT
+UID:nigeria-mega-project-expo-2027-lagos@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:Nigeria Mega Project Expo 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-mega-project-expo-2027-lagos/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/n
+ igeria-mega-project-expo-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
 UID:propak-west-africa-2027-lagos@goexpoatlas.com
 DTSTAMP:20270907T000000Z
 DTSTART;VALUE=DATE:20270907

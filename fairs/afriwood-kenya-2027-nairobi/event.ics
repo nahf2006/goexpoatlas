@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afriwood-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:AfriWood Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/afriwood-kenya-2027-nairobi/
+DESCRIPTION:East Africa's specialist woodworking and furniture-manufacturi
+ ng show\, featuring CNC and woodworking machinery\, panels\, veneer and f
+ urniture hardware. Held alongside Buildexpo Kenya at the Carnivore Ground
+ s in Nairobi. — https://goexpoatlas.com/fairs/afriwood-kenya-2027-nairo
+ bi/
+END:VEVENT
+END:VCALENDAR
