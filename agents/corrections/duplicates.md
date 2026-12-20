@@ -6,3 +6,4 @@
 
 ## ليست مكررة
 
+- Armenia EXPO 2027 (2027-09-10→2027-09-12, /fairs/armenia-expo-2027-yerevan/) ⇄ Industrial Armenia EXPO 2027 (2027-09-10→2027-09-12, /fairs/industrial-armenia-expo-2027-yerevan/) — Yerevan
