@@ -19,6 +19,18 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/life-scien
  ces-baltics-2027-kaunas/
 END:VEVENT
 BEGIN:VEVENT
+UID:vilnius-book-fair-2027-vilnius@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:Vilnius Book Fair 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/vilnius-book-fair-2027-vilnius/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/vilnius-book-fair-2027
+ -vilnius/
+END:VEVENT
+BEGIN:VEVENT
 UID:baltic-days-of-dentistry-2027-vilnius@goexpoatlas.com
 DTSTAMP:20271022T000000Z
 DTSTART;VALUE=DATE:20271022

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baku-water-week-2027-baku@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Baku Water Week 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/baku-water-week-2027-baku/
+DESCRIPTION:The 3rd Baku international exhibition and conference on water 
+ management and land improvement at Baku Expo Center\, supported by Azerba
+ ijan's State Water Resources Agency. — https://goexpoatlas.com/fairs/ba
+ ku-water-week-2027-baku/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fishing-and-hunting-expo-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Fishing & Hunting Expo 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/fishing-and-hunting-expo-2027-bucharest/
+DESCRIPTION:Romexpo's fishing and hunting show in Bucharest\, presenting t
+ ackle\, boats and outdoor equipment to anglers\, hunters and the general 
+ public. — https://goexpoatlas.com/fairs/fishing-and-hunting-expo-2027-b
+ ucharest/
+END:VEVENT
+END:VCALENDAR

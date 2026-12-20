@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tibco-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:TIBCO 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/tibco-2027-bucharest/
+DESCRIPTION:Bucharest's international consumer goods fair at Romexpo\, co-
+ located with BIFE-SIM and showing household products\, gifts and textiles
+  to traders and the public. — https://goexpoatlas.com/fairs/tibco-2027-
+ bucharest/
+END:VEVENT
+END:VCALENDAR

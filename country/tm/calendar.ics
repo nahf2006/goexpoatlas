@@ -20,4 +20,38 @@ URL:https://goexpoatlas.com/fairs/13th-turkish-export-products-fair-turkme
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/13th-turkis
  h-export-products-fair-turkmenistan-2027-ashgabat/
 END:VEVENT
+BEGIN:VEVENT
+UID:turkmentravel-2027-ashgabat@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:Turkmentravel 2027
+LOCATION:Ashgabat\, Turkmenistan
+URL:https://goexpoatlas.com/fairs/turkmentravel-2027-ashgabat/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/turkmentrav
+ el-2027-ashgabat/
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-saherim-asgabat-2027-ashgabat@goexpoatlas.com
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:Ak Şäherim Aşgabat 2027
+LOCATION:Chamber of Commerce and Industry of Turkmenistan Building\, Ashga
+ bat\, Ashgabat\, Turkmenistan
+URL:https://goexpoatlas.com/fairs/ak-saherim-asgabat-2027-ashgabat/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ k-saherim-asgabat-2027-ashgabat/
+END:VEVENT
+BEGIN:VEVENT
+UID:turkmentextile-expo-2027-ashgabat@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:Turkmentextile Expo 2027
+LOCATION:Ashgabat\, Turkmenistan
+URL:https://goexpoatlas.com/fairs/turkmentextile-expo-2027-ashgabat/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/turkmentextile-expo-
+ 2027-ashgabat/
+END:VEVENT
 END:VCALENDAR

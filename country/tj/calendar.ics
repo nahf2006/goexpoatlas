@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Tajikistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expo-eurasia-tajikistan-2027-dushanbe@goexpoatlas.com
+DTSTAMP:20271118T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:EXPO EURASIA TAJIKISTAN 2027
+LOCATION:Dushanbe\, Tajikistan
+URL:https://goexpoatlas.com/fairs/expo-eurasia-tajikistan-2027-dushanbe/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-eurasi
+ a-tajikistan-2027-dushanbe/
+END:VEVENT
+END:VCALENDAR

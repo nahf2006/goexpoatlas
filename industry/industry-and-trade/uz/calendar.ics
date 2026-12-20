@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Uzbekistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:plastex-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Plastex Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/plastex-uzbekistan-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastex-uzb
+ ekistan-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:innoprom-central-asia-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:INNOPROM. Central Asia 2027
+LOCATION:Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/innoprom-central-asia-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/innoprom-ce
+ ntral-asia-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:o-zupack-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:O'ZuPACK 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/o-zupack-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/o-zupack-20
+ 27-tashkent/
+END:VEVENT
+END:VCALENDAR

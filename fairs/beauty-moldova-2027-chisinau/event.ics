@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-moldova-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Beauty Moldova 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/beauty-moldova-2027-chisinau/
+DESCRIPTION:Moldova's international specialised exhibition of cosmetics\, 
+ perfumery and beauty-industry equipment\, 32nd edition at Moldexpo\, with
+  live demonstrations for professionals and consumers. — https://goexpoa
+ tlas.com/fairs/beauty-moldova-2027-chisinau/
+END:VEVENT
+END:VCALENDAR

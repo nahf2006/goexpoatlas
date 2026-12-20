@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:school-2027-riga@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:SCHOOL 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/school-2027-riga/
+DESCRIPTION:Latvia's largest international education fair\, 32nd edition\,
+  presenting study options in Latvia and abroad to thousands of young peop
+ le. — https://goexpoatlas.com/fairs/school-2027-riga/
+END:VEVENT
+END:VCALENDAR

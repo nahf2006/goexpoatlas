@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:green-energy-expo-and-romenvirotec-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Green Energy Expo & Romenvirotec 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/green-energy-expo-and-romenvirotec-2027-
+ bucharest/
+DESCRIPTION:Bucharest's green energy and environmental technology fair at 
+ Romexpo\, combining renewables and energy storage with waste management a
+ nd water treatment technologies\, and attracting foreign national pavilio
+ ns. — https://goexpoatlas.com/fairs/green-energy-expo-and-romenvirotec-
+ 2027-bucharest/
+END:VEVENT
+END:VCALENDAR

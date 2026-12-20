@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquatherm-kyiv-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Aquatherm Kyiv 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/aquatherm-kyiv-2027-kyiv/
+DESCRIPTION:Kyiv's international heating\, ventilation\, air-conditioning 
+ and water-supply exhibition\, 28th edition\, focused on engineering solut
+ ions for Ukraine's reconstruction. — https://goexpoatlas.com/fairs/aqua
+ therm-kyiv-2027-kyiv/
+END:VEVENT
+END:VCALENDAR

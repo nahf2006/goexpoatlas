@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fgenergy-forward-green-2027-thessaloniki@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:FGEnergy – Forward Green 2027
+LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
+ ece
+URL:https://goexpoatlas.com/fairs/fgenergy-forward-green-2027-thessaloniki
+ /
+DESCRIPTION:International energy and circular-economy exhibition at TIF-He
+ lexpo Thessaloniki\, co-located with Infacoma\, showcasing renewable ener
+ gy\, energy-efficiency and recycling solutions with a B2B meetings progra
+ mme. — https://goexpoatlas.com/fairs/fgenergy-forward-green-2027-thessa
+ loniki/
+END:VEVENT
+END:VCALENDAR

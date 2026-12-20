@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:denta-2027-bucharest@goexpoatlas.com
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Denta 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/denta-2027-bucharest/
+DESCRIPTION:Romexpo's dental fair in Bucharest\, co-located with Rommedica
+  and showing clinic equipment\, dental materials and lab technology to pr
+ ofessionals. — https://goexpoatlas.com/fairs/denta-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

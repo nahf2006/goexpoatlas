@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:o-zupack-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:O'ZuPACK 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/o-zupack-2027-tashkent/
+DESCRIPTION:27th international exhibition of packaging\, equipment and mat
+ erials at Uzexpocentre in Tashkent\, serving food\, construction\, chemic
+ al\, pharmaceutical and textile producers. The 2025 edition logged 11\,15
+ 4 visits from 38 countries. — https://goexpoatlas.com/fairs/o-zupack-20
+ 27-tashkent/
+END:VEVENT
+END:VCALENDAR

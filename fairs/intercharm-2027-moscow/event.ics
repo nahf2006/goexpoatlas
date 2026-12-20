@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intercharm-2027-moscow@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271017
+SUMMARY:InterCHARM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/intercharm-2027-moscow/
+DESCRIPTION:Russia's largest international perfumery and cosmetics exhibit
+ ion\, held since 1994 at Crocus Expo\, connecting makers and brands with 
+ retail chains\, distributors and marketplaces. — https://goexpoatlas.co
+ m/fairs/intercharm-2027-moscow/
+END:VEVENT
+END:VCALENDAR

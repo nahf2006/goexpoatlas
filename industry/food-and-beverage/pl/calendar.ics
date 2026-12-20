@@ -51,4 +51,15 @@ URL:https://goexpoatlas.com/fairs/tsw-2027-kielce/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tsw-2027-kie
  lce/
 END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-garden-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Warsaw Garden Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-garden-expo-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/warsaw-garde
+ n-expo-2027-warsaw/
+END:VEVENT
 END:VCALENDAR

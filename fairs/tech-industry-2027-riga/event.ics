@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tech-industry-2027-riga@goexpoatlas.com
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271128
+SUMMARY:TECH INDUSTRY 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/tech-industry-2027-riga/
+DESCRIPTION:Industrial technology and engineering fair in Riga\, showing m
+ etalworking machinery\, automation and electrical engineering for the Bal
+ tic manufacturing sector. — https://goexpoatlas.com/fairs/tech-industry
+ -2027-riga/
+END:VEVENT
+END:VCALENDAR

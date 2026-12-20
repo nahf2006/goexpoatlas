@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caex-mebel-and-decor-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:CAEx Mebel & Décor 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/caex-mebel-and-decor-2027-tashkent/
+DESCRIPTION:Furniture and interior décor show at CAEx in Tashkent\, prese
+ nting ready-made furniture\, fittings\, décor and furniture-production e
+ quipment. — https://goexpoatlas.com/fairs/caex-mebel-and-decor-2027-tas
+ hkent/
+END:VEVENT
+END:VCALENDAR

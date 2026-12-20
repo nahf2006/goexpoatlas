@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-eurasia-kyrgyzstan-2027-bishkek@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:EXPO EURASIA KYRGYZSTAN 2027
+LOCATION:Zhashtyk Arena\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/expo-eurasia-kyrgyzstan-2027-bishkek/
+DESCRIPTION:Third international industrial exhibition at Zhashtyk Arena in
+  Bishkek\, run by Russia's Zarubezh-Expo with the Bishkek Business Forum 
+ and backed by the Kyrgyz government and chamber of commerce. — https://
+ goexpoatlas.com/fairs/expo-eurasia-kyrgyzstan-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

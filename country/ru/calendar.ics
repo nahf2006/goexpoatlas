@@ -52,6 +52,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  quaflame-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:airvent-2027-moscow@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:AIRVent 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/airvent-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ irvent-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:artdom-2027-moscow@goexpoatlas.com
 DTSTAMP:20270218T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -117,6 +128,17 @@ LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/prodexpo-2027-moscow/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prodexpo-202
  7-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:textillegprom-2027-moscow@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:TEXTILLEGPROM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/textillegprom-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textillegprom-2027-m
+ oscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:interlakokraska-2027-moscow@goexpoatlas.com
@@ -394,6 +416,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-mo
  scow-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:mir-detstva-2027-moscow@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:MIR DETSTVA 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mir-detstva-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mir-detstva
+ -2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:dental-expo-moscow-2027-moscow@goexpoatlas.com
 DTSTAMP:20270920T000000Z
 DTSTART;VALUE=DATE:20270920
@@ -414,6 +447,28 @@ LOCATION:Saint Petersburg\, Russia
 URL:https://goexpoatlas.com/fairs/neva-2027-saint-petersburg/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/neva-2027-s
  aint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroprodmash-2027-moscow@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271002
+SUMMARY:AGROPRODMASH 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/agroprodmash-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroprodmash
+ -2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:intercharm-2027-moscow@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271017
+SUMMARY:InterCHARM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/intercharm-2027-moscow/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/intercharm-
+ 2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:pir-expo-2027-moscow@goexpoatlas.com

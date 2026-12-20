@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-garden-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Warsaw Garden Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-garden-expo-2027-warsaw/
+DESCRIPTION:International horticulture and garden trade fair\, 7th edition
+ \, held within Warsaw Horticulture Week at Ptak Warsaw Expo for nurseries
+ \, distributors and green-space designers. — https://goexpoatlas.com/fa
+ irs/warsaw-garden-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

@@ -19,6 +19,27 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/balttour-20
  27-riga/
 END:VEVENT
 BEGIN:VEVENT
+UID:school-2027-riga@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:SCHOOL 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/school-2027-riga/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/school-2027-riga/
+END:VEVENT
+BEGIN:VEVENT
+UID:house-i-2027-riga@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:HOUSE I 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/house-i-2027-riga/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ ouse-i-2027-riga/
+END:VEVENT
+BEGIN:VEVENT
 UID:auto-2027-riga-riga@goexpoatlas.com
 DTSTAMP:20270416T000000Z
 DTSTART;VALUE=DATE:20270416
@@ -41,6 +62,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/riga-food-20
  27-riga/
 END:VEVENT
 BEGIN:VEVENT
+UID:medbaltica-2027-riga@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270925
+SUMMARY:MEDBALTICA 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/medbaltica-2027-riga/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medbaltica
+ -2027-riga/
+END:VEVENT
+BEGIN:VEVENT
 UID:riga-comm-2027-riga@goexpoatlas.com
 DTSTAMP:20271007T000000Z
 DTSTART;VALUE=DATE:20271007
@@ -50,5 +82,16 @@ LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
 URL:https://goexpoatlas.com/fairs/riga-comm-2027-riga/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/riga-comm-20
  27-riga/
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-industry-2027-riga@goexpoatlas.com
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271128
+SUMMARY:TECH INDUSTRY 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/tech-industry-2027-riga/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tech-indust
+ ry-2027-riga/
 END:VEVENT
 END:VCALENDAR

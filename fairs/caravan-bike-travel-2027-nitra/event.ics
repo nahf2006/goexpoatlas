@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caravan-bike-travel-2027-nitra@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Caravan Bike Travel 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/caravan-bike-travel-2027-nitra/
+DESCRIPTION:Caravan\, bicycle and travel fair at Agrokomplex Nitra\, aimed
+  at camping and travel enthusiasts. — https://goexpoatlas.com/fairs/car
+ avan-bike-travel-2027-nitra/
+END:VEVENT
+END:VCALENDAR

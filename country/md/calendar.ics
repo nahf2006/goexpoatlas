@@ -19,6 +19,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tourism-and
  -travel-expo-2027-chisinau/
 END:VEVENT
 BEGIN:VEVENT
+UID:beauty-moldova-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Beauty Moldova 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/beauty-moldova-2027-chisinau/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-mold
+ ova-2027-chisinau/
+END:VEVENT
+BEGIN:VEVENT
 UID:moldconstruct-2027-chisinau@goexpoatlas.com
 DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -50,5 +61,16 @@ LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
 URL:https://goexpoatlas.com/fairs/food-and-drinks-moldova-2027-chisinau/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-dri
  nks-moldova-2027-chisinau/
+END:VEVENT
+BEGIN:VEVENT
+UID:moldmedizin-and-molddent-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:MoldMedizin & MoldDent 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/moldmedizin-and-molddent-2027-chisinau/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/moldmedizi
+ n-and-molddent-2027-chisinau/
 END:VEVENT
 END:VCALENDAR

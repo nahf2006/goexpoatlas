@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-eurasia-tajikistan-2027-dushanbe@goexpoatlas.com
+DTSTAMP:20271118T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:EXPO EURASIA TAJIKISTAN 2027
+LOCATION:Dushanbe\, Tajikistan
+URL:https://goexpoatlas.com/fairs/expo-eurasia-tajikistan-2027-dushanbe/
+DESCRIPTION:International industrial exhibition in Dushanbe with the Dusha
+ nbe Business Forum\, run by Russia's Zarubezh-Expo with support from Taji
+ kistan's government and Chamber of Commerce and Industry. — https://goe
+ xpoatlas.com/fairs/expo-eurasia-tajikistan-2027-dushanbe/
+END:VEVENT
+END:VCALENDAR

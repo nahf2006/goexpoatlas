@@ -19,6 +19,28 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  quatherm-nitra-2027-nitra/
 END:VEVENT
 BEGIN:VEVENT
+UID:caravan-bike-travel-2027-nitra@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Caravan Bike Travel 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/caravan-bike-travel-2027-nitra/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/caravan-bik
+ e-travel-2027-nitra/
+END:VEVENT
+BEGIN:VEVENT
+UID:for-motorbikes-2027-nitra@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:FOR MOTORBIKES 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/for-motorbikes-2027-nitra/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/for-motorbikes-20
+ 27-nitra/
+END:VEVENT
+BEGIN:VEVENT
 UID:gardenia-nitra-2027-nitra@goexpoatlas.com
 DTSTAMP:20270421T000000Z
 DTSTART;VALUE=DATE:20270421
@@ -39,6 +61,17 @@ LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
 URL:https://goexpoatlas.com/fairs/furniture-and-living-2027-nitra/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/furnit
  ure-and-living-2027-nitra/
+END:VEVENT
+BEGIN:VEVENT
+UID:agrokomplex-2027-nitra@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270906
+SUMMARY:Agrokomplex 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/agrokomplex-2027-nitra/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrokomplex-
+ 2027-nitra/
 END:VEVENT
 BEGIN:VEVENT
 UID:autosalon-autoshow-nitra-2027-nitra@goexpoatlas.com

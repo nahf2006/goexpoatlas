@@ -118,4 +118,15 @@ URL:https://goexpoatlas.com/fairs/miningworld-russia-2027-moscow/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/miningworld
  -russia-2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:mir-detstva-2027-moscow@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:MIR DETSTVA 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mir-detstva-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mir-detstva
+ -2027-moscow/
+END:VEVENT
 END:VCALENDAR

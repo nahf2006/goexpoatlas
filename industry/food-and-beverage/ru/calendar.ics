@@ -51,4 +51,15 @@ URL:https://goexpoatlas.com/fairs/dairytech-2027-moscow/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/dairytech-20
  27-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:agroprodmash-2027-moscow@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271002
+SUMMARY:AGROPRODMASH 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/agroprodmash-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroprodmash
+ -2027-moscow/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mir-detstva-2027-moscow@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:MIR DETSTVA 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mir-detstva-2027-moscow/
+DESCRIPTION:International children's goods industry exhibition at Crocus E
+ xpo\, showing toys\, baby products\, school supplies and children's furni
+ ture to trade visitors only. — https://goexpoatlas.com/fairs/mir-detstv
+ a-2027-moscow/
+END:VEVENT
+END:VCALENDAR

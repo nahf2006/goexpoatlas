@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kids-time-2027-kielce@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:KIDS' TIME 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/kids-time-2027-kielce/
+DESCRIPTION:The 17th international fair of toys and products for parents a
+ nd children in Kielce\, in a new two-day format linking producers and dis
+ tributors with buyers from Poland and abroad. — https://goexpoatlas.com
+ /fairs/kids-time-2027-kielce/
+END:VEVENT
+END:VCALENDAR

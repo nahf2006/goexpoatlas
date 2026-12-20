@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:worldfood-ukraine-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:WorldFood Ukraine 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/worldfood-ukraine-2027-kyiv/
+DESCRIPTION:Ukraine's international food and drink exhibition at Kyiv IEC\
+ , aimed at producers\, retailers and distributors. — https://goexpoatla
+ s.com/fairs/worldfood-ukraine-2027-kyiv/
+END:VEVENT
+END:VCALENDAR

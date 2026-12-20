@@ -64,4 +64,15 @@ URL:https://goexpoatlas.com/fairs/interstroyexpo-2027-saint-petersburg/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
  nterstroyexpo-2027-saint-petersburg/
 END:VEVENT
+BEGIN:VEVENT
+UID:airvent-2027-moscow@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:AIRVent 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/airvent-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ irvent-2027-moscow/
+END:VEVENT
 END:VCALENDAR

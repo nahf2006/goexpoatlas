@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caex-food-and-horeca-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:CAEx Food & HoReCa 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/caex-food-and-horeca-2027-tashkent/
+DESCRIPTION:Food\, beverage and HoReCa trade show at CAEx in Tashkent\, al
+ so covering food ingredients\, packaging and processing technology. — h
+ ttps://goexpoatlas.com/fairs/caex-food-and-horeca-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

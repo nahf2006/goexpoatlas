@@ -18,4 +18,15 @@ URL:https://goexpoatlas.com/fairs/education-fair-prishtina-2027-pristina/
 DESCRIPTION:Education — https://goexpoatlas.com/fairs/education-fair-pri
  shtina-2027-pristina/
 END:VEVENT
+BEGIN:VEVENT
+UID:expokos-2027-pristina@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:EXPOKOS 2027
+LOCATION:Palace of Youth and Sports\, Pristina\, Pristina\, Kosovo
+URL:https://goexpoatlas.com/fairs/expokos-2027-pristina/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ xpokos-2027-pristina/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:turkmentravel-2027-ashgabat@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:Turkmentravel 2027
+LOCATION:Ashgabat\, Turkmenistan
+URL:https://goexpoatlas.com/fairs/turkmentravel-2027-ashgabat/
+DESCRIPTION:International tourism exhibition and conference in Ashgabat\, 
+ organised by the Chamber of Commerce and Industry of Turkmenistan. — ht
+ tps://goexpoatlas.com/fairs/turkmentravel-2027-ashgabat/
+END:VEVENT
+END:VCALENDAR

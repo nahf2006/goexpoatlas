@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:robotics-warsaw-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Robotics Warsaw 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/robotics-warsaw-2027-warsaw/
+DESCRIPTION:Industrial robotics and automation fair\, 3rd edition\, held a
+ longside the logistics fairs at Ptak Warsaw Expo and aimed at factories a
+ nd distribution centres. — https://goexpoatlas.com/fairs/robotics-warsa
+ w-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:moldmedizin-and-molddent-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:MoldMedizin & MoldDent 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/moldmedizin-and-molddent-2027-chisinau/
+DESCRIPTION:Moldova's international specialised exhibition of medical equi
+ pment\, pharmaceuticals and dentistry\, 29th edition at Moldexpo\, Chiși
+ nău. — https://goexpoatlas.com/fairs/moldmedizin-and-molddent-2027-chi
+ sinau/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:textillegprom-2027-moscow@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:TEXTILLEGPROM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/textillegprom-2027-moscow/
+DESCRIPTION:Moscow's international textile and light-industry fair\, with 
+ salons for fabrics\, apparel\, home and technical textiles and textile ma
+ chinery (Textillegmash). — https://goexpoatlas.com/fairs/textillegprom-
+ 2027-moscow/
+END:VEVENT
+END:VCALENDAR

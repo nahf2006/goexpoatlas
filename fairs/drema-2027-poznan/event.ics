@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:drema-2027-poznan@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:DREMA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/drema-2027-poznan/
+DESCRIPTION:International fair of woodworking machinery and furniture-prod
+ uction equipment in Poznań\, aimed at furniture factories and wood-proce
+ ssing plants. — https://goexpoatlas.com/fairs/drema-2027-poznan/
+END:VEVENT
+END:VCALENDAR

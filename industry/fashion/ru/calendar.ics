@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/cpm-collection-premiere-moscow-spring-20
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cpm-collection-premi
  ere-moscow-spring-2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:textillegprom-2027-moscow@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:TEXTILLEGPROM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/textillegprom-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textillegprom-2027-m
+ oscow/
+END:VEVENT
 END:VCALENDAR

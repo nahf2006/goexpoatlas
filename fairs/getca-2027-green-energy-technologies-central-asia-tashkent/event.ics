@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:getca-2027-green-energy-technologies-central-asia-tashkent@goexpoatlas
+ .com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:GETCA 2027 – Green Energy Technologies Central Asia
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/getca-2027-green-energy-technologies-cen
+ tral-asia-tashkent/
+DESCRIPTION:Central Asia green and energy-saving technologies exhibition a
+ t CAEx in Tashkent\, held within Uzbekistan Energy Week alongside OGU and
+  Power Uzbekistan. — https://goexpoatlas.com/fairs/getca-2027-green-ene
+ rgy-technologies-central-asia-tashkent/
+END:VEVENT
+END:VCALENDAR

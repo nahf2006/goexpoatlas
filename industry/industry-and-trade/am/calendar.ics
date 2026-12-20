@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Armenia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:armenia-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Armenia EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/armenia-expo-2027-yerevan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/armenia-exp
+ o-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:industrial-armenia-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Industrial Armenia EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/industrial-armenia-expo-2027-yerevan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/industrial-
+ armenia-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-childhood-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:World of Childhood EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/world-of-childhood-expo-2027-yerevan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/world-of-ch
+ ildhood-expo-2027-yerevan/
+END:VEVENT
+END:VCALENDAR

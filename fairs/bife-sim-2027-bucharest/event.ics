@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bife-sim-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:BIFE-SIM 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/bife-sim-2027-bucharest/
+DESCRIPTION:Bucharest's international furniture and wood-products fair at 
+ Romexpo\, where Romanian and foreign manufacturers present home and offic
+ e furniture and accessories. — https://goexpoatlas.com/fairs/bife-sim-2
+ 027-bucharest/
+END:VEVENT
+END:VCALENDAR

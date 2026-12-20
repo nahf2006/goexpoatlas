@@ -86,4 +86,37 @@ URL:https://goexpoatlas.com/fairs/trako-2027-gdansk/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/trako-2027-
  gdansk/
 END:VEVENT
+BEGIN:VEVENT
+UID:intralogistica-poland-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Intralogistica Poland Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/intralogistica-poland-expo-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/intralogist
+ ica-poland-expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:kids-time-2027-kielce@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:KIDS' TIME 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/kids-time-2027-kielce/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kids-time-2
+ 027-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:drema-2027-poznan@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:DREMA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/drema-2027-poznan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/drema-2027-
+ poznan/
+END:VEVENT
 END:VCALENDAR

@@ -65,6 +65,28 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bishkek-fashion-and-
  textile-2027-bishkek/
 END:VEVENT
 BEGIN:VEVENT
+UID:ala-too-industry-expo-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Ala-Too Industry Expo 2027
+LOCATION:Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/ala-too-industry-expo-2027-bishkek/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ala-too-ind
+ ustry-expo-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-eurasia-kyrgyzstan-2027-bishkek@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:EXPO EURASIA KYRGYZSTAN 2027
+LOCATION:Zhashtyk Arena\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/expo-eurasia-kyrgyzstan-2027-bishkek/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-eurasi
+ a-kyrgyzstan-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
 UID:kyrgyztranslogistic-2027-bishkek@goexpoatlas.com
 DTSTAMP:20271026T000000Z
 DTSTART;VALUE=DATE:20271026

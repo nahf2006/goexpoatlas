@@ -22,6 +22,18 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/tashkent-fashion-and
  -textile-expo-tft-expo-2027-tashkent/
 END:VEVENT
 BEGIN:VEVENT
+UID:caex-food-and-horeca-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:CAEx Food & HoReCa 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/caex-food-and-horeca-2027-tashkent/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/caex-food-an
+ d-horeca-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
 UID:uzbuild-2027-tashkent@goexpoatlas.com
 DTSTAMP:20270316T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -53,6 +65,17 @@ LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
 URL:https://goexpoatlas.com/fairs/uzfood-2027-tashkent/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/uzfood-2027-
  tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:o-zupack-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:O'ZuPACK 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/o-zupack-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/o-zupack-20
+ 27-tashkent/
 END:VEVENT
 BEGIN:VEVENT
 UID:innoprom-central-asia-2027-tashkent@goexpoatlas.com
@@ -135,6 +158,32 @@ LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
 URL:https://goexpoatlas.com/fairs/power-uzbekistan-2027-tashkent/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/power-uzbekistan-2027
  -tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:getca-2027-green-energy-technologies-central-asia-tashkent@goexpoatlas
+ .com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:GETCA 2027 – Green Energy Technologies Central Asia
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/getca-2027-green-energy-technologies-cen
+ tral-asia-tashkent/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/getca-2027-green-ener
+ gy-technologies-central-asia-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:caex-mebel-and-decor-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:CAEx Mebel & Décor 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/caex-mebel-and-decor-2027-tashkent/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/caex-m
+ ebel-and-decor-2027-tashkent/
 END:VEVENT
 BEGIN:VEVENT
 UID:plastex-uzbekistan-2027-tashkent@goexpoatlas.com

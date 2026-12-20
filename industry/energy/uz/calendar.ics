@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Uzbekistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ogu-2027-oil-and-gas-uzbekistan-tashkent@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:OGU 2027 – Oil & Gas Uzbekistan
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/ogu-2027-oil-and-gas-uzbekistan-tashkent
+ /
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ogu-2027-oil-and-gas-
+ uzbekistan-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:power-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:Power Uzbekistan 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/power-uzbekistan-2027-tashkent/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/power-uzbekistan-2027
+ -tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:getca-2027-green-energy-technologies-central-asia-tashkent@goexpoatlas
+ .com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:GETCA 2027 – Green Energy Technologies Central Asia
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/getca-2027-green-energy-technologies-cen
+ tral-asia-tashkent/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/getca-2027-green-ener
+ gy-technologies-central-asia-tashkent/
+END:VEVENT
+END:VCALENDAR

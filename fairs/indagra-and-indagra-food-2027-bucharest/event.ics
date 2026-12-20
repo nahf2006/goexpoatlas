@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indagra-and-indagra-food-2027-bucharest@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:Indagra & Indagra Food 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/indagra-and-indagra-food-2027-bucharest/
+DESCRIPTION:Romania's largest agriculture and food fair at Romexpo in Buch
+ arest\, covering farm machinery\, livestock and viticulture alongside the
+  Indagra Food section for food and beverages. — https://goexpoatlas.com
+ /fairs/indagra-and-indagra-food-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

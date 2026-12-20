@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:turkmentextile-expo-2027-ashgabat@goexpoatlas.com
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:Turkmentextile Expo 2027
+LOCATION:Ashgabat\, Turkmenistan
+URL:https://goexpoatlas.com/fairs/turkmentextile-expo-2027-ashgabat/
+DESCRIPTION:International textile and apparel exhibition and trade fair in
+  Ashgabat\, part of the Chamber of Commerce and Industry of Turkmenistan'
+ s exhibition calendar. — https://goexpoatlas.com/fairs/turkmentextile-e
+ xpo-2027-ashgabat/
+END:VEVENT
+END:VCALENDAR

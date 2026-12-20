@@ -8,14 +8,36 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:worldfood-ukraine-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:WorldFood Ukraine 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/worldfood-ukraine-2027-kyiv/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-uk
+ raine-2027-kyiv/
+END:VEVENT
+BEGIN:VEVENT
 UID:kyivbuild-ukraine-2027-kyiv@goexpoatlas.com
-DTSTAMP:20270302T000000Z
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270305
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
 SUMMARY:KyivBuild Ukraine 2027
 LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
 URL:https://goexpoatlas.com/fairs/kyivbuild-ukraine-2027-kyiv/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
  yivbuild-ukraine-2027-kyiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatherm-kyiv-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Aquatherm Kyiv 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/aquatherm-kyiv-2027-kyiv/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ quatherm-kyiv-2027-kyiv/
 END:VEVENT
 END:VCALENDAR

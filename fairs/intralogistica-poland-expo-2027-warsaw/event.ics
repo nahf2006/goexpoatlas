@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intralogistica-poland-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Intralogistica Poland Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/intralogistica-poland-expo-2027-warsaw/
+DESCRIPTION:International warehouse logistics trade fair\, 4th edition\, p
+ resenting storage systems\, WMS software and internal transport equipment
+  to professionals. — https://goexpoatlas.com/fairs/intralogistica-polan
+ d-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

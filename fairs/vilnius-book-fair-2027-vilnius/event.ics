@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vilnius-book-fair-2027-vilnius@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:Vilnius Book Fair 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/vilnius-book-fair-2027-vilnius/
+DESCRIPTION:The largest book fair in the Baltic states\, moving in 2027 fr
+ om its usual winter slot to September at LITEXPO Vilnius\, with publisher
+ s and hundreds of cultural events. — https://goexpoatlas.com/fairs/viln
+ ius-book-fair-2027-vilnius/
+END:VEVENT
+END:VCALENDAR

@@ -66,6 +66,19 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
  nfacoma-2027-thessaloniki/
 END:VEVENT
 BEGIN:VEVENT
+UID:fgenergy-forward-green-2027-thessaloniki@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:FGEnergy – Forward Green 2027
+LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
+ ece
+URL:https://goexpoatlas.com/fairs/fgenergy-forward-green-2027-thessaloniki
+ /
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/fgenergy-forward-gree
+ n-2027-thessaloniki/
+END:VEVENT
+BEGIN:VEVENT
 UID:food-expo-2027-athens@goexpoatlas.com
 DTSTAMP:20270320T000000Z
 DTSTART;VALUE=DATE:20270320

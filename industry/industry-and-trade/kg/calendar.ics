@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Kyrgyzstan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kyrgyztranslogistic-2027-bishkek@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:KyrgyzTransLogistic 2027
+LOCATION:Bishkek Sports Palace\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/kyrgyztranslogistic-2027-bishkek/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kyrgyztrans
+ logistic-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:ala-too-industry-expo-2027-bishkek@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Ala-Too Industry Expo 2027
+LOCATION:Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/ala-too-industry-expo-2027-bishkek/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ala-too-ind
+ ustry-expo-2027-bishkek/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-eurasia-kyrgyzstan-2027-bishkek@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:EXPO EURASIA KYRGYZSTAN 2027
+LOCATION:Zhashtyk Arena\, Bishkek\, Kyrgyzstan
+URL:https://goexpoatlas.com/fairs/expo-eurasia-kyrgyzstan-2027-bishkek/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-eurasi
+ a-kyrgyzstan-2027-bishkek/
+END:VEVENT
+END:VCALENDAR

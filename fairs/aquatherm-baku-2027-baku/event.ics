@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aquatherm-baku-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Aquatherm Baku 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/aquatherm-baku-2027-baku/
+DESCRIPTION:The 19th international heating\, ventilation\, air-conditionin
+ g\, water supply and swimming-pool exhibition at Baku Expo Center\, part 
+ of Caspian Construction Week alongside BakuBuild. — https://goexpoatlas
+ .com/fairs/aquatherm-baku-2027-baku/
+END:VEVENT
+END:VCALENDAR

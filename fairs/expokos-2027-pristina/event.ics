@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expokos-2027-pristina@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:EXPOKOS 2027
+LOCATION:Palace of Youth and Sports\, Pristina\, Pristina\, Kosovo
+URL:https://goexpoatlas.com/fairs/expokos-2027-pristina/
+DESCRIPTION:Kosovo's leading trade fair for construction\, energy\, mining
+  and safety\, organised by CEO at the 1 Tetori Hall in Pristina. The 2026
+  edition gathered 289 exhibitors from 12 countries. — https://goexpoatl
+ as.com/fairs/expokos-2027-pristina/
+END:VEVENT
+END:VCALENDAR

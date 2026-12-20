@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:for-motorbikes-2027-nitra@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:FOR MOTORBIKES 2027
+LOCATION:Agrokomplex International Exhibition Center\, Nitra\, Slovakia
+URL:https://goexpoatlas.com/fairs/for-motorbikes-2027-nitra/
+DESCRIPTION:Motorcycle show in Nitra organised by ABF\, presenting new mod
+ els\, riding gear and accessories to Slovak bikers. — https://goexpoatl
+ as.com/fairs/for-motorbikes-2027-nitra/
+END:VEVENT
+END:VCALENDAR

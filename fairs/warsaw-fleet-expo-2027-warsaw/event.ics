@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-fleet-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Warsaw Fleet Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-fleet-expo-2027-warsaw/
+DESCRIPTION:Trade fair on vehicle fleet management\, transport and electro
+ mobility\, in its 2nd edition\, held at Ptak Warsaw Expo as part of Warsa
+ w Logistics Week. — https://goexpoatlas.com/fairs/warsaw-fleet-expo-202
+ 7-warsaw/
+END:VEVENT
+END:VCALENDAR

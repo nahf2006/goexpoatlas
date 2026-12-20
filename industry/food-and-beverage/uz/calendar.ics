@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Uzbekistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agroworld-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:AgroWorld Uzbekistan 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/agroworld-uzbekistan-2027-tashkent/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroworld-uz
+ bekistan-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:uzfood-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:UzFood 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/uzfood-2027-tashkent/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/uzfood-2027-
+ tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:caex-food-and-horeca-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:CAEx Food & HoReCa 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/caex-food-and-horeca-2027-tashkent/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/caex-food-an
+ d-horeca-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

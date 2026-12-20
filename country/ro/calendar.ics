@@ -20,6 +20,29 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ttr-romania
  n-tourism-fair-spring-2027-bucharest/
 END:VEVENT
 BEGIN:VEVENT
+UID:fishing-and-hunting-expo-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Fishing & Hunting Expo 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/fishing-and-hunting-expo-2027-bucharest/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fishing-and
+ -hunting-expo-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:green-energy-expo-and-romenvirotec-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Green Energy Expo & Romenvirotec 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/green-energy-expo-and-romenvirotec-2027-
+ bucharest/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/green-energy-expo-and
+ -romenvirotec-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
 UID:construct-ambient-expo-2027-bucharest@goexpoatlas.com
 DTSTAMP:20270415T000000Z
 DTSTART;VALUE=DATE:20270415
@@ -64,6 +87,28 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/digital-met
  al-and-tib-2027-bucharest/
 END:VEVENT
 BEGIN:VEVENT
+UID:bife-sim-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:BIFE-SIM 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/bife-sim-2027-bucharest/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/bife-s
+ im-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:tibco-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:TIBCO 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/tibco-2027-bucharest/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tibco-2027-
+ bucharest/
+END:VEVENT
+BEGIN:VEVENT
 UID:rommedica-2027-bucharest@goexpoatlas.com
 DTSTAMP:20271015T000000Z
 DTSTART;VALUE=DATE:20271015
@@ -73,6 +118,28 @@ LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
 URL:https://goexpoatlas.com/fairs/rommedica-2027-bucharest/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/rommedica-
  2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:denta-2027-bucharest@goexpoatlas.com
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Denta 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/denta-2027-bucharest/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/denta-2027
+ -bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:indagra-and-indagra-food-2027-bucharest@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:Indagra & Indagra Food 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/indagra-and-indagra-food-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/indagra-and-
+ indagra-food-2027-bucharest/
 END:VEVENT
 BEGIN:VEVENT
 UID:cosmetics-beauty-hair-2027-bucharest@goexpoatlas.com

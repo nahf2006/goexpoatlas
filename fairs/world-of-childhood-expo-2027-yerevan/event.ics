@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-of-childhood-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:World of Childhood EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/world-of-childhood-expo-2027-yerevan/
+DESCRIPTION:The 19th international specialised exhibition of children's go
+ ods and services at the Karen Demirchyan Complex in Yerevan\, showing toy
+ s\, clothing\, furniture\, school supplies and baby food within the Septe
+ mber Armenia EXPO cluster. — https://goexpoatlas.com/fairs/world-of-chi
+ ldhood-expo-2027-yerevan/
+END:VEVENT
+END:VCALENDAR
