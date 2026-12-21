@@ -1,0 +1,155 @@
+{
+ "for_day": "2026-12-21",
+ "fetched_at_utc": "2026-12-21T21:38:19Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-21",
+   "views": 7,
+   "visitors": 7,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 5,
+     "views": 5
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "ES",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/en/fairs/cbe-china-beauty-expo-2027-shanghai/",
+     "views": 1
+    },
+    {
+     "path": "/#f-aeedc-dubai-2027-dubai",
+     "views": 1
+    },
+    {
+     "path": "/fairs/food-africa-cairo-2026-cairo/",
+     "views": 1
+    },
+    {
+     "path": "/venue/dwtc/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 5
+    },
+    {
+     "source": "bing.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1616
+  },
+  "day_before": {
+   "day": "2026-12-20",
+   "views": 19,
+   "visitors": 9,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 6
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 7
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "MX",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 5
+    },
+    {
+     "path": "/venue/eiec/",
+     "views": 3
+    },
+    {
+     "path": "/#c-sa",
+     "views": 2
+    },
+    {
+     "path": "/#f-istanbul-book-fair-2026-istanbul",
+     "views": 1
+    },
+    {
+     "path": "/fairs/world-health-expo-whx-dubai-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/venue/rfecc/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/afro-plast-2027-cairo/",
+     "views": 1
+    },
+    {
+     "path": "/guide/",
+     "views": 1
+    },
+    {
+     "path": "/this-week/",
+     "views": 1
+    },
+    {
+     "path": "/city/dkr/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 7
+    },
+    {
+     "source": "google.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1616
+  },
+  "today_so_far": {
+   "day": "2026-12-22",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1616
+  }
+ }
+}
