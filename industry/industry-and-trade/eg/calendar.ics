@@ -8,39 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:airtech-2026-cairo@goexpoatlas.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-SUMMARY:AIRTECH 2026
-LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
-URL:https://goexpoatlas.com/fairs/airtech-2026-cairo/
-DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/airtech-202
- 6-cairo/
-END:VEVENT
-BEGIN:VEVENT
-UID:handling-expo-2026-cairo@goexpoatlas.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-SUMMARY:Handling EXPO 2026
-LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
-URL:https://goexpoatlas.com/fairs/handling-expo-2026-cairo/
-DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/handling-ex
- po-2026-cairo/
-END:VEVENT
-BEGIN:VEVENT
-UID:mactech-2026-cairo@goexpoatlas.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-SUMMARY:MACTECH 2026
-LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
-URL:https://goexpoatlas.com/fairs/mactech-2026-cairo/
-DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mactech-202
- 6-cairo/
-END:VEVENT
-BEGIN:VEVENT
 UID:egypt-coatings-show-2027-cairo@goexpoatlas.com
 DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110

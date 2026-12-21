@@ -8,17 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:istanbul-book-fair-2026-istanbul@goexpoatlas.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261221
-SUMMARY:Istanbul Book Fair 2026
-LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
-URL:https://goexpoatlas.com/fairs/istanbul-book-fair-2026-istanbul/
-DESCRIPTION:Books — https://goexpoatlas.com/fairs/istanbul-book-fair-202
- 6-istanbul/
-END:VEVENT
-BEGIN:VEVENT
 UID:icfe-international-carpet-and-flooring-expo-2027-istanbul@goexpoatlas.
  com
 DTSTAMP:20270106T000000Z

@@ -8,17 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:acetech-new-delhi-2026-new-delhi@goexpoatlas.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-SUMMARY:ACETECH New Delhi 2026
-LOCATION:Bharat Mandapam\, New Delhi\, New Delhi\, India
-URL:https://goexpoatlas.com/fairs/acetech-new-delhi-2026-new-delhi/
-DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
- cetech-new-delhi-2026-new-delhi/
-END:VEVENT
-BEGIN:VEVENT
 UID:iijs-bharat-signature-2027-mumbai@goexpoatlas.com
 DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107

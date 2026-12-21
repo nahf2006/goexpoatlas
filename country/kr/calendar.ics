@@ -8,28 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:craft-trend-fair-2026-seoul@goexpoatlas.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-SUMMARY:Craft Trend Fair 2026
-LOCATION:COEX Seoul\, Seoul\, South Korea
-URL:https://goexpoatlas.com/fairs/craft-trend-fair-2026-seoul/
-DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/craft-tre
- nd-fair-2026-seoul/
-END:VEVENT
-BEGIN:VEVENT
-UID:home-table-deco-fair-seoul-2026-seoul@goexpoatlas.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261221
-SUMMARY:Home·Table Deco Fair Seoul 2026
-LOCATION:COEX Seoul\, Seoul\, South Korea
-URL:https://goexpoatlas.com/fairs/home-table-deco-fair-seoul-2026-seoul/
-DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/home-t
- able-deco-fair-seoul-2026-seoul/
-END:VEVENT
-BEGIN:VEVENT
 UID:education-korea-2027-seoul@goexpoatlas.com
 DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
