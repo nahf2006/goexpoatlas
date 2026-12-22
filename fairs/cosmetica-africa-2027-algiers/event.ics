@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmetica-africa-2027-algiers@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270117
+SUMMARY:Cosmetica Africa 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/cosmetica-africa-2027-algiers/
+DESCRIPTION:5th edition of the international cosmetics industry show at th
+ e SAFEX fairground in Algiers\, with the Palestine hall for beauty and pe
+ rfume brands and the Concorde hall for raw-material\, machinery and packa
+ ging suppliers. — https://goexpoatlas.com/fairs/cosmetica-africa-2027-a
+ lgiers/
+END:VEVENT
+END:VCALENDAR

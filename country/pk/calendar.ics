@@ -8,17 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:karachi-world-book-fair-2026-karachi@goexpoatlas.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261222
-SUMMARY:Karachi World Book Fair 2026
-LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
-URL:https://goexpoatlas.com/fairs/karachi-world-book-fair-2026-karachi/
-DESCRIPTION:Books — https://goexpoatlas.com/fairs/karachi-world-book-fai
- r-2026-karachi/
-END:VEVENT
-BEGIN:VEVENT
 UID:beauty-asia-2026-karachi@goexpoatlas.com
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224

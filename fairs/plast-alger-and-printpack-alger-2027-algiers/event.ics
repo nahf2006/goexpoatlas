@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plast-alger-and-printpack-alger-2027-algiers@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Plast Alger & Printpack Alger 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/plast-alger-and-printpack-alger-2027-alg
+ iers/
+DESCRIPTION:Algeria's plastics\, printing and packaging trade show (12th P
+ rintpack\, 11th Plast Alger) in the SAFEX Palestine hall\; the 2026 editi
+ on drew 297 exhibitors from 21 countries and 8\,170 trade visitors. — h
+ ttps://goexpoatlas.com/fairs/plast-alger-and-printpack-alger-2027-algiers
+ /
+END:VEVENT
+END:VCALENDAR

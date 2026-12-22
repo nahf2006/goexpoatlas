@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Egypt — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:egypes-2027-egypt-energy-show-cairo@goexpoatlas.com
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:EGYPES 2027 – Egypt Energy Show
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/egypes-2027-egypt-energy-show-cairo/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/egypes-2027-egypt-ene
+ rgy-show-cairo/
+END:VEVENT
+BEGIN:VEVENT
+UID:solar-and-storage-live-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270420
+SUMMARY:Solar & Storage Live Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-egypt-2027-cairo/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-and-storage-liv
+ e-egypt-2027-cairo/
+END:VEVENT
+BEGIN:VEVENT
+UID:egypt-energy-2027-cairo@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271118
+SUMMARY:Egypt Energy 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/egypt-energy-2027-cairo/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/egypt-energy-2027-cai
+ ro/
+END:VEVENT
+END:VCALENDAR

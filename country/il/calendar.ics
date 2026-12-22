@@ -57,4 +57,15 @@ URL:https://goexpoatlas.com/fairs/newaclima-2027-tel-aviv/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/newaclima-2
  027-tel-aviv/
 END:VEVENT
+BEGIN:VEVENT
+UID:defense-tech-expo-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Defense.Tech Expo 2027
+LOCATION:Tel Aviv\, Israel
+URL:https://goexpoatlas.com/fairs/defense-tech-expo-2027-tel-aviv/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/defense-t
+ ech-expo-2027-tel-aviv/
+END:VEVENT
 END:VCALENDAR

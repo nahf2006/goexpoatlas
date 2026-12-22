@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:halal-expo-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Halal Expo Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/halal-expo-qatar-2027-doha/
+DESCRIPTION:Doha exhibition on the halal economy covering food\, cosmetics
+ \, healthcare\, finance and tourism. — https://goexpoatlas.com/fairs/ha
+ lal-expo-qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

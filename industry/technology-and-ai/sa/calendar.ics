@@ -68,4 +68,15 @@ URL:https://goexpoatlas.com/fairs/hyperscale-live-ksa-2027-riyadh/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/hyperscale-l
  ive-ksa-2027-riyadh/
 END:VEVENT
+BEGIN:VEVENT
+UID:fomex-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:FOMEX 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/fomex-2027-riyadh/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/fomex-2027-r
+ iyadh/
+END:VEVENT
 END:VCALENDAR

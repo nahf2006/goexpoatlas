@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:cosmetica-africa-2027-algiers@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270117
+SUMMARY:Cosmetica Africa 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/cosmetica-africa-2027-algiers/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmetica-a
+ frica-2027-algiers/
+END:VEVENT
+BEGIN:VEVENT
 UID:siphal-2027-algiers@goexpoatlas.com
 DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -17,6 +28,17 @@ LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
 URL:https://goexpoatlas.com/fairs/siphal-2027-algiers/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/siphal-202
  7-algiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:horeca-expo-algerie-2027-algiers@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:HORECA Expo Algérie 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/horeca-expo-algerie-2027-algiers/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horeca-expo
+ -algerie-2027-algiers/
 END:VEVENT
 BEGIN:VEVENT
 UID:equip-auto-algeria-2027-algiers@goexpoatlas.com
@@ -30,6 +52,17 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/equip-auto-algeri
  a-2027-algiers/
 END:VEVENT
 BEGIN:VEVENT
+UID:siee-pollutec-algerie-2027-algiers@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270402
+SUMMARY:SIEE-Pollutec Algérie 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/siee-pollutec-algerie-2027-algiers/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/siee-pollutec-algerie
+ -2027-algiers/
+END:VEVENT
+BEGIN:VEVENT
 UID:djazagro-2027-algiers@goexpoatlas.com
 DTSTAMP:20270412T000000Z
 DTSTART;VALUE=DATE:20270412
@@ -39,6 +72,52 @@ LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
 URL:https://goexpoatlas.com/fairs/djazagro-2027-algiers/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/djazagro-202
  7-algiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:metal-steel-and-mining-algeria-expo-2027-algiers@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:Metal Steel & Mining Algeria Expo 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/metal-steel-and-mining-algeria-expo-2027
+ -algiers/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metal-steel
+ -and-mining-algeria-expo-2027-algiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:texstyle-expo-2027-algiers@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:Texstyle Expo 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/texstyle-expo-2027-algiers/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/texstyle-expo-2027-a
+ lgiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:maghreb-pharma-expo-2027-algiers@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Maghreb Pharma Expo 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/maghreb-pharma-expo-2027-algiers/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/maghreb-ph
+ arma-expo-2027-algiers/
+END:VEVENT
+BEGIN:VEVENT
+UID:plast-alger-and-printpack-alger-2027-algiers@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Plast Alger & Printpack Alger 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/plast-alger-and-printpack-alger-2027-alg
+ iers/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plast-alger
+ -and-printpack-alger-2027-algiers/
 END:VEVENT
 BEGIN:VEVENT
 UID:sipsa-filaha-and-agrofood-2027-algiers@goexpoatlas.com

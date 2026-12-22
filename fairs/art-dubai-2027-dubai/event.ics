@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:Art Dubai 2027
+LOCATION:Madinat Jumeirah Conference & Events Centre\, Dubai\, United Arab
+  Emirates
+URL:https://goexpoatlas.com/fairs/art-dubai-2027-dubai/
+DESCRIPTION:International art fair at Madinat Jumeirah with galleries from
+  32 countries\; invitation-only previews on 7–8 April\, open to the pub
+ lic 9–11 April. — https://goexpoatlas.com/fairs/art-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

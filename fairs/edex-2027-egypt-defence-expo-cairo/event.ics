@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edex-2027-egypt-defence-expo-cairo@goexpoatlas.com
+DTSTAMP:20271206T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:EDEX 2027 – Egypt Defence Expo
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/edex-2027-egypt-defence-expo-cairo/
+DESCRIPTION:5th edition of Egypt Defence Expo\, the country's internationa
+ l defence and military exhibition\, organised by the Egyptian Armament Au
+ thority at EIEC. — https://goexpoatlas.com/fairs/edex-2027-egypt-defenc
+ e-expo-cairo/
+END:VEVENT
+END:VCALENDAR

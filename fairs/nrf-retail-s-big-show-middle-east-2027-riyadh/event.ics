@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nrf-retail-s-big-show-middle-east-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:NRF Retail's Big Show Middle East 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/nrf-retail-s-big-show-middle-east-2027-r
+ iyadh/
+DESCRIPTION:First Middle East edition of the US National Retail Federation
+ 's Big Show\, held in Riyadh with an expo of retail technology and soluti
+ on providers alongside executive sessions. — https://goexpoatlas.com/fa
+ irs/nrf-retail-s-big-show-middle-east-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

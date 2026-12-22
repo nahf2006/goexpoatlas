@@ -42,4 +42,15 @@ URL:https://goexpoatlas.com/fairs/viv-mea-2027-abu-dhabi/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-mea-2027
  -abu-dhabi/
 END:VEVENT
+BEGIN:VEVENT
+UID:world-of-coffee-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:World of Coffee Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-of-coffee-dubai-2027-dubai/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
+ fee-dubai-2027-dubai/
+END:VEVENT
 END:VCALENDAR

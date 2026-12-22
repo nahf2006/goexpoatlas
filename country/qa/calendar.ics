@@ -64,6 +64,17 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/qatar-medi
  care-2027-doha/
 END:VEVENT
 BEGIN:VEVENT
+UID:halal-expo-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Halal Expo Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/halal-expo-qatar-2027-doha/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/halal-expo-q
+ atar-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
 UID:doha-jewellery-and-watches-exhibition-2027-doha@goexpoatlas.com
 DTSTAMP:20270426T000000Z
 DTSTART;VALUE=DATE:20270426

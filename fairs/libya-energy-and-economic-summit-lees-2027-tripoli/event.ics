@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:libya-energy-and-economic-summit-lees-2027-tripoli@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270126
+SUMMARY:Libya Energy & Economic Summit (LEES) 2027
+LOCATION:Tripoli\, Libya
+URL:https://goexpoatlas.com/fairs/libya-energy-and-economic-summit-lees-20
+ 27-tripoli/
+DESCRIPTION:Libya's main energy and economy summit in Tripoli\, with an ex
+ hibition including official UK\, French\, Italian and US country pavilion
+ s alongside the major oil companies. — https://goexpoatlas.com/fairs/li
+ bya-energy-and-economic-summit-lees-2027-tripoli/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rcpie-2027-beirut@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:RCPIE 2027
+LOCATION:Phoenicia InterContinental Beirut\, Beirut\, Lebanon
+URL:https://goexpoatlas.com/fairs/rcpie-2027-beirut/
+DESCRIPTION:Beirut's real estate\, residency and citizenship-by-investment
+  expo at the Phoenicia hotel\, bringing together developers\, migration a
+ nd investment consultants and law firms\; open in the evenings. — https
+ ://goexpoatlas.com/fairs/rcpie-2027-beirut/
+END:VEVENT
+END:VCALENDAR

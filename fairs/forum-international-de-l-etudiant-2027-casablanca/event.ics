@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:forum-international-de-l-etudiant-2027-casablanca@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Forum International de l'Étudiant 2027
+LOCATION:Foire Internationale de Casablanca (OFEC)\, Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/forum-international-de-l-etudiant-2027-c
+ asablanca/
+DESCRIPTION:35th edition of Morocco's largest education\, training and job
+ s fair at the Foire Internationale de Casablanca\, bringing together univ
+ ersities\, schools\, training bodies and employers. — https://goexpoatl
+ as.com/fairs/forum-international-de-l-etudiant-2027-casablanca/
+END:VEVENT
+END:VCALENDAR

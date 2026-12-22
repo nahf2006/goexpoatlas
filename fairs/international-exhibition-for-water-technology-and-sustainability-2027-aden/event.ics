@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-exhibition-for-water-technology-and-sustainability-2027-
+ aden@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:International Exhibition for Water Technology and Sustainability 2
+ 027
+LOCATION:Aden Mall\, Aden\, Yemen
+URL:https://goexpoatlas.com/fairs/international-exhibition-for-water-techn
+ ology-and-sustainability-2027-aden/
+DESCRIPTION:First edition of the international water technology and sustai
+ nability exhibition at Aden Mall in Crater\, backed by Yemen's water and 
+ industry ministries and the Aden Chamber of Commerce. — https://goexpoa
+ tlas.com/fairs/international-exhibition-for-water-technology-and-sustaina
+ bility-2027-aden/
+END:VEVENT
+END:VCALENDAR

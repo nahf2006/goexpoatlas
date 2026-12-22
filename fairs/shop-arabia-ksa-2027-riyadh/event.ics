@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:shop-arabia-ksa-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Shop Arabia KSA 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/shop-arabia-ksa-2027-riyadh/
+DESCRIPTION:Two-day Saudi retail show and conference by Terrapinn at Riyad
+ h Front\, showcasing e-commerce and in-store technology for retailers. 
+ — https://goexpoatlas.com/fairs/shop-arabia-ksa-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

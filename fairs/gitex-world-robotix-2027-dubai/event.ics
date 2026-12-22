@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gitex-world-robotix-2027-dubai@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270917
+SUMMARY:GITEX World RobotiX 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/gitex-world-robotix-2027-dubai/
+DESCRIPTION:New standalone GITEX show for robotics\, physical AI and futur
+ e mobility\, held over two days at Dubai World Trade Centre. — https://
+ goexpoatlas.com/fairs/gitex-world-robotix-2027-dubai/
+END:VEVENT
+END:VCALENDAR

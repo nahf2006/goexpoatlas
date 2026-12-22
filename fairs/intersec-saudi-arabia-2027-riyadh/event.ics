@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intersec-saudi-arabia-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Intersec Saudi Arabia 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/intersec-saudi-arabia-2027-riyadh/
+DESCRIPTION:Riyadh trade show for security\, safety and fire protection by
+  Messe Frankfurt Saudi Arabia\, postponed from November 2026 to 26–28 O
+ ctober 2027\; venue still to be announced. — https://goexpoatlas.com/fa
+ irs/intersec-saudi-arabia-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

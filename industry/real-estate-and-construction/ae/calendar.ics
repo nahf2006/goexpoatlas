@@ -56,4 +56,15 @@ URL:https://goexpoatlas.com/fairs/international-property-show-ips-2027-dub
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
  nternational-property-show-ips-2027-dubai/
 END:VEVENT
+BEGIN:VEVENT
+UID:the-elevator-show-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:The Elevator Show Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/the-elevator-show-dubai-2027-dubai/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
+ he-elevator-show-dubai-2027-dubai/
+END:VEVENT
 END:VCALENDAR

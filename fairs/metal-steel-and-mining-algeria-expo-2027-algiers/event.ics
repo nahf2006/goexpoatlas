@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metal-steel-and-mining-algeria-expo-2027-algiers@goexpoatlas.com
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:Metal Steel & Mining Algeria Expo 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/metal-steel-and-mining-algeria-expo-2027
+ -algiers/
+DESCRIPTION:5th edition of Algeria's iron\, steel and mining show in the S
+ AFEX Casbah hall\, gathering equipment makers\, technology suppliers and 
+ engineering firms for the metals and mining sectors. — https://goexpoat
+ las.com/fairs/metal-steel-and-mining-algeria-expo-2027-algiers/
+END:VEVENT
+END:VCALENDAR

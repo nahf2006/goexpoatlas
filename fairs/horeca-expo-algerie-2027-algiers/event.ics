@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horeca-expo-algerie-2027-algiers@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:HORECA Expo Algérie 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/horeca-expo-algerie-2027-algiers/
+DESCRIPTION:5th edition of Algeria's international hotel\, restaurant and 
+ catering equipment show in the SAFEX Palestine hall\, with live demonstra
+ tions\, culinary contests and professional talks. — https://goexpoatlas
+ .com/fairs/horeca-expo-algerie-2027-algiers/
+END:VEVENT
+END:VCALENDAR

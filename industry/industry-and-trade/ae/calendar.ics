@@ -118,4 +118,15 @@ URL:https://goexpoatlas.com/fairs/make-it-in-the-emirates-2027-abu-dhabi/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/make-it-in-
  the-emirates-2027-abu-dhabi/
 END:VEVENT
+BEGIN:VEVENT
+UID:fespa-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:FESPA Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/fespa-middle-east-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fespa-middl
+ e-east-2027-dubai/
+END:VEVENT
 END:VCALENDAR

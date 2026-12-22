@@ -33,19 +33,6 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/simec-saudi-
  international-marine-exhibition-2027-riyadh/
 END:VEVENT
 BEGIN:VEVENT
-UID:natural-world-expo-saudi-arabia-2027-riyadh@goexpoatlas.com
-DTSTAMP:20270404T000000Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270407
-SUMMARY:Natural World Expo Saudi Arabia 2027
-LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
- ia
-URL:https://goexpoatlas.com/fairs/natural-world-expo-saudi-arabia-2027-riy
- adh/
-DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/natural-worl
- d-expo-saudi-arabia-2027-riyadh/
-END:VEVENT
-BEGIN:VEVENT
 UID:middle-east-poultry-expo-2027-riyadh@goexpoatlas.com
 DTSTAMP:20270613T000000Z
 DTSTART;VALUE=DATE:20270613

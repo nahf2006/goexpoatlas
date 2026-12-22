@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:defense-tech-expo-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Defense.Tech Expo 2027
+LOCATION:Tel Aviv\, Israel
+URL:https://goexpoatlas.com/fairs/defense-tech-expo-2027-tel-aviv/
+DESCRIPTION:International defence and homeland-security exhibition in Tel 
+ Aviv under the auspices of Israel's foreign and economy ministries and Ex
+ port Institute\, showcasing defence tech\, drones and security systems. 
+ — https://goexpoatlas.com/fairs/defense-tech-expo-2027-tel-aviv/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:siee-pollutec-algerie-2027-algiers@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270402
+SUMMARY:SIEE-Pollutec Algérie 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/siee-pollutec-algerie-2027-algiers/
+DESCRIPTION:22nd edition of Algeria's international water and environment 
+ show in the SAFEX Concorde hall\, covering water security\, desalination\
+ , irrigation\, waste and circular economy\, and renewable energy. — htt
+ ps://goexpoatlas.com/fairs/siee-pollutec-algerie-2027-algiers/
+END:VEVENT
+END:VCALENDAR

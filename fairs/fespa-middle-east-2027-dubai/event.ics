@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fespa-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:FESPA Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/fespa-middle-east-2027-dubai/
+DESCRIPTION:Speciality print and signage show at Dubai World Trade Centre\
+ , moving to new April dates for 2027. — https://goexpoatlas.com/fairs/f
+ espa-middle-east-2027-dubai/
+END:VEVENT
+END:VCALENDAR

@@ -54,6 +54,18 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/morocco-me
  dical-expo-2027-casablanca/
 END:VEVENT
 BEGIN:VEVENT
+UID:forum-international-de-l-etudiant-2027-casablanca@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Forum International de l'Étudiant 2027
+LOCATION:Foire Internationale de Casablanca (OFEC)\, Casablanca\, Morocco
+URL:https://goexpoatlas.com/fairs/forum-international-de-l-etudiant-2027-c
+ asablanca/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/forum-internationa
+ l-de-l-etudiant-2027-casablanca/
+END:VEVENT
+BEGIN:VEVENT
 UID:siam-2027-meknes@goexpoatlas.com
 DTSTAMP:20270419T000000Z
 DTSTART;VALUE=DATE:20270419

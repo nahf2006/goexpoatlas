@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:texstyle-expo-2027-algiers@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:Texstyle Expo 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/texstyle-expo-2027-algiers/
+DESCRIPTION:10th edition of Algeria's international textile\, clothing and
+  leather show in the SAFEX Concorde hall\, spanning fabrics\, apparel\, l
+ eather and garment machinery with a focus on Made in Algeria. — https:/
+ /goexpoatlas.com/fairs/texstyle-expo-2027-algiers/
+END:VEVENT
+END:VCALENDAR

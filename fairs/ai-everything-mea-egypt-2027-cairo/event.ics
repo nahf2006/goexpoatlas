@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ai-everything-mea-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:Ai Everything MEA Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/ai-everything-mea-egypt-2027-cairo/
+DESCRIPTION:Middle East and Africa AI exhibition and summit in Cairo\, hos
+ ted by Egypt's ICT ministry with ITIDA\, with enterprise and startup exhi
+ bition areas. — https://goexpoatlas.com/fairs/ai-everything-mea-egypt-2
+ 027-cairo/
+END:VEVENT
+END:VCALENDAR

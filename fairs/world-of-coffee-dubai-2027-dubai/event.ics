@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-of-coffee-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:World of Coffee Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/world-of-coffee-dubai-2027-dubai/
+DESCRIPTION:Sixth edition of the specialty-coffee trade show in the Za'abe
+ el halls of Dubai World Trade Centre\, run by DXB LIVE with the Specialty
+  Coffee Association and covering the chain from farm to cup. — https://
+ goexpoatlas.com/fairs/world-of-coffee-dubai-2027-dubai/
+END:VEVENT
+END:VCALENDAR

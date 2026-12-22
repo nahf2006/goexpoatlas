@@ -8,6 +8,18 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:libya-energy-and-economic-summit-lees-2027-tripoli@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270126
+SUMMARY:Libya Energy & Economic Summit (LEES) 2027
+LOCATION:Tripoli\, Libya
+URL:https://goexpoatlas.com/fairs/libya-energy-and-economic-summit-lees-20
+ 27-tripoli/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/libya-energy-and-econ
+ omic-summit-lees-2027-tripoli/
+END:VEVENT
+BEGIN:VEVENT
 UID:libya-food-expo-2027-tripoli@goexpoatlas.com
 DTSTAMP:20270426T000000Z
 DTSTART;VALUE=DATE:20270426

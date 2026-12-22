@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:maghreb-pharma-expo-2027-algiers@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Maghreb Pharma Expo 2027
+LOCATION:Palais des Expositions SAFEX\, Pins Maritimes\, Algiers\, Algeria
+URL:https://goexpoatlas.com/fairs/maghreb-pharma-expo-2027-algiers/
+DESCRIPTION:13th edition of Algeria's pharmaceutical manufacturing show in
+  the SAFEX Palestine hall\, open only to pharma and healthcare profession
+ als\; under-23s are not admitted. — https://goexpoatlas.com/fairs/maghr
+ eb-pharma-expo-2027-algiers/
+END:VEVENT
+END:VCALENDAR

@@ -101,7 +101,7 @@ UID:aluminium-arabia-2027-riyadh@goexpoatlas.com
 DTSTAMP:20270419T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270422
-SUMMARY:ALUMINIUM Arabia 2027
+SUMMARY:ALUMINIUM Arabia 2027 (postponed)
 LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
 URL:https://goexpoatlas.com/fairs/aluminium-arabia-2027-riyadh/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aluminium-a
@@ -264,5 +264,30 @@ LOCATION:Riyadh\, Saudi Arabia
 URL:https://goexpoatlas.com/fairs/saudi-franchise-expo-2027-riyadh/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/saudi-franc
  hise-expo-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-retail-s-big-show-middle-east-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:NRF Retail's Big Show Middle East 2027
+LOCATION:Riyadh International Convention & Exhibition Center\, Riyadh\, Sa
+ udi Arabia
+URL:https://goexpoatlas.com/fairs/nrf-retail-s-big-show-middle-east-2027-r
+ iyadh/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nrf-retail-
+ s-big-show-middle-east-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:shop-arabia-ksa-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Shop Arabia KSA 2027
+LOCATION:Riyadh Front Exhibition & Conference Center\, Riyadh\, Saudi Arab
+ ia
+URL:https://goexpoatlas.com/fairs/shop-arabia-ksa-2027-riyadh/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/shop-arabia
+ -ksa-2027-riyadh/
 END:VEVENT
 END:VCALENDAR

@@ -121,6 +121,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fi-africa-an
  d-propak-mena-2027-cairo/
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-everything-mea-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:Ai Everything MEA Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/ai-everything-mea-egypt-2027-cairo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ai-everythin
+ g-mea-egypt-2027-cairo/
+END:VEVENT
+BEGIN:VEVENT
 UID:the-design-show-egypt-2027-cairo@goexpoatlas.com
 DTSTAMP:20270610T000000Z
 DTSTART;VALUE=DATE:20270610
@@ -207,5 +218,49 @@ LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
 URL:https://goexpoatlas.com/fairs/sahara-expo-2027-cairo/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sahara-expo-
  2027-cairo/
+END:VEVENT
+BEGIN:VEVENT
+UID:autotech-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:Autotech Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/autotech-egypt-2027-cairo/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/autotech-egypt-20
+ 27-cairo/
+END:VEVENT
+BEGIN:VEVENT
+UID:egypt-energy-2027-cairo@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271118
+SUMMARY:Egypt Energy 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/egypt-energy-2027-cairo/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/egypt-energy-2027-cai
+ ro/
+END:VEVENT
+BEGIN:VEVENT
+UID:firex-egypt-2027-cairo@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271118
+SUMMARY:FIREX Egypt 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/firex-egypt-2027-cairo/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/firex-egy
+ pt-2027-cairo/
+END:VEVENT
+BEGIN:VEVENT
+UID:edex-2027-egypt-defence-expo-cairo@goexpoatlas.com
+DTSTAMP:20271206T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:EDEX 2027 – Egypt Defence Expo
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/edex-2027-egypt-defence-expo-cairo/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/edex-2027
+ -egypt-defence-expo-cairo/
 END:VEVENT
 END:VCALENDAR
