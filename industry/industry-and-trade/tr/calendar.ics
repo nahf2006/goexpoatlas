@@ -97,4 +97,48 @@ URL:https://goexpoatlas.com/fairs/pet-izmir-2027-izmir/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pet-izmir-2
  027-izmir/
 END:VEVENT
+BEGIN:VEVENT
+UID:putech-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:Putech Eurasia 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/putech-eurasia-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/putech-eura
+ sia-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:minex-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:MINEX İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/minex-izmir-2027-izmir/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/minex-izmir
+ -2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:maktek-konya-2027-konya@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Maktek Konya 2027
+LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
+URL:https://goexpoatlas.com/fairs/maktek-konya-2027-konya/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/maktek-kony
+ a-2027-konya/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurasia-glass-fair-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271120T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271124
+SUMMARY:Eurasia Glass Fair 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/eurasia-glass-fair-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/eurasia-gla
+ ss-fair-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

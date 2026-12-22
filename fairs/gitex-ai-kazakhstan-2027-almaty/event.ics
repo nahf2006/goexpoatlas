@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gitex-ai-kazakhstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:GITEX AI Kazakhstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/gitex-ai-kazakhstan-2027-almaty/
+DESCRIPTION:Second Kazakhstan edition of the GITEX AI show at Atakent\, Al
+ maty\, held under presidential patronage and adding new zones for superco
+ mputing\, robotics\, cybersecurity and new energy. — https://goexpoatla
+ s.com/fairs/gitex-ai-kazakhstan-2027-almaty/
+END:VEVENT
+END:VCALENDAR

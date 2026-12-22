@@ -85,6 +85,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/warsaw-garde
  n-expo-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
+UID:expo-sweet-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:Expo Sweet 2027
+LOCATION:EXPO XXI Warsaw Exhibition Centre\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/expo-sweet-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expo-sweet-2
+ 027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:meble-polska-2027-poznan@goexpoatlas.com
 DTSTAMP:20270223T000000Z
 DTSTART;VALUE=DATE:20270223
@@ -137,6 +148,17 @@ SUMMARY:ENEX 2027
 LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
 URL:https://goexpoatlas.com/fairs/enex-2027-kielce/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/enex-2027-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:camper-and-adventure-expo-2027-krakow@goexpoatlas.com
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Camper & Adventure EXPO 2027
+LOCATION:EXPO Kraków\, Kraków\, Poland
+URL:https://goexpoatlas.com/fairs/camper-and-adventure-expo-2027-krakow/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/camper-and-
+ adventure-expo-2027-krakow/
 END:VEVENT
 BEGIN:VEVENT
 UID:warsaw-gift-and-deco-2027-warsaw@goexpoatlas.com
@@ -217,6 +239,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/warsaw-pack
  -2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
+UID:worldfood-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:WorldFood Poland 2027
+LOCATION:EXPO XXI Warsaw Exhibition Centre\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/worldfood-poland-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-po
+ land-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:poznan-motor-show-2027-poznan@goexpoatlas.com
 DTSTAMP:20270422T000000Z
 DTSTART;VALUE=DATE:20270422
@@ -259,6 +292,28 @@ LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
 URL:https://goexpoatlas.com/fairs/warsaw-food-expo-2027-warsaw/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/warsaw-food-
  expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:kielce-ifre-expo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:KIELCE IFRE-EXPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/kielce-ifre-expo-2027-kielce/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/kielce-if
+ re-expo-2027-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:sacroexpo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:SACROEXPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/sacroexpo-2027-kielce/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/sacroexpo
+ -2027-kielce/
 END:VEVENT
 BEGIN:VEVENT
 UID:mspo-2027-kielce@goexpoatlas.com

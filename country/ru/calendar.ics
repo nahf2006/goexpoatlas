@@ -63,6 +63,31 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  irvent-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:junwex-st-petersburg-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Junwex St. Petersburg 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/junwex-st-petersburg-2027-saint-petersbu
+ rg/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/junwex-st-petersburg
+ -2027-saint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:siberian-building-week-2027-novosibirsk@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:Siberian Building Week 2027
+LOCATION:Novosibirsk Expocentre International Exhibition Centre\, Novosibi
+ rsk\, Russia
+URL:https://goexpoatlas.com/fairs/siberian-building-week-2027-novosibirsk/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ iberian-building-week-2027-novosibirsk/
+END:VEVENT
+BEGIN:VEVENT
 UID:artdom-2027-moscow@goexpoatlas.com
 DTSTAMP:20270218T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -449,6 +474,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/neva-2027-s
  aint-petersburg/
 END:VEVENT
 BEGIN:VEVENT
+UID:comtrans-2027-kazan@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:COMTRANS 2027
+LOCATION:Kazan Expo International Exhibition Centre\, Kazan\, Russia
+URL:https://goexpoatlas.com/fairs/comtrans-2027-kazan/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/comtrans-2027-kaz
+ an/
+END:VEVENT
+BEGIN:VEVENT
 UID:agroprodmash-2027-moscow@goexpoatlas.com
 DTSTAMP:20270928T000000Z
 DTSTART;VALUE=DATE:20270928
@@ -482,6 +518,28 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/pir-expo-20
  27-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:khimia-2027-moscow@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:KHIMIA 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/khimia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/khimia-2027
+ -moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:metal-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Metal-Expo 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/metal-expo-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metal-expo-
+ 2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:mebel-2027-moscow@goexpoatlas.com
 DTSTAMP:20271122T000000Z
 DTSTART;VALUE=DATE:20271122
@@ -491,5 +549,17 @@ LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/mebel-2027-moscow/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/mebel-
  2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:russian-healthcare-week-2027-zdravookhraneniye-moscow@goexpoatlas.com
+DTSTAMP:20271206T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:Russian Healthcare Week 2027 (Zdravookhraneniye)
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/russian-healthcare-week-2027-zdravookhra
+ neniye-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/russian-he
+ althcare-week-2027-zdravookhraneniye-moscow/
 END:VEVENT
 END:VCALENDAR

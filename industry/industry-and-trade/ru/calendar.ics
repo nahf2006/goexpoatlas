@@ -129,4 +129,26 @@ URL:https://goexpoatlas.com/fairs/mir-detstva-2027-moscow/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mir-detstva
  -2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:khimia-2027-moscow@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:KHIMIA 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/khimia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/khimia-2027
+ -moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:metal-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Metal-Expo 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/metal-expo-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metal-expo-
+ 2027-moscow/
+END:VEVENT
 END:VCALENDAR

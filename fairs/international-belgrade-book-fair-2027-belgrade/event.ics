@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-belgrade-book-fair-2027-belgrade@goexpoatlas.com
+DTSTAMP:20271023T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271101
+SUMMARY:International Belgrade Book Fair 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/international-belgrade-book-fair-2027-be
+ lgrade/
+DESCRIPTION:70th International Belgrade Book Fair\, the largest publishing
+  event in Serbia and the Balkans\, filling several halls of the Belgrade 
+ Fair over nine days. — https://goexpoatlas.com/fairs/international-belg
+ rade-book-fair-2027-belgrade/
+END:VEVENT
+END:VCALENDAR

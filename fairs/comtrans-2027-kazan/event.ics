@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:comtrans-2027-kazan@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:COMTRANS 2027
+LOCATION:Kazan Expo International Exhibition Centre\, Kazan\, Russia
+URL:https://goexpoatlas.com/fairs/comtrans-2027-kazan/
+DESCRIPTION:Russia's international commercial vehicle show\, which moved f
+ rom Moscow to Kazan in 2026\; held at Kazan Expo with makers such as KAMA
+ Z\, MAZ\, GAZ and Chinese and Turkish brands. — https://goexpoatlas.com
+ /fairs/comtrans-2027-kazan/
+END:VEVENT
+END:VCALENDAR

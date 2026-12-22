@@ -64,6 +64,40 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/electrotech-light-min
  sk-2027-minsk/
 END:VEVENT
 BEGIN:VEVENT
+UID:leisure-2027-otdykh-minsk@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Leisure 2027 (Otdykh)
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/leisure-2027-otdykh-minsk/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/leisure-202
+ 7-otdykh-minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalworking-2027-minsk-minsk@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Metalworking 2027 (Minsk)
+LOCATION:Football Manege Exhibition Complex\, Minsk\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/metalworking-2027-minsk-minsk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalworkin
+ g-2027-minsk-minsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:healthcare-of-belarus-2027-belarusmedica-minsk@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:Healthcare of Belarus 2027 (Belarusmedica)
+LOCATION:Minsk International Exhibition Centre (MIEC)\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/healthcare-of-belarus-2027-belarusmedica
+ -minsk/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/healthcare
+ -of-belarus-2027-belarusmedica-minsk/
+END:VEVENT
+BEGIN:VEVENT
 UID:milex-2027-minsk@goexpoatlas.com
 DTSTAMP:20270519T000000Z
 DTSTART;VALUE=DATE:20270519

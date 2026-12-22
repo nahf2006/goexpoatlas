@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ambienta-2027-zagreb@goexpoatlas.com
+DTSTAMP:20271007T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Ambienta 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/ambienta-2027-zagreb/
+DESCRIPTION:Zagreb Fair's international fair of furniture\, interior decor
+ ation\, construction and sustainable energy solutions\, with a profession
+ al programme of conferences and panels. — https://goexpoatlas.com/fairs
+ /ambienta-2027-zagreb/
+END:VEVENT
+END:VCALENDAR

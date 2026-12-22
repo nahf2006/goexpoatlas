@@ -62,4 +62,26 @@ URL:https://goexpoatlas.com/fairs/warsaw-garden-expo-2027-warsaw/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/warsaw-garde
  n-expo-2027-warsaw/
 END:VEVENT
+BEGIN:VEVENT
+UID:worldfood-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:WorldFood Poland 2027
+LOCATION:EXPO XXI Warsaw Exhibition Centre\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/worldfood-poland-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-po
+ land-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-sweet-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:Expo Sweet 2027
+LOCATION:EXPO XXI Warsaw Exhibition Centre\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/expo-sweet-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expo-sweet-2
+ 027-warsaw/
+END:VEVENT
 END:VCALENDAR

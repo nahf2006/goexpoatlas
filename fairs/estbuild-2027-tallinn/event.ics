@@ -7,7 +7,7 @@ BEGIN:VEVENT
 UID:estbuild-2027-tallinn@goexpoatlas.com
 DTSTAMP:20270408T000000Z
 DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
 SUMMARY:Estbuild 2027
 LOCATION:Unibet Arena\, Tallinn\, Tallinn\, Estonia
 URL:https://goexpoatlas.com/fairs/estbuild-2027-tallinn/

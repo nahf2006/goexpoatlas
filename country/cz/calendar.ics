@@ -141,6 +141,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/holiday-wor
  ld-and-region-world-2027-prague/
 END:VEVENT
 BEGIN:VEVENT
+UID:for-caravan-2027-prague@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:FOR CARAVAN 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-caravan-2027-prague/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/for-caravan-2027-
+ prague/
+END:VEVENT
+BEGIN:VEVENT
 UID:building-fair-brno-2027-brno@goexpoatlas.com
 DTSTAMP:20270331T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -161,6 +172,28 @@ LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
 URL:https://goexpoatlas.com/fairs/mobitex-2027-brno/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/mobite
  x-2027-brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:for-pets-2027-prague@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:FOR PETS 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-pets-2027-prague/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/for-pets-20
+ 27-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:for-garden-2027-prague@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:FOR GARDEN 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-garden-2027-prague/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/for-garden-2
+ 027-prague/
 END:VEVENT
 BEGIN:VEVENT
 UID:svet-knihy-praha-2027-prague@goexpoatlas.com
@@ -195,6 +228,17 @@ URL:https://goexpoatlas.com/fairs/msv-2027-international-engineering-fair-
  brno/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/msv-2027-in
  ternational-engineering-fair-brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:pragodent-2027-prague@goexpoatlas.com
+DTSTAMP:20271007T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271010
+SUMMARY:PRAGODENT 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/pragodent-2027-prague/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pragodent-
+ 2027-prague/
 END:VEVENT
 BEGIN:VEVENT
 UID:truck-and-cargo-expo-2027-prague@goexpoatlas.com

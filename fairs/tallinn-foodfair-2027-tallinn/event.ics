@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tallinn-foodfair-2027-tallinn@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:Tallinn FoodFair 2027
+LOCATION:Unibet Arena\, Tallinn\, Tallinn\, Estonia
+URL:https://goexpoatlas.com/fairs/tallinn-foodfair-2027-tallinn/
+DESCRIPTION:Tallinn's international food and beverage trade fair\, 34th ed
+ ition at Unibet Arena\, drawing exhibitors from the Baltics and Europe an
+ d HoReCa professionals. — https://goexpoatlas.com/fairs/tallinn-foodfai
+ r-2027-tallinn/
+END:VEVENT
+END:VCALENDAR

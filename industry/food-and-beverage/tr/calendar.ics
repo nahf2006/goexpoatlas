@@ -74,4 +74,15 @@ URL:https://goexpoatlas.com/fairs/middle-east-food-fair-mff-2027-gaziantep
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/middle-east-
  food-fair-mff-2027-gaziantep/
 END:VEVENT
+BEGIN:VEVENT
+UID:worldfood-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271219
+SUMMARY:WorldFood Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/worldfood-istanbul-2027-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-is
+ tanbul-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

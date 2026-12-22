@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:maktek-konya-2027-konya@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Maktek Konya 2027
+LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
+URL:https://goexpoatlas.com/fairs/maktek-konya-2027-konya/
+DESCRIPTION:4th edition of Konya's machine-tool\, sheet-metal processing\,
+  cutting-tool and manufacturing-software fair at Tüyap Konya\, backed by
+  Turkish machinery associations. — https://goexpoatlas.com/fairs/maktek
+ -konya-2027-konya/
+END:VEVENT
+END:VCALENDAR

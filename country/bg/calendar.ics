@@ -19,6 +19,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/sihre-2027-
  sofia/
 END:VEVENT
 BEGIN:VEVENT
+UID:retail-show-2027-sofia@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:#Retail Show 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/retail-show-2027-sofia/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/retail-show
+ -2027-sofia/
+END:VEVENT
+BEGIN:VEVENT
 UID:holiday-and-spa-expo-2027-sofia@goexpoatlas.com
 DTSTAMP:20270218T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -106,6 +117,17 @@ URL:https://goexpoatlas.com/fairs/expomebel-interior-and-design-2027-sofia
  /
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/expome
  bel-interior-and-design-2027-sofia/
+END:VEVENT
+BEGIN:VEVENT
+UID:technomebel-2027-sofia@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Technomebel 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/technomebel-2027-sofia/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/technomebel
+ -2027-sofia/
 END:VEVENT
 BEGIN:VEVENT
 UID:arena-of-beauty-professional-2027-sofia@goexpoatlas.com

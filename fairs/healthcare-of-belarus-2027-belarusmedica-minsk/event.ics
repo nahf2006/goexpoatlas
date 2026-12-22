@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:healthcare-of-belarus-2027-belarusmedica-minsk@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:Healthcare of Belarus 2027 (Belarusmedica)
+LOCATION:Minsk International Exhibition Centre (MIEC)\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/healthcare-of-belarus-2027-belarusmedica
+ -minsk/
+DESCRIPTION:Belarus's largest international medical forum and healthcare e
+ xhibition\, held yearly in Minsk since 1994 with Ministry of Health suppo
+ rt. — https://goexpoatlas.com/fairs/healthcare-of-belarus-2027-belarusm
+ edica-minsk/
+END:VEVENT
+END:VCALENDAR

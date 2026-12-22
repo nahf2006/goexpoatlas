@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:for-garden-2027-prague@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:FOR GARDEN 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-garden-2027-prague/
+DESCRIPTION:Garden and landscape architecture fair in Prague showing plant
+ s\, tools\, gardening machinery and outdoor furniture for hobby gardeners
+  and professionals. — https://goexpoatlas.com/fairs/for-garden-2027-pra
+ gue/
+END:VEVENT
+END:VCALENDAR

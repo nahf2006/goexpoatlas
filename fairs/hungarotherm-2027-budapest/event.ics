@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hungarotherm-2027-budapest@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:HUNGAROTHERM 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/hungarotherm-2027-budapest/
+DESCRIPTION:Biennial (odd-year) trade exhibition at HUNGEXPO Budapest for 
+ heating\, ventilation\, air-conditioning and sanitary technology\, co-loc
+ ated with CONSTRUMA and HOMEDesign\; the first two days are trade days an
+ d the last two public days. — https://goexpoatlas.com/fairs/hungarother
+ m-2027-budapest/
+END:VEVENT
+END:VCALENDAR

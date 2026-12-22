@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kielce-ifre-expo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:KIELCE IFRE-EXPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/kielce-ifre-expo-2027-kielce/
+DESCRIPTION:International fire protection and rescue exhibition in Kielce 
+ covering firefighting\, rescue and civil-protection equipment\, held toge
+ ther with STRATEXPO on strategic reserves in cooperation with Poland's Go
+ vernment Strategic Reserves Agency. — https://goexpoatlas.com/fairs/kie
+ lce-ifre-expo-2027-kielce/
+END:VEVENT
+END:VCALENDAR

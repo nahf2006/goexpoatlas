@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Kazakhstan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:foodexpo-qazaqstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:FoodExpo Qazaqstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/foodexpo-qazaqstan-2027-almaty/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodexpo-qaz
+ aqstan-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:agritek-farmtek-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:AgriTek / FarmTek Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/agritek-farmtek-astana-2027-astana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agritek-farm
+ tek-astana-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroworld-qazaqstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:AgroWorld Qazaqstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/agroworld-qazaqstan-2027-almaty/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroworld-qa
+ zaqstan-2027-almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:interfood-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:InterFood Astana 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/interfood-astana-2027-astana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/interfood-as
+ tana-2027-astana/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gitex-ai-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:GITEX AI Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/gitex-ai-belgrade-2027-belgrade/
+DESCRIPTION:First Southeast European edition of GITEX focused on AI\, brin
+ ging tech firms\, startups and investors to the Belgrade Fair during the 
+ Expo 2027 year. — https://goexpoatlas.com/fairs/gitex-ai-belgrade-2027-
+ belgrade/
+END:VEVENT
+END:VCALENDAR

@@ -45,4 +45,15 @@ URL:https://goexpoatlas.com/fairs/izfurnex-izmir-furniture-fair-2027-izmir
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/izfurn
  ex-izmir-furniture-fair-2027-izmir/
 END:VEVENT
+BEGIN:VEVENT
+UID:zuchex-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:Zuchex 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/zuchex-2027-istanbul/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/zuchex
+ -2027-istanbul/
+END:VEVENT
 END:VCALENDAR

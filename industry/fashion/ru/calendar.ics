@@ -51,4 +51,17 @@ URL:https://goexpoatlas.com/fairs/textillegprom-2027-moscow/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textillegprom-2027-m
  oscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:junwex-st-petersburg-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Junwex St. Petersburg 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/junwex-st-petersburg-2027-saint-petersbu
+ rg/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/junwex-st-petersburg
+ -2027-saint-petersburg/
+END:VEVENT
 END:VCALENDAR

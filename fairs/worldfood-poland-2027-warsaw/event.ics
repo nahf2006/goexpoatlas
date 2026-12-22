@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:worldfood-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:WorldFood Poland 2027
+LOCATION:EXPO XXI Warsaw Exhibition Centre\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/worldfood-poland-2027-warsaw/
+DESCRIPTION:International food and drink\, food processing and packaging e
+ xhibition in Warsaw\, bringing producers together with importers and reta
+ il buyers\, with co-located zones for organic food\, cold chain and HoReC
+ a. — https://goexpoatlas.com/fairs/worldfood-poland-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

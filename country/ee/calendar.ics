@@ -19,10 +19,21 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tourest-202
  7-tallinn/
 END:VEVENT
 BEGIN:VEVENT
+UID:motoexotica-2027-tartu@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Motoexotica 2027
+LOCATION:Tartu Näitused Fair Centre\, Tartu\, Estonia
+URL:https://goexpoatlas.com/fairs/motoexotica-2027-tartu/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motoexotica-2027-
+ tartu/
+END:VEVENT
+BEGIN:VEVENT
 UID:estbuild-2027-tallinn@goexpoatlas.com
 DTSTAMP:20270408T000000Z
 DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
 SUMMARY:Estbuild 2027
 LOCATION:Unibet Arena\, Tallinn\, Tallinn\, Estonia
 URL:https://goexpoatlas.com/fairs/estbuild-2027-tallinn/
@@ -39,5 +50,16 @@ LOCATION:Tartu Näitused Fair Centre\, Tartu\, Estonia
 URL:https://goexpoatlas.com/fairs/maamess-2027-tartu/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/maamess-2027
  -tartu/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-foodfair-2027-tallinn@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:Tallinn FoodFair 2027
+LOCATION:Unibet Arena\, Tallinn\, Tallinn\, Estonia
+URL:https://goexpoatlas.com/fairs/tallinn-foodfair-2027-tallinn/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tallinn-food
+ fair-2027-tallinn/
 END:VEVENT
 END:VCALENDAR

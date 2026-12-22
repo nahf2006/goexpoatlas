@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zuchex-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:Zuchex 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/zuchex-2027-istanbul/
+DESCRIPTION:International home and kitchenware fair at Tüyap Istanbul\, o
+ ne of the region's largest housewares shows\, drawing buyers from Europe\
+ , the Middle East and Africa. — https://goexpoatlas.com/fairs/zuchex-20
+ 27-istanbul/
+END:VEVENT
+END:VCALENDAR

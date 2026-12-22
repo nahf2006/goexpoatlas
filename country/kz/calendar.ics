@@ -112,6 +112,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  stanabuild-2027-astana/
 END:VEVENT
 BEGIN:VEVENT
+UID:interfood-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:InterFood Astana 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/interfood-astana-2027-astana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/interfood-as
+ tana-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
 UID:kazdentexpo-2027-almaty@goexpoatlas.com
 DTSTAMP:20270511T000000Z
 DTSTART;VALUE=DATE:20270511
@@ -132,6 +143,17 @@ LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
 URL:https://goexpoatlas.com/fairs/kihe-2027-almaty/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/kihe-2027-
  almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:gitex-ai-kazakhstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:GITEX AI Kazakhstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/gitex-ai-kazakhstan-2027-almaty/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gitex-ai-kaz
+ akhstan-2027-almaty/
 END:VEVENT
 BEGIN:VEVENT
 UID:kazbuild-2027-almaty@goexpoatlas.com
@@ -188,6 +210,17 @@ LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
 URL:https://goexpoatlas.com/fairs/powerexpo-almaty-2027-almaty/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/powerexpo-almaty-2027
  -almaty/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroworld-qazaqstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:AgroWorld Qazaqstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/agroworld-qazaqstan-2027-almaty/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroworld-qa
+ zaqstan-2027-almaty/
 END:VEVENT
 BEGIN:VEVENT
 UID:foodexpo-qazaqstan-2027-almaty@goexpoatlas.com

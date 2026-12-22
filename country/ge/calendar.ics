@@ -19,4 +19,15 @@ URL:https://goexpoatlas.com/fairs/ief-international-education-fair-tbilisi
 DESCRIPTION:Education — https://goexpoatlas.com/fairs/ief-international-
  education-fair-tbilisi-2027-tbilisi/
 END:VEVENT
+BEGIN:VEVENT
+UID:winexpo-georgia-2027-tbilisi@goexpoatlas.com
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:WinExpo Georgia 2027
+LOCATION:ExpoGeorgia Exhibition Centre\, Tbilisi\, Georgia
+URL:https://goexpoatlas.com/fairs/winexpo-georgia-2027-tbilisi/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/winexpo-geor
+ gia-2027-tbilisi/
+END:VEVENT
 END:VCALENDAR

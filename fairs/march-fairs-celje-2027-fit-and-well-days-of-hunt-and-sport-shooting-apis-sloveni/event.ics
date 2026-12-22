@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:march-fairs-celje-2027-fit-and-well-days-of-hunt-and-sport-shooting-ap
+ is-sloveni@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:March Fairs Celje 2027 – FIT & WELL\, Days of Hunt & Sport Shoot
+ ing\, APIS Slovenia
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/march-fairs-celje-2027-fit-and-well-days
+ -of-hunt-and-sport-shooting-apis-sloveni/
+DESCRIPTION:Celje Fair's March cluster of shows: the Days of Hunt & Sport 
+ Shooting fair\, APIS\, Slovenia's largest beekeeping fair\, and the FIT &
+  WELL health and fitness fair. — https://goexpoatlas.com/fairs/march-fa
+ irs-celje-2027-fit-and-well-days-of-hunt-and-sport-shooting-apis-sloveni/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:technomebel-2027-sofia@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Technomebel 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/technomebel-2027-sofia/
+DESCRIPTION:International exhibition of woodworking machinery\, materials 
+ and fittings for the furniture industry in Sofia\, co-located with the Ex
+ pomebel furniture and interior show. — https://goexpoatlas.com/fairs/te
+ chnomebel-2027-sofia/
+END:VEVENT
+END:VCALENDAR

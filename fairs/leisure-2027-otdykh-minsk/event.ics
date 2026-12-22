@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:leisure-2027-otdykh-minsk@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Leisure 2027 (Otdykh)
+LOCATION:Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/leisure-2027-otdykh-minsk/
+DESCRIPTION:Belarus's main international tourism services fair\, organised
+  yearly by BelExpo in Minsk\, showcasing sanatoriums\, destinations and t
+ our operators from Belarus\, Russia and other countries. — https://goex
+ poatlas.com/fairs/leisure-2027-otdykh-minsk/
+END:VEVENT
+END:VCALENDAR

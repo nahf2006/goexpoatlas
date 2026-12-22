@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Security & Defence exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:securex-2027-poznan@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:Securex 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/securex-2027-poznan/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/securex-2
+ 027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:mspo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270831T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:MSPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/mspo-2027-kielce/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/mspo-2027
+ -kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:kielce-ifre-expo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:KIELCE IFRE-EXPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/kielce-ifre-expo-2027-kielce/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/kielce-if
+ re-expo-2027-kielce/
+END:VEVENT
+END:VCALENDAR

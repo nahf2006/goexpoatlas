@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:minex-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:MINEX İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/minex-izmir-2027-izmir/
+DESCRIPTION:International mining\, natural resources and technology expo o
+ rganised by İZFAŞ at Fuar İzmir\, showcasing mining machinery\, drilli
+ ng and ore-processing equipment. — https://goexpoatlas.com/fairs/minex-
+ izmir-2027-izmir/
+END:VEVENT
+END:VCALENDAR

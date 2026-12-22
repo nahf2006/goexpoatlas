@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:russian-healthcare-week-2027-zdravookhraneniye-moscow@goexpoatlas.com
+DTSTAMP:20271206T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:Russian Healthcare Week 2027 (Zdravookhraneniye)
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/russian-healthcare-week-2027-zdravookhra
+ neniye-moscow/
+DESCRIPTION:Russia's largest annual healthcare event\, combining the Zdrav
+ ookhraneniye medical equipment exhibition with professional congresses\, 
+ organised by Expocentre at Crocus Expo. — https://goexpoatlas.com/fairs
+ /russian-healthcare-week-2027-zdravookhraneniye-moscow/
+END:VEVENT
+END:VCALENDAR

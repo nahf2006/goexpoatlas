@@ -52,6 +52,17 @@ DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/dalmatia-bo
  at-show-2027-seget-donji/
 END:VEVENT
 BEGIN:VEVENT
+UID:ambienta-2027-zagreb@goexpoatlas.com
+DTSTAMP:20271007T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Ambienta 2027
+LOCATION:Zagreb Fair (Zagrebački velesajam)\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/ambienta-2027-zagreb/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ambien
+ ta-2027-zagreb/
+END:VEVENT
+BEGIN:VEVENT
 UID:interliber-2027-zagreb@goexpoatlas.com
 DTSTAMP:20271109T000000Z
 DTSTART;VALUE=DATE:20271109

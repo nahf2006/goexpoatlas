@@ -75,4 +75,16 @@ URL:https://goexpoatlas.com/fairs/airvent-2027-moscow/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  irvent-2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:siberian-building-week-2027-novosibirsk@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:Siberian Building Week 2027
+LOCATION:Novosibirsk Expocentre International Exhibition Centre\, Novosibi
+ rsk\, Russia
+URL:https://goexpoatlas.com/fairs/siberian-building-week-2027-novosibirsk/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ iberian-building-week-2027-novosibirsk/
+END:VEVENT
 END:VCALENDAR

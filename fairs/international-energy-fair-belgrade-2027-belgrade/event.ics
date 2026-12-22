@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-energy-fair-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:International Energy Fair Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/international-energy-fair-belgrade-2027-
+ belgrade/
+DESCRIPTION:Belgrade's international energy fair\, held alongside EcoFair 
+ for environmental protection\, showcasing conventional and renewable ener
+ gy solutions. — https://goexpoatlas.com/fairs/international-energy-fair
+ -belgrade-2027-belgrade/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Health & Medicine exhibitions in Russia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dental-salon-2027-moscow@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:DENTAL SALON 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/dental-salon-2027-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dental-sal
+ on-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:dental-expo-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:DENTAL-EXPO Moscow 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/dental-expo-moscow-2027-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/dental-exp
+ o-moscow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:russian-healthcare-week-2027-zdravookhraneniye-moscow@goexpoatlas.com
+DTSTAMP:20271206T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:Russian Healthcare Week 2027 (Zdravookhraneniye)
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/russian-healthcare-week-2027-zdravookhra
+ neniye-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/russian-he
+ althcare-week-2027-zdravookhraneniye-moscow/
+END:VEVENT
+END:VCALENDAR

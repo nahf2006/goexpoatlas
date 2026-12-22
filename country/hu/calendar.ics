@@ -85,6 +85,30 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
  onstruma-2027-budapest/
 END:VEVENT
 BEGIN:VEVENT
+UID:hungarotherm-2027-budapest@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:HUNGAROTHERM 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/hungarotherm-2027-budapest/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ ungarotherm-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:homedesign-2027-budapest@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:HOMEDesign 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/homedesign-2027-budapest/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/homede
+ sign-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
 UID:automotive-hungary-2027-budapest@goexpoatlas.com
 DTSTAMP:20270504T000000Z
 DTSTART;VALUE=DATE:20270504

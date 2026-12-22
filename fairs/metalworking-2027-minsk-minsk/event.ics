@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metalworking-2027-minsk-minsk@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:Metalworking 2027 (Minsk)
+LOCATION:Football Manege Exhibition Complex\, Minsk\, Minsk\, Belarus
+URL:https://goexpoatlas.com/fairs/metalworking-2027-minsk-minsk/
+DESCRIPTION:Annual international metalworking equipment and technology exh
+ ibition in Minsk since 1993\, held alongside the mechanical engineering\,
+  foundry (LitMetExpo)\, powder metallurgy and coatings shows. — https:/
+ /goexpoatlas.com/fairs/metalworking-2027-minsk-minsk/
+END:VEVENT
+END:VCALENDAR

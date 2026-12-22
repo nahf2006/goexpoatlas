@@ -92,4 +92,39 @@ URL:https://goexpoatlas.com/fairs/expo-2027-belgrade-play-for-humanity-spo
 DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/expo-2027
  -belgrade-play-for-humanity-sport-and-music-for-all-belgrade/
 END:VEVENT
+BEGIN:VEVENT
+UID:gitex-ai-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:GITEX AI Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/gitex-ai-belgrade-2027-belgrade/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gitex-ai-bel
+ grade-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-energy-fair-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:International Energy Fair Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/international-energy-fair-belgrade-2027-
+ belgrade/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/international-energy-
+ fair-belgrade-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-belgrade-book-fair-2027-belgrade@goexpoatlas.com
+DTSTAMP:20271023T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271101
+SUMMARY:International Belgrade Book Fair 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/international-belgrade-book-fair-2027-be
+ lgrade/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/international-belgrade
+ -book-fair-2027-belgrade/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:khimia-2027-moscow@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:KHIMIA 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/khimia-2027-moscow/
+DESCRIPTION:30th anniversary edition of Moscow's international exhibition 
+ for the chemical industry and science\, part of Russian Chemistry Week at
+  Timiryazev Center\, covering chemicals\, polymers and chemical equipment
+ . — https://goexpoatlas.com/fairs/khimia-2027-moscow/
+END:VEVENT
+END:VCALENDAR

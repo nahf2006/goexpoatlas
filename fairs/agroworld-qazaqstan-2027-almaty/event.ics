@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agroworld-qazaqstan-2027-almaty@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:AgroWorld Qazaqstan 2027
+LOCATION:Atakent International Exhibition Centre\, Almaty\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/agroworld-qazaqstan-2027-almaty/
+DESCRIPTION:21st Central Asian international agriculture exhibition\, run 
+ by Iteca at Atakent in Almaty alongside the ColdChain Qazaqstan cold-stor
+ age show. — https://goexpoatlas.com/fairs/agroworld-qazaqstan-2027-alma
+ ty/
+END:VEVENT
+END:VCALENDAR

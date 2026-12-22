@@ -13,8 +13,7 @@ DTSTAMP:20270108T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270110
 SUMMARY:Informativa 2027
-LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
- šče)\, Ljubljana\, Slovenia
+LOCATION:Ljubljana\, Slovenia
 URL:https://goexpoatlas.com/fairs/informativa-2027-ljubljana/
 DESCRIPTION:Education — https://goexpoatlas.com/fairs/informativa-2027-l
  jubljana/
@@ -103,6 +102,20 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/home-f
  air-ljubljana-2027-ljubljana/
 END:VEVENT
 BEGIN:VEVENT
+UID:march-fairs-celje-2027-fit-and-well-days-of-hunt-and-sport-shooting-ap
+ is-sloveni@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:March Fairs Celje 2027 – FIT & WELL\, Days of Hunt & Sport Shoot
+ ing\, APIS Slovenia
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/march-fairs-celje-2027-fit-and-well-days
+ -of-hunt-and-sport-shooting-apis-sloveni/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/march-fairs
+ -celje-2027-fit-and-well-days-of-hunt-and-sport-shooting-apis-sloveni/
+END:VEVENT
+BEGIN:VEVENT
 UID:mos-2027-international-trade-and-business-fair-celje@goexpoatlas.com
 DTSTAMP:20270915T000000Z
 DTSTART;VALUE=DATE:20270915
@@ -113,5 +126,19 @@ URL:https://goexpoatlas.com/fairs/mos-2027-international-trade-and-busines
  s-fair-celje/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mos-2027-in
  ternational-trade-and-business-fair-celje/
+END:VEVENT
+BEGIN:VEVENT
+UID:megra-2027-international-construction-fair-gornja-radgona@goexpoatlas.
+ com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:MEGRA 2027 – International Construction Fair
+LOCATION:Pomurski sejem Exhibition Centre\, Gornja Radgona\, Gornja Radgon
+ a\, Slovenia
+URL:https://goexpoatlas.com/fairs/megra-2027-international-construction-fa
+ ir-gornja-radgona/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ egra-2027-international-construction-fair-gornja-radgona/
 END:VEVENT
 END:VCALENDAR

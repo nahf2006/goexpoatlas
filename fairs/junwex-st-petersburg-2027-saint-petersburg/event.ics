@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:junwex-st-petersburg-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Junwex St. Petersburg 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/junwex-st-petersburg-2027-saint-petersbu
+ rg/
+DESCRIPTION:International jewellery exhibition at ExpoForum in St Petersbu
+ rg\, where Russian and foreign jewellers show gold\, silver and gemstone 
+ pieces to trade buyers and the public. — https://goexpoatlas.com/fairs/
+ junwex-st-petersburg-2027-saint-petersburg/
+END:VEVENT
+END:VCALENDAR

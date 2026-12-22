@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:retail-show-2027-sofia@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:#Retail Show 2027
+LOCATION:Inter Expo Center Sofia\, Sofia\, Bulgaria
+URL:https://goexpoatlas.com/fairs/retail-show-2027-sofia/
+DESCRIPTION:Trade-only show for retail technology\, shopfitting and POS so
+ lutions at Inter Expo Center Sofia\, held alongside the SIHRE hospitality
+  fair. — https://goexpoatlas.com/fairs/retail-show-2027-sofia/
+END:VEVENT
+END:VCALENDAR

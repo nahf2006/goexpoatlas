@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:worldfood-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271219
+SUMMARY:WorldFood Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/worldfood-istanbul-2027-istanbul/
+DESCRIPTION:The 35th WorldFood Istanbul\, covering food products and proce
+ ssing technology\, fills halls 1-8 of Istanbul Expo Center in mid-Decembe
+ r. — https://goexpoatlas.com/fairs/worldfood-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

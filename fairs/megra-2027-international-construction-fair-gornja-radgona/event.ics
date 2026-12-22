@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:megra-2027-international-construction-fair-gornja-radgona@goexpoatlas.
+ com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:MEGRA 2027 – International Construction Fair
+LOCATION:Pomurski sejem Exhibition Centre\, Gornja Radgona\, Gornja Radgon
+ a\, Slovenia
+URL:https://goexpoatlas.com/fairs/megra-2027-international-construction-fa
+ ir-gornja-radgona/
+DESCRIPTION:International construction fair run by Pomurski sejem in Gornj
+ a Radgona\, covering building materials\, energy saving\, machinery and m
+ unicipal services\; the 2027 edition moves to October. — https://goexpo
+ atlas.com/fairs/megra-2027-international-construction-fair-gornja-radgona
+ /
+END:VEVENT
+END:VCALENDAR

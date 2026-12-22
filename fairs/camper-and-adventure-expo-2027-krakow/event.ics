@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:camper-and-adventure-expo-2027-krakow@goexpoatlas.com
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Camper & Adventure EXPO 2027
+LOCATION:EXPO Kraków\, Kraków\, Poland
+URL:https://goexpoatlas.com/fairs/camper-and-adventure-expo-2027-krakow/
+DESCRIPTION:Caravanning and outdoor travel show at EXPO Kraków presenting
+  motorhomes\, camper vans\, camping gear and destinations for road-trip e
+ nthusiasts. — https://goexpoatlas.com/fairs/camper-and-adventure-expo-2
+ 027-krakow/
+END:VEVENT
+END:VCALENDAR

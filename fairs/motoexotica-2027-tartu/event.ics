@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:motoexotica-2027-tartu@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Motoexotica 2027
+LOCATION:Tartu Näitused Fair Centre\, Tartu\, Estonia
+URL:https://goexpoatlas.com/fairs/motoexotica-2027-tartu/
+DESCRIPTION:Motorcycle and motor-vehicle show at the Tartu fair centre\, o
+ ne of Estonia's main events for motoring enthusiasts. — https://goexpoa
+ tlas.com/fairs/motoexotica-2027-tartu/
+END:VEVENT
+END:VCALENDAR

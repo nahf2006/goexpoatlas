@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interfood-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:InterFood Astana 2027
+LOCATION:Astana\, Kazakhstan
+URL:https://goexpoatlas.com/fairs/interfood-astana-2027-astana/
+DESCRIPTION:27th international food industry exhibition in the capital Ast
+ ana\, organised by Iteca at the EXPO centre at the same time as AstanaBui
+ ld and aimed at trade visitors. — https://goexpoatlas.com/fairs/interfo
+ od-astana-2027-astana/
+END:VEVENT
+END:VCALENDAR

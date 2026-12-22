@@ -347,6 +347,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  sansor-istanbul-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:minex-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:MINEX İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/minex-izmir-2027-izmir/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/minex-izmir
+ -2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
 UID:win-eurasia-2027-istanbul@goexpoatlas.com
 DTSTAMP:20270602T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -403,6 +414,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ttm-turkiye
  -textile-machinery-exhibition-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:zuchex-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:Zuchex 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/zuchex-2027-istanbul/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/zuchex
+ -2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
 UID:woodtech-intermob-2027-istanbul@goexpoatlas.com
 DTSTAMP:20271009T000000Z
 DTSTART;VALUE=DATE:20271009
@@ -437,6 +459,17 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/isk-sodex-istanbul-20
  27-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:maktek-konya-2027-konya@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Maktek Konya 2027
+LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
+URL:https://goexpoatlas.com/fairs/maktek-konya-2027-konya/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/maktek-kony
+ a-2027-konya/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-charge-show-2027-istanbul@goexpoatlas.com
 DTSTAMP:20271111T000000Z
 DTSTART;VALUE=DATE:20271111
@@ -446,6 +479,17 @@ LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
 URL:https://goexpoatlas.com/fairs/ev-charge-show-2027-istanbul/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ev-charge-show-2027-i
  stanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurasia-glass-fair-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271120T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271124
+SUMMARY:Eurasia Glass Fair 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/eurasia-glass-fair-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/eurasia-gla
+ ss-fair-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
 UID:turkcoat-2027-istanbul@goexpoatlas.com
@@ -459,6 +503,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/turkcoat-20
  27-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:putech-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:Putech Eurasia 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/putech-eurasia-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/putech-eura
+ sia-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
 UID:beton-2027-istanbul@goexpoatlas.com
 DTSTAMP:20271201T000000Z
 DTSTART;VALUE=DATE:20271201
@@ -468,5 +523,16 @@ LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
 URL:https://goexpoatlas.com/fairs/beton-2027-istanbul/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  eton-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:worldfood-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271219
+SUMMARY:WorldFood Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/worldfood-istanbul-2027-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-is
+ tanbul-2027-istanbul/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sacroexpo-2027-kielce@goexpoatlas.com
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:SACROEXPO 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/sacroexpo-2027-kielce/
+DESCRIPTION:International exhibition of church construction\, fittings and
+  religious art in Kielce\, featuring liturgical vestments and vessels\, o
+ rgans\, bells and heritage-conservation technologies\, alongside art show
+ s and lectures. — https://goexpoatlas.com/fairs/sacroexpo-2027-kielce/
+END:VEVENT
+END:VCALENDAR

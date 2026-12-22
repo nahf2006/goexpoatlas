@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Czechia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:motocykl-praha-2027-prague@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Motocykl Praha 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/motocykl-praha-2027-prague/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motocykl-praha-20
+ 27-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:truck-and-cargo-expo-2027-prague@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Truck & Cargo Expo 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/truck-and-cargo-expo-2027-prague/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/truck-and-cargo-e
+ xpo-2027-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:for-caravan-2027-prague@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:FOR CARAVAN 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-caravan-2027-prague/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/for-caravan-2027-
+ prague/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:putech-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:Putech Eurasia 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/putech-eurasia-2027-istanbul/
+DESCRIPTION:10th international polyurethane industry exhibition at Istanbu
+ l Expo Center\, co-located with Artkim's Turkcoat\, composites and indust
+ rial-coatings shows. — https://goexpoatlas.com/fairs/putech-eurasia-202
+ 7-istanbul/
+END:VEVENT
+END:VCALENDAR

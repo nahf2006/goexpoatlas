@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:homedesign-2027-budapest@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:HOMEDesign 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/homedesign-2027-budapest/
+DESCRIPTION:Furniture\, interior design and home-furnishing exhibition at 
+ HUNGEXPO Budapest\, co-located with CONSTRUMA and HUNGAROTHERM in a new f
+ our-day format in 2027. — https://goexpoatlas.com/fairs/homedesign-2027
+ -budapest/
+END:VEVENT
+END:VCALENDAR
