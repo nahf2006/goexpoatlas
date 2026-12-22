@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ivory-coast-cbh-expo-2027-abidjan@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:Ivory Coast CBH Expo 2027
+LOCATION:Parc des Expositions d'Abidjan\, Abidjan\, Côte d’Ivoire
+URL:https://goexpoatlas.com/fairs/ivory-coast-cbh-expo-2027-abidjan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ivory-coast
+ -cbh-expo-2027-abidjan/
+END:VEVENT
+BEGIN:VEVENT
 UID:africa-ceo-forum-2027-abidjan@goexpoatlas.com
 DTSTAMP:20270503T000000Z
 DTSTART;VALUE=DATE:20270503

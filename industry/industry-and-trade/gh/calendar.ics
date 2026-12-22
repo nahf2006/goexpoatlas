@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Ghana — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wampex-west-african-mining-and-power-exhibition-2027-accra@goexpoatlas
+ .com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:WAMPEX West African Mining & Power Exhibition 2027
+LOCATION:La Palm Royal Beach Hotel\, Accra\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/wampex-west-african-mining-and-power-exh
+ ibition-2027-accra/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wampex-west
+ -african-mining-and-power-exhibition-2027-accra/
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-clima-ghana-hvac-r-expo-2027-accra@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Mega Clima Ghana HVAC-R Expo 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/mega-clima-ghana-hvac-r-expo-2027-accra/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mega-clima-
+ ghana-hvac-r-expo-2027-accra/
+END:VEVENT
+BEGIN:VEVENT
+UID:ghana-trade-show-2027-accra@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:Ghana Trade Show 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/ghana-trade-show-2027-accra/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ghana-trade
+ -show-2027-accra/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ghana-trade-show-2027-accra@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:Ghana Trade Show 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/ghana-trade-show-2027-accra/
+DESCRIPTION:A multi-sector general trade show at the Accra International C
+ onference Centre\, organised by Grow Exhibitions for importers and distri
+ butors in Ghana. — https://goexpoatlas.com/fairs/ghana-trade-show-2027-
+ accra/
+END:VEVENT
+END:VCALENDAR

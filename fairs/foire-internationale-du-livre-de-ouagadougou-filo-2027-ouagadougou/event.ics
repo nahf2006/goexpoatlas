@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foire-internationale-du-livre-de-ouagadougou-filo-2027-ouagadougou@goe
+ xpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271129
+SUMMARY:Foire internationale du livre de Ouagadougou (FILO) 2027
+LOCATION:Ouagadougou\, Burkina Faso
+URL:https://goexpoatlas.com/fairs/foire-internationale-du-livre-de-ouagado
+ ugou-filo-2027-ouagadougou/
+DESCRIPTION:The 19th edition of the Ouagadougou International Book Fair\, 
+ Burkina Faso's main book and publishing event\, with publisher and countr
+ y stands and the national Grand Prize for books. — https://goexpoatlas.
+ com/fairs/foire-internationale-du-livre-de-ouagadougou-filo-2027-ouagadou
+ gou/
+END:VEVENT
+END:VCALENDAR
