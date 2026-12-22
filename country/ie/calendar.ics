@@ -8,6 +8,18 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:millstreet-spring-farm-machinery-show-2027-millstreet@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270115
+SUMMARY:Millstreet Spring Farm Machinery Show 2027
+LOCATION:Green Glens Arena\, Millstreet\, Millstreet\, Ireland
+URL:https://goexpoatlas.com/fairs/millstreet-spring-farm-machinery-show-20
+ 27-millstreet/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/millstreet-s
+ pring-farm-machinery-show-2027-millstreet/
+END:VEVENT
+BEGIN:VEVENT
 UID:showcase-ireland-2027-dublin@goexpoatlas.com
 DTSTAMP:20270117T000000Z
 DTSTART;VALUE=DATE:20270117
@@ -50,6 +62,17 @@ LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
 URL:https://goexpoatlas.com/fairs/catex-2027-dublin/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/catex-2027-d
  ublin/
+END:VEVENT
+BEGIN:VEVENT
+UID:professional-beauty-ireland-2027-dublin@goexpoatlas.com
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270413
+SUMMARY:Professional Beauty Ireland 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/professional-beauty-ireland-2027-dublin/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/professiona
+ l-beauty-ireland-2027-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:ptsb-ideal-home-show-spring-2027-dublin@goexpoatlas.com

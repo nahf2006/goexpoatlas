@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:professional-beauty-ireland-2027-dublin@goexpoatlas.com
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270413
+SUMMARY:Professional Beauty Ireland 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/professional-beauty-ireland-2027-dublin/
+DESCRIPTION:Ireland's main professional beauty and hair trade show at the 
+ RDS Dublin\, held alongside Aesthetic Medicine Dublin. — https://goexpo
+ atlas.com/fairs/professional-beauty-ireland-2027-dublin/
+END:VEVENT
+END:VCALENDAR

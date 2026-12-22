@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elfack-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Elfack 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/elfack-2027-gothenburg/
+DESCRIPTION:Scandinavia's main meeting place for the electrical\, energy a
+ nd lighting industries in Gothenburg\; trade-only with free pre-registere
+ d entry. — https://goexpoatlas.com/fairs/elfack-2027-gothenburg/
+END:VEVENT
+END:VCALENDAR

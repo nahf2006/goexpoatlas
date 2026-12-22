@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:innoteq-2027-bern@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:INNOTEQ 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/innoteq-2027-bern/
+DESCRIPTION:Swiss manufacturing-industry fair in Bern covering machine too
+ ls\, precision tools\, metrology and additive manufacturing\, held alongs
+ ide the BLE.CH sheet-metal fair. — https://goexpoatlas.com/fairs/innote
+ q-2027-bern/
+END:VEVENT
+END:VCALENDAR

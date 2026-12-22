@@ -287,6 +287,28 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/mipcom-ca
  nnes-2027-cannes/
 END:VEVENT
 BEGIN:VEVENT
+UID:art-basel-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Art Basel Paris 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/art-basel-paris-2027-paris/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-basel
+ -paris-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-photo-2027-paris@goexpoatlas.com
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:Paris Photo 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/paris-photo-2027-paris/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/paris-pho
+ to-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
 UID:milipol-paris-2027-paris@goexpoatlas.com
 DTSTAMP:20271116T000000Z
 DTSTART;VALUE=DATE:20271116

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feria-habitat-valencia-2027-valencia@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Feria Hábitat València 2027
+LOCATION:Feria Valencia\, Valencia\, Spain
+URL:https://goexpoatlas.com/fairs/feria-habitat-valencia-2027-valencia/
+DESCRIPTION:Spain's leading furniture\, interior design and home décor fa
+ ir\, held each September at Feria Valencia alongside the Textilhogar home
+ -textiles show. — https://goexpoatlas.com/fairs/feria-habitat-valencia-
+ 2027-valencia/
+END:VEVENT
+END:VCALENDAR

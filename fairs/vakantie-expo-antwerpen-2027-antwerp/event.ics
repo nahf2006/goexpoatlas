@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vakantie-expo-antwerpen-2027-antwerp@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Vakantie Expo Antwerpen 2027
+LOCATION:Antwerp Expo\, Antwerp\, Belgium
+URL:https://goexpoatlas.com/fairs/vakantie-expo-antwerpen-2027-antwerp/
+DESCRIPTION:A consumer holiday and travel fair at Antwerp Expo\, where tou
+ r operators and destinations present their offers over a weekend in late 
+ January. — https://goexpoatlas.com/fairs/vakantie-expo-antwerpen-2027-a
+ ntwerp/
+END:VEVENT
+END:VCALENDAR

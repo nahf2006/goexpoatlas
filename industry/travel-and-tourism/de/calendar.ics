@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Germany — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:itb-berlin-2027-berlin@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:ITB Berlin 2027
+LOCATION:Messe Berlin\, Berlin\, Germany
+URL:https://goexpoatlas.com/fairs/itb-berlin-2027-berlin/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/itb-berlin-
+ 2027-berlin/
+END:VEVENT
+BEGIN:VEVENT
+UID:cmt-2027-stuttgart@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:CMT 2027
+LOCATION:Messe Stuttgart\, Stuttgart\, Germany
+URL:https://goexpoatlas.com/fairs/cmt-2027-stuttgart/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/cmt-2027-st
+ uttgart/
+END:VEVENT
+BEGIN:VEVENT
+UID:imex-frankfurt-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:IMEX Frankfurt 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/imex-frankfurt-2027-frankfurt/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/imex-frankf
+ urt-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

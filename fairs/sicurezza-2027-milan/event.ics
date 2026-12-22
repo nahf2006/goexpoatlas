@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sicurezza-2027-milan@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:SICUREZZA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/sicurezza-2027-milan/
+DESCRIPTION:International security and fire-protection exhibition at Fiera
+  Milano\, held within the MIBA building alliance alongside MADE expo and 
+ Smart Building Expo. — https://goexpoatlas.com/fairs/sicurezza-2027-mil
+ an/
+END:VEVENT
+END:VCALENDAR

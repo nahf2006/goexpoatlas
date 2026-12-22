@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horecatel-2027-marche-en-famenne@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270318
+SUMMARY:Horecatel 2027
+LOCATION:WEX Wallonie Expo\, Marche-en-Famenne\, Marche-en-Famenne\, Belgi
+ um
+URL:https://goexpoatlas.com/fairs/horecatel-2027-marche-en-famenne/
+DESCRIPTION:Wallonia's leading trade fair for hotels\, restaurants and caf
+ es\, held at WEX in Marche-en-Famenne with several hundred exhibitors fro
+ m Belgium\, France and Luxembourg. — https://goexpoatlas.com/fairs/hore
+ catel-2027-marche-en-famenne/
+END:VEVENT
+END:VCALENDAR

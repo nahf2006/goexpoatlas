@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mc-massan-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:MC-Mässan 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/mc-massan-2027-jonkoping/
+DESCRIPTION:Sweden's biggest motorcycle show at Elmia in Jönköping\, whe
+ re brands and dealers present new models and gear to the public. — http
+ s://goexpoatlas.com/fairs/mc-massan-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

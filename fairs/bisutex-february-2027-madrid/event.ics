@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bisutex-february-2027-madrid@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:BISUTEX February 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/bisutex-february-2027-madrid/
+DESCRIPTION:IFEMA Madrid's jewellery and fashion-accessories fair\, held a
+ longside the MOMAD fashion show and Intergift. — https://goexpoatlas.co
+ m/fairs/bisutex-february-2027-madrid/
+END:VEVENT
+END:VCALENDAR

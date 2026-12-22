@@ -57,9 +57,20 @@ DTSTAMP:20270609T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270612
 SUMMARY:SIL Barcelona 2027
-LOCATION:Barcelona\, Spain
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
 URL:https://goexpoatlas.com/fairs/sil-barcelona-2027-barcelona/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sil-barcelo
  na-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:iberpet-2027-madrid@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:IBERPET 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/iberpet-2027-madrid/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/iberpet-202
+ 7-madrid/
 END:VEVENT
 END:VCALENDAR

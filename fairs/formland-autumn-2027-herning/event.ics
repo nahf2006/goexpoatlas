@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:formland-autumn-2027-herning@goexpoatlas.com
+DTSTAMP:20270815T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270818
+SUMMARY:Formland Autumn 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/formland-autumn-2027-herning/
+DESCRIPTION:The August edition of Formland in Herning\, where interior and
+  lifestyle suppliers show new-season collections to professional buyers a
+ nd retailers. — https://goexpoatlas.com/fairs/formland-autumn-2027-hern
+ ing/
+END:VEVENT
+END:VCALENDAR

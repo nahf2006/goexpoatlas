@@ -229,4 +229,15 @@ URL:https://goexpoatlas.com/fairs/blechexpo-2027-stuttgart/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/blechexpo-2
  027-stuttgart/
 END:VEVENT
+BEGIN:VEVENT
+UID:psi-2027-cologne@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:PSI 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/psi-2027-cologne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/psi-2027-co
+ logne/
+END:VEVENT
 END:VCALENDAR

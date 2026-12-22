@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elmia-game-fair-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Elmia Game Fair 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-game-fair-2027-jonkoping/
+DESCRIPTION:Sweden's largest hunting fair since 1975\, held at Elmia in J
+ önköping with weapons\, clothing and hunting-dog equipment plus outdoor
+  tracks and demonstrations. — https://goexpoatlas.com/fairs/elmia-game-
+ fair-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

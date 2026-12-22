@@ -20,6 +20,17 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formex
  -january-2027-stockholm/
 END:VEVENT
 BEGIN:VEVENT
+UID:mc-massan-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:MC-Mässan 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/mc-massan-2027-jonkoping/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/mc-massan-2027-jo
+ nkoping/
+END:VEVENT
+BEGIN:VEVENT
 UID:stockholm-furniture-fair-2027-stockholm@goexpoatlas.com
 DTSTAMP:20270209T000000Z
 DTSTART;VALUE=DATE:20270209
@@ -94,6 +105,28 @@ DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/sportfiskem
  assan-2027-stockholm/
 END:VEVENT
 BEGIN:VEVENT
+UID:elmia-game-fair-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Elmia Game Fair 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-game-fair-2027-jonkoping/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/elmia-game-
+ fair-2027-jonkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:elfack-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Elfack 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/elfack-2027-gothenburg/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/elfack-2027-gothenbur
+ g/
+END:VEVENT
+BEGIN:VEVENT
 UID:elmia-wood-2027-jonkoping@goexpoatlas.com
 DTSTAMP:20270520T000000Z
 DTSTART;VALUE=DATE:20270520
@@ -137,6 +170,28 @@ LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
 URL:https://goexpoatlas.com/fairs/bokmassan-2027-gothenburg/
 DESCRIPTION:Books — https://goexpoatlas.com/fairs/bokmassan-2027-gothenb
  urg/
+END:VEVENT
+BEGIN:VEVENT
+UID:elmia-park-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Elmia Park 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-park-2027-jonkoping/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/elmia-park-2
+ 027-jonkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:entreprenad-live-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271003
+SUMMARY:Entreprenad Live 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/entreprenad-live-2027-jonkoping/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ ntreprenad-live-2027-jonkoping/
 END:VEVENT
 BEGIN:VEVENT
 UID:totalforsvarsmassan-2027-stockholm@goexpoatlas.com

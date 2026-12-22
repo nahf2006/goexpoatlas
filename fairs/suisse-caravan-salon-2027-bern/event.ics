@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:suisse-caravan-salon-2027-bern@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271102
+SUMMARY:Suisse Caravan Salon 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/suisse-caravan-salon-2027-bern/
+DESCRIPTION:Switzerland's largest caravan and motorhome show in Bern\, whe
+ re around 350 exhibitors present the latest vehicles and camping gear. 
+ — https://goexpoatlas.com/fairs/suisse-caravan-salon-2027-bern/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luga-2027-lucerne@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270510
+SUMMARY:LUGA 2027
+LOCATION:Messe Luzern\, Lucerne\, Switzerland
+URL:https://goexpoatlas.com/fairs/luga-2027-lucerne/
+DESCRIPTION:Central Switzerland's spring fair at Messe Luzern\, with about
+  450 regional and national exhibitors and around 120\,000 visitors. — h
+ ttps://goexpoatlas.com/fairs/luga-2027-lucerne/
+END:VEVENT
+END:VCALENDAR

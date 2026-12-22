@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:psi-2027-cologne@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:PSI 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/psi-2027-cologne/
+DESCRIPTION:Europe leading trade show for the promotional products industr
+ y\, moving in 2027 from Düsseldorf\, its home since 1966\, to Koelnmesse
+  in Cologne. — https://goexpoatlas.com/fairs/psi-2027-cologne/
+END:VEVENT
+END:VCALENDAR

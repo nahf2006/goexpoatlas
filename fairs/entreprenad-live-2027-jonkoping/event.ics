@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:entreprenad-live-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271003
+SUMMARY:Entreprenad Live 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/entreprenad-live-2027-jonkoping/
+DESCRIPTION:A live demonstration fair for the construction and earthmoving
+  industries\, now held on Elmia's outdoor grounds in Jönköping with mac
+ hines shown in action. — https://goexpoatlas.com/fairs/entreprenad-live
+ -2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

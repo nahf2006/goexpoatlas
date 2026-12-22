@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Culture & Heritage exhibitions in Luxembourg — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expo-creativ-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Expo Creativ Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/expo-creativ-luxembourg-2027-luxembourg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/expo-crea
+ tiv-luxembourg-2027-luxembourg/
+END:VEVENT
+BEGIN:VEVENT
+UID:antiques-and-art-fair-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Antiques & Art Fair Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/antiques-and-art-fair-luxembourg-2027-lu
+ xembourg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/antiques-
+ and-art-fair-luxembourg-2027-luxembourg/
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourg-art-fair-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Luxembourg Art Fair 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/luxembourg-art-fair-2027-luxembourg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/luxembour
+ g-art-fair-2027-luxembourg/
+END:VEVENT
+END:VCALENDAR

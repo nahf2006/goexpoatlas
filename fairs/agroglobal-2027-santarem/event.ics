@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agroglobal-2027-santarem@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:AgroGlobal 2027
+LOCATION:CNEMA – Centro Nacional de Exposições\, Santarém\, Santarém
+ \, Portugal
+URL:https://goexpoatlas.com/fairs/agroglobal-2027-santarem/
+DESCRIPTION:Portugal's largest professional agricultural fair\; its 11th e
+ dition is split between CNEMA in Santarém and the Quinta da Alorna field
+ s in Almeirim with live field demos. — https://goexpoatlas.com/fairs/ag
+ roglobal-2027-santarem/
+END:VEVENT
+END:VCALENDAR

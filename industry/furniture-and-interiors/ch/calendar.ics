@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Switzerland — Expo Atl
+ as
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:giardina-2027-zurich@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Giardina 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/giardina-2027-zurich/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/giardi
+ na-2027-zurich/
+END:VEVENT
+BEGIN:VEVENT
+UID:ornaris-bern-2027-bern@goexpoatlas.com
+DTSTAMP:20270822T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270825
+SUMMARY:ORNARIS Bern 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/ornaris-bern-2027-bern/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ornari
+ s-bern-2027-bern/
+END:VEVENT
+BEGIN:VEVENT
+UID:offa-2027-st-gallen@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270426
+SUMMARY:OFFA 2027
+LOCATION:Olma Messen Areal\, St. Gallen\, Switzerland
+URL:https://goexpoatlas.com/fairs/offa-2027-st-gallen/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/offa-2
+ 027-st-gallen/
+END:VEVENT
+BEGIN:VEVENT
+UID:luga-2027-lucerne@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270510
+SUMMARY:LUGA 2027
+LOCATION:Messe Luzern\, Lucerne\, Switzerland
+URL:https://goexpoatlas.com/fairs/luga-2027-lucerne/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/luga-2
+ 027-lucerne/
+END:VEVENT
+END:VCALENDAR

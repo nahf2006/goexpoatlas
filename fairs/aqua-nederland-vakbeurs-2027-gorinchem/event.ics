@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aqua-nederland-vakbeurs-2027-gorinchem@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Aqua Nederland Vakbeurs 2027
+LOCATION:Evenementenhal Gorinchem\, Gorinchem\, Netherlands
+URL:https://goexpoatlas.com/fairs/aqua-nederland-vakbeurs-2027-gorinchem/
+DESCRIPTION:A Dutch trade fair for the water sector at Evenementenhal Gori
+ nchem\, showing solutions for water management\, sewerage\, pumps and wat
+ er treatment. — https://goexpoatlas.com/fairs/aqua-nederland-vakbeurs-2
+ 027-gorinchem/
+END:VEVENT
+END:VCALENDAR

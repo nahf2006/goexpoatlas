@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fna-27-feira-nacional-de-agricultura-2027-santarem@goexpoatlas.com
+DTSTAMP:20270605T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270614
+SUMMARY:FNA 27 Feira Nacional de Agricultura 2027
+LOCATION:CNEMA – Centro Nacional de Exposições\, Santarém\, Santarém
+ \, Portugal
+URL:https://goexpoatlas.com/fairs/fna-27-feira-nacional-de-agricultura-202
+ 7-santarem/
+DESCRIPTION:Portugal's National Agriculture Fair held with the Ribatejo Fa
+ ir at CNEMA in Santarém\; the 2027 edition's theme is milk and dairy. 
+ — https://goexpoatlas.com/fairs/fna-27-feira-nacional-de-agricultura-20
+ 27-santarem/
+END:VEVENT
+END:VCALENDAR

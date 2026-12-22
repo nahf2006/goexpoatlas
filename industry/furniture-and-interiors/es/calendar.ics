@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Spain — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:intergift-2027-madrid@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Intergift 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/intergift-2027-madrid/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interg
+ ift-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:piscina-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:Piscina Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/piscina-barcelona-2027-barcelona/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/piscin
+ a-barcelona-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:feria-habitat-valencia-2027-valencia@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Feria Hábitat València 2027
+LOCATION:Feria Valencia\, Valencia\, Spain
+URL:https://goexpoatlas.com/fairs/feria-habitat-valencia-2027-valencia/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/feria-
+ habitat-valencia-2027-valencia/
+END:VEVENT
+END:VCALENDAR

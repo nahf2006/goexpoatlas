@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:luxembourg-art-fair-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Luxembourg Art Fair 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/luxembourg-art-fair-2027-luxembourg/
+DESCRIPTION:Spring contemporary and modern art fair at Luxexpo The Box org
+ anised by art3f\, bringing together galleries and artists from across Eur
+ ope. — https://goexpoatlas.com/fairs/luxembourg-art-fair-2027-luxembour
+ g/
+END:VEVENT
+END:VCALENDAR

@@ -30,6 +30,17 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/heimte
  xtil-2027-frankfurt/
 END:VEVENT
 BEGIN:VEVENT
+UID:psi-2027-cologne@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:PSI 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/psi-2027-cologne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/psi-2027-co
+ logne/
+END:VEVENT
+BEGIN:VEVENT
 UID:international-green-week-2027-berlin@goexpoatlas.com
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -182,6 +193,17 @@ LOCATION:Koelnmesse\, Cologne\, Germany
 URL:https://goexpoatlas.com/fairs/intermot-2027-cologne/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/intermot-2027-col
  ogne/
+END:VEVENT
+BEGIN:VEVENT
+UID:inhorgenta-munich-2027-munich@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+SUMMARY:INHORGENTA MUNICH 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/inhorgenta-munich-2027-munich/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/inhorgenta-munich-20
+ 27-munich/
 END:VEVENT
 BEGIN:VEVENT
 UID:didacta-2027-hanover@goexpoatlas.com
@@ -425,6 +447,17 @@ LOCATION:Koelnmesse\, Cologne\, Germany
 URL:https://goexpoatlas.com/fairs/interzum-2027-cologne/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interz
  um-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
+UID:imex-frankfurt-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:IMEX Frankfurt 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/imex-frankfurt-2027-frankfurt/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/imex-frankf
+ urt-2027-frankfurt/
 END:VEVENT
 BEGIN:VEVENT
 UID:intersolar-europe-2027-munich@goexpoatlas.com

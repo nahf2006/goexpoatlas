@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sustainable-solutions-amsterdam-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Sustainable Solutions Amsterdam 2027
+LOCATION:EXPO Greater Amsterdam (Expohal Haarlemmermeer)\, Vijfhuizen\, Am
+ sterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/sustainable-solutions-amsterdam-2027-ams
+ terdam/
+DESCRIPTION:The Dutch solar trade show formerly called Solar Solutions\, e
+ xpanding from 2027 to cover EV charging\, smart storage and green HVAC. I
+ t is held at EXPO Greater Amsterdam in Vijfhuizen near Amsterdam. — htt
+ ps://goexpoatlas.com/fairs/sustainable-solutions-amsterdam-2027-amsterdam
+ /
+END:VEVENT
+END:VCALENDAR

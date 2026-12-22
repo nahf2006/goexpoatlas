@@ -70,7 +70,7 @@ DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270123
 SUMMARY:Pitti Filati January 2027
-LOCATION:Florence\, Italy
+LOCATION:Fortezza da Basso\, Florence\, Italy
 URL:https://goexpoatlas.com/fairs/pitti-filati-january-2027-florence/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-filati-january
  -2027-florence/
@@ -277,6 +277,17 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/cosmofarma
  -2027-bologna/
 END:VEVENT
 BEGIN:VEVENT
+UID:macfrut-2027-rimini@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Macfrut 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/macfrut-2027-rimini/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/macfrut-2027
+ -rimini/
+END:VEVENT
+BEGIN:VEVENT
 UID:lamiera-2027-milan@goexpoatlas.com
 DTSTAMP:20270511T000000Z
 DTSTART;VALUE=DATE:20270511
@@ -451,5 +462,16 @@ LOCATION:Fiera Milano Rho\, Milan\, Italy
 URL:https://goexpoatlas.com/fairs/made-expo-2027-milan/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
  ade-expo-2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:sicurezza-2027-milan@goexpoatlas.com
+DTSTAMP:20271117T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:SICUREZZA 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/sicurezza-2027-milan/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/sicurezza
+ -2027-milan/
 END:VEVENT
 END:VCALENDAR

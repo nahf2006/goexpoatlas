@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:imex-frankfurt-2027-frankfurt@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:IMEX Frankfurt 2027
+LOCATION:Messe Frankfurt\, Frankfurt\, Germany
+URL:https://goexpoatlas.com/fairs/imex-frankfurt-2027-frankfurt/
+DESCRIPTION:The leading global trade show for meetings\, incentives\, conf
+ erences and events at Messe Frankfurt\, connecting hosted buyers with tho
+ usands of destinations and suppliers\, preceded by a specialist education
+  day. — https://goexpoatlas.com/fairs/imex-frankfurt-2027-frankfurt/
+END:VEVENT
+END:VCALENDAR

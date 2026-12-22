@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paris-photo-2027-paris@goexpoatlas.com
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:Paris Photo 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/paris-photo-2027-paris/
+DESCRIPTION:The largest international art fair dedicated to the photograph
+ ic medium\, held each November at the Grand Palais in Paris with gallerie
+ s and photobook publishers. — https://goexpoatlas.com/fairs/paris-photo
+ -2027-paris/
+END:VEVENT
+END:VCALENDAR

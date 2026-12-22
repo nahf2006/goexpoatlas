@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-motor-show-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20271112T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:International Motor Show Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/international-motor-show-luxembourg-2027
+ -luxembourg/
+DESCRIPTION:Luxembourg's biennial international motor show at Luxexpo The 
+ Box\, featuring car and motorcycle brands and the national automobile clu
+ b. — https://goexpoatlas.com/fairs/international-motor-show-luxembourg-
+ 2027-luxembourg/
+END:VEVENT
+END:VCALENDAR

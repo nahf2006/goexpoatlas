@@ -41,4 +41,26 @@ URL:https://goexpoatlas.com/fairs/logistics-and-automation-zurich-2027-zur
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/logistics-a
  nd-automation-zurich-2027-zurich/
 END:VEVENT
+BEGIN:VEVENT
+UID:innoteq-2027-bern@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:INNOTEQ 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/innoteq-2027-bern/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/innoteq-202
+ 7-bern/
+END:VEVENT
+BEGIN:VEVENT
+UID:sindex-2027-bern@goexpoatlas.com
+DTSTAMP:20270831T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270903
+SUMMARY:SINDEX 2027
+LOCATION:BERNEXPO\, Bern\, Switzerland
+URL:https://goexpoatlas.com/fairs/sindex-2027-bern/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sindex-2027
+ -bern/
+END:VEVENT
 END:VCALENDAR

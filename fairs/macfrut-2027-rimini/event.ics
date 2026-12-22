@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:macfrut-2027-rimini@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Macfrut 2027
+LOCATION:Rimini Expo Centre\, Rimini\, Italy
+URL:https://goexpoatlas.com/fairs/macfrut-2027-rimini/
+DESCRIPTION:International trade fair for the whole fresh-produce chain\, f
+ rom seeds and growing technology to packaging and logistics\, organised b
+ y Cesena Fiera in Rimini. — https://goexpoatlas.com/fairs/macfrut-2027-
+ rimini/
+END:VEVENT
+END:VCALENDAR

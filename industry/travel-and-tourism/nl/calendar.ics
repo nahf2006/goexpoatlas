@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Netherlands — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-getaway-by-vakantiebeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:The GetAway by Vakantiebeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/the-getaway-by-vakantiebeurs-2027-utrech
+ t/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/the-getaway
+ -by-vakantiebeurs-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:horecava-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:Horecava 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/horecava-2027-amsterdam/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horecava-20
+ 27-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:kampeer-and-caravan-jaarbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:Kampeer & Caravan Jaarbeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/kampeer-and-caravan-jaarbeurs-2027-utrec
+ ht/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/kampeer-and
+ -caravan-jaarbeurs-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

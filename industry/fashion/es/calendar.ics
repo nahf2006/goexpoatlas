@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in Spain — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:barcelona-bridal-fashion-week-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270419
+SUMMARY:Barcelona Bridal Fashion Week 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/barcelona-bridal-fashion-week-2027-barce
+ lona/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/barcelona-bridal-fas
+ hion-week-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:momad-february-2027-madrid@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:MOMAD February 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/momad-february-2027-madrid/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/momad-february-2027-
+ madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:bisutex-february-2027-madrid@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:BISUTEX February 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/bisutex-february-2027-madrid/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bisutex-february-202
+ 7-madrid/
+END:VEVENT
+END:VCALENDAR

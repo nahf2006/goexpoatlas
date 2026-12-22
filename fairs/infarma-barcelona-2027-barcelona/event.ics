@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:infarma-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Infarma Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/infarma-barcelona-2027-barcelona/
+DESCRIPTION:Spain's main pharmacy exhibition and congress\, alternating ea
+ ch year between Madrid and Barcelona and bringing together pharmacists\, 
+ drug makers and health-product suppliers. — https://goexpoatlas.com/fai
+ rs/infarma-barcelona-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

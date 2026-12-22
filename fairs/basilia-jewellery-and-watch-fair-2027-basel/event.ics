@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:basilia-jewellery-and-watch-fair-2027-basel@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Basilia Jewellery & Watch Fair 2027
+LOCATION:Messe Basel\, Basel\, Switzerland
+URL:https://goexpoatlas.com/fairs/basilia-jewellery-and-watch-fair-2027-ba
+ sel/
+DESCRIPTION:New trade fair for jewellery and watches in Hall 2 of Messe Ba
+ sel\, co-organised by Informa Markets and MCH Group\, expecting 400+ exhi
+ bitors at its first edition. — https://goexpoatlas.com/fairs/basilia-je
+ wellery-and-watch-fair-2027-basel/
+END:VEVENT
+END:VCALENDAR

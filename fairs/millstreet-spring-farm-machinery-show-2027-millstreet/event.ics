@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:millstreet-spring-farm-machinery-show-2027-millstreet@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270115
+SUMMARY:Millstreet Spring Farm Machinery Show 2027
+LOCATION:Green Glens Arena\, Millstreet\, Millstreet\, Ireland
+URL:https://goexpoatlas.com/fairs/millstreet-spring-farm-machinery-show-20
+ 27-millstreet/
+DESCRIPTION:Winter farm machinery show at Green Glens Arena in Co. Cork\, 
+ the first of the AJS spring machinery show series. — https://goexpoatla
+ s.com/fairs/millstreet-spring-farm-machinery-show-2027-millstreet/
+END:VEVENT
+END:VCALENDAR

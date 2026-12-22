@@ -51,4 +51,15 @@ URL:https://goexpoatlas.com/fairs/maintenance-next-2027-rotterdam/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/maintenance
  -next-2027-rotterdam/
 END:VEVENT
+BEGIN:VEVENT
+UID:aqua-nederland-vakbeurs-2027-gorinchem@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Aqua Nederland Vakbeurs 2027
+LOCATION:Evenementenhal Gorinchem\, Gorinchem\, Netherlands
+URL:https://goexpoatlas.com/fairs/aqua-nederland-vakbeurs-2027-gorinchem/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aqua-nederl
+ and-vakbeurs-2027-gorinchem/
+END:VEVENT
 END:VCALENDAR

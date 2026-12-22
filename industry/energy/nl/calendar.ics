@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Netherlands — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:world-hydrogen-summit-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:World Hydrogen Summit 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/world-hydrogen-summit-2027-rotterdam/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-hydrogen-summit
+ -2027-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:offshore-energy-exhibition-and-conference-oeec-2027-amsterdam@goexpoat
+ las.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:Offshore Energy Exhibition & Conference (OEEC) 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/offshore-energy-exhibition-and-conferenc
+ e-oeec-2027-amsterdam/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/offshore-energy-exhib
+ ition-and-conference-oeec-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:sustainable-solutions-amsterdam-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Sustainable Solutions Amsterdam 2027
+LOCATION:EXPO Greater Amsterdam (Expohal Haarlemmermeer)\, Vijfhuizen\, Am
+ sterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/sustainable-solutions-amsterdam-2027-ams
+ terdam/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/sustainable-solutions
+ -amsterdam-2027-amsterdam/
+END:VEVENT
+END:VCALENDAR

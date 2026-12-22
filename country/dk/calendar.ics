@@ -88,6 +88,17 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/windeurope-annual-eve
  nt-2027-copenhagen/
 END:VEVENT
 BEGIN:VEVENT
+UID:formland-autumn-2027-herning@goexpoatlas.com
+DTSTAMP:20270815T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270818
+SUMMARY:Formland Autumn 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/formland-autumn-2027-herning/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formla
+ nd-autumn-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
 UID:hi-tech-and-industry-scandinavia-2027-herning@goexpoatlas.com
 DTSTAMP:20271005T000000Z
 DTSTART;VALUE=DATE:20271005

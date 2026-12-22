@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-basel-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Art Basel Paris 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/art-basel-paris-2027-paris/
+DESCRIPTION:Art Basel autumn fair for modern and contemporary art at the G
+ rand Palais in Paris\, with more than 200 galleries from dozens of countr
+ ies and a public programme across partner institutions in the city. — h
+ ttps://goexpoatlas.com/fairs/art-basel-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR

@@ -63,6 +63,17 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/brafa-art
  -fair-2027-brussels/
 END:VEVENT
 BEGIN:VEVENT
+UID:vakantie-expo-antwerpen-2027-antwerp@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Vakantie Expo Antwerpen 2027
+LOCATION:Antwerp Expo\, Antwerp\, Belgium
+URL:https://goexpoatlas.com/fairs/vakantie-expo-antwerpen-2027-antwerp/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/vakantie-ex
+ po-antwerpen-2027-antwerp/
+END:VEVENT
+BEGIN:VEVENT
 UID:batibouw-2027-brussels@goexpoatlas.com
 DTSTAMP:20270213T000000Z
 DTSTART;VALUE=DATE:20270213
@@ -72,6 +83,18 @@ LOCATION:Brussels Expo (Heysel)\, Brussels\, Belgium
 URL:https://goexpoatlas.com/fairs/batibouw-2027-brussels/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  atibouw-2027-brussels/
+END:VEVENT
+BEGIN:VEVENT
+UID:horecatel-2027-marche-en-famenne@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270318
+SUMMARY:Horecatel 2027
+LOCATION:WEX Wallonie Expo\, Marche-en-Famenne\, Marche-en-Famenne\, Belgi
+ um
+URL:https://goexpoatlas.com/fairs/horecatel-2027-marche-en-famenne/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horecatel-2
+ 027-marche-en-famenne/
 END:VEVENT
 BEGIN:VEVENT
 UID:foire-du-livre-de-bruxelles-2027-brussels@goexpoatlas.com

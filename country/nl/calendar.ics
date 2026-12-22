@@ -120,6 +120,30 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/tefaf-maa
  stricht-2027-maastricht/
 END:VEVENT
 BEGIN:VEVENT
+UID:sustainable-solutions-amsterdam-2027-amsterdam@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Sustainable Solutions Amsterdam 2027
+LOCATION:EXPO Greater Amsterdam (Expohal Haarlemmermeer)\, Vijfhuizen\, Am
+ sterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/sustainable-solutions-amsterdam-2027-ams
+ terdam/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/sustainable-solutions
+ -amsterdam-2027-amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:aqua-nederland-vakbeurs-2027-gorinchem@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Aqua Nederland Vakbeurs 2027
+LOCATION:Evenementenhal Gorinchem\, Gorinchem\, Netherlands
+URL:https://goexpoatlas.com/fairs/aqua-nederland-vakbeurs-2027-gorinchem/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aqua-nederl
+ and-vakbeurs-2027-gorinchem/
+END:VEVENT
+BEGIN:VEVENT
 UID:art-rotterdam-2027-rotterdam@goexpoatlas.com
 DTSTAMP:20270319T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -185,6 +209,18 @@ LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
 URL:https://goexpoatlas.com/fairs/ibc2027-amsterdam/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ibc2027-amst
  erdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:kampeer-and-caravan-jaarbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:Kampeer & Caravan Jaarbeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/kampeer-and-caravan-jaarbeurs-2027-utrec
+ ht/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/kampeer-and
+ -caravan-jaarbeurs-2027-utrecht/
 END:VEVENT
 BEGIN:VEVENT
 UID:europort-2027-rotterdam@goexpoatlas.com

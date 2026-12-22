@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:offa-2027-st-gallen@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270426
+SUMMARY:OFFA 2027
+LOCATION:Olma Messen Areal\, St. Gallen\, Switzerland
+URL:https://goexpoatlas.com/fairs/offa-2027-st-gallen/
+DESCRIPTION:Eastern Switzerland's spring consumer fair at the Olma grounds
+  in St. Gallen\, gathering hundreds of exhibitors in home\, garden\, shop
+ ping and leisure. — https://goexpoatlas.com/fairs/offa-2027-st-gallen/
+END:VEVENT
+END:VCALENDAR

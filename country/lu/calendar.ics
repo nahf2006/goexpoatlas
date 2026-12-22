@@ -44,6 +44,17 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/antiques-
  and-art-fair-luxembourg-2027-luxembourg/
 END:VEVENT
 BEGIN:VEVENT
+UID:luxembourg-art-fair-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Luxembourg Art Fair 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/luxembourg-art-fair-2027-luxembourg/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/luxembour
+ g-art-fair-2027-luxembourg/
+END:VEVENT
+BEGIN:VEVENT
 UID:home-expo-2027-luxembourg@goexpoatlas.com
 DTSTAMP:20271014T000000Z
 DTSTART;VALUE=DATE:20271014
@@ -53,5 +64,17 @@ LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
 URL:https://goexpoatlas.com/fairs/home-expo-2027-luxembourg/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
  ome-expo-2027-luxembourg/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-motor-show-luxembourg-2027-luxembourg@goexpoatlas.com
+DTSTAMP:20271112T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:International Motor Show Luxembourg 2027
+LOCATION:Luxexpo The Box\, Kirchberg\, Luxembourg\, Luxembourg
+URL:https://goexpoatlas.com/fairs/international-motor-show-luxembourg-2027
+ -luxembourg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/international-mot
+ or-show-luxembourg-2027-luxembourg/
 END:VEVENT
 END:VCALENDAR

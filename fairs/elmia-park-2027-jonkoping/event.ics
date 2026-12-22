@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:elmia-park-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Elmia Park 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-park-2027-jonkoping/
+DESCRIPTION:Sweden's largest trade fair for outdoor environments and publi
+ c green spaces\, letting visitors test machines and equipment at Elmia in
+  Jönköping. — https://goexpoatlas.com/fairs/elmia-park-2027-jonkoping
+ /
+END:VEVENT
+END:VCALENDAR

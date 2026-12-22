@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kampeer-and-caravan-jaarbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:Kampeer & Caravan Jaarbeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/kampeer-and-caravan-jaarbeurs-2027-utrec
+ ht/
+DESCRIPTION:The Netherlands' largest camping and caravan fair\, where hund
+ reds of Dutch and international brands show caravans\, motorhomes and cam
+ ping gear over five days at Jaarbeurs Utrecht. — https://goexpoatlas.co
+ m/fairs/kampeer-and-caravan-jaarbeurs-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

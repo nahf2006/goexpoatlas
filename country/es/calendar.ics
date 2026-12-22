@@ -74,6 +74,17 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/momad-february-2027-
  madrid/
 END:VEVENT
 BEGIN:VEVENT
+UID:bisutex-february-2027-madrid@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270207
+SUMMARY:BISUTEX February 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/bisutex-february-2027-madrid/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/bisutex-february-202
+ 7-madrid/
+END:VEVENT
+BEGIN:VEVENT
 UID:barcelona-wine-week-2027-barcelona@goexpoatlas.com
 DTSTAMP:20270208T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -128,6 +139,17 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/arcomadri
  d-2027-madrid/
 END:VEVENT
 BEGIN:VEVENT
+UID:iberpet-2027-madrid@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:IBERPET 2027
+LOCATION:IFEMA Madrid\, Madrid\, Spain
+URL:https://goexpoatlas.com/fairs/iberpet-2027-madrid/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/iberpet-202
+ 7-madrid/
+END:VEVENT
+BEGIN:VEVENT
 UID:rebuild-2027-madrid@goexpoatlas.com
 DTSTAMP:20270316T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -137,6 +159,17 @@ LOCATION:IFEMA Madrid\, Madrid\, Spain
 URL:https://goexpoatlas.com/fairs/rebuild-2027-madrid/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
  ebuild-2027-madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:infarma-barcelona-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Infarma Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/infarma-barcelona-2027-barcelona/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/infarma-ba
+ rcelona-2027-barcelona/
 END:VEVENT
 BEGIN:VEVENT
 UID:advanced-factories-2027-barcelona@goexpoatlas.com
@@ -279,10 +312,21 @@ DTSTAMP:20270609T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270612
 SUMMARY:SIL Barcelona 2027
-LOCATION:Barcelona\, Spain
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
 URL:https://goexpoatlas.com/fairs/sil-barcelona-2027-barcelona/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sil-barcelo
  na-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:feria-habitat-valencia-2027-valencia@goexpoatlas.com
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Feria Hábitat València 2027
+LOCATION:Feria Valencia\, Valencia\, Spain
+URL:https://goexpoatlas.com/fairs/feria-habitat-valencia-2027-valencia/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/feria-
+ habitat-valencia-2027-valencia/
 END:VEVENT
 BEGIN:VEVENT
 UID:fruit-attraction-2027-madrid@goexpoatlas.com

@@ -40,4 +40,29 @@ URL:https://goexpoatlas.com/fairs/sagalexpo-2027-lisbon/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sagalexpo-20
  27-lisbon/
 END:VEVENT
+BEGIN:VEVENT
+UID:fna-27-feira-nacional-de-agricultura-2027-santarem@goexpoatlas.com
+DTSTAMP:20270605T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270614
+SUMMARY:FNA 27 Feira Nacional de Agricultura 2027
+LOCATION:CNEMA – Centro Nacional de Exposições\, Santarém\, Santarém
+ \, Portugal
+URL:https://goexpoatlas.com/fairs/fna-27-feira-nacional-de-agricultura-202
+ 7-santarem/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fna-27-feira
+ -nacional-de-agricultura-2027-santarem/
+END:VEVENT
+BEGIN:VEVENT
+UID:agroglobal-2027-santarem@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:AgroGlobal 2027
+LOCATION:CNEMA – Centro Nacional de Exposições\, Santarém\, Santarém
+ \, Portugal
+URL:https://goexpoatlas.com/fairs/agroglobal-2027-santarem/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroglobal-2
+ 027-santarem/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inhorgenta-munich-2027-munich@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+SUMMARY:INHORGENTA MUNICH 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/inhorgenta-munich-2027-munich/
+DESCRIPTION:Europe leading platform for jewelry\, watches and gemstones\, 
+ bringing manufacturers\, retailers\, craftsmen and service providers toge
+ ther across six halls at Messe München. — https://goexpoatlas.com/fair
+ s/inhorgenta-munich-2027-munich/
+END:VEVENT
+END:VCALENDAR
