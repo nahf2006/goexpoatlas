@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ifls-eici-international-footwear-and-leather-show-2027-february-bogota
+ @goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:IFLS + EICI – International Footwear & Leather Show 2027 (Februa
+ ry)
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/ifls-eici-international-footwear-and-lea
+ ther-show-2027-february-bogota/
+DESCRIPTION:The Andean region's main footwear and leather trade fair\, pai
+ ring finished footwear and leather goods (IFLS) with the EICI show of lea
+ ther\, inputs and machinery. — https://goexpoatlas.com/fairs/ifls-eici-
+ international-footwear-and-leather-show-2027-february-bogota/
+END:VEVENT
+END:VCALENDAR

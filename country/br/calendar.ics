@@ -27,7 +27,7 @@ DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
 SUMMARY:Show Rural Coopavel 2027
-LOCATION:Cascavel\, Brazil
+LOCATION:Parque Tecnológico Coopavel\, Cascavel\, Cascavel\, Brazil
 URL:https://goexpoatlas.com/fairs/show-rural-coopavel-2027-cascavel/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/show-rural-c
  oopavel-2027-cascavel/
@@ -88,6 +88,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastico-br
  asil-2027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
+UID:macae-energy-2027-macae@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Macaé Energy 2027
+LOCATION:Macaé\, Brazil
+URL:https://goexpoatlas.com/fairs/macae-energy-2027-macae/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/macae-energy-2027-mac
+ ae/
+END:VEVENT
+BEGIN:VEVENT
 UID:tecnoshow-comigo-2027-rio-verde@goexpoatlas.com
 DTSTAMP:20270405T000000Z
 DTSTART;VALUE=DATE:20270405
@@ -120,6 +131,17 @@ URL:https://goexpoatlas.com/fairs/fruit-attraction-sao-paulo-2027-sao-paul
  o/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fruit-attrac
  tion-sao-paulo-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:anuga-select-brazil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Anuga Select Brazil 2027
+LOCATION:São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/anuga-select-brazil-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-select
+ -brazil-2027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
 UID:intermodal-south-america-2027-sao-paulo@goexpoatlas.com
@@ -279,6 +301,28 @@ DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/exposec-2
  027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
+UID:naturaltech-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:Naturaltech 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/naturaltech-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/naturaltech-
+ 2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:spacebr-show-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:SpaceBR Show 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/spacebr-show-2027-sao-paulo/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/spacebr-show
+ -2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
 UID:eletrolar-show-all-connected-2027-sao-paulo@goexpoatlas.com
 DTSTAMP:20270621T000000Z
 DTSTART;VALUE=DATE:20270621
@@ -333,6 +377,18 @@ LOCATION:Expo Center Norte\, São Paulo\, Brazil
 URL:https://goexpoatlas.com/fairs/abf-franchising-expo-2027-sao-paulo/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/abf-franchi
  sing-expo-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:fimma-brasil-2027-bento-goncalves@goexpoatlas.com
+DTSTAMP:20270809T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270813
+SUMMARY:FIMMA Brasil 2027
+LOCATION:Parque de Eventos de Bento Gonçalves (Fundaparque)\, Bento Gonç
+ alves\, Brazil
+URL:https://goexpoatlas.com/fairs/fimma-brasil-2027-bento-goncalves/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fimma-brasi
+ l-2027-bento-goncalves/
 END:VEVENT
 BEGIN:VEVENT
 UID:fenasucro-and-agrocana-2027-sertaozinho@goexpoatlas.com
@@ -454,6 +510,17 @@ LOCATION:São Paulo Expo\, São Paulo\, Brazil
 URL:https://goexpoatlas.com/fairs/futurecom-2027-sao-paulo/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/futurecom-20
  27-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:otc-brasil-2027-rio-de-janeiro@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:OTC Brasil 2027
+LOCATION:Rio de Janeiro\, Brazil
+URL:https://goexpoatlas.com/fairs/otc-brasil-2027-rio-de-janeiro/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/otc-brasil-2027-rio-d
+ e-janeiro/
 END:VEVENT
 BEGIN:VEVENT
 UID:m-and-t-expo-2027-sao-paulo@goexpoatlas.com

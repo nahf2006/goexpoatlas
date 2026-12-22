@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spring-cottage-life-show-2027-mississauga@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Spring Cottage Life Show 2027
+LOCATION:The International Centre\, Mississauga\, Mississauga\, Canada
+URL:https://goexpoatlas.com/fairs/spring-cottage-life-show-2027-mississaug
+ a/
+DESCRIPTION:The 33rd annual spring show for Ontario cottage owners\, with 
+ 500+ exhibitors of building products\, boats\, docks and cottage gear. 
+ — https://goexpoatlas.com/fairs/spring-cottage-life-show-2027-mississau
+ ga/
+END:VEVENT
+END:VCALENDAR

@@ -73,4 +73,16 @@ URL:https://goexpoatlas.com/fairs/febrava-2027-sao-paulo/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/febrava-202
  7-sao-paulo/
 END:VEVENT
+BEGIN:VEVENT
+UID:fimma-brasil-2027-bento-goncalves@goexpoatlas.com
+DTSTAMP:20270809T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270813
+SUMMARY:FIMMA Brasil 2027
+LOCATION:Parque de Eventos de Bento Gonçalves (Fundaparque)\, Bento Gonç
+ alves\, Brazil
+URL:https://goexpoatlas.com/fairs/fimma-brasil-2027-bento-goncalves/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fimma-brasi
+ l-2027-bento-goncalves/
+END:VEVENT
 END:VCALENDAR

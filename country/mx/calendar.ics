@@ -88,6 +88,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
  icon-mexico-2027-guadalajara/
 END:VEVENT
 BEGIN:VEVENT
+UID:ecomondo-mexico-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Ecomondo Mexico 2027
+LOCATION:Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/ecomondo-mexico-2027-guadalajara/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ecomondo-mexico-2027-
+ guadalajara/
+END:VEVENT
+BEGIN:VEVENT
 UID:expo-antad-2027-guadalajara@goexpoatlas.com
 DTSTAMP:20270427T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -204,6 +215,18 @@ LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
 URL:https://goexpoatlas.com/fairs/aquatech-mexico-2027-mexico-city/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aquatech-me
  xico-2027-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:intersolar-mexico-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Intersolar Mexico 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/intersolar-mexico-2027-mexico-city/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/intersolar-mexico-202
+ 7-mexico-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-plasticos-2027-guadalajara@goexpoatlas.com

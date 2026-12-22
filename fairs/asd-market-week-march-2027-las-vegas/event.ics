@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asd-market-week-march-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:ASD Market Week March 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/asd-market-week-march-2027-las-vegas/
+DESCRIPTION:Las Vegas trade market for general consumer merchandise\, conn
+ ecting independent and chain retailers with thousands of vendors in the L
+ VCC North and Central Halls. — https://goexpoatlas.com/fairs/asd-market
+ -week-march-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

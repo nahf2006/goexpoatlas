@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toronto-motorcycle-and-powersport-show-2027-toronto@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Toronto Motorcycle & Powersport Show 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/toronto-motorcycle-and-powersport-show-2
+ 027-toronto/
+DESCRIPTION:Annual consumer show for motorcycles and powersports at Toront
+ o's Enercare Centre\, run by Moto Canada. — https://goexpoatlas.com/fai
+ rs/toronto-motorcycle-and-powersport-show-2027-toronto/
+END:VEVENT
+END:VCALENDAR

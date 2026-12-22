@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ny-now-winter-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270203
+SUMMARY:NY NOW Winter Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/ny-now-winter-show-2027-new-york/
+DESCRIPTION:New York's wholesale market for gift\, home and lifestyle bran
+ ds at the Javits Center\, returning in winter 2027 under new management w
+ ith a three-part floor plan. — https://goexpoatlas.com/fairs/ny-now-win
+ ter-show-2027-new-york/
+END:VEVENT
+END:VCALENDAR

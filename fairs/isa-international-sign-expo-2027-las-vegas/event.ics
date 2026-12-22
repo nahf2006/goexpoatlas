@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isa-international-sign-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:ISA International Sign Expo 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/isa-international-sign-expo-2027-las-veg
+ as/
+DESCRIPTION:North America's largest annual sign and visual communications 
+ trade show\, run by the International Sign Association\, with a pre-confe
+ rence day on March 30. — https://goexpoatlas.com/fairs/isa-internationa
+ l-sign-expo-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

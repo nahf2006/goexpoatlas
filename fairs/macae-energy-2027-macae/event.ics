@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:macae-energy-2027-macae@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Macaé Energy 2027
+LOCATION:Macaé\, Brazil
+URL:https://goexpoatlas.com/fairs/macae-energy-2027-macae/
+DESCRIPTION:Energy\, oil and gas exhibition and conference in Macaé\, Bra
+ zil's offshore oil capital\, bringing together suppliers and operators. 
+ — https://goexpoatlas.com/fairs/macae-energy-2027-macae/
+END:VEVENT
+END:VCALENDAR

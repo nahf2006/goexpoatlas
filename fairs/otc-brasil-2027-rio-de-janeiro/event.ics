@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:otc-brasil-2027-rio-de-janeiro@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:OTC Brasil 2027
+LOCATION:Rio de Janeiro\, Brazil
+URL:https://goexpoatlas.com/fairs/otc-brasil-2027-rio-de-janeiro/
+DESCRIPTION:Offshore oil and gas technology conference and exhibition in R
+ io de Janeiro\, organized by IBP with the Offshore Technology Conference.
+  — https://goexpoatlas.com/fairs/otc-brasil-2027-rio-de-janeiro/
+END:VEVENT
+END:VCALENDAR

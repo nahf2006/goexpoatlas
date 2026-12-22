@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-pork-expo-2027-des-moines@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:World Pork Expo 2027
+LOCATION:Iowa State Fairgrounds\, Des Moines\, Des Moines\, United States
+URL:https://goexpoatlas.com/fairs/world-pork-expo-2027-des-moines/
+DESCRIPTION:The world's largest pork-industry trade show\, presented since
+  1988 by the National Pork Producers Council at the Iowa State Fairground
+ s. — https://goexpoatlas.com/fairs/world-pork-expo-2027-des-moines/
+END:VEVENT
+END:VCALENDAR

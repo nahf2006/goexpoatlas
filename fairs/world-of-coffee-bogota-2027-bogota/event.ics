@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-of-coffee-bogota-2027-bogota@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271003
+SUMMARY:World of Coffee Bogotá 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/world-of-coffee-bogota-2027-bogota/
+DESCRIPTION:The Specialty Coffee Association's World of Coffee expo comes 
+ to Bogotá with Colombia's coffee growers' federation (FNC)\, also hostin
+ g the World Brewers Cup. — https://goexpoatlas.com/fairs/world-of-coffe
+ e-bogota-2027-bogota/
+END:VEVENT
+END:VCALENDAR

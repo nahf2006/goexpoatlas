@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intersolar-mexico-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Intersolar Mexico 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/intersolar-mexico-2027-mexico-city/
+DESCRIPTION:Mexico's solar exhibition and conference at Centro Banamex\, w
+ ith special exhibits on energy storage\, EV charging and energy managemen
+ t. — https://goexpoatlas.com/fairs/intersolar-mexico-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

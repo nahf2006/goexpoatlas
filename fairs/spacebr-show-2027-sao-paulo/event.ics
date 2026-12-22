@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spacebr-show-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:SpaceBR Show 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/spacebr-show-2027-sao-paulo/
+DESCRIPTION:Latin American space-industry fair bringing together companies
+ \, government\, universities and investors\, with a Brazilian Space Agenc
+ y forum\, held alongside DroneShow Robotics\, MundoGEO Connect and Expo e
+ VTOL. — https://goexpoatlas.com/fairs/spacebr-show-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

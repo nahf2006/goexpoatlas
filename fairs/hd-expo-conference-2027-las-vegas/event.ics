@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hd-expo-conference-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:HD Expo + Conference 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/hd-expo-conference-2027-las-vegas/
+DESCRIPTION:North America's leading hospitality design show and conference
+ \, presenting furniture\, lighting and finishes for hotels and restaurant
+ s\, with the expo floor open May 4–5. — https://goexpoatlas.com/fairs
+ /hd-expo-conference-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

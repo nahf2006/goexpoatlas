@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecomondo-mexico-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Ecomondo Mexico 2027
+LOCATION:Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/ecomondo-mexico-2027-guadalajara/
+DESCRIPTION:Mexican edition of Italy's Ecomondo green-technology and circu
+ lar-economy fair\, held in Guadalajara alongside RE+ Mexico. — https://
+ goexpoatlas.com/fairs/ecomondo-mexico-2027-guadalajara/
+END:VEVENT
+END:VCALENDAR

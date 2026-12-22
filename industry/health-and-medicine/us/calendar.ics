@@ -91,4 +91,15 @@ URL:https://goexpoatlas.com/fairs/whx-miami-2027-world-health-expo-formerl
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-miami-
  2027-world-health-expo-formerly-fime-miami/
 END:VEVENT
+BEGIN:VEVENT
+UID:vision-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Vision Expo 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/vision-expo-2027-las-vegas/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/vision-exp
+ o-2027-las-vegas/
+END:VEVENT
 END:VCALENDAR

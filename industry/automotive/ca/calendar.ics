@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Canada — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:canadian-international-autoshow-2027-toronto@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270222
+SUMMARY:Canadian International AutoShow 2027
+LOCATION:Metro Toronto Convention Centre\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/canadian-international-autoshow-2027-tor
+ onto/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/canadian-internat
+ ional-autoshow-2027-toronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:montreal-international-auto-show-2027-montreal@goexpoatlas.com
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270125
+SUMMARY:Montreal International Auto Show 2027
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://goexpoatlas.com/fairs/montreal-international-auto-show-2027-mo
+ ntreal/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/montreal-internat
+ ional-auto-show-2027-montreal/
+END:VEVENT
+BEGIN:VEVENT
+UID:toronto-motorcycle-and-powersport-show-2027-toronto@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Toronto Motorcycle & Powersport Show 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/toronto-motorcycle-and-powersport-show-2
+ 027-toronto/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/toronto-motorcycl
+ e-and-powersport-show-2027-toronto/
+END:VEVENT
+END:VCALENDAR

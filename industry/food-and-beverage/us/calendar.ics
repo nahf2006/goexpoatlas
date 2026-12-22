@@ -147,4 +147,15 @@ URL:https://goexpoatlas.com/fairs/world-of-coffee-new-orleans-2027-new-orl
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
  fee-new-orleans-2027-new-orleans/
 END:VEVENT
+BEGIN:VEVENT
+UID:world-pork-expo-2027-des-moines@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:World Pork Expo 2027
+LOCATION:Iowa State Fairgrounds\, Des Moines\, Des Moines\, United States
+URL:https://goexpoatlas.com/fairs/world-pork-expo-2027-des-moines/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-pork-e
+ xpo-2027-des-moines/
+END:VEVENT
 END:VCALENDAR

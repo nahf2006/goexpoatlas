@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Colombia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agroexpo-bogota-2027-bogota@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270726
+SUMMARY:Agroexpo Bogotá 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/agroexpo-bogota-2027-bogota/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroexpo-bog
+ ota-2027-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:proflora-2027-bogota@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270925
+SUMMARY:Proflora 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/proflora-2027-bogota/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/proflora-202
+ 7-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-coffee-bogota-2027-bogota@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271003
+SUMMARY:World of Coffee Bogotá 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/world-of-coffee-bogota-2027-bogota/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
+ fee-bogota-2027-bogota/
+END:VEVENT
+END:VCALENDAR

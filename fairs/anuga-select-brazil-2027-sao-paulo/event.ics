@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anuga-select-brazil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Anuga Select Brazil 2027
+LOCATION:São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/anuga-select-brazil-2027-sao-paulo/
+DESCRIPTION:Koelnmesse's food\, beverage and food-service trade fair in S
+ ão Paulo\, the Brazilian edition of the Anuga brand (formerly ANUFOOD Br
+ azil). — https://goexpoatlas.com/fairs/anuga-select-brazil-2027-sao-pau
+ lo/
+END:VEVENT
+END:VCALENDAR

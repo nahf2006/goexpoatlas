@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Mexico — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eece-expo-energy-efficiency-and-circular-economy-2027-monterrey@goexpo
+ atlas.com
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:EECE Expo – Energy Efficiency & Circular Economy 2027
+LOCATION:Cintermex\, Monterrey\, Monterrey\, Mexico
+URL:https://goexpoatlas.com/fairs/eece-expo-energy-efficiency-and-circular
+ -economy-2027-monterrey/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/eece-expo-energy-effi
+ ciency-and-circular-economy-2027-monterrey/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-electrica-internacional-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Expo Eléctrica Internacional 2027
+LOCATION:Expo Santa Fe México\, Mexico City\, Mexico
+URL:https://goexpoatlas.com/fairs/expo-electrica-internacional-2027-mexico
+ -city/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/expo-electrica-intern
+ acional-2027-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:intersolar-mexico-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Intersolar Mexico 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/intersolar-mexico-2027-mexico-city/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/intersolar-mexico-202
+ 7-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecomondo-mexico-2027-guadalajara@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Ecomondo Mexico 2027
+LOCATION:Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/ecomondo-mexico-2027-guadalajara/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ecomondo-mexico-2027-
+ guadalajara/
+END:VEVENT
+END:VCALENDAR

@@ -86,4 +86,17 @@ URL:https://goexpoatlas.com/fairs/ofc-2027-optical-fiber-communication-con
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ofc-2027-opt
  ical-fiber-communication-conference-and-exhibition-los-angeles/
 END:VEVENT
+BEGIN:VEVENT
+UID:satellite-2027-satshow-week-washington-d-c@goexpoatlas.com
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:SATELLITE 2027 (SATShow Week)
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unit
+ ed States
+URL:https://goexpoatlas.com/fairs/satellite-2027-satshow-week-washington-d
+ -c/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/satellite-20
+ 27-satshow-week-washington-d-c/
+END:VEVENT
 END:VCALENDAR

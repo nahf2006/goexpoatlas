@@ -21,6 +21,21 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/colombiatex-de-las-a
  mericas-2027-medellin/
 END:VEVENT
 BEGIN:VEVENT
+UID:ifls-eici-international-footwear-and-leather-show-2027-february-bogota
+ @goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:IFLS + EICI – International Footwear & Leather Show 2027 (Februa
+ ry)
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/ifls-eici-international-footwear-and-lea
+ ther-show-2027-february-bogota/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/ifls-eici-internatio
+ nal-footwear-and-leather-show-2027-february-bogota/
+END:VEVENT
+BEGIN:VEVENT
 UID:vitrina-turistica-anato-2027-bogota@goexpoatlas.com
 DTSTAMP:20270224T000000Z
 DTSTART;VALUE=DATE:20270224
@@ -60,6 +75,18 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
  xpoconstruccion-y-expodiseno-2027-bogota/
 END:VEVENT
 BEGIN:VEVENT
+UID:expopartes-2027-bogota@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:Expopartes 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/expopartes-2027-bogota/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expopartes-2027-b
+ ogota/
+END:VEVENT
+BEGIN:VEVENT
 UID:agroexpo-bogota-2027-bogota@goexpoatlas.com
 DTSTAMP:20270714T000000Z
 DTSTART;VALUE=DATE:20270714
@@ -94,6 +121,18 @@ LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
 URL:https://goexpoatlas.com/fairs/proflora-2027-bogota/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/proflora-202
  7-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-coffee-bogota-2027-bogota@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271003
+SUMMARY:World of Coffee Bogotá 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/world-of-coffee-bogota-2027-bogota/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
+ fee-bogota-2027-bogota/
 END:VEVENT
 BEGIN:VEVENT
 UID:andina-pack-2027-bogota@goexpoatlas.com

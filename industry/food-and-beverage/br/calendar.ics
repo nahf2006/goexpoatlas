@@ -68,7 +68,7 @@ DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
 SUMMARY:Show Rural Coopavel 2027
-LOCATION:Cascavel\, Brazil
+LOCATION:Parque Tecnológico Coopavel\, Cascavel\, Cascavel\, Brazil
 URL:https://goexpoatlas.com/fairs/show-rural-coopavel-2027-cascavel/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/show-rural-c
  oopavel-2027-cascavel/
@@ -129,5 +129,27 @@ LOCATION:São Paulo Expo\, São Paulo\, Brazil
 URL:https://goexpoatlas.com/fairs/tecnocarne-2027-sao-paulo/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tecnocarne-2
  027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:naturaltech-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:Naturaltech 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/naturaltech-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/naturaltech-
+ 2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:anuga-select-brazil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Anuga Select Brazil 2027
+LOCATION:São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/anuga-select-brazil-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-select
+ -brazil-2027-sao-paulo/
 END:VEVENT
 END:VCALENDAR

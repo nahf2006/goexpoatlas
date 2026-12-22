@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vision-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Vision Expo 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/vision-expo-2027-las-vegas/
+DESCRIPTION:North America's single annual eyecare and eyewear trade event\
+ , held at Venetian Expo in Las Vegas after the East and West editions wer
+ e merged. — https://goexpoatlas.com/fairs/vision-expo-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

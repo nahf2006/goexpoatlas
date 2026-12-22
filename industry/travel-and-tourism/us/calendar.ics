@@ -42,4 +42,15 @@ URL:https://goexpoatlas.com/fairs/g2e-2027-global-gaming-expo-las-vegas/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/g2e-2027-gl
  obal-gaming-expo-las-vegas/
 END:VEVENT
+BEGIN:VEVENT
+UID:hd-expo-conference-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:HD Expo + Conference 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/hd-expo-conference-2027-las-vegas/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hd-expo-con
+ ference-2027-las-vegas/
+END:VEVENT
 END:VCALENDAR

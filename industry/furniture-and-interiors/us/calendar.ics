@@ -55,4 +55,15 @@ URL:https://goexpoatlas.com/fairs/the-inspired-home-show-2027-chicago/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/the-in
  spired-home-show-2027-chicago/
 END:VEVENT
+BEGIN:VEVENT
+UID:ny-now-winter-show-2027-new-york@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270203
+SUMMARY:NY NOW Winter Show 2027
+LOCATION:Jacob K. Javits Convention Center\, New York\, United States
+URL:https://goexpoatlas.com/fairs/ny-now-winter-show-2027-new-york/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ny-now
+ -winter-show-2027-new-york/
+END:VEVENT
 END:VCALENDAR

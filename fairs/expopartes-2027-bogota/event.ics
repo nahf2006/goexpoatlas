@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expopartes-2027-bogota@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:Expopartes 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/expopartes-2027-bogota/
+DESCRIPTION:Asopartes' trade show for the automotive aftermarket\, coverin
+ g parts for cars\, motorcycles\, heavy cargo and electric mobility\, for 
+ manufacturers\, distributors and importers. — https://goexpoatlas.com/f
+ airs/expopartes-2027-bogota/
+END:VEVENT
+END:VCALENDAR

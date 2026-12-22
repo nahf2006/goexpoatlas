@@ -87,4 +87,16 @@ URL:https://goexpoatlas.com/fairs/aapex-2027-las-vegas/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/aapex-2027-las-ve
  gas/
 END:VEVENT
+BEGIN:VEVENT
+UID:act-expo-2027-advanced-clean-transportation-las-vegas@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:ACT Expo 2027 (Advanced Clean Transportation)
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/act-expo-2027-advanced-clean-transportat
+ ion-las-vegas/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/act-expo-2027-adv
+ anced-clean-transportation-las-vegas/
+END:VEVENT
 END:VCALENDAR

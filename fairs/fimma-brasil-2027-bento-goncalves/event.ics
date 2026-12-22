@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fimma-brasil-2027-bento-goncalves@goexpoatlas.com
+DTSTAMP:20270809T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270813
+SUMMARY:FIMMA Brasil 2027
+LOCATION:Parque de Eventos de Bento Gonçalves (Fundaparque)\, Bento Gonç
+ alves\, Brazil
+URL:https://goexpoatlas.com/fairs/fimma-brasil-2027-bento-goncalves/
+DESCRIPTION:International fair of machinery\, raw materials and accessorie
+ s for the furniture industry in Bento Gonçalves\, southern Brazil's furn
+ iture hub. — https://goexpoatlas.com/fairs/fimma-brasil-2027-bento-gonc
+ alves/
+END:VEVENT
+END:VCALENDAR

@@ -74,4 +74,15 @@ URL:https://goexpoatlas.com/fairs/cpma-convention-and-trade-show-2027-vanc
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/cpma-convent
  ion-and-trade-show-2027-vancouver/
 END:VEVENT
+BEGIN:VEVENT
+UID:canadian-western-agribition-2027-regina@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271128
+SUMMARY:Canadian Western Agribition 2027
+LOCATION:Regina\, Canada
+URL:https://goexpoatlas.com/fairs/canadian-western-agribition-2027-regina/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/canadian-wes
+ tern-agribition-2027-regina/
+END:VEVENT
 END:VCALENDAR

@@ -39,4 +39,26 @@ LOCATION:São Paulo Expo\, São Paulo\, Brazil
 URL:https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/fiee-2027-sao-paulo/
 END:VEVENT
+BEGIN:VEVENT
+UID:macae-energy-2027-macae@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Macaé Energy 2027
+LOCATION:Macaé\, Brazil
+URL:https://goexpoatlas.com/fairs/macae-energy-2027-macae/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/macae-energy-2027-mac
+ ae/
+END:VEVENT
+BEGIN:VEVENT
+UID:otc-brasil-2027-rio-de-janeiro@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:OTC Brasil 2027
+LOCATION:Rio de Janeiro\, Brazil
+URL:https://goexpoatlas.com/fairs/otc-brasil-2027-rio-de-janeiro/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/otc-brasil-2027-rio-d
+ e-janeiro/
+END:VEVENT
 END:VCALENDAR

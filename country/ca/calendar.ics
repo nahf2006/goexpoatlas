@@ -67,6 +67,30 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/canadian-internat
  ional-autoshow-2027-toronto/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-outdoor-adventure-show-toronto-2027-mississauga@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:The Outdoor Adventure Show Toronto 2027
+LOCATION:The International Centre\, Mississauga\, Mississauga\, Canada
+URL:https://goexpoatlas.com/fairs/the-outdoor-adventure-show-toronto-2027-
+ mississauga/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/the-outdoor
+ -adventure-show-toronto-2027-mississauga/
+END:VEVENT
+BEGIN:VEVENT
+UID:toronto-motorcycle-and-powersport-show-2027-toronto@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Toronto Motorcycle & Powersport Show 2027
+LOCATION:Enercare Centre\, Toronto\, Toronto\, Canada
+URL:https://goexpoatlas.com/fairs/toronto-motorcycle-and-powersport-show-2
+ 027-toronto/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/toronto-motorcycl
+ e-and-powersport-show-2027-toronto/
+END:VEVENT
+BEGIN:VEVENT
 UID:national-home-show-2027-toronto@goexpoatlas.com
 DTSTAMP:20270305T000000Z
 DTSTART;VALUE=DATE:20270305
@@ -109,6 +133,18 @@ LOCATION:REAL District\, Regina\, Regina\, Canada
 URL:https://goexpoatlas.com/fairs/canada-s-farm-show-2027-regina/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/canada-s-far
  m-show-2027-regina/
+END:VEVENT
+BEGIN:VEVENT
+UID:spring-cottage-life-show-2027-mississauga@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Spring Cottage Life Show 2027
+LOCATION:The International Centre\, Mississauga\, Mississauga\, Canada
+URL:https://goexpoatlas.com/fairs/spring-cottage-life-show-2027-mississaug
+ a/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/spring
+ -cottage-life-show-2027-mississauga/
 END:VEVENT
 BEGIN:VEVENT
 UID:cpma-convention-and-trade-show-2027-vancouver@goexpoatlas.com
@@ -202,5 +238,16 @@ URL:https://goexpoatlas.com/fairs/wms-2027-woodworking-machinery-and-suppl
  y-conference-and-expo-toronto/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wms-2027-wo
  odworking-machinery-and-supply-conference-and-expo-toronto/
+END:VEVENT
+BEGIN:VEVENT
+UID:canadian-western-agribition-2027-regina@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271128
+SUMMARY:Canadian Western Agribition 2027
+LOCATION:Regina\, Canada
+URL:https://goexpoatlas.com/fairs/canadian-western-agribition-2027-regina/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/canadian-wes
+ tern-agribition-2027-regina/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-outdoor-adventure-show-toronto-2027-mississauga@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:The Outdoor Adventure Show Toronto 2027
+LOCATION:The International Centre\, Mississauga\, Mississauga\, Canada
+URL:https://goexpoatlas.com/fairs/the-outdoor-adventure-show-toronto-2027-
+ mississauga/
+DESCRIPTION:Annual consumer show for outdoor recreation and adventure trav
+ el at The International Centre\, Mississauga\, with gear\, paddling and t
+ rip exhibitors. — https://goexpoatlas.com/fairs/the-outdoor-adventure-s
+ how-toronto-2027-mississauga/
+END:VEVENT
+END:VCALENDAR
