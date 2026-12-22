@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:waste-expo-australia-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Waste Expo Australia 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/waste-expo-australia-2027-melbourne/
+DESCRIPTION:Trade show for the waste management\, recycling and resource-r
+ ecovery sector at MCEC Melbourne. — https://goexpoatlas.com/fairs/waste
+ -expo-australia-2027-melbourne/
+END:VEVENT
+END:VCALENDAR

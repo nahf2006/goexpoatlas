@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toy-and-hobby-china-2027-shenzhen-international-toy-and-hobby-fair-she
+ nzhen@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Toy & Hobby China 2027 – Shenzhen International Toy & Hobby Fair
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/toy-and-hobby-china-2027-shenzhen-intern
+ ational-toy-and-hobby-fair-shenzhen/
+DESCRIPTION:The 39th Shenzhen International Toy & Hobby Fair\, co-located 
+ with Baby & Stroller China and Licensing China\; trade-only except for pu
+ blic access from noon on the final day. — https://goexpoatlas.com/fairs
+ /toy-and-hobby-china-2027-shenzhen-international-toy-and-hobby-fair-shenz
+ hen/
+END:VEVENT
+END:VCALENDAR

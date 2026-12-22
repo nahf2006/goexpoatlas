@@ -78,4 +78,17 @@ URL:https://goexpoatlas.com/fairs/infocomm-china-2027-beijing/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/infocomm-chi
  na-2027-beijing/
 END:VEVENT
+BEGIN:VEVENT
+UID:chinajoy-2027-china-digital-entertainment-expo-shanghai@goexpoatlas.co
+ m
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270803
+SUMMARY:ChinaJoy 2027 – China Digital Entertainment Expo
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/chinajoy-2027-china-digital-entertainmen
+ t-expo-shanghai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/chinajoy-202
+ 7-china-digital-entertainment-expo-shanghai/
+END:VEVENT
 END:VCALENDAR

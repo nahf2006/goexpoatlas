@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nsw-caravan-camping-holiday-supershow-2027-sydney@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+SUMMARY:NSW Caravan Camping Holiday Supershow 2027
+LOCATION:Rosehill Gardens Racecourse\, Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/nsw-caravan-camping-holiday-supershow-20
+ 27-sydney/
+DESCRIPTION:Six-day annual caravan\, camping and holiday show at Rosehill 
+ Racecourse in western Sydney. — https://goexpoatlas.com/fairs/nsw-carav
+ an-camping-holiday-supershow-2027-sydney/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cibe-2027-spring-china-guangzhou-international-beauty-expo-guangzhou@g
+ oexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:CIBE 2027 Spring – China (Guangzhou) International Beauty Expo
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/cibe-2027-spring-china-guangzhou-interna
+ tional-beauty-expo-guangzhou/
+DESCRIPTION:Spring edition of the China (Guangzhou) International Beauty E
+ xpo\, one of China's largest beauty and cosmetics trade fairs\, at the Ca
+ nton Fair Complex. — https://goexpoatlas.com/fairs/cibe-2027-spring-chi
+ na-guangzhou-international-beauty-expo-guangzhou/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Health & Medicine exhibitions in Japan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:interphex-week-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:INTERPHEX Week Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/interphex-week-tokyo-2027-tokyo/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/interphex-
+ week-tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-japan-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:MEDICAL JAPAN TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/medical-japan-tokyo-2027-tokyo/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medical-ja
+ pan-tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:biojapan-2027-yokohama@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:BioJapan 2027
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/biojapan-2027-yokohama/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/biojapan-2
+ 027-yokohama/
+END:VEVENT
+END:VCALENDAR

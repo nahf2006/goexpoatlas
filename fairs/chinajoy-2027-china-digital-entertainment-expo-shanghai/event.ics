@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chinajoy-2027-china-digital-entertainment-expo-shanghai@goexpoatlas.co
+ m
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270803
+SUMMARY:ChinaJoy 2027 – China Digital Entertainment Expo
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/chinajoy-2027-china-digital-entertainmen
+ t-expo-shanghai/
+DESCRIPTION:China's biggest digital entertainment and games expo\; the B2B
+  business hall runs 28–30 July and the consumer B2C halls 30 July–2 A
+ ugust. — https://goexpoatlas.com/fairs/chinajoy-2027-china-digital-ente
+ rtainment-expo-shanghai/
+END:VEVENT
+END:VCALENDAR

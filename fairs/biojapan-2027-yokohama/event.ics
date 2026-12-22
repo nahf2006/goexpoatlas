@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:biojapan-2027-yokohama@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:BioJapan 2027
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/biojapan-2027-yokohama/
+DESCRIPTION:Asia-focused biotech partnering event and exhibition at PACIFI
+ CO Yokohama linking pharma\, academia and start-ups. — https://goexpoat
+ las.com/fairs/biojapan-2027-yokohama/
+END:VEVENT
+END:VCALENDAR

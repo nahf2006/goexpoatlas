@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:china-cycle-2027-35th-china-international-bicycle-fair-shanghai@goexpo
+ atlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270509
+SUMMARY:China Cycle 2027 – 35th China International Bicycle Fair
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/china-cycle-2027-35th-china-internationa
+ l-bicycle-fair-shanghai/
+DESCRIPTION:The 35th China International Bicycle Fair in Shanghai\, one of
+  the world's largest trade shows for bicycles\, e-bikes and parts. — ht
+ tps://goexpoatlas.com/fairs/china-cycle-2027-35th-china-international-bic
+ ycle-fair-shanghai/
+END:VEVENT
+END:VCALENDAR

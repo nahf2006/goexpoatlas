@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cp-2027-camera-and-photo-imaging-show-yokohama@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:CP+ 2027 – Camera & Photo Imaging Show
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/cp-2027-camera-and-photo-imaging-show-yo
+ kohama/
+DESCRIPTION:Japan's main camera and imaging show\, organised by CIPA at PA
+ CIFICO Yokohama\; the 2027 edition lists 138 exhibitors plus hundreds of 
+ on-site talks and demos. — https://goexpoatlas.com/fairs/cp-2027-camera
+ -and-photo-imaging-show-yokohama/
+END:VEVENT
+END:VCALENDAR

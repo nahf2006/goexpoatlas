@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Security & Defence exhibitions in Australia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:avalon-australian-international-airshow-2027-avalon@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270301
+SUMMARY:Avalon Australian International Airshow 2027
+LOCATION:Avalon Airport\, Avalon\, Australia
+URL:https://goexpoatlas.com/fairs/avalon-australian-international-airshow-
+ 2027-avalon/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/avalon-au
+ stralian-international-airshow-2027-avalon/
+END:VEVENT
+BEGIN:VEVENT
+UID:indo-pacific-2027-international-maritime-exposition-sydney@goexpoatlas
+ .com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Indo Pacific 2027 International Maritime Exposition
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/indo-pacific-2027-international-maritime
+ -exposition-sydney/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/indo-paci
+ fic-2027-international-maritime-exposition-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:security-exhibition-and-conference-2027-sydney@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Security Exhibition & Conference 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/security-exhibition-and-conference-2027-
+ sydney/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/security-
+ exhibition-and-conference-2027-sydney/
+END:VEVENT
+END:VCALENDAR

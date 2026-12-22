@@ -80,6 +80,19 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/melbourne-in
  ternational-coffee-expo-mice-2027-melbourne/
 END:VEVENT
 BEGIN:VEVENT
+UID:victorian-caravan-camping-and-touring-supershow-2027-melbourne@goexpoa
+ tlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Victorian Caravan\, Camping & Touring Supershow 2027
+LOCATION:Melbourne Showgrounds\, Melbourne\, Australia
+URL:https://goexpoatlas.com/fairs/victorian-caravan-camping-and-touring-su
+ pershow-2027-melbourne/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/victorian-caravan
+ -camping-and-touring-supershow-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
 UID:sydney-home-show-2027-sydney@goexpoatlas.com
 DTSTAMP:20270312T000000Z
 DTSTART;VALUE=DATE:20270312
@@ -152,6 +165,18 @@ LOCATION:Sydney Olympic Park\, Sydney\, Australia
 URL:https://goexpoatlas.com/fairs/sydney-royal-easter-show-2027-sydney/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sydney-royal
  -easter-show-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:nsw-caravan-camping-holiday-supershow-2027-sydney@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+SUMMARY:NSW Caravan Camping Holiday Supershow 2027
+LOCATION:Rosehill Gardens Racecourse\, Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/nsw-caravan-camping-holiday-supershow-20
+ 27-sydney/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/nsw-caravan-campi
+ ng-holiday-supershow-2027-sydney/
 END:VEVENT
 BEGIN:VEVENT
 UID:sydney-build-expo-2027-sydney@goexpoatlas.com
@@ -354,6 +379,29 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/good-food-an
  d-wine-show-perth-2027-perth/
 END:VEVENT
 BEGIN:VEVENT
+UID:security-exhibition-and-conference-2027-sydney@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Security Exhibition & Conference 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/security-exhibition-and-conference-2027-
+ sydney/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/security-
+ exhibition-and-conference-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:integrate-2027-sydney@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Integrate 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/integrate-2027-sydney/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/integrate-20
+ 27-sydney/
+END:VEVENT
+BEGIN:VEVENT
 UID:royal-adelaide-show-2027-adelaide@goexpoatlas.com
 DTSTAMP:20270904T000000Z
 DTSTART;VALUE=DATE:20270904
@@ -433,6 +481,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aimex-asia-
  pacific-s-international-mining-exhibition-2027-adelaide/
 END:VEVENT
 BEGIN:VEVENT
+UID:waste-expo-australia-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Waste Expo Australia 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/waste-expo-australia-2027-melbourne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/waste-expo-
+ australia-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
 UID:imarc-2027-international-mining-and-resources-conference-expo-sydney@g
  oexpoatlas.com
 DTSTAMP:20271012T000000Z
@@ -482,5 +542,16 @@ URL:https://goexpoatlas.com/fairs/indo-pacific-2027-international-maritime
  -exposition-sydney/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/indo-paci
  fic-2027-international-maritime-exposition-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-tech-expo-2027-sydney@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Sydney Tech Expo 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-tech-expo-2027-sydney/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/sydney-tech-
+ expo-2027-sydney/
 END:VEVENT
 END:VCALENDAR

@@ -95,4 +95,16 @@ URL:https://goexpoatlas.com/fairs/semicon-japan-2027-tokyo/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/semicon-japa
  n-2027-tokyo/
 END:VEVENT
+BEGIN:VEVENT
+UID:cp-2027-camera-and-photo-imaging-show-yokohama@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:CP+ 2027 – Camera & Photo Imaging Show
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/cp-2027-camera-and-photo-imaging-show-yo
+ kohama/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cp-2027-came
+ ra-and-photo-imaging-show-yokohama/
+END:VEVENT
 END:VCALENDAR

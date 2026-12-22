@@ -70,4 +70,16 @@ URL:https://goexpoatlas.com/fairs/imarc-2027-international-mining-and-reso
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/imarc-2027-
  international-mining-and-resources-conference-expo-sydney/
 END:VEVENT
+BEGIN:VEVENT
+UID:waste-expo-australia-2027-melbourne@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Waste Expo Australia 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/waste-expo-australia-2027-melbourne/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/waste-expo-
+ australia-2027-melbourne/
+END:VEVENT
 END:VCALENDAR

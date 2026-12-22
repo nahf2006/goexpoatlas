@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cemat-asia-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:CeMAT ASIA 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/cemat-asia-2027-shanghai/
+DESCRIPTION:Asia's intralogistics and supply-chain fair in Shanghai\, show
+ casing forklifts\, warehouse systems and logistics automation. — https:
+ //goexpoatlas.com/fairs/cemat-asia-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

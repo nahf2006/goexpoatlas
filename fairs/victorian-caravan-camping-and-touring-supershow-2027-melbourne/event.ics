@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:victorian-caravan-camping-and-touring-supershow-2027-melbourne@goexpoa
+ tlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Victorian Caravan\, Camping & Touring Supershow 2027
+LOCATION:Melbourne Showgrounds\, Melbourne\, Australia
+URL:https://goexpoatlas.com/fairs/victorian-caravan-camping-and-touring-su
+ pershow-2027-melbourne/
+DESCRIPTION:Victoria's largest caravan and camping show\, run by Caravan I
+ ndustry Victoria at Melbourne Showgrounds. — https://goexpoatlas.com/fa
+ irs/victorian-caravan-camping-and-touring-supershow-2027-melbourne/
+END:VEVENT
+END:VCALENDAR

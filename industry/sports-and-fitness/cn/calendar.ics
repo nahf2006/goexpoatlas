@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sports & Fitness exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:china-shanghai-international-boat-show-2027-cibs2027-shanghai@goexpoat
+ las.com
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+SUMMARY:China (Shanghai) International Boat Show 2027 (CIBS2027)
+LOCATION:Shanghai World Expo Exhibition & Convention Center\, Shanghai\, C
+ hina
+URL:https://goexpoatlas.com/fairs/china-shanghai-international-boat-show-2
+ 027-cibs2027-shanghai/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/china-shang
+ hai-international-boat-show-2027-cibs2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:china-sport-show-2027-44th-china-international-sporting-goods-expo-che
+ ngdu@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:China Sport Show 2027 (44th China International Sporting Goods Exp
+ o)
+LOCATION:Western China International Expo City\, Chengdu\, Chengdu\, China
+URL:https://goexpoatlas.com/fairs/china-sport-show-2027-44th-china-interna
+ tional-sporting-goods-expo-chengdu/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/china-sport
+ -show-2027-44th-china-international-sporting-goods-expo-chengdu/
+END:VEVENT
+BEGIN:VEVENT
+UID:china-cycle-2027-35th-china-international-bicycle-fair-shanghai@goexpo
+ atlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270509
+SUMMARY:China Cycle 2027 – 35th China International Bicycle Fair
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/china-cycle-2027-35th-china-internationa
+ l-bicycle-fair-shanghai/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/china-cycle
+ -2027-35th-china-international-bicycle-fair-shanghai/
+END:VEVENT
+END:VCALENDAR

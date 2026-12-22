@@ -229,4 +229,28 @@ URL:https://goexpoatlas.com/fairs/sino-pack-2027-guangzhou/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sino-pack-2
  027-guangzhou/
 END:VEVENT
+BEGIN:VEVENT
+UID:toy-and-hobby-china-2027-shenzhen-international-toy-and-hobby-fair-she
+ nzhen@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:Toy & Hobby China 2027 – Shenzhen International Toy & Hobby Fair
+LOCATION:Shenzhen World Exhibition & Convention Center\, Shenzhen\, China
+URL:https://goexpoatlas.com/fairs/toy-and-hobby-china-2027-shenzhen-intern
+ ational-toy-and-hobby-fair-shenzhen/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/toy-and-hob
+ by-china-2027-shenzhen-international-toy-and-hobby-fair-shenzhen/
+END:VEVENT
+BEGIN:VEVENT
+UID:cemat-asia-2027-shanghai@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:CeMAT ASIA 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/cemat-asia-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cemat-asia-
+ 2027-shanghai/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:content-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:CONTENT TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/content-tokyo-2027-tokyo/
+DESCRIPTION:Japan's largest content-business show\, run by RX Japan at Tok
+ yo Big Sight\, covering character licensing\, video production and creati
+ ve tech. — https://goexpoatlas.com/fairs/content-tokyo-2027-tokyo/
+END:VEVENT
+END:VCALENDAR

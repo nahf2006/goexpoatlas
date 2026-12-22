@@ -98,6 +98,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/the-41st-gou
  rmet-show-spring-2027-tokyo/
 END:VEVENT
 BEGIN:VEVENT
+UID:cp-2027-camera-and-photo-imaging-show-yokohama@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:CP+ 2027 – Camera & Photo Imaging Show
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/cp-2027-camera-and-photo-imaging-show-yo
+ kohama/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cp-2027-came
+ ra-and-photo-imaging-show-yokohama/
+END:VEVENT
+BEGIN:VEVENT
 UID:japan-shop-2027-tokyo@goexpoatlas.com
 DTSTAMP:20270302T000000Z
 DTSTART;VALUE=DATE:20270302
@@ -280,6 +292,18 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/japan-it-wee
  k-spring-2027-tokyo/
 END:VEVENT
 BEGIN:VEVENT
+UID:faw-tokyo-april-2027-fashion-world-tokyo-tokyo@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:FaW TOKYO April 2027 – Fashion World Tokyo
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/faw-tokyo-april-2027-fashion-world-tokyo
+ -tokyo/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/faw-tokyo-april-2027
+ -fashion-world-tokyo-tokyo/
+END:VEVENT
+BEGIN:VEVENT
 UID:factory-innovation-week-osaka-2027-osaka@goexpoatlas.com
 DTSTAMP:20270512T000000Z
 DTSTART;VALUE=DATE:20270512
@@ -358,6 +382,17 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interi
  or-lifestyle-tokyo-2027-tokyo/
 END:VEVENT
 BEGIN:VEVENT
+UID:content-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:CONTENT TOKYO 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/content-tokyo-2027-tokyo/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/content-t
+ okyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
 UID:interphex-week-tokyo-2027-tokyo@goexpoatlas.com
 DTSTAMP:20270630T000000Z
 DTSTART;VALUE=DATE:20270630
@@ -401,6 +436,17 @@ LOCATION:Makuhari Messe\, Chiba\, Japan
 URL:https://goexpoatlas.com/fairs/tokyo-game-show-2027-chiba/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tokyo-game-s
  how-2027-chiba/
+END:VEVENT
+BEGIN:VEVENT
+UID:biojapan-2027-yokohama@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:BioJapan 2027
+LOCATION:Pacifico Yokohama\, Yokohama\, Japan
+URL:https://goexpoatlas.com/fairs/biojapan-2027-yokohama/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/biojapan-2
+ 027-yokohama/
 END:VEVENT
 BEGIN:VEVENT
 UID:ceatec-2027-chiba@goexpoatlas.com

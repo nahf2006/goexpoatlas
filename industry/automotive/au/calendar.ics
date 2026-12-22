@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Australia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brisbane-truck-show-2027-brisbane@goexpoatlas.com
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:Brisbane Truck Show 2027
+LOCATION:Brisbane Convention & Exhibition Centre\, Brisbane\, Australia
+URL:https://goexpoatlas.com/fairs/brisbane-truck-show-2027-brisbane/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/brisbane-truck-sh
+ ow-2027-brisbane/
+END:VEVENT
+BEGIN:VEVENT
+UID:victorian-caravan-camping-and-touring-supershow-2027-melbourne@goexpoa
+ tlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Victorian Caravan\, Camping & Touring Supershow 2027
+LOCATION:Melbourne Showgrounds\, Melbourne\, Australia
+URL:https://goexpoatlas.com/fairs/victorian-caravan-camping-and-touring-su
+ pershow-2027-melbourne/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/victorian-caravan
+ -camping-and-touring-supershow-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:nsw-caravan-camping-holiday-supershow-2027-sydney@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+SUMMARY:NSW Caravan Camping Holiday Supershow 2027
+LOCATION:Rosehill Gardens Racecourse\, Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/nsw-caravan-camping-holiday-supershow-20
+ 27-sydney/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/nsw-caravan-campi
+ ng-holiday-supershow-2027-sydney/
+END:VEVENT
+END:VCALENDAR

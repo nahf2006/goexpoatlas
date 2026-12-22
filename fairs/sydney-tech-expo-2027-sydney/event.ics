@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sydney-tech-expo-2027-sydney@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Sydney Tech Expo 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-tech-expo-2027-sydney/
+DESCRIPTION:Free B2B tech exhibition combining the Enterprise Tech\, Cloud
+  & AI Expo and the Australian Data Centre Expo during Sydney Tech Week. 
+ — https://goexpoatlas.com/fairs/sydney-tech-expo-2027-sydney/
+END:VEVENT
+END:VCALENDAR

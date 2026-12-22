@@ -120,6 +120,17 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/seoul-mobility-sh
  ow-2027-goyang/
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-expo-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:AI EXPO KOREA 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/ai-expo-korea-2027-seoul/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/ai-expo-kore
+ a-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
 UID:korea-pack-2027-goyang@goexpoatlas.com
 DTSTAMP:20270420T000000Z
 DTSTART;VALUE=DATE:20270420

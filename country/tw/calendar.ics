@@ -77,6 +77,17 @@ DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/taipei-cycl
  e-2027-taipei/
 END:VEVENT
 BEGIN:VEVENT
+UID:taispo-2027-taipei@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:TaiSPO 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taispo-2027-taipei/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/taispo-2027
+ -taipei/
+END:VEVENT
+BEGIN:VEVENT
 UID:taipei-ampa-and-e-mobility-taiwan-2027-taipei@goexpoatlas.com
 DTSTAMP:20270413T000000Z
 DTSTART;VALUE=DATE:20270413

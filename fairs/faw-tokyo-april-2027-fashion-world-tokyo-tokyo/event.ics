@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:faw-tokyo-april-2027-fashion-world-tokyo-tokyo@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:FaW TOKYO April 2027 – Fashion World Tokyo
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/faw-tokyo-april-2027-fashion-world-tokyo
+ -tokyo/
+DESCRIPTION:Tokyo's spring fashion trade show at Tokyo Big Sight\, groupin
+ g ten specialised expos from brands and designers to textiles\, OEM facto
+ ries and fashion tech. — https://goexpoatlas.com/fairs/faw-tokyo-april-
+ 2027-fashion-world-tokyo-tokyo/
+END:VEVENT
+END:VCALENDAR

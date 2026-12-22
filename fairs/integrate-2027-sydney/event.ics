@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:integrate-2027-sydney@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Integrate 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/integrate-2027-sydney/
+DESCRIPTION:Australia and New Zealand's largest pro-AV and systems-integra
+ tion trade show\, held annually in Sydney. — https://goexpoatlas.com/fa
+ irs/integrate-2027-sydney/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Perfume & Beauty exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cbe-china-beauty-expo-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:CBE China Beauty Expo 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/cbe-china-beauty-expo-2027-shanghai/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cbe-china-b
+ eauty-expo-2027-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:pchi-2027-personal-care-and-homecare-ingredients-guangzhou@goexpoatlas
+ .com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:PCHi 2027 – Personal Care and Homecare Ingredients
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/pchi-2027-personal-care-and-homecare-ing
+ redients-guangzhou/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/pchi-2027-p
+ ersonal-care-and-homecare-ingredients-guangzhou/
+END:VEVENT
+BEGIN:VEVENT
+UID:cibe-2027-spring-china-guangzhou-international-beauty-expo-guangzhou@g
+ oexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:CIBE 2027 Spring – China (Guangzhou) International Beauty Expo
+LOCATION:Canton Fair Complex\, Guangzhou\, China
+URL:https://goexpoatlas.com/fairs/cibe-2027-spring-china-guangzhou-interna
+ tional-beauty-expo-guangzhou/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cibe-2027-s
+ pring-china-guangzhou-international-beauty-expo-guangzhou/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:security-exhibition-and-conference-2027-sydney@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Security Exhibition & Conference 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/security-exhibition-and-conference-2027-
+ sydney/
+DESCRIPTION:Australia's main security-industry exhibition\, co-located wit
+ h Integrate at ICC Sydney. — https://goexpoatlas.com/fairs/security-exh
+ ibition-and-conference-2027-sydney/
+END:VEVENT
+END:VCALENDAR

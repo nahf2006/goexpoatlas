@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taispo-2027-taipei@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:TaiSPO 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taispo-2027-taipei/
+DESCRIPTION:Taiwan's international sports and fitness equipment trade show
+ \, held alongside Taipei Cycle at Nangang. — https://goexpoatlas.com/fa
+ irs/taispo-2027-taipei/
+END:VEVENT
+END:VCALENDAR
