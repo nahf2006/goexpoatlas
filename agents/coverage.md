@@ -1049,3 +1049,26 @@
 - 2026-12-22 | الشرق الأوسط وشمال أفريقيا | ye | أضيف أول معرض: المعرض الدولي لتكنولوجيا المياه والاستدامة 2027 (عدن، 22–25 مارس) بثلاثة مصادر إخبارية مستقلة.
 - 2026-12-22 | الشرق الأوسط وشمال أفريقيا | ps | معرضا Hebron Expo (الصحة والجمال، SAFAR) ما زالا بمصدر رسمي واحد؛ لا جديد في رام الله ونابلس.
 - 2026-12-22 | الشرق الأوسط وشمال أفريقيا | sd | لا يوجد موثّق لعام 2027.
+- 2026-12-22 | الأمريكتان | us | أُضيف 8 رسمياً (ASD Market Week مارس، SATELLITE واشنطن، Vision Expo، ISA Sign Expo، HD Expo، ACT Expo، World Pork Expo، NY NOW الشتوي)؛ دُقّق رسمياً Surf Expo وDetroit وAtlanta Market وFancyFaire وPOWERGEN وWWETT وMiami Boat Show وNADA وChicago Auto Show (chk). MAGIC: المكان غير مؤكد رسمياً. National Hardware Show رُفض (مجمّعات فقط). أُضيفت عناوين 5 مراكز (ماندالاي باي، فينيشيان إكسبو، إنديانا، فانكوفر، موريال).
+- 2026-12-22 | الأمريكتان | ca | أُضيف 4 (Outdoor Adventure Show وSpring Cottage Life Show رسمياً، Toronto Motorcycle Show بمصدرين، Agribition 2027 رسمياً بلا مكان)؛ دُقّق رسمياً معرض مونتريال للسيارات (الدورة 82) وBUILDEX (chk). Toronto Boat Show وCanadian International AutoShow لم يُفتح موقعاهما. Vancouver Auto Show مرفوض.
+- 2026-12-22 | الأمريكتان | mx | أُضيف Intersolar Mexico (بيان المنظم) وEcomondo Mexico (رسمي، المكان فارغ)؛ Expo Manufactura مؤكد رسمياً بأرقام 2026 (chk). EECE: الموقع الرسمي متناقض (22–24 مقابل 23–25 فبراير) فلم يُغيَّر. Tecno Mueble وANPIC وRE+ Mexico وEuroguss 2027 مجمّعات فقط. تنبيه: Luminik يذكر Expo Nacional Ferretera 9–11 سبتمبر مقابل 2 سبتمبر في الموقع؛ يحتاج تحقق.
+- 2026-12-22 | الأمريكتان | br | أُضيف 6 (SpaceBR Show رسمياً، Naturaltech، Anuga Select Brazil، Macaé Energy، FIMMA Brasil، OTC Brasil)؛ حُدّد مكان Show Rural (Parque Tecnológico Coopavel)؛ Expo Revestir مؤكد رسمياً (chk). Expo Óptica رُفض (مجمّعات فقط)؛ Hair Summit وBeauty Show وExpopetro وNavalshore بمصدر واحد.
+- 2026-12-22 | الأمريكتان | co | أُضيف 3 من تقويم Corferias الرسمي 2027 (IFLS+EICI فبراير، World of Coffee بوغوتا، Expopartes)؛ Colombiatex وANATO مؤكدان رسمياً مع الأرقام (chk). نحو 18 معرضاً آخر مؤرخاً في تقويم Corferias 2027 مرشحة للتشغيل القادم.
+- 2026-12-22 | الأمريكتان | cr | EXPHORE 2027 مؤكد رسمياً (chk) مع الأرقام؛ FIEXPO 2027 مرفوض (مجمّع واحد)، Expotur 2027 بلا تواريخ.
+- 2026-12-22 | الأمريكتان | ec | لا جديد: لا معارض 2027 بتواريخ منشورة في غواياكيل وكيتو.
+- 2026-12-22 | الأمريكتان | gt | FILGUA 2027 (6–18 يوليو) من مصدرين إعلاميين وأُضيف المنظم AGEG، المكان غير مؤكد؛ ADVANCE 2027 بمصدر واحد.
+- 2026-12-22 | الأمريكتان | uy | Agro en Punta 2027 مؤكد رسمياً (chk) مع أرقام 2026؛ Expo Prado 2027 بلا تواريخ.
+- 2026-12-22 | الأمريكتان | py | لا جديد: Expo Paraguay 2027 بلا تواريخ معلنة.
+- 2026-12-22 | الأمريكتان | sr | SEOGS 2027 مؤكد رسمياً (chk) مع أرقام 2026 والدورة 7.
+- 2026-12-22 | الأمريكتان | bs | Bahamas Charter Yacht Show 2027 (24–28 فبراير) أُضيف منظمه ورسوم التسجيل؛ بلا chk (عدة مراسٍ، وصفحة About ما زالت تذكر يناير).
+- 2026-12-22 | الأمريكتان | ve | Venezuela Energy Week 2027 قائم (بيان 10 نوفمبر)؛ Petróleos de America 2027 مرفوض (مجمّع واحد).
+- 2026-12-22 | الأمريكتان | bo | لا تغيير: تواريخ Expoauto وFICAD 2027 في تقويم Fexpocruz بلا سنة؛ Feria Minera بمصدر واحد.
+- 2026-12-22 | الأمريكتان | bz | لا يوجد موثّق: NATS وExpo Belize Market Place 2027 بلا تواريخ.
+- 2026-12-22 | الأمريكتان | do | لا جديد: DATE وExpo Cibao والمعرض الزراعي الوطني 2027 بلا تواريخ.
+- 2026-12-22 | الأمريكتان | dm | لا يوجد موثّق: لا معرض بتواريخ 2027.
+- 2026-12-22 | الأمريكتان | sv | لا يوجد موثّق: CIFCO وExpo El Constructor وTradeExpo بلا تواريخ 2027.
+- 2026-12-22 | الأمريكتان | ni | لا يوجد موثّق: لا تواريخ 2027.
+- 2026-12-22 | الأمريكتان | cu | لا يوجد موثّق: معرض هافانا للكتاب وFITCuba وFIHAV 2027 بلا تواريخ رسمية.
+- 2026-12-22 | الأمريكتان | bb | لا يوجد موثّق كافٍ: Caribbean Travel Marketplace 2027 (18–21 مايو) من مصادر إخبارية بلا تأكيد رسمي ولا مكان مؤكد، وهو سوق مواعيد B2B؛ لم يُضف. Agrofest 2027 بلا تواريخ.
+- 2026-12-22 | الأمريكتان | lc | لا يوجد موثّق: لا تواريخ 2027.
+- 2026-12-22 | الأمريكتان | vc | لا يوجد موثّق: لا تواريخ 2027.
