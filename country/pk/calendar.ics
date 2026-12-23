@@ -41,6 +41,18 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/itcn-asia-la
  hore-2027-lahore/
 END:VEVENT
 BEGIN:VEVENT
+UID:pak-pharma-and-healthcare-expo-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Pak Pharma & Healthcare Expo Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/pak-pharma-and-healthcare-expo-lahore-20
+ 27-lahore/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pak-pharma
+ -and-healthcare-expo-lahore-2027-lahore/
+END:VEVENT
+BEGIN:VEVENT
 UID:build-asia-2027-karachi@goexpoatlas.com
 DTSTAMP:20270318T000000Z
 DTSTART;VALUE=DATE:20270318
@@ -50,6 +62,17 @@ LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
 URL:https://goexpoatlas.com/fairs/build-asia-2027-karachi/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  uild-asia-2027-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:textile-asia-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270626T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270629
+SUMMARY:Textile Asia Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/textile-asia-lahore-2027-lahore/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textile-asia-lahore-
+ 2027-lahore/
 END:VEVENT
 BEGIN:VEVENT
 UID:pharma-asia-2027-karachi@goexpoatlas.com

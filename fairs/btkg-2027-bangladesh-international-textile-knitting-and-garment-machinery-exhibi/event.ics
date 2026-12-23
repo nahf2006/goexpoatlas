@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:btkg-2027-bangladesh-international-textile-knitting-and-garment-machin
+ ery-exhibi@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:BTKG 2027 – Bangladesh International Textile\, Knitting & Garmen
+ t Machinery Exhibition
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/btkg-2027-bangladesh-international-texti
+ le-knitting-and-garment-machinery-exhibi/
+DESCRIPTION:Trade show for textile\, knitting and garment-making machinery
+  co-organised by the Bangladesh Knitwear Manufacturers & Exporters Associ
+ ation (BKMEA) and Taiwan's Chan Chao\, aimed at Bangladesh's ready-made g
+ arment factories. — https://goexpoatlas.com/fairs/btkg-2027-bangladesh-
+ international-textile-knitting-and-garment-machinery-exhibi/
+END:VEVENT
+END:VCALENDAR

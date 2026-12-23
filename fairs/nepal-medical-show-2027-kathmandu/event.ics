@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nepal-medical-show-2027-kathmandu@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Nepal Medical Show 2027
+LOCATION:Bhrikuti Mandap Exhibition Hall\, Kathmandu\, Nepal
+URL:https://goexpoatlas.com/fairs/nepal-medical-show-2027-kathmandu/
+DESCRIPTION:Annual B2B show for medical\, surgical and diagnostic equipmen
+ t in Kathmandu\, run by an Indian organiser with mostly Indian and Nepali
+  exhibitors\, co-located with Nepal Lab and the Healthcare Supply Chain S
+ how. — https://goexpoatlas.com/fairs/nepal-medical-show-2027-kathmandu/
+END:VEVENT
+END:VCALENDAR

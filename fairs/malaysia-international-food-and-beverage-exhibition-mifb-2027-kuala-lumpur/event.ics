@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:malaysia-international-food-and-beverage-exhibition-mifb-2027-kuala-lu
+ mpur@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270724
+SUMMARY:Malaysia International Food & Beverage Exhibition (MIFB) 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/malaysia-international-food-and-beverage
+ -exhibition-mifb-2027-kuala-lumpur/
+DESCRIPTION:Food and beverage trade show at the Kuala Lumpur Convention Ce
+ ntre with a hosted-buyer programme and the co-located Malaysia Café Expo
+ \; the 2026 edition represented 68 countries. — https://goexpoatlas.com
+ /fairs/malaysia-international-food-and-beverage-exhibition-mifb-2027-kual
+ a-lumpur/
+END:VEVENT
+END:VCALENDAR

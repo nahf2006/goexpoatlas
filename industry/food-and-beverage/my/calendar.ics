@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Malaysia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:food-and-hospitality-malaysia-fhm-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:Food & Hospitality Malaysia (FHM) 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/food-and-hospitality-malaysia-fhm-2027-k
+ uala-lumpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-hos
+ pitality-malaysia-fhm-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitafoods-asia-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Vitafoods Asia 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/vitafoods-asia-2027-kuala-lumpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vitafoods-as
+ ia-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:mihas-2027-malaysia-international-halal-showcase-kuala-lumpur@goexpoat
+ las.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:MIHAS 2027 – Malaysia International Halal Showcase
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/mihas-2027-malaysia-international-halal-
+ showcase-kuala-lumpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/mihas-2027-m
+ alaysia-international-halal-showcase-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-and-drinks-malaysia-by-sial-fdm-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270720T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:Food & Drinks Malaysia by SIAL (FDM) 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/food-and-drinks-malaysia-by-sial-fdm-202
+ 7-kuala-lumpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-dri
+ nks-malaysia-by-sial-fdm-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:malaysia-international-food-and-beverage-exhibition-mifb-2027-kuala-lu
+ mpur@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270724
+SUMMARY:Malaysia International Food & Beverage Exhibition (MIFB) 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/malaysia-international-food-and-beverage
+ -exhibition-mifb-2027-kuala-lumpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/malaysia-int
+ ernational-food-and-beverage-exhibition-mifb-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-cafe-and-beverage-show-icbs-2027-kuala-lumpur@goexpoatla
+ s.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:International Café & Beverage Show (ICBS) 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/international-cafe-and-beverage-show-icb
+ s-2027-kuala-lumpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/internationa
+ l-cafe-and-beverage-show-icbs-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:pipoc-2027-mpob-international-palm-oil-congress-and-exhibition-kuala-l
+ umpur@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:PIPOC 2027 – MPOB International Palm Oil Congress & Exhibition
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/pipoc-2027-mpob-international-palm-oil-c
+ ongress-and-exhibition-kuala-lumpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/pipoc-2027-m
+ pob-international-palm-oil-congress-and-exhibition-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

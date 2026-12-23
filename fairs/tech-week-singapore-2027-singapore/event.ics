@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tech-week-singapore-2027-singapore@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:Tech Week Singapore 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/tech-week-singapore-2027-singapore/
+DESCRIPTION:Singapore tech week bringing five co-located shows under one r
+ oof – Cloud & AI Infrastructure\, DevOps Live\, Cyber Security World\, 
+ Big Data & AI World and Data Centre World – across four levels of Sands
+  Expo. — https://goexpoatlas.com/fairs/tech-week-singapore-2027-singapo
+ re/
+END:VEVENT
+END:VCALENDAR

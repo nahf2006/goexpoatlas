@@ -42,4 +42,16 @@ URL:https://goexpoatlas.com/fairs/asia-photonics-expo-ape-2027-singapore/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/asia-photoni
  cs-expo-ape-2027-singapore/
 END:VEVENT
+BEGIN:VEVENT
+UID:tech-week-singapore-2027-singapore@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:Tech Week Singapore 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/tech-week-singapore-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tech-week-si
+ ngapore-2027-singapore/
+END:VEVENT
 END:VCALENDAR

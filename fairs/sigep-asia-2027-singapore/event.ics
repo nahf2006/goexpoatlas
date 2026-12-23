@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sigep-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:SIGEP Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/sigep-asia-2027-singapore/
+DESCRIPTION:Asian spin-off of Italy's SIGEP for gelato\, bakery\, pastry a
+ nd coffee\, run by Italian Exhibition Group's Singapore arm for trade vis
+ itors only. — https://goexpoatlas.com/fairs/sigep-asia-2027-singapore/
+END:VEVENT
+END:VCALENDAR

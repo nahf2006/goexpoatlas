@@ -56,6 +56,42 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/livestock-ca
  mbodia-2027-phnom-penh/
 END:VEVENT
 BEGIN:VEVENT
+UID:agri-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Agri Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/agri-cambodia-2027-phnom-penh/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agri-cambodi
+ a-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
+UID:beauty-connect-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Beauty Connect Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/beauty-connect-cambodia-2027-phnom-penh/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-conn
+ ect-cambodia-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
+UID:petfair-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Petfair Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/petfair-cambodia-2027-phnom-penh/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/petfair-cam
+ bodia-2027-phnom-penh/
+END:VEVENT
+BEGIN:VEVENT
 UID:cambuild-2027-phnom-penh@goexpoatlas.com
 DTSTAMP:20270915T000000Z
 DTSTART;VALUE=DATE:20270915

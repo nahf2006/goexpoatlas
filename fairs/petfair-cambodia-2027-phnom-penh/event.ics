@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:petfair-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Petfair Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/petfair-cambodia-2027-phnom-penh/
+DESCRIPTION:Fourth edition of Cambodia's international B2B trade fair for 
+ the pet industry\, aimed at distributors\, pet shops and veterinary busin
+ esses\, with a VIP-buyer business-matching programme. Held on Diamond Isl
+ and in Phnom Penh within VEAS's August agri/livestock expo chain. — htt
+ ps://goexpoatlas.com/fairs/petfair-cambodia-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

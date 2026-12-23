@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-connect-cambodia-2027-phnom-penh@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
+SUMMARY:Beauty Connect Cambodia 2027
+LOCATION:Diamond Island Convention & Exhibition Center\, Phnom Penh\, Camb
+ odia
+URL:https://goexpoatlas.com/fairs/beauty-connect-cambodia-2027-phnom-penh/
+DESCRIPTION:Ninth International Exhibition & Conference on aesthetics\, be
+ auty\, cosmetics\, hair\, nail and spa in Cambodia\, on Diamond Island in
+  Phnom Penh. It runs in the same show chain as Phar-Med Cambodia and LAB 
+ Cambodia and includes B2B business matching. — https://goexpoatlas.com/
+ fairs/beauty-connect-cambodia-2027-phnom-penh/
+END:VEVENT
+END:VCALENDAR

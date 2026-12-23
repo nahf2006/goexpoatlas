@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-and-drinks-malaysia-by-sial-fdm-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270720T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:Food & Drinks Malaysia by SIAL (FDM) 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/food-and-drinks-malaysia-by-sial-fdm-202
+ 7-kuala-lumpur/
+DESCRIPTION:Malaysian member of France's SIAL food-show network and a gate
+ way for suppliers into ASEAN\; the 2026 edition drew 18\,063 trade profes
+ sionals from 93 countries with 19 pavilions. — https://goexpoatlas.com/
+ fairs/food-and-drinks-malaysia-by-sial-fdm-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

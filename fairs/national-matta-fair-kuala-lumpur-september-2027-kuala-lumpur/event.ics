@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:national-matta-fair-kuala-lumpur-september-2027-kuala-lumpur@goexpoatl
+ as.com
+DTSTAMP:20270903T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:National MATTA Fair Kuala Lumpur (September) 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/national-matta-fair-kuala-lumpur-septemb
+ er-2027-kuala-lumpur/
+DESCRIPTION:Autumn edition of the national MATTA travel fair in Kuala Lump
+ ur\, where visitors book year-end holidays at fair prices from hundreds o
+ f travel agents and airlines. — https://goexpoatlas.com/fairs/national-
+ matta-fair-kuala-lumpur-september-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

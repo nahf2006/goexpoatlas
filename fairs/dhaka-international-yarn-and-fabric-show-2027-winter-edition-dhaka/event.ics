@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dhaka-international-yarn-and-fabric-show-2027-winter-edition-dhaka@goe
+ xpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270117
+SUMMARY:Dhaka International Yarn & Fabric Show 2027 (Winter Edition)
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/dhaka-international-yarn-and-fabric-show
+ -2027-winter-edition-dhaka/
+DESCRIPTION:Winter edition of Dhaka's yarn and fabric sourcing show\, conn
+ ecting international mills and suppliers with buyers from Bangladesh's ga
+ rment factories. — https://goexpoatlas.com/fairs/dhaka-international-ya
+ rn-and-fabric-show-2027-winter-edition-dhaka/
+END:VEVENT
+END:VCALENDAR

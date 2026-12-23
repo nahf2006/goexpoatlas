@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nepal-agritech-international-expo-2027-bharatpur@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:Nepal Agritech International Expo 2027
+LOCATION:Chitwan Expo Center\, Bharatpur\, Bharatpur\, Nepal
+URL:https://goexpoatlas.com/fairs/nepal-agritech-international-expo-2027-b
+ haratpur/
+DESCRIPTION:Annual agri-tech trade fair at Chitwan Expo Center in Bharatpu
+ r\, in Nepal's farming heartland\, co-located with dedicated farm-machine
+ ry\, poultry & livestock\, dairy and rice & grain-tech shows. — https:/
+ /goexpoatlas.com/fairs/nepal-agritech-international-expo-2027-bharatpur/
+END:VEVENT
+END:VCALENDAR

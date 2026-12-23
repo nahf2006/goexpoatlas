@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inter-airport-south-east-asia-iasea-2027-singapore@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:inter airport South East Asia (IASEA) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/inter-airport-south-east-asia-iasea-2027
+ -singapore/
+DESCRIPTION:Biennial trade-only show for airport equipment\, technology an
+ d services in Southeast Asia\, held in the Sands Expo halls. — https://
+ goexpoatlas.com/fairs/inter-airport-south-east-asia-iasea-2027-singapore/
+END:VEVENT
+END:VCALENDAR

@@ -20,6 +20,29 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/nepal-
  wood-international-expo-2027-kathmandu/
 END:VEVENT
 BEGIN:VEVENT
+UID:nepal-medical-show-2027-kathmandu@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Nepal Medical Show 2027
+LOCATION:Bhrikuti Mandap Exhibition Hall\, Kathmandu\, Nepal
+URL:https://goexpoatlas.com/fairs/nepal-medical-show-2027-kathmandu/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/nepal-medi
+ cal-show-2027-kathmandu/
+END:VEVENT
+BEGIN:VEVENT
+UID:nepal-agritech-international-expo-2027-bharatpur@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:Nepal Agritech International Expo 2027
+LOCATION:Chitwan Expo Center\, Bharatpur\, Bharatpur\, Nepal
+URL:https://goexpoatlas.com/fairs/nepal-agritech-international-expo-2027-b
+ haratpur/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/nepal-agrite
+ ch-international-expo-2027-bharatpur/
+END:VEVENT
+BEGIN:VEVENT
 UID:nepal-buildcon-international-expo-2027-kathmandu@goexpoatlas.com
 DTSTAMP:20270225T000000Z
 DTSTART;VALUE=DATE:20270225

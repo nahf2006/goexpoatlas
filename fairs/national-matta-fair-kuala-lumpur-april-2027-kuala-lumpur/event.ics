@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:national-matta-fair-kuala-lumpur-april-2027-kuala-lumpur@goexpoatlas.c
+ om
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:National MATTA Fair Kuala Lumpur (April) 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/national-matta-fair-kuala-lumpur-april-2
+ 027-kuala-lumpur/
+DESCRIPTION:Spring national edition of the MATTA Fair\, Malaysia's largest
+  consumer travel fair\, where travel agents\, airlines and hotels sell pa
+ ckages and deals directly to the public at MITEC. — https://goexpoatlas
+ .com/fairs/national-matta-fair-kuala-lumpur-april-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

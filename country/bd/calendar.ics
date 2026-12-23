@@ -32,6 +32,35 @@ DESCRIPTION:Books — https://goexpoatlas.com/fairs/amar-ekushey-book-fair
  -2027-dhaka/
 END:VEVENT
 BEGIN:VEVENT
+UID:dhaka-international-yarn-and-fabric-show-2027-winter-edition-dhaka@goe
+ xpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270117
+SUMMARY:Dhaka International Yarn & Fabric Show 2027 (Winter Edition)
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/dhaka-international-yarn-and-fabric-show
+ -2027-winter-edition-dhaka/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dhaka-international-
+ yarn-and-fabric-show-2027-winter-edition-dhaka/
+END:VEVENT
+BEGIN:VEVENT
+UID:btkg-2027-bangladesh-international-textile-knitting-and-garment-machin
+ ery-exhibi@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:BTKG 2027 – Bangladesh International Textile\, Knitting & Garmen
+ t Machinery Exhibition
+LOCATION:International Convention City Bashundhara (ICCB)\, Dhaka\, Dhaka\
+ , Bangladesh
+URL:https://goexpoatlas.com/fairs/btkg-2027-bangladesh-international-texti
+ le-knitting-and-garment-machinery-exhibi/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/btkg-2027-bangladesh
+ -international-textile-knitting-and-garment-machinery-exhibi/
+END:VEVENT
+BEGIN:VEVENT
 UID:asia-pharma-expo-and-asia-lab-expo-2027-dhaka@goexpoatlas.com
 DTSTAMP:20270325T000000Z
 DTSTART;VALUE=DATE:20270325

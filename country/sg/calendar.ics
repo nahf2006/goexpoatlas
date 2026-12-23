@@ -56,6 +56,19 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tyrexpo-asia-2027
  -singapore/
 END:VEVENT
 BEGIN:VEVENT
+UID:inter-airport-south-east-asia-iasea-2027-singapore@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:inter airport South East Asia (IASEA) 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/inter-airport-south-east-asia-iasea-2027
+ -singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/inter-airpo
+ rt-south-east-asia-iasea-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
 UID:sea-asia-2027-singapore@goexpoatlas.com
 DTSTAMP:20270413T000000Z
 DTSTART;VALUE=DATE:20270413
@@ -115,6 +128,18 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/asia-tech-x-
  singapore-2027-singapore/
 END:VEVENT
 BEGIN:VEVENT
+UID:sigep-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:SIGEP Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/sigep-asia-2027-singapore/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sigep-asia-2
+ 027-singapore/
+END:VEVENT
+BEGIN:VEVENT
 UID:industrial-transformation-asia-pacific-itap-2027-singapore@goexpoatlas
  .com
 DTSTAMP:20270720T000000Z
@@ -152,6 +177,18 @@ LOCATION:Singapore EXPO\, Singapore\, Singapore
 URL:https://goexpoatlas.com/fairs/mro-asia-pacific-2027-singapore/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mro-asia-pa
  cific-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-week-singapore-2027-singapore@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:Tech Week Singapore 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/tech-week-singapore-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tech-week-si
+ ngapore-2027-singapore/
 END:VEVENT
 BEGIN:VEVENT
 UID:itb-asia-2027-singapore@goexpoatlas.com

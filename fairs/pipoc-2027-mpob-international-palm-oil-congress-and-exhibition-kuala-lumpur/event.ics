@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pipoc-2027-mpob-international-palm-oil-congress-and-exhibition-kuala-l
+ umpur@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:PIPOC 2027 – MPOB International Palm Oil Congress & Exhibition
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/pipoc-2027-mpob-international-palm-oil-c
+ ongress-and-exhibition-kuala-lumpur/
+DESCRIPTION:The Malaysian Palm Oil Board's congress and exhibition\, bille
+ d as the largest oil palm exhibition\, with over 400 booths across five h
+ alls at the Kuala Lumpur Convention Centre. — https://goexpoatlas.com/f
+ airs/pipoc-2027-mpob-international-palm-oil-congress-and-exhibition-kuala
+ -lumpur/
+END:VEVENT
+END:VCALENDAR

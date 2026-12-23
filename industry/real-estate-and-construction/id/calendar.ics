@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Indonesia — Expo 
+ Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:construction-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270919
+SUMMARY:Construction Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/construction-indonesia-2027-jakarta/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ onstruction-indonesia-2027-jakarta/
+END:VEVENT
+BEGIN:VEVENT
+UID:megabuild-indonesia-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:Megabuild Indonesia 2027
+LOCATION:Nusantara International Convention Exhibition (NICE)\, PIK 2\, Ta
+ ngerang\, Indonesia
+URL:https://goexpoatlas.com/fairs/megabuild-indonesia-2027-tangerang/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ egabuild-indonesia-2027-tangerang/
+END:VEVENT
+BEGIN:VEVENT
+UID:indobuildtech-expo-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270712
+SUMMARY:IndoBuildTech Expo 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/indobuildtech-expo-2027-tangerang/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ ndobuildtech-expo-2027-tangerang/
+END:VEVENT
+END:VCALENDAR

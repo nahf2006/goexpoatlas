@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pak-pharma-and-healthcare-expo-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Pak Pharma & Healthcare Expo Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/pak-pharma-and-healthcare-expo-lahore-20
+ 27-lahore/
+DESCRIPTION:Annual Lahore show for the pharmaceutical and healthcare indus
+ try\, focused on raw materials\, processing and packaging machinery and l
+ ab equipment for Punjab's drug manufacturers. — https://goexpoatlas.com
+ /fairs/pak-pharma-and-healthcare-expo-lahore-2027-lahore/
+END:VEVENT
+END:VCALENDAR

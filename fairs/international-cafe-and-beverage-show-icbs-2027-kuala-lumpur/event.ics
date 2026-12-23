@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-cafe-and-beverage-show-icbs-2027-kuala-lumpur@goexpoatla
+ s.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:International Café & Beverage Show (ICBS) 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/international-cafe-and-beverage-show-icb
+ s-2027-kuala-lumpur/
+DESCRIPTION:Malaysia's largest café trade show for café owners\, barista
+ s and roasters\; its sixth edition in 2027 launches a dedicated plant-bas
+ ed expo inside the show. — https://goexpoatlas.com/fairs/international-
+ cafe-and-beverage-show-icbs-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

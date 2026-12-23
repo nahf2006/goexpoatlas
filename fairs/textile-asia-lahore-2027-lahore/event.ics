@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:textile-asia-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270626T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270629
+SUMMARY:Textile Asia Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/textile-asia-lahore-2027-lahore/
+DESCRIPTION:Lahore edition of Textile Asia for textile and garment machine
+ ry\, held alongside co-located shows for sewing\, embroidery\, digital pr
+ inting and dyestuffs. — https://goexpoatlas.com/fairs/textile-asia-laho
+ re-2027-lahore/
+END:VEVENT
+END:VCALENDAR

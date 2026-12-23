@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indobuildtech-expo-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270712
+SUMMARY:IndoBuildTech Expo 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/indobuildtech-expo-2027-tangerang/
+DESCRIPTION:The flagship BSD City edition of the IndoBuildTech building-ma
+ terials\, architecture and interior series\, part of a 2027 tour that als
+ o visits Jakarta\, Surabaya\, Bandung and PIK 2. — https://goexpoatlas.
+ com/fairs/indobuildtech-expo-2027-tangerang/
+END:VEVENT
+END:VCALENDAR
