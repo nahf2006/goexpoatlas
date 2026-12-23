@@ -17,3 +17,4 @@
 - 2026-12-20 | مقال: دليل زيارة معرض الصحة العالمي WHX دبي 2027 | https://goexpoatlas.com/guides/2026-12-20-world-health-expo-whx-dubai-2027-visitor-guide/ | مجدول
 - 2026-12-21 | معرض AEEDC Dubai 2027 دبي | https://goexpoatlas.com/fairs/aeedc-dubai-2027-dubai/ | مجدول
 - 2026-12-22 | مقال: معارض الأغذية والزراعة في السعودية والخليج 2027 | https://goexpoatlas.com/guides/2026-12-22-food-agriculture-exhibitions-saudi-gulf-2027/ | مجدول
+- 2026-12-23 | معرض DUNES Expo 2027 الرياض | https://goexpoatlas.com/fairs/dunes-expo-2027-riyadh/ | مجدول
