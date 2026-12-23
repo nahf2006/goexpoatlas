@@ -1,0 +1,124 @@
+{
+ "for_day": "2026-12-23",
+ "fetched_at_utc": "2026-12-23T21:36:36Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-23",
+   "views": 5,
+   "visitors": 4,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    }
+   ],
+   "pages": [
+    {
+     "path": "/en/fairs/hvac-r-egypt-expo-2027-cairo/",
+     "views": 1
+    },
+    {
+     "path": "/#f-dunes-expo-2027-riyadh",
+     "views": 1
+    },
+    {
+     "path": "/venue/ricec/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/interop-tokyo-2027-chiba/",
+     "views": 1
+    },
+    {
+     "path": "/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 2
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 2
+    }
+   ],
+   "total_all_time": 1626
+  },
+  "day_before": {
+   "day": "2026-12-22",
+   "views": 8,
+   "visitors": 6,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 4,
+     "views": 6
+    },
+    {
+     "country": "DK",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 4
+    },
+    {
+     "path": "/fairs/world-of-coffee-dubai-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/bau-2027-munich/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/foodex-saudi-2027-riyadh/",
+     "views": 1
+    },
+    {
+     "path": "/city/dkr/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 4
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1626
+  },
+  "today_so_far": {
+   "day": "2026-12-24",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1626
+  }
+ }
+}
