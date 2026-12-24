@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mwc-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:MWC Shanghai 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/mwc-shanghai-2027-shanghai/
+DESCRIPTION:GSMA's Asian edition of the mobile world congress in Shanghai\
+ , a three-day exhibition and conference for operators\, device makers and
+  AI companies. — https://goexpoatlas.com/fairs/mwc-shanghai-2027-shangh
+ ai/
+END:VEVENT
+END:VCALENDAR

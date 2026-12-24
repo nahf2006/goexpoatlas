@@ -166,6 +166,20 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
  kong-international-printing-and-packaging-fair-2027-hong-kong/
 END:VEVENT
 BEGIN:VEVENT
+UID:hktdc-hong-kong-international-licensing-show-2027-hong-kong@goexpoatla
+ s.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:HKTDC Hong Kong International Licensing Show 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-licensing-
+ show-2027-hong-kong/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
+ kong-international-licensing-show-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
 UID:hofex-2027-hong-kong@goexpoatlas.com
 DTSTAMP:20270510T000000Z
 DTSTART;VALUE=DATE:20270510
@@ -176,6 +190,18 @@ LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
 URL:https://goexpoatlas.com/fairs/hofex-2027-hong-kong/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hofex-2027-h
  ong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:prowine-hong-kong-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:ProWine Hong Kong 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/prowine-hong-kong-2027-hong-kong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prowine-hong
+ -kong-2027-hong-kong/
 END:VEVENT
 BEGIN:VEVENT
 UID:hktdc-hong-kong-international-medical-and-healthcare-fair-2027-hong-ko

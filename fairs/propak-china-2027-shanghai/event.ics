@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:propak-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:ProPak China 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/propak-china-2027-shanghai/
+DESCRIPTION:Industrial show for processing and packaging technology for fo
+ od\, beverage and pharma at NECC Shanghai. — https://goexpoatlas.com/fa
+ irs/propak-china-2027-shanghai/
+END:VEVENT
+END:VCALENDAR

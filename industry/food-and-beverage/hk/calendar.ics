@@ -43,4 +43,16 @@ URL:https://goexpoatlas.com/fairs/hktdc-food-expo-2027-hong-kong/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hktdc-food-e
  xpo-2027-hong-kong/
 END:VEVENT
+BEGIN:VEVENT
+UID:prowine-hong-kong-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:ProWine Hong Kong 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/prowine-hong-kong-2027-hong-kong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prowine-hong
+ -kong-2027-hong-kong/
+END:VEVENT
 END:VCALENDAR

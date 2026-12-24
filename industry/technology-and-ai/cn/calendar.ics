@@ -91,4 +91,15 @@ URL:https://goexpoatlas.com/fairs/chinajoy-2027-china-digital-entertainmen
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/chinajoy-202
  7-china-digital-entertainment-expo-shanghai/
 END:VEVENT
+BEGIN:VEVENT
+UID:mwc-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:MWC Shanghai 2027
+LOCATION:Shanghai New International Expo Center (SNIEC)\, Shanghai\, China
+URL:https://goexpoatlas.com/fairs/mwc-shanghai-2027-shanghai/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/mwc-shanghai
+ -2027-shanghai/
+END:VEVENT
 END:VCALENDAR

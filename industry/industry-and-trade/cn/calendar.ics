@@ -253,4 +253,16 @@ URL:https://goexpoatlas.com/fairs/cemat-asia-2027-shanghai/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cemat-asia-
  2027-shanghai/
 END:VEVENT
+BEGIN:VEVENT
+UID:propak-china-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:ProPak China 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/propak-china-2027-shanghai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-chin
+ a-2027-shanghai/
+END:VEVENT
 END:VCALENDAR

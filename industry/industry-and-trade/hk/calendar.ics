@@ -74,4 +74,18 @@ URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-printing-a
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
  kong-international-printing-and-packaging-fair-2027-hong-kong/
 END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-licensing-show-2027-hong-kong@goexpoatla
+ s.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:HKTDC Hong Kong International Licensing Show 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-licensing-
+ show-2027-hong-kong/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
+ kong-international-licensing-show-2027-hong-kong/
+END:VEVENT
 END:VCALENDAR
