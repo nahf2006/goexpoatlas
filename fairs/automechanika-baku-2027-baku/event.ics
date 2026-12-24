@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automechanika-baku-2027-baku@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Automechanika Baku 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/automechanika-baku-2027-baku/
+DESCRIPTION:The first Automechanika in Azerbaijan\, licensed by Messe Fran
+ kfurt\, bringing auto-parts\, workshop-equipment and aftermarket supplier
+ s to the Caucasus and Central Asian market. — https://goexpoatlas.com/f
+ airs/automechanika-baku-2027-baku/
+END:VEVENT
+END:VCALENDAR

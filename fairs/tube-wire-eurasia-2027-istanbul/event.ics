@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tube-wire-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:Tube - wire Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/tube-wire-eurasia-2027-istanbul/
+DESCRIPTION:Specialised fair for tube\, wire\, profile and steel manufactu
+ ring technology at Tüyap Istanbul\, held with the steel pipe makers' ass
+ ociation ÇEBİD and Messe Düsseldorf. — https://goexpoatlas.com/fairs
+ /tube-wire-eurasia-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

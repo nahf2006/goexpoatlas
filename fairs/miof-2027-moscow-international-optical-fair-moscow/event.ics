@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:miof-2027-moscow-international-optical-fair-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:MIOF 2027 – Moscow International Optical Fair
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/miof-2027-moscow-international-optical-f
+ air-moscow/
+DESCRIPTION:Moscow's twice-yearly optical trade fair at Crocus Expo\, brin
+ ging frame\, lens and eye-testing equipment suppliers together with optic
+ al retailers. — https://goexpoatlas.com/fairs/miof-2027-moscow-internat
+ ional-optical-fair-moscow/
+END:VEVENT
+END:VCALENDAR

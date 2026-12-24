@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Uzbekistan — Expo
+  Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uzbuild-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:UzBuild 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/uzbuild-2027-tashkent/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/u
+ zbuild-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatherm-tashkent-2027-tashkent@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Aquatherm Tashkent 2027
+LOCATION:Uzexpocentre NEC\, Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/aquatherm-tashkent-2027-tashkent/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ quatherm-tashkent-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-construct-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Big 5 Construct Uzbekistan 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/big-5-construct-uzbekistan-2027-tashkent
+ /
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-construct-uzbekistan-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

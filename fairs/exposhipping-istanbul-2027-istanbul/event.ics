@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:exposhipping-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:Exposhipping Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/exposhipping-istanbul-2027-istanbul/
+DESCRIPTION:The 19th international shipbuilding and maritime industry fair
+  at Istanbul Expo Center\, owned by the İMEAK Chamber of Shipping and br
+ inging together shipyards and marine equipment suppliers. — https://goe
+ xpoatlas.com/fairs/exposhipping-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baltic-beauty-2027-riga@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:Baltic Beauty 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/baltic-beauty-2027-riga/
+DESCRIPTION:Annual Baltic beauty show\, 22nd edition\, at Ķīpsala in Rig
+ a\, with halls for face\, body and hair care plus professional contests f
+ or hairstylists and make-up artists and master classes. — https://goexp
+ oatlas.com/fairs/baltic-beauty-2027-riga/
+END:VEVENT
+END:VCALENDAR

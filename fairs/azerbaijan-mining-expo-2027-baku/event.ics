@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:azerbaijan-mining-expo-2027-baku@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Azerbaijan Mining Expo 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/azerbaijan-mining-expo-2027-baku/
+DESCRIPTION:A specialised international mining exhibition at Baku Expo Cen
+ ter\, aimed at the growing gold\, copper and metals sector of Azerbaijan 
+ and the Caucasus. — https://goexpoatlas.com/fairs/azerbaijan-mining-exp
+ o-2027-baku/
+END:VEVENT
+END:VCALENDAR

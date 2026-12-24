@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:garden-and-lifestyle-2027-riga@goexpoatlas.com
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:Garden and Lifestyle 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/garden-and-lifestyle-2027-riga/
+DESCRIPTION:Spring garden and lifestyle fair at Ķīpsala in Riga\, aimed 
+ at gardening enthusiasts and homeowners. — https://goexpoatlas.com/fair
+ s/garden-and-lifestyle-2027-riga/
+END:VEVENT
+END:VCALENDAR

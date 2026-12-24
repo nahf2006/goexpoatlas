@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hunting-and-fishing-world-2027-moscow@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+SUMMARY:Hunting and Fishing World 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/hunting-and-fishing-world-2027-moscow/
+DESCRIPTION:International hunting\, fishing and outdoor show at Crocus Exp
+ o\, held alongside the Moscow Boat Show for both trade buyers and enthusi
+ asts. — https://goexpoatlas.com/fairs/hunting-and-fishing-world-2027-mo
+ scow/
+END:VEVENT
+END:VCALENDAR

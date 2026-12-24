@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:xenia-2027-athens@goexpoatlas.com
+DTSTAMP:20271127T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271130
+SUMMARY:XENIA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/xenia-2027-athens/
+DESCRIPTION:Greece's leading exhibition for hotel infrastructure and touri
+ sm services at Metropolitan Expo\, aimed at hoteliers\, small-accommodati
+ on owners and hospitality professionals. — https://goexpoatlas.com/fair
+ s/xenia-2027-athens/
+END:VEVENT
+END:VCALENDAR

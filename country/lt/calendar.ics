@@ -19,6 +19,18 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/life-scien
  ces-baltics-2027-kaunas/
 END:VEVENT
 BEGIN:VEVENT
+UID:comic-con-baltics-2027-vilnius@goexpoatlas.com
+DTSTAMP:20270903T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:Comic Con Baltics 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/comic-con-baltics-2027-vilnius/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/comic-con
+ -baltics-2027-vilnius/
+END:VEVENT
+BEGIN:VEVENT
 UID:vilnius-book-fair-2027-vilnius@goexpoatlas.com
 DTSTAMP:20270916T000000Z
 DTSTART;VALUE=DATE:20270916

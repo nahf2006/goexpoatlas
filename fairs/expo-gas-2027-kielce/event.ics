@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-gas-2027-kielce@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:EXPO-GAS 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/expo-gas-2027-kielce/
+DESCRIPTION:The 14th Gas Engineering Fair in Kielce\, Poland's main gas-in
+ dustry event\, co-organised by Targi Kielce and the Chamber of the Natura
+ l Gas Industry with accompanying conferences and debates. — https://goe
+ xpoatlas.com/fairs/expo-gas-2027-kielce/
+END:VEVENT
+END:VCALENDAR

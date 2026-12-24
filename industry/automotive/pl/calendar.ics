@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:poznan-motor-show-2027-poznan@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Poznań Motor Show 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/poznan-motor-show-2027-poznan/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/poznan-motor-show
+ -2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-fleet-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Warsaw Fleet Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-fleet-expo-2027-warsaw/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/warsaw-fleet-expo
+ -2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-motorcycle-show-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Warsaw Motorcycle Show 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-motorcycle-show-2027-warsaw/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/warsaw-motorcycle
+ -show-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

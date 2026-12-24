@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:packaging-depot-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Packaging. Depot 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/packaging-depot-2027-chisinau/
+DESCRIPTION:Moldova's international specialised exhibition of packaging\, 
+ packaging materials and machinery\, 28th edition at Moldexpo alongside Fo
+ od & Drinks. — https://goexpoatlas.com/fairs/packaging-depot-2027-chisi
+ nau/
+END:VEVENT
+END:VCALENDAR

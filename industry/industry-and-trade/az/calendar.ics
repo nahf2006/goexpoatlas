@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Azerbaijan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:translogistica-caspian-2027-baku@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:TransLogistica Caspian 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/translogistica-caspian-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/translogist
+ ica-caspian-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:baku-water-week-2027-baku@goexpoatlas.com
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Baku Water Week 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/baku-water-week-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/baku-water-
+ week-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijan-mining-expo-2027-baku@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Azerbaijan Mining Expo 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/azerbaijan-mining-expo-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/azerbaijan-
+ mining-expo-2027-baku/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chemicos-2027-moscow@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:ChemiCos 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/chemicos-2027-moscow/
+DESCRIPTION:Moscow trade fair for household chemicals and cosmetics at Cro
+ cus Expo\, matching manufacturers with retail-chain buyers through a B2B 
+ meeting programme. — https://goexpoatlas.com/fairs/chemicos-2027-moscow
+ /
+END:VEVENT
+END:VCALENDAR

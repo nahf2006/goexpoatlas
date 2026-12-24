@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-and-design-2027-kielce@goexpoatlas.com
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Home & Design 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/home-and-design-2027-kielce/
+DESCRIPTION:Kielce fair for people planning to build\, renovate or furnish
+  a home\, showing furniture\, kitchen and bathroom fittings\, lighting an
+ d smart-home technology\, held alongside the Garden World show. — https
+ ://goexpoatlas.com/fairs/home-and-design-2027-kielce/
+END:VEVENT
+END:VCALENDAR

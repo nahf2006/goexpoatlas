@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Azerbaijan — Expo
+  Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bakubuild-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:BakuBuild 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/bakubuild-2027-baku/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ akubuild-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:aquatherm-baku-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Aquatherm Baku 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/aquatherm-baku-2027-baku/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ quatherm-baku-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:rebuild-garabagh-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Rebuild Garabagh 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/rebuild-garabagh-2027-baku/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ ebuild-garabagh-2027-baku/
+END:VEVENT
+END:VCALENDAR

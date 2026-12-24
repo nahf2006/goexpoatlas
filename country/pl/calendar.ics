@@ -85,6 +85,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/warsaw-garde
  n-expo-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
+UID:pomorskie-agro-expo-2027-gdansk@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Pomorskie AGRO EXPO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/pomorskie-agro-expo-2027-gdansk/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/pomorskie-ag
+ ro-expo-2027-gdansk/
+END:VEVENT
+BEGIN:VEVENT
 UID:expo-sweet-2027-warsaw@goexpoatlas.com
 DTSTAMP:20270221T000000Z
 DTSTART;VALUE=DATE:20270221
@@ -105,6 +117,17 @@ LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
 URL:https://goexpoatlas.com/fairs/meble-polska-2027-poznan/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/meble-
  polska-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-hvac-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Warsaw HVAC Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-hvac-expo-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ arsaw-hvac-expo-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
 UID:kids-time-2027-kielce@goexpoatlas.com
@@ -206,6 +229,28 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrotech-202
  7-kielce/
 END:VEVENT
 BEGIN:VEVENT
+UID:sport-expo-2027-krakow@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:SPORT EXPO 2027
+LOCATION:EXPO Kraków\, Kraków\, Poland
+URL:https://goexpoatlas.com/fairs/sport-expo-2027-krakow/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/sport-expo-
+ 2027-krakow/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-motorcycle-show-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Warsaw Motorcycle Show 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-motorcycle-show-2027-warsaw/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/warsaw-motorcycle
+ -show-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:stom-tool-2027-industrial-spring-kielce@goexpoatlas.com
 DTSTAMP:20270406T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -250,6 +295,27 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-po
  land-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
+UID:home-and-design-2027-kielce@goexpoatlas.com
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Home & Design 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/home-and-design-2027-kielce/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/home-a
+ nd-design-2027-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-gas-2027-kielce@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:EXPO-GAS 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/expo-gas-2027-kielce/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/expo-gas-2027-kielce/
+END:VEVENT
+BEGIN:VEVENT
 UID:poznan-motor-show-2027-poznan@goexpoatlas.com
 DTSTAMP:20270422T000000Z
 DTSTART;VALUE=DATE:20270422
@@ -259,6 +325,18 @@ LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
 URL:https://goexpoatlas.com/fairs/poznan-motor-show-2027-poznan/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/poznan-motor-show
  -2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:autostrada-new-infrastructure-2027-kielce@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:AUTOSTRADA New Infrastructure 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/autostrada-new-infrastructure-2027-kielc
+ e/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ utostrada-new-infrastructure-2027-kielce/
 END:VEVENT
 BEGIN:VEVENT
 UID:plastpol-2027-kielce@goexpoatlas.com

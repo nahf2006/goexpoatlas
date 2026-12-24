@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-ingredients-show-2027-moscow@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Global Ingredients Show 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/global-ingredients-show-2027-moscow/
+DESCRIPTION:Moscow international fair for ingredients used in food\, suppl
+ ements\, cosmetics and household chemicals\, plus the equipment to produc
+ e them. — https://goexpoatlas.com/fairs/global-ingredients-show-2027-mo
+ scow/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aymod-march-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:AYMOD March 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/aymod-march-2027-istanbul/
+DESCRIPTION:Spring edition of Istanbul's twice-yearly international footwe
+ ar fashion fair\, run by the Turkish shoe manufacturers' association and 
+ showing footwear and bag collections to trade buyers. — https://goexpoa
+ tlas.com/fairs/aymod-march-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

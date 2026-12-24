@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:automechanika-baku-2027-baku@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Automechanika Baku 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/automechanika-baku-2027-baku/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-bak
+ u-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
 UID:baku-water-week-2027-baku@goexpoatlas.com
 DTSTAMP:20270414T000000Z
 DTSTART;VALUE=DATE:20270414
@@ -74,6 +85,17 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/caspian-power-2027-ba
  ku/
 END:VEVENT
 BEGIN:VEVENT
+UID:azerbaijan-mining-expo-2027-baku@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Azerbaijan Mining Expo 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/azerbaijan-mining-expo-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/azerbaijan-
+ mining-expo-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
 UID:bakubuild-2027-baku@goexpoatlas.com
 DTSTAMP:20271012T000000Z
 DTSTART;VALUE=DATE:20271012
@@ -94,5 +116,16 @@ LOCATION:Baku Expo Center\, Baku\, Azerbaijan
 URL:https://goexpoatlas.com/fairs/aquatherm-baku-2027-baku/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  quatherm-baku-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:rebuild-garabagh-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Rebuild Garabagh 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/rebuild-garabagh-2027-baku/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ ebuild-garabagh-2027-baku/
 END:VEVENT
 END:VCALENDAR

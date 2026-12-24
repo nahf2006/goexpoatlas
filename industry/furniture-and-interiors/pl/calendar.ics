@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/warsaw-home-and-contract-2027-warsaw/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/warsaw
  -home-and-contract-2027-warsaw/
 END:VEVENT
+BEGIN:VEVENT
+UID:home-and-design-2027-kielce@goexpoatlas.com
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Home & Design 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/home-and-design-2027-kielce/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/home-a
+ nd-design-2027-kielce/
+END:VEVENT
 END:VCALENDAR

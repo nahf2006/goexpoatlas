@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:big-5-construct-uzbekistan-2027-tashkent@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Big 5 Construct Uzbekistan 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/big-5-construct-uzbekistan-2027-tashkent
+ /
+DESCRIPTION:First Central Asian edition of dmg events' Big 5 Construct bra
+ nd\, held at CAEx in Tashkent alongside a debut INDEX interiors show\, ai
+ med at developers\, contractors and architects. — https://goexpoatlas.c
+ om/fairs/big-5-construct-uzbekistan-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

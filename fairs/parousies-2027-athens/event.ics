@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:parousies-2027-athens@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270118
+SUMMARY:PAROUSIES 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/parousies-2027-athens/
+DESCRIPTION:Annual Athens trade show aimed at gift and tourist-shop retail
+ ers\, presenting souvenirs\, folk crafts\, decor and accessories ahead of
+  the tourist season. — https://goexpoatlas.com/fairs/parousies-2027-ath
+ ens/
+END:VEVENT
+END:VCALENDAR

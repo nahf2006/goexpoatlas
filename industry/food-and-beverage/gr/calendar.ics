@@ -41,4 +41,49 @@ URL:https://goexpoatlas.com/fairs/agrothessaly-2027-larissa/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrothessaly
  -2027-larissa/
 END:VEVENT
+BEGIN:VEVENT
+UID:expotrof-2027-athens@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270202
+SUMMARY:EXPOTROF 2027
+LOCATION:MEC – Mediterranean Exhibition Center\, Paiania\, Athens\, Gree
+ ce
+URL:https://goexpoatlas.com/fairs/expotrof-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expotrof-202
+ 7-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:artoza-2027-athens@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270302
+SUMMARY:ARTOZA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/artoza-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/artoza-2027-
+ athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:oenotelia-2027-athens@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:OENOTELIA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/oenotelia-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/oenotelia-20
+ 27-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodtech-athens-2027-athens@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271026
+SUMMARY:FOODTECH Athens 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/foodtech-athens-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodtech-ath
+ ens-2027-athens/
+END:VEVENT
 END:VCALENDAR

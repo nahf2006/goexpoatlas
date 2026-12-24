@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:riga-furniture-and-interior-2027-riga@goexpoatlas.com
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Riga Furniture and Interior 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/riga-furniture-and-interior-2027-riga/
+DESCRIPTION:Riga's annual furniture and interior design fair\, bringing to
+ gether furniture and lighting makers and designers from Latvia and neighb
+ ouring countries\, with design consultations and a furniture-industry con
+ ference. — https://goexpoatlas.com/fairs/riga-furniture-and-interior-20
+ 27-riga/
+END:VEVENT
+END:VCALENDAR

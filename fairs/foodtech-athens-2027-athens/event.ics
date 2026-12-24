@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodtech-athens-2027-athens@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271026
+SUMMARY:FOODTECH Athens 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/foodtech-athens-2027-athens/
+DESCRIPTION:Food and beverage processing technology and equipment exhibiti
+ on at Metropolitan Expo\, co-located with Global Pack\, Logistics Expo an
+ d Truck & Van Expo. — https://goexpoatlas.com/fairs/foodtech-athens-202
+ 7-athens/
+END:VEVENT
+END:VCALENDAR

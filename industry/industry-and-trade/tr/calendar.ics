@@ -141,4 +141,48 @@ URL:https://goexpoatlas.com/fairs/eurasia-glass-fair-2027-istanbul/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/eurasia-gla
  ss-fair-2027-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:exposhipping-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:Exposhipping Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/exposhipping-istanbul-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/exposhippin
+ g-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-stationery-fair-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:Istanbul Stationery Fair 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-stationery-fair-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/istanbul-st
+ ationery-fair-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:tube-wire-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:Tube - wire Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/tube-wire-eurasia-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tube-wire-e
+ urasia-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:replast-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:RePlast Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/replast-eurasia-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/replast-eur
+ asia-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

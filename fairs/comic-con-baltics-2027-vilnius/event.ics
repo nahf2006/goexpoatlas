@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:comic-con-baltics-2027-vilnius@goexpoatlas.com
+DTSTAMP:20270903T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:Comic Con Baltics 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/comic-con-baltics-2027-vilnius/
+DESCRIPTION:The Baltics' biggest pop-culture convention at LITEXPO Vilnius
+ \, with screen stars\, authors\, cosplay and the co-located Baltics Gamin
+ g Expo with esports tournaments. — https://goexpoatlas.com/fairs/comic-
+ con-baltics-2027-vilnius/
+END:VEVENT
+END:VCALENDAR

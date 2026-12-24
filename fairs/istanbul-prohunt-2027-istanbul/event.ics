@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:istanbul-prohunt-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:Istanbul Prohunt 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-prohunt-2027-istanbul/
+DESCRIPTION:Istanbul's international hunting arms\, sport shooting and out
+ door equipment expo\, held since 2012 across two halls at Istanbul Expo C
+ enter. — https://goexpoatlas.com/fairs/istanbul-prohunt-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

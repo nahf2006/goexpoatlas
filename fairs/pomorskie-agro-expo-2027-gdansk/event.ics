@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pomorskie-agro-expo-2027-gdansk@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Pomorskie AGRO EXPO 2027
+LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\, 
+ Poland
+URL:https://goexpoatlas.com/fairs/pomorskie-agro-expo-2027-gdansk/
+DESCRIPTION:Regional agricultural fair for Pomerania at AmberExpo in Gdań
+ sk\, where farmers meet suppliers of machinery and farm inputs ahead of t
+ he season. — https://goexpoatlas.com/fairs/pomorskie-agro-expo-2027-gda
+ nsk/
+END:VEVENT
+END:VCALENDAR

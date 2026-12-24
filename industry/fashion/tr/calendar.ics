@@ -64,4 +64,15 @@ URL:https://goexpoatlas.com/fairs/texhibition-istanbul-2027-istanbul/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/texhibition-istanbul
  -2027-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:aymod-march-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:AYMOD March 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/aymod-march-2027-istanbul/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/aymod-march-2027-ist
+ anbul/
+END:VEVENT
 END:VCALENDAR

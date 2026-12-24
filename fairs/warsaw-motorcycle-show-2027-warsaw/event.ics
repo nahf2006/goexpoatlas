@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-motorcycle-show-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Warsaw Motorcycle Show 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-motorcycle-show-2027-warsaw/
+DESCRIPTION:8th edition of the motorcycle show at Ptak Warsaw Expo\, where
+  manufacturers and dealers present new motorcycles\, scooters and riding 
+ gear to enthusiasts and trade visitors. — https://goexpoatlas.com/fairs
+ /warsaw-motorcycle-show-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

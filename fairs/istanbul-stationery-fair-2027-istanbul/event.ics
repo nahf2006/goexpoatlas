@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:istanbul-stationery-fair-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270328
+SUMMARY:Istanbul Stationery Fair 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/istanbul-stationery-fair-2027-istanbul/
+DESCRIPTION:Istanbul's international stationery\, office and school suppli
+ es fair at Istanbul Expo Center\; its 32nd edition in 2026 welcomed over 
+ 7\,500 trade visitors. — https://goexpoatlas.com/fairs/istanbul-station
+ ery-fair-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

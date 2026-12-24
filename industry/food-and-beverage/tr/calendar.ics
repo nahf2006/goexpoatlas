@@ -85,4 +85,15 @@ URL:https://goexpoatlas.com/fairs/worldfood-istanbul-2027-istanbul/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-is
  tanbul-2027-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:gaptarim-2027-gaziantep@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270328
+SUMMARY:GAPTARIM 2027
+LOCATION:Gaziantep Middle East Exhibition Center\, Gaziantep\, Türkiye
+URL:https://goexpoatlas.com/fairs/gaptarim-2027-gaziantep/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/gaptarim-202
+ 7-gaziantep/
+END:VEVENT
 END:VCALENDAR

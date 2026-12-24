@@ -63,6 +63,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-dri
  nks-moldova-2027-chisinau/
 END:VEVENT
 BEGIN:VEVENT
+UID:packaging-depot-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Packaging. Depot 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/packaging-depot-2027-chisinau/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/packaging-d
+ epot-2027-chisinau/
+END:VEVENT
+BEGIN:VEVENT
 UID:moldmedizin-and-molddent-2027-chisinau@goexpoatlas.com
 DTSTAMP:20270923T000000Z
 DTSTART;VALUE=DATE:20270923

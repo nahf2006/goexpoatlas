@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-hvac-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Warsaw HVAC Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-hvac-expo-2027-warsaw/
+DESCRIPTION:5th international heating\, ventilation and air-conditioning f
+ air at Ptak Warsaw Expo\, focused on heat pumps and energy-efficient solu
+ tions for engineers and installers\; the 2026 edition drew more than 21\,
+ 000 visitors. — https://goexpoatlas.com/fairs/warsaw-hvac-expo-2027-war
+ saw/
+END:VEVENT
+END:VCALENDAR

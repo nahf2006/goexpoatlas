@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:artoza-2027-athens@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270302
+SUMMARY:ARTOZA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/artoza-2027-athens/
+DESCRIPTION:Biennial Athens trade show for the bakery\, pastry\, gelato an
+ d chocolate sectors\, presenting raw materials\, equipment and machinery 
+ to bakers and confectioners. — https://goexpoatlas.com/fairs/artoza-202
+ 7-athens/
+END:VEVENT
+END:VCALENDAR

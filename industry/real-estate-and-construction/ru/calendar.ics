@@ -87,4 +87,15 @@ URL:https://goexpoatlas.com/fairs/siberian-building-week-2027-novosibirsk/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
  iberian-building-week-2027-novosibirsk/
 END:VEVENT
+BEGIN:VEVENT
+UID:stone-industry-2027-moscow@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Stone Industry 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/stone-industry-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ tone-industry-2027-moscow/
+END:VEVENT
 END:VCALENDAR

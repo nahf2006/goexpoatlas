@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:parousies-2027-athens@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270118
+SUMMARY:PAROUSIES 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/parousies-2027-athens/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/parous
+ ies-2027-athens/
+END:VEVENT
+BEGIN:VEVENT
 UID:zootechnia-2027-thessaloniki@goexpoatlas.com
 DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
@@ -18,6 +29,18 @@ LOCATION:TIF-Helexpo Exhibition Centre\, Thessaloniki\, Thessaloniki\, Gre
 URL:https://goexpoatlas.com/fairs/zootechnia-2027-thessaloniki/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/zootechnia-2
  027-thessaloniki/
+END:VEVENT
+BEGIN:VEVENT
+UID:expotrof-2027-athens@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270202
+SUMMARY:EXPOTROF 2027
+LOCATION:MEC – Mediterranean Exhibition Center\, Paiania\, Athens\, Gree
+ ce
+URL:https://goexpoatlas.com/fairs/expotrof-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expotrof-202
+ 7-athens/
 END:VEVENT
 BEGIN:VEVENT
 UID:horeca-2027-athens@goexpoatlas.com
@@ -41,6 +64,17 @@ URL:https://goexpoatlas.com/fairs/athens-international-jewellery-show-2027
  -athens/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/athens-international
  -jewellery-show-2027-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:artoza-2027-athens@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270302
+SUMMARY:ARTOZA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/artoza-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/artoza-2027-
+ athens/
 END:VEVENT
 BEGIN:VEVENT
 UID:agrothessaly-2027-larissa@goexpoatlas.com
@@ -90,6 +124,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-expo-20
  27-athens/
 END:VEVENT
 BEGIN:VEVENT
+UID:oenotelia-2027-athens@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:OENOTELIA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/oenotelia-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/oenotelia-20
+ 27-athens/
+END:VEVENT
+BEGIN:VEVENT
 UID:defea-2027-athens@goexpoatlas.com
 DTSTAMP:20270518T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -99,5 +144,27 @@ LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
 URL:https://goexpoatlas.com/fairs/defea-2027-athens/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/defea-202
  7-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodtech-athens-2027-athens@goexpoatlas.com
+DTSTAMP:20271022T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271026
+SUMMARY:FOODTECH Athens 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/foodtech-athens-2027-athens/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodtech-ath
+ ens-2027-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:xenia-2027-athens@goexpoatlas.com
+DTSTAMP:20271127T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271130
+SUMMARY:XENIA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/xenia-2027-athens/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/xenia-2027-
+ athens/
 END:VEVENT
 END:VCALENDAR

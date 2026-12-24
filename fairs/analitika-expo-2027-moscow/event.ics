@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:analitika-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Analitika Expo 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/analitika-expo-2027-moscow/
+DESCRIPTION:25th international exhibition of laboratory equipment and chem
+ ical reagents at Crocus Expo\, serving industrial\, medical and research 
+ laboratories. — https://goexpoatlas.com/fairs/analitika-expo-2027-mosco
+ w/
+END:VEVENT
+END:VCALENDAR

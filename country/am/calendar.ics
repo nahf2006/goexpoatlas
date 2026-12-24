@@ -119,4 +119,62 @@ URL:https://goexpoatlas.com/fairs/world-of-childhood-expo-2027-yerevan/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/world-of-ch
  ildhood-expo-2027-yerevan/
 END:VEVENT
+BEGIN:VEVENT
+UID:trans-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Trans EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/trans-expo-2027-yerevan/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/trans-expo-2027-y
+ erevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:finance-credit-insurance-and-audit-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Finance. Credit. Insurance and Audit EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/finance-credit-insurance-and-audit-expo-
+ 2027-yerevan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/finance-cre
+ dit-insurance-and-audit-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:polygraphy-publishing-advertisement-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Polygraphy. Publishing. Advertisement. EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/polygraphy-publishing-advertisement-expo
+ -2027-yerevan/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/polygraphy-
+ publishing-advertisement-expo-2027-yerevan/
+END:VEVENT
+BEGIN:VEVENT
+UID:lady-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Lady EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/lady-expo-2027-yerevan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/lady-expo-2027-yerev
+ an/
+END:VEVENT
+BEGIN:VEVENT
+UID:rest-and-entertainment-expo-2027-yerevan@goexpoatlas.com
+DTSTAMP:20270910T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Rest & Entertainment EXPO 2027
+LOCATION:Karen Demirchyan Complex\, Yerevan\, Yerevan\, Armenia
+URL:https://goexpoatlas.com/fairs/rest-and-entertainment-expo-2027-yerevan
+ /
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/rest-and-en
+ tertainment-expo-2027-yerevan/
+END:VEVENT
 END:VCALENDAR

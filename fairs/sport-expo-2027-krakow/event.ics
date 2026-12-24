@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sport-expo-2027-krakow@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:SPORT EXPO 2027
+LOCATION:EXPO Kraków\, Kraków\, Poland
+URL:https://goexpoatlas.com/fairs/sport-expo-2027-krakow/
+DESCRIPTION:2nd edition of the sport\, recreation and healthy-lifestyle fa
+ ir at EXPO Kraków\, known for large zones where visitors can test equipm
+ ent and bikes on site. — https://goexpoatlas.com/fairs/sport-expo-2027-
+ krakow/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rebuild-garabagh-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Rebuild Garabagh 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/rebuild-garabagh-2027-baku/
+DESCRIPTION:The 7th international exhibition on the reconstruction and dev
+ elopment of Karabakh and East Zangezur\, held within Caspian Construction
+  Week at Baku Expo Center. — https://goexpoatlas.com/fairs/rebuild-gara
+ bagh-2027-baku/
+END:VEVENT
+END:VCALENDAR

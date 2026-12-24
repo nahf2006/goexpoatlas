@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Poland — Expo Atl
+ as
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:budma-2027-poznan@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:BUDMA 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/budma-2027-poznan/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ udma-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-build-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:World of Build Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/world-of-build-expo-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ orld-of-build-expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-hvac-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Warsaw HVAC Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-hvac-expo-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ arsaw-hvac-expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:autostrada-new-infrastructure-2027-kielce@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:AUTOSTRADA New Infrastructure 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/autostrada-new-infrastructure-2027-kielc
+ e/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ utostrada-new-infrastructure-2027-kielce/
+END:VEVENT
+END:VCALENDAR

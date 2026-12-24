@@ -29,6 +29,28 @@ URL:https://goexpoatlas.com/fairs/school-2027-riga/
 DESCRIPTION:Education — https://goexpoatlas.com/fairs/school-2027-riga/
 END:VEVENT
 BEGIN:VEVENT
+UID:kids-expo-riga-2027-riga@goexpoatlas.com
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Kids Expo Riga 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/kids-expo-riga-2027-riga/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kids-expo-r
+ iga-2027-riga/
+END:VEVENT
+BEGIN:VEVENT
+UID:outdoor-riga-2027-riga@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Outdoor Riga 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/outdoor-riga-2027-riga/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/outdoor-rig
+ a-2027-riga/
+END:VEVENT
+BEGIN:VEVENT
 UID:house-i-2027-riga@goexpoatlas.com
 DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -49,6 +71,17 @@ LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
 URL:https://goexpoatlas.com/fairs/auto-2027-riga-riga/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/auto-2027-riga-ri
  ga/
+END:VEVENT
+BEGIN:VEVENT
+UID:garden-and-lifestyle-2027-riga@goexpoatlas.com
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:Garden and Lifestyle 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/garden-and-lifestyle-2027-riga/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/garden-and-l
+ ifestyle-2027-riga/
 END:VEVENT
 BEGIN:VEVENT
 UID:riga-food-2027-riga@goexpoatlas.com
@@ -82,6 +115,28 @@ LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
 URL:https://goexpoatlas.com/fairs/riga-comm-2027-riga/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/riga-comm-20
  27-riga/
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-furniture-and-interior-2027-riga@goexpoatlas.com
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Riga Furniture and Interior 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/riga-furniture-and-interior-2027-riga/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/riga-f
+ urniture-and-interior-2027-riga/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltic-beauty-2027-riga@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:Baltic Beauty 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/baltic-beauty-2027-riga/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/baltic-beau
+ ty-2027-riga/
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-industry-2027-riga@goexpoatlas.com

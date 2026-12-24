@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Romania — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:green-energy-expo-and-romenvirotec-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Green Energy Expo & Romenvirotec 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/green-energy-expo-and-romenvirotec-2027-
+ bucharest/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/green-energy-expo-and
+ -romenvirotec-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-petro-gas-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Expo Petro Gas 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/expo-petro-gas-2027-bucharest/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/expo-petro-gas-2027-b
+ ucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:roenergy-timisoara-2027-timisoara@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:RoEnergy Timișoara 2027
+LOCATION:Expovest Pavilion\, Timișoara\, Timișoara\, Romania
+URL:https://goexpoatlas.com/fairs/roenergy-timisoara-2027-timisoara/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/roenergy-timisoara-20
+ 27-timisoara/
+END:VEVENT
+END:VCALENDAR

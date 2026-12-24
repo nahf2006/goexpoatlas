@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Perfume & Beauty exhibitions in Russia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:beaunity-by-intercharm-2027-moscow@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:BEAUNITY by InterCHARM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/beaunity-by-intercharm-2027-moscow/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beaunity-by
+ -intercharm-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:intercharm-2027-moscow@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271017
+SUMMARY:InterCHARM 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/intercharm-2027-moscow/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/intercharm-
+ 2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:chemicos-2027-moscow@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:ChemiCos 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/chemicos-2027-moscow/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/chemicos-20
+ 27-moscow/
+END:VEVENT
+END:VCALENDAR

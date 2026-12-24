@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gaptarim-2027-gaziantep@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270328
+SUMMARY:GAPTARIM 2027
+LOCATION:Gaziantep Middle East Exhibition Center\, Gaziantep\, Türkiye
+URL:https://goexpoatlas.com/fairs/gaptarim-2027-gaziantep/
+DESCRIPTION:Agriculture\, agri-technology and livestock fair at Gaziantep'
+ s Middle East Fair Center\, in its 17th edition with support from the Gaz
+ iantep Chamber of Industry. — https://goexpoatlas.com/fairs/gaptarim-20
+ 27-gaziantep/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expotrof-2027-athens@goexpoatlas.com
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270202
+SUMMARY:EXPOTROF 2027
+LOCATION:MEC – Mediterranean Exhibition Center\, Paiania\, Athens\, Gree
+ ce
+URL:https://goexpoatlas.com/fairs/expotrof-2027-athens/
+DESCRIPTION:Annual exhibition of Greek fine foods and beverages at MEC nea
+ r Athens\, bringing local producers together with retailers\, hospitality
+  buyers and the public. — https://goexpoatlas.com/fairs/expotrof-2027-a
+ thens/
+END:VEVENT
+END:VCALENDAR

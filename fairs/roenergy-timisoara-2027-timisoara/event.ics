@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:roenergy-timisoara-2027-timisoara@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:RoEnergy Timișoara 2027
+LOCATION:Expovest Pavilion\, Timișoara\, Timișoara\, Romania
+URL:https://goexpoatlas.com/fairs/roenergy-timisoara-2027-timisoara/
+DESCRIPTION:Western Romania's renewable energy and energy-efficiency fair\
+ , running since 2010 at the Expovest Pavilion near Timișoara and aimed a
+ t investors\, prosumers and agribusiness. — https://goexpoatlas.com/fai
+ rs/roenergy-timisoara-2027-timisoara/
+END:VEVENT
+END:VCALENDAR

@@ -151,4 +151,37 @@ URL:https://goexpoatlas.com/fairs/metal-expo-2027-moscow/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metal-expo-
  2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:upakexpo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:UPAKEXPO 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/upakexpo-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/upakexpo-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:composite-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Composite-Expo 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/composite-expo-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/composite-e
+ xpo-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:analitika-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Analitika Expo 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/analitika-expo-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/analitika-e
+ xpo-2027-moscow/
+END:VEVENT
 END:VCALENDAR

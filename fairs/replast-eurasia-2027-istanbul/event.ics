@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:replast-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:RePlast Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/replast-eurasia-2027-istanbul/
+DESCRIPTION:Türkiye's dedicated fair for plastic and fibre recycling tech
+ nologies and recycled raw materials\, held at Tüyap Istanbul. — https:
+ //goexpoatlas.com/fairs/replast-eurasia-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

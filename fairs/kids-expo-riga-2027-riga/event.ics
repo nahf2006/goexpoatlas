@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kids-expo-riga-2027-riga@goexpoatlas.com
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Kids Expo Riga 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/kids-expo-riga-2027-riga/
+DESCRIPTION:Riga's family fair for children's\, baby and maternity product
+ s\, with a kids' town of clubs and learning centres and safety demonstrat
+ ions. — https://goexpoatlas.com/fairs/kids-expo-riga-2027-riga/
+END:VEVENT
+END:VCALENDAR

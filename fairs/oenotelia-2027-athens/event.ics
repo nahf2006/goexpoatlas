@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oenotelia-2027-athens@goexpoatlas.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:OENOTELIA 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/oenotelia-2027-athens/
+DESCRIPTION:International wine and spirits trade show held alongside FOOD 
+ EXPO at Metropolitan Expo\, targeting wine importers\, distributors\, HoR
+ eCa professionals and retailers. — https://goexpoatlas.com/fairs/oenote
+ lia-2027-athens/
+END:VEVENT
+END:VCALENDAR

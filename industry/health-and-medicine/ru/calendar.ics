@@ -41,4 +41,16 @@ URL:https://goexpoatlas.com/fairs/russian-healthcare-week-2027-zdravookhra
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/russian-he
  althcare-week-2027-zdravookhraneniye-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:miof-2027-moscow-international-optical-fair-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:MIOF 2027 – Moscow International Optical Fair
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/miof-2027-moscow-international-optical-f
+ air-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/miof-2027-
+ moscow-international-optical-fair-moscow/
+END:VEVENT
 END:VCALENDAR
