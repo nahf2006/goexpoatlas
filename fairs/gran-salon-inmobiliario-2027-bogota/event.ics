@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gran-salon-inmobiliario-2027-bogota@goexpoatlas.com
+DTSTAMP:20270826T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:Gran Salón Inmobiliario 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/gran-salon-inmobiliario-2027-bogota/
+DESCRIPTION:Colombia's largest consumer property fair\, where developers a
+ nd banks present housing and investment projects to homebuyers and invest
+ ors. — https://goexpoatlas.com/fairs/gran-salon-inmobiliario-2027-bogot
+ a/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fce-cosmetique-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:FCE Cosmetique 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fce-cosmetique-2027-sao-paulo/
+DESCRIPTION:São Paulo trade fair for cosmetics manufacturing technology\,
+  showcasing ingredients\, raw materials\, packaging and production equipm
+ ent for industry professionals. — https://goexpoatlas.com/fairs/fce-cos
+ metique-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

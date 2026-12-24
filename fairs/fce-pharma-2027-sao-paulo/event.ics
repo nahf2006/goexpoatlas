@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fce-pharma-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:FCE Pharma 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fce-pharma-2027-sao-paulo/
+DESCRIPTION:São Paulo trade fair for pharmaceutical manufacturing technol
+ ogy\, bringing suppliers of raw materials\, equipment and packaging toget
+ her with Latin American drug makers. — https://goexpoatlas.com/fairs/fc
+ e-pharma-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

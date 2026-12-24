@@ -64,6 +64,18 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/expo-tech-pa
  nama-2027-panama-city/
 END:VEVENT
 BEGIN:VEVENT
+UID:latin-tyre-and-auto-parts-expo-2027-panama-city@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Latin Tyre & Auto Parts Expo 2027
+LOCATION:Panama Convention Center\, Amador\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/latin-tyre-and-auto-parts-expo-2027-pana
+ ma-city/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/latin-tyre-and-au
+ to-parts-expo-2027-panama-city/
+END:VEVENT
+BEGIN:VEVENT
 UID:expo-feria-mundial-zona-libre-de-colon-2027-panama-city@goexpoatlas.co
  m
 DTSTAMP:20270823T000000Z

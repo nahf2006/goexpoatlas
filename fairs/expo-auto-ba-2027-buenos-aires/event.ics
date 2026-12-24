@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-auto-ba-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:Expo Auto BA 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/expo-auto-ba-2027-buenos-aires/
+DESCRIPTION:Buenos Aires motor show returns after a ten-year absence\, wit
+ h about 16\,000 m² of halls and outdoor space at BA Ferial under the the
+ me "Mobility and the future". — https://goexpoatlas.com/fairs/expo-auto
+ -ba-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

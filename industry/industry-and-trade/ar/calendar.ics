@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Argentina — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:arminera-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Arminera 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/arminera-2027-buenos-aires/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/arminera-20
+ 27-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:envase-alimentek-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Envase Alimentek 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/envase-alimentek-2027-buenos-aires/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/envase-alim
+ entek-2027-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:fitecma-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270613
+SUMMARY:FITECMA 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/fitecma-2027-buenos-aires/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fitecma-202
+ 7-buenos-aires/
+END:VEVENT
+END:VCALENDAR

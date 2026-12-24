@@ -57,6 +57,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/arminera-20
  27-buenos-aires/
 END:VEVENT
 BEGIN:VEVENT
+UID:expo-auto-cordoba-2027-cordoba@goexpoatlas.com
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Expo Auto Córdoba 2027
+LOCATION:Predio Ferial Córdoba (Feriar)\, Chateau Carreras\, Córdoba\, A
+ rgentina
+URL:https://goexpoatlas.com/fairs/expo-auto-cordoba-2027-cordoba/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expo-auto-cordoba
+ -2027-cordoba/
+END:VEVENT
+BEGIN:VEVENT
 UID:agroactiva-2027-armstrong@goexpoatlas.com
 DTSTAMP:20270602T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -66,6 +78,28 @@ LOCATION:Armstrong\, Argentina
 URL:https://goexpoatlas.com/fairs/agroactiva-2027-armstrong/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroactiva-2
  027-armstrong/
+END:VEVENT
+BEGIN:VEVENT
+UID:fitecma-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270613
+SUMMARY:FITECMA 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/fitecma-2027-buenos-aires/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fitecma-202
+ 7-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-autos-electricos-2027-cordoba@goexpoatlas.com
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:Expo Autos Eléctricos 2027
+LOCATION:Forja Centro de Eventos\, Córdoba\, Córdoba\, Argentina
+URL:https://goexpoatlas.com/fairs/expo-autos-electricos-2027-cordoba/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expo-autos-electr
+ icos-2027-cordoba/
 END:VEVENT
 BEGIN:VEVENT
 UID:caminos-y-sabores-2027-buenos-aires@goexpoatlas.com
@@ -113,6 +147,18 @@ URL:https://goexpoatlas.com/fairs/argentina-oil-and-gas-expo-2027-buenos-a
  ires/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/argentina-oil-and-gas
  -expo-2027-buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-auto-ba-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:Expo Auto BA 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/expo-auto-ba-2027-buenos-aires/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expo-auto-ba-2027
+ -buenos-aires/
 END:VEVENT
 BEGIN:VEVENT
 UID:biel-light-building-buenos-aires-2027-buenos-aires@goexpoatlas.com

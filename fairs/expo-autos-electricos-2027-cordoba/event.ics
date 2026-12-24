@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-autos-electricos-2027-cordoba@goexpoatlas.com
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:Expo Autos Eléctricos 2027
+LOCATION:Forja Centro de Eventos\, Córdoba\, Córdoba\, Argentina
+URL:https://goexpoatlas.com/fairs/expo-autos-electricos-2027-cordoba/
+DESCRIPTION:Electric-mobility show filling Forja in Córdoba over 28\,000 
+ m² (10\,000 covered\, 18\,000 outdoor) with test drives and on-site sale
+ s. — https://goexpoatlas.com/fairs/expo-autos-electricos-2027-cordoba/
+END:VEVENT
+END:VCALENDAR

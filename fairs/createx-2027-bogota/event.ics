@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:createx-2027-bogota@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Createx 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/createx-2027-bogota/
+DESCRIPTION:Professional show for Colombia's apparel manufacturing chain\,
+  presenting machinery\, raw materials and production services to garment 
+ makers and designers. — https://goexpoatlas.com/fairs/createx-2027-bogo
+ ta/
+END:VEVENT
+END:VCALENDAR

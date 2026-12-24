@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Health & Medicine exhibitions in Brazil — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hospitalar-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:Hospitalar 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/hospitalar-2027-sao-paulo/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/hospitalar
+ -2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:ciosp-2027-congresso-internacional-de-odontologia-de-sao-paulo-sao-pau
+ lo@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:CIOSP 2027 – Congresso Internacional de Odontologia de São Paul
+ o
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/ciosp-2027-congresso-internacional-de-od
+ ontologia-de-sao-paulo-sao-paulo/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/ciosp-2027
+ -congresso-internacional-de-odontologia-de-sao-paulo-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:fce-pharma-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:FCE Pharma 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/fce-pharma-2027-sao-paulo/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/fce-pharma
+ -2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

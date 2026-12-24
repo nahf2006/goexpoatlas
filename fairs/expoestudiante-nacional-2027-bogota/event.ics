@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoestudiante-nacional-2027-bogota@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:Expoestudiante Nacional 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/expoestudiante-nacional-2027-bogota/
+DESCRIPTION:National academic-guidance fair where school students meet uni
+ versities\, technical institutes\, study-abroad programmes and scholarshi
+ p providers. — https://goexpoatlas.com/fairs/expoestudiante-nacional-20
+ 27-bogota/
+END:VEVENT
+END:VCALENDAR

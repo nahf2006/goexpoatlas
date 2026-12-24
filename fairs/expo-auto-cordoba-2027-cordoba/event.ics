@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-auto-cordoba-2027-cordoba@goexpoatlas.com
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Expo Auto Córdoba 2027
+LOCATION:Predio Ferial Córdoba (Feriar)\, Chateau Carreras\, Córdoba\, A
+ rgentina
+URL:https://goexpoatlas.com/fairs/expo-auto-cordoba-2027-cordoba/
+DESCRIPTION:Motor show at the Córdoba fairground in Chateau Carreras\, fr
+ om the organisers of Expo Auto BA. — https://goexpoatlas.com/fairs/expo
+ -auto-cordoba-2027-cordoba/
+END:VEVENT
+END:VCALENDAR

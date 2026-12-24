@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:el-gran-salon-ferretero-2027-bogota@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:El Gran Salón Ferretero 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/el-gran-salon-ferretero-2027-bogota/
+DESCRIPTION:Colombia's leading hardware and tools trade show\, linking man
+ ufacturers and distributors with hardware retailers from across Latin Ame
+ rica\, backed by Germany's Eisenwarenmesse. — https://goexpoatlas.com/f
+ airs/el-gran-salon-ferretero-2027-bogota/
+END:VEVENT
+END:VCALENDAR

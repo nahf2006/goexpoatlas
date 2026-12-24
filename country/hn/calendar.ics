@@ -18,4 +18,16 @@ URL:https://goexpoatlas.com/fairs/cafexpo-honduras-2027-san-pedro-sula/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/cafexpo-hond
  uras-2027-san-pedro-sula/
 END:VEVENT
+BEGIN:VEVENT
+UID:agromercados-honduras-2027-san-pedro-sula@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Agromercados Honduras 2027
+LOCATION:Expocentro San Pedro Sula\, San Pedro Sula\, Honduras
+URL:https://goexpoatlas.com/fairs/agromercados-honduras-2027-san-pedro-sul
+ a/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agromercados
+ -honduras-2027-san-pedro-sula/
+END:VEVENT
 END:VCALENDAR

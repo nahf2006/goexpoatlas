@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:minpro-2027-expo-mineros-y-proveedores-lima@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:MINPRO 2027 – Expo Mineros y Proveedores
+LOCATION:Centro de Exposiciones Jockey\, Lima\, Lima\, Peru
+URL:https://goexpoatlas.com/fairs/minpro-2027-expo-mineros-y-proveedores-l
+ ima/
+DESCRIPTION:10th edition of the Lima mining suppliers fair with 600+ stand
+ s\, alongside the America Mining Summit\, business rounds and Expomaquina
+ rias. — https://goexpoatlas.com/fairs/minpro-2027-expo-mineros-y-provee
+ dores-lima/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ess-feria-internacional-de-seguridad-2027-bogota@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:ESS+ Feria Internacional de Seguridad 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/ess-feria-internacional-de-seguridad-202
+ 7-bogota/
+DESCRIPTION:International integrated-security fair in Bogotá covering ele
+ ctronic security\, fire protection and workplace safety\, held in partner
+ ship with IFEMA MADRID. — https://goexpoatlas.com/fairs/ess-feria-inter
+ nacional-de-seguridad-2027-bogota/
+END:VEVENT
+END:VCALENDAR

@@ -43,4 +43,28 @@ URL:https://goexpoatlas.com/fairs/world-of-coffee-bogota-2027-bogota/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
  fee-bogota-2027-bogota/
 END:VEVENT
+BEGIN:VEVENT
+UID:chocoshow-2027-bogota@goexpoatlas.com
+DTSTAMP:20270917T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Chocoshow 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/chocoshow-2027-bogota/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/chocoshow-20
+ 27-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:expoagrofuturo-2027-medellin@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Expoagrofuturo 2027
+LOCATION:Plaza Mayor Medellín Convention & Exhibition Center\, Medellín\
+ , Colombia
+URL:https://goexpoatlas.com/fairs/expoagrofuturo-2027-medellin/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expoagrofutu
+ ro-2027-medellin/
+END:VEVENT
 END:VCALENDAR

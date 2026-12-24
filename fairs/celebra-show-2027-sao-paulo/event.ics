@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:celebra-show-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270530T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270603
+SUMMARY:Celebra Show 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/celebra-show-2027-sao-paulo/
+DESCRIPTION:B2B trade fair for party\, celebration and seasonal-decoration
+  products\, organised by ABCasa at Expo Center Norte\, São Paulo. — ht
+ tps://goexpoatlas.com/fairs/celebra-show-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

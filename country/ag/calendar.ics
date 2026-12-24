@@ -7,4 +7,17 @@ X-WR-CALNAME:Exhibitions in Antigua & Barbuda — Expo Atlas
 X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:antigua-charter-yacht-show-2027-english-harbour@goexpoatlas.com
+DTSTAMP:20271204T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271210
+SUMMARY:Antigua Charter Yacht Show 2027
+LOCATION:Nelson's Dockyard\, English Harbour\, English Harbour\, Antigua &
+  Barbuda
+URL:https://goexpoatlas.com/fairs/antigua-charter-yacht-show-2027-english-
+ harbour/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/antigua-cha
+ rter-yacht-show-2027-english-harbour/
+END:VEVENT
 END:VCALENDAR

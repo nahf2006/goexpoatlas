@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edutechnia-2027-bogota@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Edutechnia 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/edutechnia-2027-bogota/
+DESCRIPTION:Fair for education innovation and technology\, showing classro
+ om solutions\, digital content and equipment for schools and universities
+ . — https://goexpoatlas.com/fairs/edutechnia-2027-bogota/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fitecma-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270613
+SUMMARY:FITECMA 2027
+LOCATION:La Rural Predio Ferial de Buenos Aires\, Buenos Aires\, Argentina
+URL:https://goexpoatlas.com/fairs/fitecma-2027-buenos-aires/
+DESCRIPTION:International timber and furniture technology fair at La Rural
+ \, held alongside the FIMAQH machine-tool show. — https://goexpoatlas.c
+ om/fairs/fitecma-2027-buenos-aires/
+END:VEVENT
+END:VCALENDAR

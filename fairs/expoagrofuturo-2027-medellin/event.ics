@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expoagrofuturo-2027-medellin@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Expoagrofuturo 2027
+LOCATION:Plaza Mayor Medellín Convention & Exhibition Center\, Medellín\
+ , Colombia
+URL:https://goexpoatlas.com/fairs/expoagrofuturo-2027-medellin/
+DESCRIPTION:Agricultural innovation fair in Medellín showcasing smart-far
+ ming technology\, production inputs and sustainable solutions for Andean 
+ growers. — https://goexpoatlas.com/fairs/expoagrofuturo-2027-medellin/
+END:VEVENT
+END:VCALENDAR

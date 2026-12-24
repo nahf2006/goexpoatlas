@@ -85,4 +85,48 @@ URL:https://goexpoatlas.com/fairs/fimma-brasil-2027-bento-goncalves/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fimma-brasi
  l-2027-bento-goncalves/
 END:VEVENT
+BEGIN:VEVENT
+UID:abrafati-show-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Abrafati Show 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/abrafati-show-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/abrafati-sh
+ ow-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:analitica-latin-america-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Analitica Latin America 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/analitica-latin-america-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/analitica-l
+ atin-america-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tubotech-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Tubotech 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/tubotech-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tubotech-20
+ 27-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:wire-brasil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Wire Brasil 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/wire-brasil-2027-sao-paulo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wire-brasil
+ -2027-sao-paulo/
+END:VEVENT
 END:VCALENDAR

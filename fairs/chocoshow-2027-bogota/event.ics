@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chocoshow-2027-bogota@goexpoatlas.com
+DTSTAMP:20270917T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Chocoshow 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/chocoshow-2027-bogota/
+DESCRIPTION:Bogotá fair celebrating chocolate and Colombian cacao\, bring
+ ing growers\, chocolatiers and brands together with the public through ta
+ stings and demonstrations. — https://goexpoatlas.com/fairs/chocoshow-20
+ 27-bogota/
+END:VEVENT
+END:VCALENDAR

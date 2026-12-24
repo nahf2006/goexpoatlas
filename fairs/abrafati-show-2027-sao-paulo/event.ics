@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abrafati-show-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Abrafati Show 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/abrafati-show-2027-sao-paulo/
+DESCRIPTION:Biennial international exhibition of suppliers to the paint an
+ d coatings industry in São Paulo\, held alongside the International Pain
+ t Congress. — https://goexpoatlas.com/fairs/abrafati-show-2027-sao-paul
+ o/
+END:VEVENT
+END:VCALENDAR

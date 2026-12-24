@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Argentina — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:expo-auto-ba-2027-buenos-aires@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:Expo Auto BA 2027
+LOCATION:BA Ferial (ex Costa Salguero)\, Buenos Aires\, Buenos Aires\, Arg
+ entina
+URL:https://goexpoatlas.com/fairs/expo-auto-ba-2027-buenos-aires/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expo-auto-ba-2027
+ -buenos-aires/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-auto-cordoba-2027-cordoba@goexpoatlas.com
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Expo Auto Córdoba 2027
+LOCATION:Predio Ferial Córdoba (Feriar)\, Chateau Carreras\, Córdoba\, A
+ rgentina
+URL:https://goexpoatlas.com/fairs/expo-auto-cordoba-2027-cordoba/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expo-auto-cordoba
+ -2027-cordoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-autos-electricos-2027-cordoba@goexpoatlas.com
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:Expo Autos Eléctricos 2027
+LOCATION:Forja Centro de Eventos\, Córdoba\, Córdoba\, Argentina
+URL:https://goexpoatlas.com/fairs/expo-autos-electricos-2027-cordoba/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/expo-autos-electr
+ icos-2027-cordoba/
+END:VEVENT
+END:VCALENDAR

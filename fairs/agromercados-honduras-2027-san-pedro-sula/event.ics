@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agromercados-honduras-2027-san-pedro-sula@goexpoatlas.com
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Agromercados Honduras 2027
+LOCATION:Expocentro San Pedro Sula\, San Pedro Sula\, Honduras
+URL:https://goexpoatlas.com/fairs/agromercados-honduras-2027-san-pedro-sul
+ a/
+DESCRIPTION:7th edition of the agribusiness and food fair in San Pedro Sul
+ a\, with a business-matchmaking round for producers and international buy
+ ers. — https://goexpoatlas.com/fairs/agromercados-honduras-2027-san-ped
+ ro-sula/
+END:VEVENT
+END:VCALENDAR

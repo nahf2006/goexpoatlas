@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:latin-tyre-and-auto-parts-expo-2027-panama-city@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Latin Tyre & Auto Parts Expo 2027
+LOCATION:Panama Convention Center\, Amador\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/latin-tyre-and-auto-parts-expo-2027-pana
+ ma-city/
+DESCRIPTION:Regional tyre and auto-parts trade show at the Panama Conventi
+ on Center for Latin American and Caribbean distributors. — https://goex
+ poatlas.com/fairs/latin-tyre-and-auto-parts-expo-2027-panama-city/
+END:VEVENT
+END:VCALENDAR

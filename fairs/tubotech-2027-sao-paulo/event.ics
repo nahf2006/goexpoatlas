@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tubotech-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Tubotech 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/tubotech-2027-sao-paulo/
+DESCRIPTION:Biennial international fair for tubes\, valves\, pumps\, fitti
+ ngs and components in São Paulo\, co-located with Wire Brasil. — https
+ ://goexpoatlas.com/fairs/tubotech-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wire-brasil-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Wire Brasil 2027
+LOCATION:São Paulo Expo\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/wire-brasil-2027-sao-paulo/
+DESCRIPTION:Biennial international wire and cable fair in São Paulo (form
+ erly wire South America)\, co-located with Tubotech. — https://goexpoat
+ las.com/fairs/wire-brasil-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

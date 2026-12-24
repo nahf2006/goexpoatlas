@@ -75,6 +75,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
  xpoconstruccion-y-expodiseno-2027-bogota/
 END:VEVENT
 BEGIN:VEVENT
+UID:createx-2027-bogota@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Createx 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/createx-2027-bogota/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/createx-2027-bogota/
+END:VEVENT
+BEGIN:VEVENT
 UID:expopartes-2027-bogota@goexpoatlas.com
 DTSTAMP:20270630T000000Z
 DTSTART;VALUE=DATE:20270630
@@ -99,6 +110,21 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroexpo-bog
  ota-2027-bogota/
 END:VEVENT
 BEGIN:VEVENT
+UID:ifls-eici-international-footwear-and-leather-show-2027-august-bogota@g
+ oexpoatlas.com
+DTSTAMP:20270803T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270807
+SUMMARY:IFLS + EICI – International Footwear & Leather Show 2027 (August
+ )
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/ifls-eici-international-footwear-and-lea
+ ther-show-2027-august-bogota/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/ifls-eici-internatio
+ nal-footwear-and-leather-show-2027-august-bogota/
+END:VEVENT
+BEGIN:VEVENT
 UID:belleza-y-salud-2027-bogota@goexpoatlas.com
 DTSTAMP:20270804T000000Z
 DTSTART;VALUE=DATE:20270804
@@ -109,6 +135,67 @@ LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
 URL:https://goexpoatlas.com/fairs/belleza-y-salud-2027-bogota/
 DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/belleza-y-s
  alud-2027-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:ess-feria-internacional-de-seguridad-2027-bogota@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:ESS+ Feria Internacional de Seguridad 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/ess-feria-internacional-de-seguridad-202
+ 7-bogota/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/ess-feria
+ -internacional-de-seguridad-2027-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:edutechnia-2027-bogota@goexpoatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Edutechnia 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/edutechnia-2027-bogota/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/edutechnia-2027-bo
+ gota/
+END:VEVENT
+BEGIN:VEVENT
+UID:gran-salon-inmobiliario-2027-bogota@goexpoatlas.com
+DTSTAMP:20270826T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:Gran Salón Inmobiliario 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/gran-salon-inmobiliario-2027-bogota/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/g
+ ran-salon-inmobiliario-2027-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:expoagrofuturo-2027-medellin@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Expoagrofuturo 2027
+LOCATION:Plaza Mayor Medellín Convention & Exhibition Center\, Medellín\
+ , Colombia
+URL:https://goexpoatlas.com/fairs/expoagrofuturo-2027-medellin/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expoagrofutu
+ ro-2027-medellin/
+END:VEVENT
+BEGIN:VEVENT
+UID:chocoshow-2027-bogota@goexpoatlas.com
+DTSTAMP:20270917T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Chocoshow 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/chocoshow-2027-bogota/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/chocoshow-20
+ 27-bogota/
 END:VEVENT
 BEGIN:VEVENT
 UID:proflora-2027-bogota@goexpoatlas.com
@@ -123,6 +210,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/proflora-202
  7-bogota/
 END:VEVENT
 BEGIN:VEVENT
+UID:el-gran-salon-ferretero-2027-bogota@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:El Gran Salón Ferretero 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/el-gran-salon-ferretero-2027-bogota/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/el-gran-sal
+ on-ferretero-2027-bogota/
+END:VEVENT
+BEGIN:VEVENT
 UID:world-of-coffee-bogota-2027-bogota@goexpoatlas.com
 DTSTAMP:20270930T000000Z
 DTSTART;VALUE=DATE:20270930
@@ -133,6 +232,18 @@ LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
 URL:https://goexpoatlas.com/fairs/world-of-coffee-bogota-2027-bogota/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-of-cof
  fee-bogota-2027-bogota/
+END:VEVENT
+BEGIN:VEVENT
+UID:expoestudiante-nacional-2027-bogota@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:Expoestudiante Nacional 2027
+LOCATION:Corferias International Business and Exhibition Center\, Bogotá\
+ , Bogotá\, Colombia
+URL:https://goexpoatlas.com/fairs/expoestudiante-nacional-2027-bogota/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/expoestudiante-nac
+ ional-2027-bogota/
 END:VEVENT
 BEGIN:VEVENT
 UID:andina-pack-2027-bogota@goexpoatlas.com
