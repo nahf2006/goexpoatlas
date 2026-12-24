@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mega-water-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:Mega Water Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/mega-water-nigeria-2027-lagos/
+DESCRIPTION:9th edition of a water treatment\, wastewater and desalination
+  show in Lagos\, part of Elan Expo's construction cluster. — https://go
+ expoatlas.com/fairs/mega-water-nigeria-2027-lagos/
+END:VEVENT
+END:VCALENDAR

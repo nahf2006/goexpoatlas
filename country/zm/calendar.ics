@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Zambia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:zimec-2027-zambia-international-mining-and-energy-conference-and-exhib
+ ition-kitw@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:ZIMEC 2027 – Zambia International Mining & Energy Conference & E
+ xhibition
+LOCATION:Kitwe\, Zambia
+URL:https://goexpoatlas.com/fairs/zimec-2027-zambia-international-mining-a
+ nd-energy-conference-and-exhibition-kitw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/zimec-2027-
+ zambia-international-mining-and-energy-conference-and-exhibition-kitw/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in South Africa — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:investing-in-african-mining-indaba-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:Investing in African Mining Indaba 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/investing-in-african-mining-indaba-2027-
+ cape-town/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/investing-i
+ n-african-mining-indaba-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifat-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:IFAT Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/ifat-africa-2027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifat-africa
+ -2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:africa-automation-technology-fair-aatf-2027-johannesburg@goexpoatlas.c
+ om
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:Africa Automation Technology Fair (AATF) 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/africa-automation-technology-fair-aatf-2
+ 027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/africa-auto
+ mation-technology-fair-aatf-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:kite-kwazulu-natal-industrial-technology-exhibition-2027-durban@goexpo
+ atlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:KITE – KwaZulu-Natal Industrial Technology Exhibition 2027
+LOCATION:Durban\, South Africa
+URL:https://goexpoatlas.com/fairs/kite-kwazulu-natal-industrial-technology
+ -exhibition-2027-durban/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kite-kwazul
+ u-natal-industrial-technology-exhibition-2027-durban/
+END:VEVENT
+END:VCALENDAR

@@ -64,4 +64,15 @@ URL:https://goexpoatlas.com/fairs/afriwood-kenya-2027-nairobi/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/afriwood-ke
  nya-2027-nairobi/
 END:VEVENT
+BEGIN:VEVENT
+UID:tools-and-hardware-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Tools & Hardware Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/tools-and-hardware-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tools-and-h
+ ardware-kenya-2027-nairobi/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interplast-pack-africa-tanzania-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Interplast-Pack Africa Tanzania 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/interplast-pack-africa-tanzania-2027-dar
+ -es-salaam/
+DESCRIPTION:Plastics\, packaging and printing show in Dar es Salaam\, part
+  of MXM's January cluster with Agro & Poultry and Grains Africa. — http
+ s://goexpoatlas.com/fairs/interplast-pack-africa-tanzania-2027-dar-es-sal
+ aam/
+END:VEVENT
+END:VCALENDAR

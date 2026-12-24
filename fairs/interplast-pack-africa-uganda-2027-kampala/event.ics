@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interplast-pack-africa-uganda-2027-kampala@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Interplast-Pack Africa Uganda 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/interplast-pack-africa-uganda-2027-kampa
+ la/
+DESCRIPTION:Plastics\, packaging and printing show in Uganda\, part of MXM
+ 's June cluster in Kampala. — https://goexpoatlas.com/fairs/interplast-
+ pack-africa-uganda-2027-kampala/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:growtech-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Growtech West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/growtech-west-africa-2027-lagos/
+DESCRIPTION:Informa's agritech\, aquaculture and livestock expo for West A
+ frica\, formerly Agra Innovate West Africa. — https://goexpoatlas.com/f
+ airs/growtech-west-africa-2027-lagos/
+END:VEVENT
+END:VCALENDAR

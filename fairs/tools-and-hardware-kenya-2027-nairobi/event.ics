@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tools-and-hardware-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Tools & Hardware Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/tools-and-hardware-kenya-2027-nairobi/
+DESCRIPTION:7th edition of Expogroup's tools and hardware fair in Nairobi\
+ , co-located with Autoexpo Kenya. — https://goexpoatlas.com/fairs/tools
+ -and-hardware-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

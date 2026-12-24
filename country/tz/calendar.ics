@@ -46,6 +46,32 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/paper-and-t
  issue-africa-2027-dar-es-salaam/
 END:VEVENT
 BEGIN:VEVENT
+UID:interplast-pack-africa-tanzania-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Interplast-Pack Africa Tanzania 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/interplast-pack-africa-tanzania-2027-dar
+ -es-salaam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/interplast-
+ pack-africa-tanzania-2027-dar-es-salaam/
+END:VEVENT
+BEGIN:VEVENT
+UID:foodpack-africa-tanzania-2027-dar-es-salaam@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Foodpack Africa Tanzania 2027
+LOCATION:Diamond Jubilee Expo Centre\, Dar es Salaam\, Dar es Salaam\, Tan
+ zania
+URL:https://goexpoatlas.com/fairs/foodpack-africa-tanzania-2027-dar-es-sal
+ aam/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodpack-afr
+ ica-tanzania-2027-dar-es-salaam/
+END:VEVENT
+BEGIN:VEVENT
 UID:karibu-kilifair-2027-arusha@goexpoatlas.com
 DTSTAMP:20270527T000000Z
 DTSTART;VALUE=DATE:20270527

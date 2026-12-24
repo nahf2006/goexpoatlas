@@ -7,4 +7,15 @@ X-WR-CALNAME:Exhibitions in Madagascar — Expo Atlas
 X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:madagascar-maritime-week-2027-toamasina@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Madagascar Maritime Week 2027
+LOCATION:Calypso Hotel & Spa\, Toamasina\, Toamasina\, Madagascar
+URL:https://goexpoatlas.com/fairs/madagascar-maritime-week-2027-toamasina/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/madagascar-
+ maritime-week-2027-toamasina/
+END:VEVENT
 END:VCALENDAR

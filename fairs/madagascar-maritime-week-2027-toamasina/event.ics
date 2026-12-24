@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:madagascar-maritime-week-2027-toamasina@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Madagascar Maritime Week 2027
+LOCATION:Calypso Hotel & Spa\, Toamasina\, Toamasina\, Madagascar
+URL:https://goexpoatlas.com/fairs/madagascar-maritime-week-2027-toamasina/
+DESCRIPTION:Ports and logistics conference and exhibition for the Indian O
+ cean and East Africa in Toamasina\, Madagascar's main port\; the exhibiti
+ on runs 29–30 September. — https://goexpoatlas.com/fairs/madagascar-m
+ aritime-week-2027-toamasina/
+END:VEVENT
+END:VCALENDAR

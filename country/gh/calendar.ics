@@ -43,6 +43,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  frica-build-show-ghana-2027-accra/
 END:VEVENT
 BEGIN:VEVENT
+UID:megawatt-africa-2027-accra@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:MegaWatt Africa 2027
+LOCATION:Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/megawatt-africa-2027-accra/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/megawatt-africa-2027-
+ accra/
+END:VEVENT
+BEGIN:VEVENT
 UID:ghana-trade-show-2027-accra@goexpoatlas.com
 DTSTAMP:20270909T000000Z
 DTSTART;VALUE=DATE:20270909

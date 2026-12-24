@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:west-africa-infrastructure-expo-2027-lagos@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:West Africa Infrastructure Expo 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/west-africa-infrastructure-expo-2027-lag
+ os/
+DESCRIPTION:dmg events' second West African infrastructure show in Lagos\,
+  co-located with HVACR Nigeria and the warehousing & logistics expo. — 
+ https://goexpoatlas.com/fairs/west-africa-infrastructure-expo-2027-lagos/
+END:VEVENT
+END:VCALENDAR

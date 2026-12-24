@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:africa-automation-technology-fair-aatf-2027-johannesburg@goexpoatlas.c
+ om
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:Africa Automation Technology Fair (AATF) 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/africa-automation-technology-fair-aatf-2
+ 027-johannesburg/
+DESCRIPTION:Africa's longest-running industrial automation show\, which fr
+ om 2027 runs alongside IFAT Africa and analytica Lab Africa in Johannesbu
+ rg. — https://goexpoatlas.com/fairs/africa-automation-technology-fair-a
+ atf-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

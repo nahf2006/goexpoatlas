@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a-osh-expo-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:A-OSH Expo 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/a-osh-expo-2027-johannesburg/
+DESCRIPTION:Africa's occupational safety and health show\, co-located with
+  Securex South Africa at Gallagher. — https://goexpoatlas.com/fairs/a-o
+ sh-expo-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

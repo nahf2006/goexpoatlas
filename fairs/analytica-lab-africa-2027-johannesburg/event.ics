@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:analytica-lab-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:analytica Lab Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/analytica-lab-africa-2027-johannesburg/
+DESCRIPTION:Messe München's African edition of analytica for laboratory\,
+  analysis\, biotech and diagnostics\, held alongside IFAT Africa at Galla
+ gher. — https://goexpoatlas.com/fairs/analytica-lab-africa-2027-johanne
+ sburg/
+END:VEVENT
+END:VCALENDAR

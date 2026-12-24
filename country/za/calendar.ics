@@ -152,6 +152,18 @@ DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/securex-a
  frica-2027-johannesburg/
 END:VEVENT
 BEGIN:VEVENT
+UID:a-osh-expo-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:A-OSH Expo 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/a-osh-expo-2027-johannesburg/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/a-osh-exp
+ o-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:decorex-cape-town-2027-cape-town@goexpoatlas.com
 DTSTAMP:20270603T000000Z
 DTSTART;VALUE=DATE:20270603
@@ -187,6 +199,45 @@ LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
 URL:https://goexpoatlas.com/fairs/ifat-africa-2027-johannesburg/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifat-africa
  -2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:analytica-lab-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:analytica Lab Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/analytica-lab-africa-2027-johannesburg/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/analytica-
+ lab-africa-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:africa-automation-technology-fair-aatf-2027-johannesburg@goexpoatlas.c
+ om
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:Africa Automation Technology Fair (AATF) 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/africa-automation-technology-fair-aatf-2
+ 027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/africa-auto
+ mation-technology-fair-aatf-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:kite-kwazulu-natal-industrial-technology-exhibition-2027-durban@goexpo
+ atlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:KITE – KwaZulu-Natal Industrial Technology Exhibition 2027
+LOCATION:Durban\, South Africa
+URL:https://goexpoatlas.com/fairs/kite-kwazulu-natal-industrial-technology
+ -exhibition-2027-durban/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kite-kwazul
+ u-natal-industrial-technology-exhibition-2027-durban/
 END:VEVENT
 BEGIN:VEVENT
 UID:decorex-joburg-2027-johannesburg@goexpoatlas.com

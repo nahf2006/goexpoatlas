@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agro-and-poultry-africa-uganda-2027-kampala@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Agro & Poultry Africa Uganda 2027
+LOCATION:UMA Show Grounds\, Lugogo\, Kampala\, Uganda
+URL:https://goexpoatlas.com/fairs/agro-and-poultry-africa-uganda-2027-kamp
+ ala/
+DESCRIPTION:Agriculture\, poultry and livestock show in Kampala\, held wit
+ h Foodpack East Africa at the Lugogo show grounds. — https://goexpoatla
+ s.com/fairs/agro-and-poultry-africa-uganda-2027-kampala/
+END:VEVENT
+END:VCALENDAR

@@ -53,6 +53,17 @@ URL:https://goexpoatlas.com/fairs/senenergy-2027-dakar/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/senenergy-2027-dakar/
 END:VEVENT
 BEGIN:VEVENT
+UID:senefood-and-senepack-2027-dakar@goexpoatlas.com
+DTSTAMP:20270617T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270620
+SUMMARY:SENEFOOD & SENEPACK 2027
+LOCATION:Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/senefood-and-senepack-2027-dakar/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/senefood-and
+ -senepack-2027-dakar/
+END:VEVENT
+BEGIN:VEVENT
 UID:sim-senegal-2027-senegal-international-mining-conference-and-exhibitio
  n-dakar@goexpoatlas.com
 DTSTAMP:20271102T000000Z

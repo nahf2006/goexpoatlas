@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:senefood-and-senepack-2027-dakar@goexpoatlas.com
+DTSTAMP:20270617T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270620
+SUMMARY:SENEFOOD & SENEPACK 2027
+LOCATION:Dakar\, Senegal
+URL:https://goexpoatlas.com/fairs/senefood-and-senepack-2027-dakar/
+DESCRIPTION:Hage Group's annual food\, food-processing and packaging show 
+ in Dakar for manufacturers and distributors in francophone West Africa. 
+ — https://goexpoatlas.com/fairs/senefood-and-senepack-2027-dakar/
+END:VEVENT
+END:VCALENDAR

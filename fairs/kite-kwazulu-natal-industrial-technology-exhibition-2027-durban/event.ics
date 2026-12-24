@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kite-kwazulu-natal-industrial-technology-exhibition-2027-durban@goexpo
+ atlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:KITE – KwaZulu-Natal Industrial Technology Exhibition 2027
+LOCATION:Durban\, South Africa
+URL:https://goexpoatlas.com/fairs/kite-kwazulu-natal-industrial-technology
+ -exhibition-2027-durban/
+DESCRIPTION:Biennial industrial technology show in Durban for manufacturer
+ s and engineers of the KwaZulu-Natal region. — https://goexpoatlas.com/
+ fairs/kite-kwazulu-natal-industrial-technology-exhibition-2027-durban/
+END:VEVENT
+END:VCALENDAR

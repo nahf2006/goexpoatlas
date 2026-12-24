@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Nigeria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nigeria-agrofood-2027-lagos@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Nigeria Agrofood 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-agrofood-2027-lagos/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/nigeria-agro
+ food-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-and-beverage-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Food & Beverage West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/food-and-beverage-west-africa-2027-lagos
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-bev
+ erage-west-africa-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:growtech-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Growtech West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/growtech-west-africa-2027-lagos/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/growtech-wes
+ t-africa-2027-lagos/
+END:VEVENT
+END:VCALENDAR

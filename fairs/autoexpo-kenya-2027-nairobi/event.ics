@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:autoexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Autoexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/autoexpo-kenya-2027-nairobi/
+DESCRIPTION:Kenya's long-running automotive\, spare parts and aftermarket 
+ trade show\, now in its 28th edition\, serving the East African market. 
+ — https://goexpoatlas.com/fairs/autoexpo-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR
