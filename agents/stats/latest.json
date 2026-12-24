@@ -1,6 +1,6 @@
 {
  "for_day": "2026-12-24",
- "fetched_at_utc": "2026-12-24T21:35:15Z",
+ "fetched_at_utc": "2026-12-24T22:01:32Z",
  "stats": {
   "yesterday": {
    "day": "2026-12-24",
@@ -148,11 +148,27 @@
   },
   "today_so_far": {
    "day": "2026-12-25",
-   "views": 0,
-   "visitors": 0,
-   "countries": [],
-   "pages": [],
-   "sources": [],
+   "views": 3,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 3
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 3
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 1
+    }
+   ],
    "total_all_time": 1636
   }
  }
