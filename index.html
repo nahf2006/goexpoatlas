@@ -99,6 +99,8 @@ form.in button{min-height:46px;border:0;border-radius:12px;background:var(--cora
 .ccards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
 .ccard{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:6px;min-height:190px;padding:18px;border-radius:18px;background:#0a3f4a;color:#fff;text-decoration:none;box-shadow:0 6px 20px #0a3f4a26;transition:transform .25s,box-shadow .25s}
 .ccard:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0a3f4a40}.ccard .fbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.ccard:hover .fbg{transform:scale(1.06)}
+.ccard .cc-lm{position:absolute;inset:0;z-index:-3;background:radial-gradient(400px 180px at 50% 100%,#ffc85788,transparent 70%),linear-gradient(180deg,#06262d 0%,#0a3f4a 40%,#0f5866 70%,#ff9a6b 100%)}.ccard .cc-lm .lm{height:78%}
+.ccard.lmo:before{background:linear-gradient(180deg,#06262dcc 0%,#06262d55 45%,transparent 75%)}.ccard.lmo .cc-lm .lm{height:62%;inset:auto 0 0 0}.ccard.lmo .lm-front{fill:#041c21}.ccard.lmo .cc-f em,.ccard.lmo .cc-ti span{background-color:#06262db3}
 .ccard:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#06262df5 0%,#0a3f4ad9 45%,#0a3f4a66 100%)}
 .cc-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:auto}.cc-h h3{margin:0;font-family:Cairo;font-size:26px;line-height:1.2;color:#fff;text-shadow:0 2px 12px #000a}.cc-h b{font-family:Cairo;font-size:18px;white-space:nowrap;color:#ffc857}
 .cc-nx{margin:0;font-size:14px;color:#dcebed;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cc-nx span{color:#9fe3ea;font-weight:700}
@@ -190,7 +192,7 @@ form.in button{min-height:46px;border:0;border-radius:12px;background:var(--cora
 
 <script src="config.js"></script>
 <script src="data.js?v=8" charset="utf-8"></script>
-<script src="landmarks.js?v=5"></script>
+<script src="landmarks.js?v=6"></script>
 <script>
 {
 const LANGS=[['ar','العربية'],['en','English'],['fr','Français'],['es','Español'],['ru','Русский'],['zh','中文'],['de','Deutsch'],['tr','Türkçe'],['pt','Português'],['hi','हिन्दी'],['ur','اردو'],['id','Bahasa Indonesia'],['ja','日本語'],['ko','한국어']];
@@ -402,9 +404,10 @@ function cities(w){
   const nf=n=>Number(n).toLocaleString(LOC[lang]),base=(window.landmarkPhotos&&landmarkPhotos(w.k))||[],usedP=new Set();
   R.forEach(d=>{const L=fairs(year,w.k,d.k);d.nx=L.filter(x=>!x.past).sort((a,b)=>a.s-b.s)[0];const c={};L.forEach(x=>c[x.ti]=(c[x.ti]||0)+1);d.ti=Object.keys(c).sort((a,b)=>c[b]-c[a]).map(Number)});
   R.sort((a,b)=>b.a-a.a||cityN(a.k).localeCompare(cityN(b.k)));
-  const photo=d=>{const own=(window.landmarkPhotos&&landmarkPhotos(w.k,d.k))||[];let u=own.find(x=>!usedP.has(x)&&(own[0]!==base[0]||!usedP.has(base[0])));if(!u&&window.industryPhotos&&d.ti.length)u=industryPhotos(d.ti[0]).find(x=>!usedP.has(x))||industryPhotos(d.ti[0])[0];if(!u)return'';usedP.add(u);return`<img class="fbg" src="${u.replace('w=1600&q=70','w=720&q=60')}" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.remove()">`};
+  // خلفية المدينة = معلمها: صورة حقيقية إذا متوفرة، وإلا رسم المعلم نفسه اللي في صفحة المدينة
+  const photo=d=>{const own=(window.cityPhotos&&cityPhotos(d.k))||[],u=own[0];const lm=window.landmarkFor?`<span class="cc-lm">${landmarkFor(w.k,d.k)}</span>`:'';return lm+(u?`<img class="fbg" src="${u.replace('w=1600&q=70','w=720&q=60')}" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.remove()">`:'')};
   const A=R.filter(d=>d.a),Z=R.filter(d=>!d.a),tot=A.reduce((n,d)=>n+d.a,0),op=A.reduce((n,d)=>n+d.u,0);
-  const card=d=>`<a class="ccard" href="#c-${w.k}-${d.k}">${photo(d)}<div class="cc-h"><h3>${esc(cityN(d.k))}</h3><b>${esc(t('nF',{n:nf(d.a)}))}</b></div>${d.nx?`<p class="cc-nx"><span>${esc(t('cNext'))}:</span> <bdi>${esc(fname(d.nx))}</bdi> · <bdi>${esc(fmt(d.nx.s,{day:'numeric',month:'short'}))}</bdi></p>`:''}${d.ti.length?`<p class="cc-ti">${d.ti.slice(0,3).map(i=>`<span>${window.industryIcon?industryIcon(i):''}${esc(typeN(i))}</span>`).join('')}</p>`:''}<div class="cc-f"><em${d.u?'':' class="z"'}>${esc(t('nO',{n:nf(d.u)}))}</em><i class="bar"><i style="width:${d.a/mx*100}%"></i></i><span class="go" aria-hidden="true">${RTL()?'←':'→'}</span></div></a>`;
+  const card=d=>`<a class="ccard${window.cityPhotos&&cityPhotos(d.k).length?'':' lmo'}" href="#c-${w.k}-${d.k}">${photo(d)}<div class="cc-h"><h3>${esc(cityN(d.k))}</h3><b>${esc(t('nF',{n:nf(d.a)}))}</b></div>${d.nx?`<p class="cc-nx"><span>${esc(t('cNext'))}:</span> <bdi>${esc(fname(d.nx))}</bdi> · <bdi>${esc(fmt(d.nx.s,{day:'numeric',month:'short'}))}</bdi></p>`:''}${d.ti.length?`<p class="cc-ti">${d.ti.slice(0,3).map(i=>`<span>${window.industryIcon?industryIcon(i):''}${esc(typeN(i))}</span>`).join('')}</p>`:''}<div class="cc-f"><em${d.u?'':' class="z"'}>${esc(t('nO',{n:nf(d.u)}))}</em><i class="bar"><i style="width:${d.a/mx*100}%"></i></i><span class="go" aria-hidden="true">${RTL()?'←':'→'}</span></div></a>`;
   V.innerHTML=crumbs([['',ctry(w.k)]])+scene(w.k,null,yl('citiesOf',{x:ctry(w.k)}),t('pickCity'))+`<div class="csum"><div><b>${nf(tot)}</b><span>${esc(t('nF',{n:''}).trim())}</span></div><div><b>${nf(A.length)}</b><span>${esc(t('cSum'))}</span></div><div><b>${nf(op)}</b><span>${esc(t('cOpenN'))}</span></div></div><div class="ccards">${A.length?A.map(card).join(''):`<div class="ad">${esc(t('none'))}</div>`}</div>${Z.length?`<details class="czero"><summary>${esc(t('cZero'))} (${nf(Z.length)})</summary><p>${Z.map(d=>`<a href="#c-${w.k}-${d.k}">${esc(cityN(d.k))}</a>`).join(' · ')}</p></details>`:''}${sample(w.k)}`}
 let FAV=new Set(),onFav=null;try{FAV=new Set(JSON.parse(localStorage.getItem('expoFav')||'[]'))}catch(e){}
 const favKey=x=>x.slug||x.id;
