@@ -49,6 +49,9 @@ button{cursor:pointer}:focus-visible{outline:3px solid var(--coral);outline-offs
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
 .card{display:block;text-align:start;width:100%;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px;color:inherit;text-decoration:none;transition:transform .2s}
 .card:hover{transform:translateY(-3px)}.card .n{font-family:Cairo;font-size:30px;font-weight:800;color:var(--coral)}
+.ccty{position:relative;overflow:hidden;isolation:isolate;padding-inline-end:76px}.ccty h3{margin:0 0 2px}.ccty .flg{position:absolute;top:16px;inset-inline-end:16px;font-size:44px;line-height:1;filter:drop-shadow(0 3px 6px #0a3f4a40)}.ccty .flg-bg{position:absolute;inset-inline-end:-30px;bottom:-60px;font-size:170px;line-height:1;opacity:.12;z-index:-1;transform:rotate(-12deg);pointer-events:none}.ccty:hover .flg{transform:scale(1.08)}.ccty .flg{transition:transform .25s}
+.noflag .ccty .flg-bg{display:none}.noflag .ccty .flg{font-size:0}.noflag .ccty .flg:before{content:attr(data-cc);font-size:14px}
+@media(max-width:600px){#cg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ccty{padding:14px;padding-inline-end:14px}.ccty .flg{position:static;display:block;font-size:34px;margin-bottom:6px}.ccty h3{font-size:16px;line-height:1.3}.ccty .n{font-size:26px}.ccty small{font-size:12px}}
 .card small{color:var(--mut);font-size:14px}
 .rows{display:grid;gap:10px}
 .row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:inherit;text-decoration:none}
@@ -384,6 +387,9 @@ function stats(){let a=0,u=0,c=0;W.forEach(w=>w.c.forEach(k=>{const L=fairs(year
 const scene=(cc,ci,title,sub)=>`<div class="scene" data-ph="${window.landmarkPhotos?landmarkPhotos(cc,ci).join(' '):''}">${window.landmarkFor?landmarkFor(cc,ci):''}<div class="sc-t"><h2>${esc(title)}</h2>${sub?`<p>${esc(sub)}</p>`:''}</div></div>`;
 const crumbs=a=>{const sep=RTL()?' ‹ ':' › ';return`<nav class="crumbs"><a href="#">${esc(t('all'))}</a>${a.map(([h,x])=>sep+(h?`<a href="#${h}">${esc(x)}</a>`:`<span>${esc(x)}</span>`)).join('')}</nav>`};
 const sample=k=>`<p class="note">${esc(REALC.has(k)?t('realNote',{d:fmt(UPD,{day:'numeric',month:'long',year:'numeric'})}):t('sample'))}</p>`;
+// علم الدولة كإيموجي (بدون صور أو خدمات خارجية). الأجهزة اللي ما تعرض الأعلام (ويندوز) يطلع لها رمز الدولة بدلها.
+const flag=k=>/^[a-z]{2}$/.test(k)?String.fromCodePoint(...[...k.toUpperCase()].map(c=>0x1F1E6+c.charCodeAt(0)-65)):'';
+(()=>{try{const c=document.createElement('canvas');c.width=c.height=16;const x=c.getContext('2d');x.font='14px sans-serif';x.fillText('\u{1F1F8}\u{1F1E6}',0,14);const d=x.getImageData(0,0,16,16).data;let col=0;for(let i=0;i<d.length;i+=4)if(d[i+3]&&(Math.abs(d[i]-d[i+1])>30||Math.abs(d[i+1]-d[i+2])>30))col++;if(col<4)document.documentElement.classList.add('noflag')}catch(e){}})();
 function home(){
   let EN;try{EN=new Intl.DisplayNames(['en'],{type:'region'})}catch(e){EN={of:k=>k}}
   const L=W.map(w=>({w,a:w.c.reduce((s,k)=>s+fairs(year,w.k,k).length,0),n:ctry(w.k)})).sort((p,q)=>q.a-p.a||p.n.localeCompare(q.n));
@@ -394,7 +400,7 @@ function home(){
   <p><a class="cta" style="display:inline-flex;width:auto;text-decoration:none" href="#explore">${esc(t('allE'))}</a></p>
   <h2>${esc(t('pickC'))}</h2><p style="color:var(--mut)">${esc(yl('subC'))}</p>
   <input id="cq" class="cq" type="search" placeholder="${esc(t('findC'))}" aria-label="${esc(t('findC'))}">
-  <div class="grid" id="cg">${L.map(({w,a,n})=>{let en='';try{en=EN.of(w.k.toUpperCase())}catch(e){}return`<a class="card" href="#c-${w.k}" data-q="${esc((n+' '+w.k+' '+en).toLowerCase())}"><h3>${esc(n)}</h3><div class="n">${a}</div><small>${esc(t('inCities',{c:w.c.length}))}</small></a>`}).join('')}</div>
+  <div class="grid" id="cg">${L.map(({w,a,n})=>{let en='';try{en=EN.of(w.k.toUpperCase())}catch(e){}return`<a class="card ccty" href="#c-${w.k}" data-q="${esc((n+' '+w.k+' '+en).toLowerCase())}"><span class="flg-bg" aria-hidden="true">${flag(w.k)}</span><span class="flg" aria-hidden="true" data-cc="${w.k.toUpperCase()}">${flag(w.k)}</span><h3>${esc(n)}</h3><div class="n">${a.toLocaleString(LOC[lang])}</div><small>${esc(t('inCities',{c:w.c.length}))}</small></a>`}).join('')}</div>
   <p class="ad" id="cnone" hidden>${esc(t('noC'))}</p><p class="note">${esc(t('globalNote',{d:fmt(UPD,{day:'numeric',month:'long',year:'numeric'})}))}</p>`;
   document.getElementById('hs').addEventListener('submit',e=>{e.preventDefault();EXQ.q=document.getElementById('hq').value;EXQ.n=30;location.hash='explore'});
   const q=document.getElementById('cq');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;document.querySelectorAll('#cg .card').forEach(c=>{const ok=!v||c.dataset.q.includes(v);c.hidden=!ok;if(ok)n++});document.getElementById('cnone').hidden=n>0})}
