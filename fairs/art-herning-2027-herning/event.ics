@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-herning-2027-herning@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ART Herning 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/art-herning-2027-herning/
+DESCRIPTION:Billed as Denmark's leading art fair\, where galleries show an
+ d sell contemporary artworks in Herning. The 2026 edition had 42 gallerie
+ s and over 8\,000 visitors. — https://goexpoatlas.com/fairs/art-herning
+ -2027-herning/
+END:VEVENT
+END:VCALENDAR

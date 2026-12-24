@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:art-herning-2027-herning@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ART Herning 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/art-herning-2027-herning/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-herni
+ ng-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
 UID:formland-spring-2027-herning@goexpoatlas.com
 DTSTAMP:20270131T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -30,6 +41,17 @@ URL:https://goexpoatlas.com/fairs/ciff-copenhagen-international-fashion-fa
  ir-2027-copenhagen/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/ciff-copenhagen-inte
  rnational-fashion-fair-2027-copenhagen/
+END:VEVENT
+BEGIN:VEVENT
+UID:motorshow-2027-herning@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Motorshow 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/motorshow-2027-herning/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/motorshow-2027-he
+ rning/
 END:VEVENT
 BEGIN:VEVENT
 UID:ferie-for-alle-2027-herning@goexpoatlas.com
@@ -88,6 +110,18 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/windeurope-annual-eve
  nt-2027-copenhagen/
 END:VEVENT
 BEGIN:VEVENT
+UID:e-and-h-entrepren-r-and-handv-rk-2027-herning@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270613
+SUMMARY:E&H – Entreprenør & Håndværk 2027
+LOCATION:Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/e-and-h-entrepren-r-and-handv-rk-2027-he
+ rning/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ -and-h-entrepren-r-and-handv-rk-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
 UID:formland-autumn-2027-herning@goexpoatlas.com
 DTSTAMP:20270815T000000Z
 DTSTART;VALUE=DATE:20270815
@@ -97,6 +131,17 @@ LOCATION:MCH Messecenter Herning\, Herning\, Denmark
 URL:https://goexpoatlas.com/fairs/formland-autumn-2027-herning/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formla
  nd-autumn-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
+UID:dalo-industry-days-2027-herning@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:DALO Industry Days 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/dalo-industry-days-2027-herning/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/dalo-indu
+ stry-days-2027-herning/
 END:VEVENT
 BEGIN:VEVENT
 UID:hi-tech-and-industry-scandinavia-2027-herning@goexpoatlas.com

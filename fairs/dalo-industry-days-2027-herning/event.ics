@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dalo-industry-days-2027-herning@goexpoatlas.com
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:DALO Industry Days 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/dalo-industry-days-2027-herning/
+DESCRIPTION:A defence-industry fair hosted by MCH for the Danish Defence A
+ cquisition and Logistics Organisation\, linking suppliers with decision-m
+ akers and international delegations. The 2027 edition adds a day after 1\
+ ,244 exhibiting companies in 2026. — https://goexpoatlas.com/fairs/dalo
+ -industry-days-2027-herning/
+END:VEVENT
+END:VCALENDAR

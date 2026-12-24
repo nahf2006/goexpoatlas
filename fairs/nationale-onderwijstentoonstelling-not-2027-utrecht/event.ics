@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nationale-onderwijstentoonstelling-not-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270124
+SUMMARY:Nationale Onderwijstentoonstelling (NOT) 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/nationale-onderwijstentoonstelling-not-2
+ 027-utrecht/
+DESCRIPTION:The Dutch national education exhibition at Jaarbeurs Utrecht f
+ or professionals in childcare\, primary and secondary education\, showing
+  teaching materials\, ICT and school furniture. — https://goexpoatlas.c
+ om/fairs/nationale-onderwijstentoonstelling-not-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

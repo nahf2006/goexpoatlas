@@ -42,4 +42,15 @@ URL:https://goexpoatlas.com/fairs/kampeer-and-caravan-jaarbeurs-2027-utrec
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/kampeer-and
  -caravan-jaarbeurs-2027-utrecht/
 END:VEVENT
+BEGIN:VEVENT
+UID:fiets-en-wandelbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Fiets en Wandelbeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/fiets-en-wandelbeurs-2027-utrecht/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fiets-en-wa
+ ndelbeurs-2027-utrecht/
+END:VEVENT
 END:VCALENDAR

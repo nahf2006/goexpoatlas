@@ -54,6 +54,18 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/interclassics-maa
  stricht-2027-maastricht/
 END:VEVENT
 BEGIN:VEVENT
+UID:nationale-onderwijstentoonstelling-not-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270124
+SUMMARY:Nationale Onderwijstentoonstelling (NOT) 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/nationale-onderwijstentoonstelling-not-2
+ 027-utrecht/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/nationale-onderwij
+ stentoonstelling-not-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
 UID:bouwbeurs-2027-utrecht@goexpoatlas.com
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -63,6 +75,17 @@ LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
 URL:https://goexpoatlas.com/fairs/bouwbeurs-2027-utrecht/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  ouwbeurs-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:fiets-en-wandelbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Fiets en Wandelbeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/fiets-en-wandelbeurs-2027-utrecht/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fiets-en-wa
+ ndelbeurs-2027-utrecht/
 END:VEVENT
 BEGIN:VEVENT
 UID:negenmaandenbeurs-2027-amsterdam@goexpoatlas.com
