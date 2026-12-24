@@ -1,8 +1,102 @@
 {
- "for_day": "2026-12-23",
- "fetched_at_utc": "2026-12-23T22:03:51Z",
+ "for_day": "2026-12-24",
+ "fetched_at_utc": "2026-12-24T21:35:15Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-24",
+   "views": 37,
+   "visitors": 11,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 4,
+     "views": 4
+    },
+    {
+     "country": "US",
+     "visitors": 3,
+     "views": 4
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 15
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 12
+    },
+    {
+     "country": "JO",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "VN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#c-au",
+     "views": 6
+    },
+    {
+     "path": "/",
+     "views": 5
+    },
+    {
+     "path": "/fairs/foire-des-produits-et-services-algeriens-niamey-2027-niamey/",
+     "views": 2
+    },
+    {
+     "path": "/#c-si-lju",
+     "views": 2
+    },
+    {
+     "path": "/#f-intronika-slovenia-2027-ljubljana",
+     "views": 2
+    },
+    {
+     "path": "/venue/ljexpo/",
+     "views": 2
+    },
+    {
+     "path": "/#c-es",
+     "views": 2
+    },
+    {
+     "path": "/fairs/ifam-slovenia-2027-ljubljana/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/us/",
+     "views": 1
+    },
+    {
+     "path": "/country/es/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 7
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 3
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1636
+  },
+  "day_before": {
    "day": "2026-12-23",
    "views": 5,
    "visitors": 4,
@@ -50,75 +144,16 @@
      "visitors": 2
     }
    ],
-   "total_all_time": 1626
-  },
-  "day_before": {
-   "day": "2026-12-22",
-   "views": 8,
-   "visitors": 6,
-   "countries": [
-    {
-     "country": "US",
-     "visitors": 4,
-     "views": 6
-    },
-    {
-     "country": "DK",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "SN",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/",
-     "views": 4
-    },
-    {
-     "path": "/fairs/world-of-coffee-dubai-2027-dubai/",
-     "views": 1
-    },
-    {
-     "path": "/en/fairs/bau-2027-munich/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/foodex-saudi-2027-riyadh/",
-     "views": 1
-    },
-    {
-     "path": "/city/dkr/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 4
-    },
-    {
-     "source": "bing.com",
-     "visitors": 1
-    },
-    {
-     "source": "google.com",
-     "visitors": 1
-    }
-   ],
-   "total_all_time": 1626
+   "total_all_time": 1636
   },
   "today_so_far": {
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "views": 0,
    "visitors": 0,
    "countries": [],
    "pages": [],
    "sources": [],
-   "total_all_time": 1626
+   "total_all_time": 1636
   }
  }
 }
