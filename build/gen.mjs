@@ -73,7 +73,7 @@ dt{color:#5b7378}dd{margin:0;font-weight:600}.cta{display:inline-block;backgroun
 footer{text-align:center;color:#5b7378;font-size:14px;padding:24px}dd{min-width:0;overflow-wrap:anywhere}@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:0}dt{margin-top:10px;font-size:14px}}`;
 
 // Pages that also exist in English under /en/ (same path). Arabic stays x-default.
-const hasEn = u => u === '/' || /^\/(fairs|city|country|venue|organizer|industry|month|this-week)\//.test(u) || u === '/guide/';
+const hasEn = u => u === '/' || /^\/(fairs|city|country|venue|organizer|exhibitor-lists|industry|month|this-week)\//.test(u) || u === '/guide/';
 const arOf = u => u.replace(/^\/en\//, '/');
 const hreflang = u => { const a = arOf(u); return hasEn(a) ? `<link rel="alternate" hreflang="ar" href="${SITE}${a}"><link rel="alternate" hreflang="en" href="${SITE}/en${a}"><link rel="alternate" hreflang="x-default" href="${SITE}${a}">` : ''; };
 const page = ({ title, desc, url, body, jsonld, lang }) => `<!DOCTYPE html>
@@ -116,7 +116,7 @@ try {
 const oldHomeSeo = (html.match(/<!--SEO:BODY-->[\s\S]*?<!--\/SEO:BODY-->/) || [''])[0];
 
 // Wipe old generated folders so removed fairs disappear
-for (const d of ['fairs', 'city', 'country', 'venue', 'organizer', 'this-week', 'industry', 'month', 'guide', 'guides', 'en']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
+for (const d of ['fairs', 'city', 'country', 'venue', 'organizer', 'exhibitor-lists', 'this-week', 'industry', 'month', 'guide', 'guides', 'en']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
 
 // ---- calendar + breadcrumb helpers ----
 const ymd = d => iso(d).replace(/-/g, '');
@@ -302,6 +302,7 @@ ${row('الدول المشاركة', 'Countries', x.cty != null ? num(x.cty) : n
 ${row('المساحة', 'Space', x.area != null ? num(x.area) + ' m²' : null)}
 ${row('أرقام موثّقة', 'Audited by', x.cert ? esc(x.cert) : null)}
 ${row('الموقع الرسمي', 'Website', httpsOk(x.web) ? `<a href="${esc(x.web)}" rel="noopener">${esc(new URL(x.web).hostname.replace('www.', ''))}</a>` : null)}
+${row('قائمة العارضين', 'Exhibitor list', httpsOk(x.exl) ? `<a href="${esc(x.exl)}" rel="noopener" target="_blank">📋 القائمة الرسمية · Official list ↗</a>` : null)}
 ${row('تسجيل الزوار', 'Registration', httpsOk(x.reg) ? `<a href="${esc(x.reg)}" rel="noopener">${esc(new URL(x.reg).hostname.replace('www.', ''))}</a>` : null)}
 ${row('المصدر', 'Source', httpsOk(f.src) ? `<a href="${esc(f.src)}" rel="noopener nofollow">${esc(new URL(f.src).hostname.replace('www.', ''))}</a>` : null)}
 </dl><p><small>التواريخ من مصادر منشورة وقد تتغير، تأكد من موقع المنظّم قبل الحضور. · Dates come from published sources and may change.</small></p>
@@ -410,6 +411,24 @@ const where = f => `${ar(CITY[f.ci])}، ${ctryAr(f.cc)}`;
 const listW = L => `<ul class="l">${L.map(f => { const [sc, sAr] = status(f); const k = [f.x.vis ? `${num(f.x.vis)} زائر` : '', f.x.exh ? `${num(f.x.exh)} عارض` : ''].filter(Boolean).join(' · '); return `<li><a href="/fairs/${f.slug}/"><b>${esc(f.name)}</b></a>${chkMark(f)}<br><small>${esc(fmtAr(f.s))} – ${esc(fmtAr(f.e))} · ${esc(where(f))}${k ? ' · ' + k : ''}</small> <span class="tag ${sc}">${esc(sAr)}</span></li>`; }).join('')}</ul>`;
 const byMonth = L => { const g = {}; L.forEach(f => { const k = `${f.s.getFullYear()}-${String(f.s.getMonth() + 1).padStart(2, '0')}`; (g[k] = g[k] || []).push(f); }); return Object.entries(g).map(([k, A]) => `<h2>${MAR[+k.slice(5) - 1]} ${k.slice(0, 4)} · ${MEN[+k.slice(5) - 1]}</h2>${listW(A)}`).join(''); };
 const yr = `${now.getFullYear()}–${now.getFullYear() + 1}`;
+// ---------- Free exhibitor lists hub (idea 12): upcoming fairs with an official exhibitor list link (x.exl), by industry — 10times gates these behind sign-up ----------
+const XL = up.filter(f => httpsOk(f.x.exl) && f.x.st !== 2);
+const xlByInd = TYPE.map((T, ti) => [ti, XL.filter(f => f.ti === ti)]).filter(a => a[1].length).sort((a, b) => b[1].length - a[1].length);
+const xlItem = (f, lang) => { const E2 = u => (lang === 'en' ? '/en' : '') + u, k = f.x.exh ? (lang === 'en' ? `${num(f.x.exh)} exhibitors` : `${num(f.x.exh)} عارض`) : '';
+  return `<li><a href="${E2(`/fairs/${f.slug}/`)}"><b>${esc(f.name)}</b></a>${chkMark(f)}<br><small>${esc(lang === 'en' ? fmtEn(f.s) : fmtAr(f.s))} · ${esc(lang === 'en' ? `${en(CITY[f.ci])}, ${ctryEn(f.cc)}` : where(f))}${k ? ' · ' + k : ''}</small><br><a href="${esc(f.x.exl)}" rel="noopener" target="_blank">📋 ${lang === 'en' ? 'Official exhibitor list' : 'قائمة العارضين الرسمية · Exhibitor list'} ↗</a></li>`; };
+if (XL.length) {
+  out('/exhibitor-lists/', page({
+    title: `قوائم العارضين المجانية للمعارض القادمة ${yr} | Free exhibitor lists | أطلس المعارض`,
+    desc: `روابط مباشرة لقوائم العارضين الرسمية في ${XL.length} معرض قادم، مجاناً وبدون تسجيل. Direct links to the official exhibitor lists of ${XL.length} upcoming trade shows — free, no sign-up.`, url: '/exhibitor-lists/',
+    body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="/guide/">دليل المعارض</a></p><div class="card"><h1>قوائم العارضين المجانية<br><span class="en" style="font-size:20px">Free exhibitor lists</span></h1><p>تبي تعرف مين بيعرض قبل ما تسافر؟ هذي روابط مباشرة لقوائم العارضين الرسمية في مواقع ${XL.length} معرض قادم، بدون تسجيل وبدون اشتراك. القائمة تكبر كل ما أضفنا روابط جديدة.</p><p class="en">Want to know who is exhibiting before you travel? Direct links to the official exhibitor lists of ${XL.length} upcoming exhibitions — no sign-up, no subscription.</p>
+<ul class="chips">${xlByInd.map(([ti, A]) => `<li><a href="#i${ti}">${esc(ar(TYPE[ti]))} (${A.length})</a></li>`).join('')}</ul></div>
+${xlByInd.map(([ti, A]) => `<div class="card" id="i${ti}"><h2>${esc(ar(TYPE[ti]))} · ${esc(en(TYPE[ti]))}</h2><ul class="l">${A.map(f => xlItem(f)).join('')}</ul><p><a href="/industry/${indSlug(ti)}/">كل معارض ${esc(ar(TYPE[ti]))} ←</a></p></div>`).join('')}
+<div class="card"><p><small>القوائم في مواقع المنظّمين الرسمية وقد تتحدث حتى يوم المعرض. · Lists are hosted on the organisers' official websites and may change until the show opens.</small></p></div>`,
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Free exhibitor lists', itemListElement: XL.slice(0, 100).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/fairs/${f.slug}/`, name: f.name })) }, crumbsLD([['أطلس المعارض', '/'], ['قوائم العارضين', '/exhibitor-lists/']])],
+  }));
+  urls.push('/exhibitor-lists/');
+}
+
 // ---------- Organiser pages (/organizer/<slug>/) + hub (/organizer/) ----------
 const orgStats = k => {
   const L = ORGP[k], upO = L.filter(f => !f.past), pastO = L.filter(f => f.past).reverse(), nm = orgName(k);
@@ -623,6 +642,7 @@ out('/guide/', page({
   url: '/guide/',
   body: `<p class="mut"><a href="/">الرئيسية</a></p><div class="card"><h1>دليل المعارض<br><span class="en" style="font-size:20px">Exhibition guide</span></h1><p>${up.length} معرض قادم حول العالم، مرتبة حسب القطاع والشهر والدولة.</p></div>
 ${guideLinks.length ? `<div class="card"><h2>مقالات وأدلة · Guides</h2><ul class="l">${guideLinks.slice(0, 30).join('')}</ul></div>` : ''}
+<div class="card"><h2>📋 قوائم العارضين · Exhibitor lists</h2><p><a href="/exhibitor-lists/">قوائم العارضين الرسمية لـ ${XL.length} معرض قادم، مجاناً · Free exhibitor lists</a></p></div>
 <div class="card"><h2>منظّمو المعارض · Organisers</h2><p><a href="/organizer/">${orgKeys.length} جهة منظّمة ومعارضها القادمة · ${orgKeys.length} exhibition organisers</a></p></div>
 <div class="card"><h2>حسب القطاع · By industry</h2><ul class="l">${indLinks.join('')}</ul></div>
 <div class="card"><h2>حسب الشهر · By month</h2><ul class="l">${monLinks.join('')}</ul></div>
@@ -667,7 +687,7 @@ ${row('Opening hours', x.hrs ? esc(x.hrs) : f.h != null ? `${f.h}:00` : null)}${
 ${row('Frequency', x.cyc && cycEn[x.cyc] ? cycEn[x.cyc] : null)}${row('Audience', [0, 1, 2].includes(x.aud) ? audEn[x.aud] : null)}${row('Entry', [0, 1, 2].includes(x.fee) ? feeEn[x.fee] : null)}
 ${row('Tickets', x.tix ? esc(en(x.tix)) : null)}${row('Products', x.prod ? esc(en(x.prod)) : null)}${row('Exhibitors', x.exh != null ? num(x.exh) : null)}${row('International exhibitors', x.iexh != null ? num(x.iexh) : null)}
 ${row('Visitors', x.vis != null ? num(x.vis) : null)}${row('International visitors', x.ivis != null ? num(x.ivis) : null)}${row('Countries', x.cty != null ? num(x.cty) : null)}${row('Space', x.area != null ? num(x.area) + ' m²' : null)}
-${row('Audited by', x.cert ? esc(x.cert) : null)}${row('Website', httpsOk(x.web) ? `<a href="${esc(x.web)}" rel="noopener">${host(x.web)}</a>` : null)}${row('Registration', httpsOk(x.reg) ? `<a href="${esc(x.reg)}" rel="noopener">${host(x.reg)}</a>` : null)}${row('Source', httpsOk(f.src) ? `<a href="${esc(f.src)}" rel="noopener nofollow">${host(f.src)}</a>` : null)}
+${row('Audited by', x.cert ? esc(x.cert) : null)}${row('Website', httpsOk(x.web) ? `<a href="${esc(x.web)}" rel="noopener">${host(x.web)}</a>` : null)}${row('Exhibitor list', httpsOk(x.exl) ? `<a href="${esc(x.exl)}" rel="noopener" target="_blank">📋 Official exhibitor list ↗</a>` : null)}${row('Registration', httpsOk(x.reg) ? `<a href="${esc(x.reg)}" rel="noopener">${host(x.reg)}</a>` : null)}${row('Source', httpsOk(f.src) ? `<a href="${esc(f.src)}" rel="noopener nofollow">${host(f.src)}</a>` : null)}
 </dl><p><small>Dates come from published sources and may change — check the organiser's website before you travel.</small></p>
 <p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((venEn ? venEn + ', ' : '') + cityEn)}" rel="noopener">Map &amp; directions ↗</a>${f.past || x.st === 2 ? '' : ` · 🏨 <a href="${esc(hotelsUrl(venEn, cityEn, geoOf(f.ven)))}" rel="noopener nofollow" target="_blank">Hotels nearby ↗</a>`}</p>
 ${f.past || x.st === 2 ? '' : `<p>📅 Add to calendar: <a href="${esc(gcal(f, venEn, cityEn, cEn, `/fairs/${f.slug}/`))}" rel="noopener nofollow" target="_blank">Google</a> · <a href="/fairs/${f.slug}/event.ics" download>Apple / Outlook (.ics)</a></p>`}</div>
@@ -732,6 +752,15 @@ ${L2.length ? `<div class="card"><h2>By industry</h2><ul class="chips">${L2.map(
     push(url);
   }
 
+  if (XL.length) {
+    out(E('/exhibitor-lists/'), P({ title: `Free exhibitor lists for upcoming trade shows ${yr} | Expo Atlas`, desc: `Direct links to the official exhibitor lists of ${XL.length} upcoming trade shows, by industry — free, no sign-up.`, url: E('/exhibitor-lists/'),
+      body: `${crumb([['Home', '/en/'], ['Guide', E('/guide/')]])}<div class="card"><h1>Free exhibitor lists</h1><p>Want to know who is exhibiting before you travel? Direct links to the official exhibitor lists of ${XL.length} upcoming exhibitions — no sign-up, no subscription. The list grows as we add new links.</p>
+<ul class="chips">${xlByInd.map(([ti, A]) => `<li><a href="#i${ti}">${esc(en(TYPE[ti]))} (${A.length})</a></li>`).join('')}</ul></div>
+${xlByInd.map(([ti, A]) => `<div class="card" id="i${ti}"><h2>${esc(en(TYPE[ti]))}</h2><ul class="l">${A.map(f => xlItem(f, 'en')).join('')}</ul><p><a href="${E(`/industry/${indSlug(ti)}/`)}">All ${esc(en(TYPE[ti]))} exhibitions →</a></p></div>`).join('')}
+<div class="card"><p><small>Lists are hosted on the organisers' official websites and may change until the show opens.</small></p></div>`,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Free exhibitor lists', itemListElement: XL.slice(0, 100).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/en/fairs/${f.slug}/`, name: f.name })) }, ldCr([['Expo Atlas', '/en/'], ['Exhibitor lists', E('/exhibitor-lists/')]])] }));
+    push(E('/exhibitor-lists/'));
+  }
   // Organiser pages
   for (const k of orgKeys) {
     const o = orgStats(k), { upO, pastO, nEn, ccs, tis, vens } = o, url = E(`/organizer/${k}/`), Q = orgFaq(o);
@@ -822,7 +851,7 @@ ${cms.length > 1 ? `<h2>Other countries in ${mEn}</h2><ul class="chips">${cms.fi
   const ctryList = W.filter(w => fairs.some(f => f.cc === w.k)).map(w => [w.k, ctryEn(w.k)]).sort((a, b) => a[1].localeCompare(b[1], 'en'));
   out('/en/guide/', P({ title: `Exhibition guide ${yr}: by industry, month and country | Expo Atlas`, desc: `A guide to ${up.length} upcoming exhibitions and trade shows worldwide, by industry, month and country.`, url: '/en/guide/',
     body: `${crumb([['Home', '/en/']])}<div class="card"><h1>Exhibition guide</h1><p>${up.length} upcoming exhibitions worldwide, by industry, month and country. Our long-form guides are published in Arabic on <a href="/guide/">the Arabic guide page</a>.</p></div>
-<div class="card"><h2>Organisers</h2><p><a href="${E('/organizer/')}">${orgKeys.length} exhibition organisers and their upcoming shows</a></p></div><div class="card"><h2>By industry</h2><ul class="l">${indE.join('')}</ul></div><div class="card"><h2>By month</h2><ul class="l">${monE.join('')}</ul></div>
+<div class="card"><h2>📋 Exhibitor lists</h2><p><a href="${E('/exhibitor-lists/')}">Free official exhibitor lists for ${XL.length} upcoming shows</a></p></div><div class="card"><h2>Organisers</h2><p><a href="${E('/organizer/')}">${orgKeys.length} exhibition organisers and their upcoming shows</a></p></div><div class="card"><h2>By industry</h2><ul class="l">${indE.join('')}</ul></div><div class="card"><h2>By month</h2><ul class="l">${monE.join('')}</ul></div>
 <div class="card"><h2>By country</h2><ul class="l">${ctryList.map(([k, n]) => `<li><a href="${E(`/country/${k}/`)}">${esc(n)}</a></li>`).join('')}</ul></div>` }));
   push('/en/guide/');
   out('/en/', P({ title: `Expo Atlas — every trade show and exhibition in the world, with exact dates`, desc: `${up.length} upcoming exhibitions and trade shows in ${cRank0.length} countries: exact dates, venues, visitor numbers, free visit booking and calendars you can subscribe to — no sign-up.`, url: '/en/',
@@ -849,7 +878,7 @@ const today = iso(now);
 const cRank = W.map(w => ({ k: w.k, n: up.filter(f => f.cc === w.k).length })).filter(c => c.n).sort((a, b) => b.n - a.n);
 const homeBody = `<!--SEO:BODY--><section class="band" id="browse"><div class="wrap"><style>#browse{background:#f2f8f8}#browse h2{font-size:22px;margin:0 0 6px}#browse h3{font-size:17px;margin:22px 0 8px}#browse .ch{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}#browse .ch a{display:inline-block;padding:6px 12px;border-radius:20px;background:#fff;border:1px solid #d7e5e7;color:#0e5560;text-decoration:none;font-size:14px}#browse .ch a:hover{border-color:var(--coral,#ff6b3d)}#browse .nx{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}#browse .nx a{display:block;background:#fff;border:1px solid #d7e5e7;border-radius:12px;padding:10px 12px;color:#13262b;text-decoration:none}#browse .nx small{color:#5b7378}#browse summary{cursor:pointer;margin:12px 0 8px;color:#0e5560;font-weight:700}</style>
 <h2>تصفّح المعارض · Browse exhibitions</h2><p>${up.length} معرض قادم في ${cRank.length} دولة · ${up.length} upcoming exhibitions in ${cRank.length} countries. <a href="/guide/">دليل المعارض · Guide</a></p>
-<p><a href="/this-week/"><b>🟢 معارض هذا الأسبوع والجارية الآن (${onNow.length + soon.length})</b> · Exhibitions this week</a></p>
+<p><a href="/this-week/"><b>🟢 معارض هذا الأسبوع والجارية الآن (${onNow.length + soon.length})</b> · Exhibitions this week</a>${XL.length ? ` · <a href="/exhibitor-lists/">📋 قوائم العارضين المجانية (${XL.length}) · Free exhibitor lists</a>` : ''}</p>
 <h3>أقرب المعارض · Next exhibitions</h3><ul class="nx">${up.slice(0, 12).map(f => `<li><a href="/fairs/${f.slug}/"><b>${esc(f.name)}</b><br><small>${esc(fmtAr(f.s))} · ${esc(where(f))}</small></a></li>`).join('')}</ul>
 <h3>حسب الدولة · By country</h3>${(() => { const li = c => `<li><a href="/country/${c.k}/">${esc(ctryAr(c.k))} · ${esc(ctryEn(c.k))} (${c.n})</a></li>`; return `<ul class="ch">${cRank.slice(0, 24).map(li).join('')}</ul>${cRank.length > 24 ? `<details><summary>كل الدول (${cRank.length}) · All countries</summary><ul class="ch">${cRank.slice(24).map(li).join('')}</ul></details>` : ''}`; })()}
 <h3>حسب القطاع · By industry</h3><ul class="ch">${indLinks.map(l => l.replace(/<\/?b>/g, '').replace(/ <small>— (\d+)<\/small>/, ' ($1)')).join('')}</ul>
@@ -871,7 +900,7 @@ oldHash['/'] = oldHomeSeo ? fp(oldHomeSeo) : undefined;
 const lastmod = u => (oldMod[u] && oldHash[u] && oldHash[u] === newHash[u]) ? oldMod[u] : today;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><changefreq>${u === '/' || /^\/(city|country|venue|organizer|this-week|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><changefreq>${u === '/' || /^\/(city|country|venue|organizer|exhibitor-lists|this-week|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
 </urlset>
 `);
 // Duplicate report for the data agents (only rewritten when its content changes, no timestamps → no daily churn)
