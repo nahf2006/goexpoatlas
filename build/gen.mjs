@@ -73,7 +73,7 @@ dt{color:#5b7378}dd{margin:0;font-weight:600}.cta{display:inline-block;backgroun
 footer{text-align:center;color:#5b7378;font-size:14px;padding:24px}dd{min-width:0;overflow-wrap:anywhere}@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:0}dt{margin-top:10px;font-size:14px}}`;
 
 // Pages that also exist in English under /en/ (same path). Arabic stays x-default.
-const hasEn = u => u === '/' || /^\/(fairs|city|country|venue|industry|month|this-week)\//.test(u) || u === '/guide/';
+const hasEn = u => u === '/' || /^\/(fairs|city|country|venue|organizer|industry|month|this-week)\//.test(u) || u === '/guide/';
 const arOf = u => u.replace(/^\/en\//, '/');
 const hreflang = u => { const a = arOf(u); return hasEn(a) ? `<link rel="alternate" hreflang="ar" href="${SITE}${a}"><link rel="alternate" hreflang="en" href="${SITE}/en${a}"><link rel="alternate" hreflang="x-default" href="${SITE}${a}">` : ''; };
 const page = ({ title, desc, url, body, jsonld, lang }) => `<!DOCTYPE html>
@@ -116,7 +116,7 @@ try {
 const oldHomeSeo = (html.match(/<!--SEO:BODY-->[\s\S]*?<!--\/SEO:BODY-->/) || [''])[0];
 
 // Wipe old generated folders so removed fairs disappear
-for (const d of ['fairs', 'city', 'country', 'venue', 'this-week', 'industry', 'month', 'guide', 'guides', 'en']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
+for (const d of ['fairs', 'city', 'country', 'venue', 'organizer', 'this-week', 'industry', 'month', 'guide', 'guides', 'en']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
 
 // ---- calendar + breadcrumb helpers ----
 const ymd = d => iso(d).replace(/-/g, '');
@@ -183,7 +183,7 @@ const faq = (f, o) => {
     Q.push([`كم حجم ${f.name}؟`, `How big is ${f.name}?`, `حسب آخر أرقام منشورة: ${pa.join('، ')}${x.area != null ? ` على مساحة ${num(x.area)} م²` : ''}.`,
       `According to the latest published figures: ${pe.join(', ')}${x.area != null ? ` across ${num(x.area)} m²` : ''}.`]);
   }
-  if (x.org) Q.push([`من ينظّم ${f.name}؟`, `Who organises ${f.name}?`, `الجهة المنظمة: ${x.org}.`, `Organised by ${x.org}.`]);
+  if (x.org) Q.push([`من ينظّم ${f.name}؟`, `Who organises ${f.name}?`, `الجهة المنظمة: ${x.org}.`, `Organised by ${x.org}.`, orgLink(x.org)]);
   const nm0 = f.name.replace(/\s*\(?(19|20)\d{2}(\/\d{2})?\)?\s*$/, '');
   const nxt = eds.find(g => g.s > f.s && !g.past);
   if (nxt) Q.push([`متى الدورة القادمة من ${nm0}؟`, `When is the next edition?`,
@@ -203,6 +203,13 @@ const VENP = {};
 fairs.forEach(f => { if (f.ven) (VENP[f.ven] = VENP[f.ven] || []).push(f); });
 Object.keys(VENP).forEach(k => { if (VENP[k].length < 2) delete VENP[k]; });
 const venLink = k => VENP[k] ? `/venue/${k}/` : '';
+// ---- Organiser pages (clocate has organiser filters but they canonicalise to its global list and show no profile): every organiser with 3+ listed fairs, 1+ upcoming, gets /organizer/<slug>/ ----
+const orgSlug = o => slugify(en(o));
+const ORGP = {};
+fairs.forEach(f => { if (f.x.org && typeof f.x.org === 'string') { const k = orgSlug(f.x.org); if (k && k !== 'expo') (ORGP[k] = ORGP[k] || []).push(f); } });
+Object.keys(ORGP).forEach(k => { if (ORGP[k].length < 3 || !ORGP[k].some(f => !f.past)) delete ORGP[k]; else ORGP[k].sort((a, b) => a.s - b.s); });
+const orgLink = o => o && typeof o === 'string' && ORGP[orgSlug(o)] ? `/organizer/${orgSlug(o)}/` : '';
+const orgName = k => { const c = {}; ORGP[k].forEach(f => c[f.x.org] = (c[f.x.org] || 0) + 1); return Object.keys(c).sort((a, b) => c[b] - c[a])[0]; };
 // ---- Industry × country landing pages: 3+ upcoming fairs of one industry in one country ----
 const indSlug = ti => slugify(en(TYPE[ti]));
 const IC = {};
@@ -280,7 +287,7 @@ ${row('المدينة', 'City', esc(`${cityAr}، ${cAr} · ${cityEn}, ${cEn}`))}
 ${row('المكان', 'Venue', venAr ? (venLink(f.ven) ? `<a href="${venLink(f.ven)}">${esc(`${venAr} · ${venEn}`)}</a>` : esc(`${venAr} · ${venEn}`)) : null)}
 ${row('العنوان', 'Address', addr && addr[0] ? esc(`${addr[0]} · ${addr[1]}`) : null)}
 ${row('ساعات العمل', 'Opening hours', x.hrs ? esc(x.hrs) : f.h != null ? `${f.h}:00` : null)}
-${row('الجهة المنظمة', 'Organiser', x.org ? esc(x.org) : null)}
+${row('الجهة المنظمة', 'Organiser', x.org ? (orgLink(x.org) ? `<a href="${orgLink(x.org)}">${esc(x.org)}</a> <small>(${ORGP[orgSlug(x.org)].filter(g => !g.past).length} معرض قادم · upcoming)</small>` : esc(x.org)) : null)}
 ${row('الدورة', 'Edition', x.ed != null ? num(x.ed) : null)}
 ${row('الدورية', 'Frequency', x.cyc && cycAr[x.cyc] ? `${cycAr[x.cyc]} · ${cycEn[x.cyc]}` : null)}
 ${row('الجمهور', 'Audience', [0, 1, 2].includes(x.aud) ? `${audAr[x.aud]} · ${audEn[x.aud]}` : null)}
@@ -403,6 +410,63 @@ const where = f => `${ar(CITY[f.ci])}، ${ctryAr(f.cc)}`;
 const listW = L => `<ul class="l">${L.map(f => { const [sc, sAr] = status(f); const k = [f.x.vis ? `${num(f.x.vis)} زائر` : '', f.x.exh ? `${num(f.x.exh)} عارض` : ''].filter(Boolean).join(' · '); return `<li><a href="/fairs/${f.slug}/"><b>${esc(f.name)}</b></a>${chkMark(f)}<br><small>${esc(fmtAr(f.s))} – ${esc(fmtAr(f.e))} · ${esc(where(f))}${k ? ' · ' + k : ''}</small> <span class="tag ${sc}">${esc(sAr)}</span></li>`; }).join('')}</ul>`;
 const byMonth = L => { const g = {}; L.forEach(f => { const k = `${f.s.getFullYear()}-${String(f.s.getMonth() + 1).padStart(2, '0')}`; (g[k] = g[k] || []).push(f); }); return Object.entries(g).map(([k, A]) => `<h2>${MAR[+k.slice(5) - 1]} ${k.slice(0, 4)} · ${MEN[+k.slice(5) - 1]}</h2>${listW(A)}`).join(''); };
 const yr = `${now.getFullYear()}–${now.getFullYear() + 1}`;
+// ---------- Organiser pages (/organizer/<slug>/) + hub (/organizer/) ----------
+const orgStats = k => {
+  const L = ORGP[k], upO = L.filter(f => !f.past), pastO = L.filter(f => f.past).reverse(), nm = orgName(k);
+  const cnt = a => { const c = {}; a.forEach(v => c[v] = (c[v] || 0) + 1); return Object.keys(c).sort((x, y) => c[y] - c[x]).map(v => [v, c[v]]); };
+  const ccs = cnt(L.map(f => f.cc)), cis = cnt(L.map(f => f.ci)), tis = cnt(L.map(f => String(f.ti))), vens = cnt(L.map(f => f.ven).filter(v => VENP[v]));
+  const big = [...L].filter(f => f.x.vis).sort((a, b) => b.x.vis - a.x.vis)[0];
+  return { L, upO, pastO, nm, nAr: ar(nm), nEn: en(nm), ccs, cis, tis, vens, big, nxt: upO[0] };
+};
+const orgFaq = (o, lang) => {
+  const { upO, nEn, nAr, ccs, cis, tis, big, nxt } = o, Q = [];
+  Q.push([`كم معرض تنظّم ${nAr}؟`, `How many exhibitions does ${nEn} organise?`,
+    `يعرض أطلس المعارض ${upO.length} ${upO.length === 1 ? 'معرضاً قادماً' : upO.length <= 10 ? 'معارض قادمة' : 'معرضاً قادماً'} من تنظيم ${nAr}، من أصل ${o.L.length} معرض مسجّل.`,
+    `Expo Atlas lists ${upO.length} upcoming exhibition${upO.length === 1 ? '' : 's'} organised by ${nEn}, out of ${o.L.length} listed in total.`]);
+  Q.push([`أين تقام معارض ${nAr}؟`, `Where are ${nEn} exhibitions held?`,
+    `في ${ccs.length === 1 ? 'دولة واحدة' : ccs.length === 2 ? 'دولتين' : ccs.length + (ccs.length <= 10 ? ' دول' : ' دولة')}: ${ccs.slice(0, 8).map(([c]) => ctryAr(c)).join('، ')}؛ وأكثر المدن: ${cis.slice(0, 5).map(([c]) => ar(CITY[c])).join('، ')}.`,
+    `In ${ccs.length} countr${ccs.length === 1 ? 'y' : 'ies'}: ${ccs.slice(0, 8).map(([c]) => ctryEn(c)).join(', ')}; main cities: ${cis.slice(0, 5).map(([c]) => en(CITY[c])).join(', ')}.`]);
+  Q.push([`ما هي قطاعات معارض ${nAr}؟`, `Which industries do ${nEn} exhibitions cover?`,
+    tis.slice(0, 6).map(([t, n]) => `${ar(TYPE[+t])} (${n})`).join('، ') + '.', tis.slice(0, 6).map(([t, n]) => `${en(TYPE[+t])} (${n})`).join(', ') + '.']);
+  if (nxt) Q.push([`ما هو أقرب معرض لـ ${nAr}؟`, `What is the next ${nEn} exhibition?`,
+    `${nxt.name} في ${ar(CITY[nxt.ci])}، ${ctryAr(nxt.cc)} من ${fmtAr(nxt.s)} إلى ${fmtAr(nxt.e)}.`, `${nxt.name} in ${en(CITY[nxt.ci])}, ${ctryEn(nxt.cc)}, from ${fmtEn(nxt.s)} to ${fmtEn(nxt.e)}.`, `/fairs/${nxt.slug}/`]);
+  if (big) Q.push([`ما هو أكبر معارض ${nAr}؟`, `What is the largest ${nEn} exhibition?`,
+    `حسب عدد الزوار المنشور: ${big.name} (${num(big.x.vis)} زائر${big.x.exh ? `، ${num(big.x.exh)} عارض` : ''}).`, `By published visitor numbers: ${big.name} (${num(big.x.vis)} visitors${big.x.exh ? `, ${num(big.x.exh)} exhibitors` : ''}).`, `/fairs/${big.slug}/`]);
+  return Q;
+};
+const orgLD = (o, url, lang) => ({ '@context': 'https://schema.org', '@type': 'Organization', name: o.nEn, ...(o.nAr !== o.nEn ? { alternateName: o.nAr } : {}), url: SITE + url,
+  event: o.upO.slice(0, 20).map(f => ({ '@type': 'ExhibitionEvent', name: f.name, startDate: iso(f.s), endDate: iso(f.e), url: `${SITE}${lang === 'en' ? '/en' : ''}/fairs/${f.slug}/`,
+    location: { '@type': 'Place', name: f.ven ? en(VEN[f.ven]) : en(CITY[f.ci]), address: { '@type': 'PostalAddress', addressLocality: en(CITY[f.ci]), addressCountry: f.cc.toUpperCase() } } })) });
+const orgKeys = Object.keys(ORGP).sort((a, b) => ORGP[b].filter(f => !f.past).length - ORGP[a].filter(f => !f.past).length || a.localeCompare(b));
+for (const k of orgKeys) {
+  const o = orgStats(k), { upO, pastO, nAr, nEn, ccs, tis, vens } = o, url = `/organizer/${k}/`, Q = orgFaq(o);
+  const sumAr = `${nAr} جهة تنظيم معارض. يعرض أطلس المعارض ${upO.length} ${upO.length === 1 ? 'معرضاً قادماً' : upO.length <= 10 ? 'معارض قادمة' : 'معرضاً قادماً'} من تنظيمها في ${ccs.length === 1 ? 'دولة واحدة' : ccs.length === 2 ? 'دولتين' : ccs.length + (ccs.length <= 10 ? ' دول' : ' دولة')}${o.nxt ? `، أقربها ${o.nxt.name} (${fmtAr(o.nxt.s)})` : ''}.`;
+  const sumEn = `${nEn} is an exhibition organiser. Expo Atlas lists ${upO.length} upcoming exhibition${upO.length === 1 ? '' : 's'} by ${nEn} in ${ccs.length} countr${ccs.length === 1 ? 'y' : 'ies'}${o.nxt ? `; the next is ${o.nxt.name} (${fmtEn(o.nxt.s)})` : ''}.`;
+  const fq = { '@context': 'https://schema.org', '@type': 'FAQPage', url: SITE + url, mainEntity: Q.map(([qa, qe, aa, ae]) => ({ '@type': 'Question', name: `${qa} · ${qe}`, acceptedAnswer: { '@type': 'Answer', text: `${aa} ${ae}` } })) };
+  out(url, page({
+    title: `معارض ${nAr} ${yr} | ${nEn} exhibitions & trade shows | أطلس المعارض`,
+    desc: `${sumAr} ${sumEn}`.slice(0, 300), url,
+    body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="/organizer/">منظّمو المعارض</a></p>
+<div class="card"><h1>معارض ${esc(nAr)}<br><span class="en" style="font-size:20px">${esc(nEn)} — exhibitions</span></h1><p>${esc(sumAr)}</p><p class="en">${esc(sumEn)}</p>
+<dl><dt>المعارض القادمة · <span class="en">Upcoming</span></dt><dd>${upO.length}</dd><dt>الدول · <span class="en">Countries</span></dt><dd>${ccs.map(([c, n]) => `<a href="/country/${c}/">${esc(ctryAr(c))}</a> (${n})`).join('، ')}</dd>
+<dt>القطاعات · <span class="en">Industries</span></dt><dd>${tis.map(([t, n]) => `<a href="/industry/${indSlug(+t)}/">${esc(ar(TYPE[+t]))}</a> (${n})`).join('، ')}</dd>${vens.length ? `<dt>مراكز المعارض · <span class="en">Venues</span></dt><dd>${vens.slice(0, 10).map(([v, n]) => `<a href="/venue/${v}/">${esc(ar(VEN[v]))}</a> (${n})`).join('، ')}</dd>` : ''}</dl></div>
+<div class="card"><h2>المعارض القادمة · Upcoming exhibitions</h2>${listW(upO)}</div>
+${pastO.length ? `<div class="card"><h2>معارض منتهية · Past exhibitions</h2>${list(pastO.slice(0, 30))}</div>` : ''}
+<div class="card faq"><h2>أسئلة شائعة · FAQ</h2>${Q.map(([qa, qe, aa, ae, link]) => `<h3 style="font-size:16px;line-height:1.5;margin:16px 0 4px">${esc(qa)}<span class="en" style="display:block">${esc(qe)}</span></h3><p>${esc(aa)}${link ? ` <a href="${link}">←</a>` : ''}</p><p class="en">${esc(ae)}</p>`).join('')}</div>
+<div class="card"><p>أنت من ${esc(nAr)}؟ صحّح أي معلومة من نموذج «صحّح هذه المعلومة» في صفحة المعرض، أو <a href="/#add">أضف معرضك</a> مجاناً. · <span class="en">Are you ${esc(nEn)}? Suggest corrections on any exhibition page or add your exhibition for free.</span></p><a href="/organizer/">كل منظّمي المعارض · All organisers</a></div>`,
+    jsonld: [orgLD(o, url), crumbsLD([['أطلس المعارض', '/'], ['منظّمو المعارض', '/organizer/'], [nAr, url]]), fq],
+  }));
+  urls.push(url);
+}
+out('/organizer/', page({
+  title: `منظّمو المعارض حول العالم ${yr} | Exhibition organisers | أطلس المعارض`,
+  desc: `${orgKeys.length} جهة منظّمة للمعارض مع معارضها القادمة ودولها وقطاعاتها. ${orgKeys.length} exhibition organisers and their upcoming trade shows.`, url: '/organizer/',
+  body: `<p class="mut"><a href="/">الرئيسية</a> › <a href="/guide/">دليل المعارض</a></p><div class="card"><h1>منظّمو المعارض<br><span class="en" style="font-size:20px">Exhibition organisers</span></h1><p>${orgKeys.length} جهة منظّمة لها 3 معارض أو أكثر في أطلس المعارض، مرتبة حسب عدد المعارض القادمة. · <span class="en">${orgKeys.length} organisers with 3+ listed exhibitions, ranked by upcoming shows.</span></p></div>
+<div class="card"><ul class="l">${orgKeys.map(k => { const L = ORGP[k], u = L.filter(f => !f.past).length, cs = [...new Set(L.map(f => f.cc))]; return `<li><a href="/organizer/${k}/"><b>${esc(ar(orgName(k)))}</b></a><br><small>${u} معرض قادم · ${u} upcoming · ${cs.slice(0, 5).map(c => esc(ctryAr(c))).join('، ')}${cs.length > 5 ? '…' : ''}</small></li>`; }).join('')}</ul></div>`,
+  jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Exhibition organisers', itemListElement: orgKeys.slice(0, 100).map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/organizer/${k}/`, name: en(orgName(k)) })) }, crumbsLD([['أطلس المعارض', '/'], ['منظّمو المعارض', '/organizer/']])],
+}));
+urls.push('/organizer/');
+
 const indLinks = [], monLinks = [];
 TYPE.forEach((T, ti) => {
   const L = up.filter(f => f.ti === ti); if (!L.length) return;
@@ -559,6 +623,7 @@ out('/guide/', page({
   url: '/guide/',
   body: `<p class="mut"><a href="/">الرئيسية</a></p><div class="card"><h1>دليل المعارض<br><span class="en" style="font-size:20px">Exhibition guide</span></h1><p>${up.length} معرض قادم حول العالم، مرتبة حسب القطاع والشهر والدولة.</p></div>
 ${guideLinks.length ? `<div class="card"><h2>مقالات وأدلة · Guides</h2><ul class="l">${guideLinks.slice(0, 30).join('')}</ul></div>` : ''}
+<div class="card"><h2>منظّمو المعارض · Organisers</h2><p><a href="/organizer/">${orgKeys.length} جهة منظّمة ومعارضها القادمة · ${orgKeys.length} exhibition organisers</a></p></div>
 <div class="card"><h2>حسب القطاع · By industry</h2><ul class="l">${indLinks.join('')}</ul></div>
 <div class="card"><h2>حسب الشهر · By month</h2><ul class="l">${monLinks.join('')}</ul></div>
 <div class="card"><h2>حسب الدولة · By country</h2><ul class="l">${W.filter(w => fairs.some(f => f.cc === w.k)).map(w => [w, ctryAr(w.k)]).sort((a, b) => a[1].localeCompare(b[1], 'ar')).map(([w, n]) => `<li><a href="/country/${w.k}/">${esc(n)} · ${esc(ctryEn(w.k))}</a></li>`).join('')}</ul></div>`,
@@ -598,7 +663,7 @@ ${f.past || x.st === 2 || x.book === 0 ? '' : `<a class="cta" href="${app('f-' +
 <div class="card"><dl>
 ${row('Industry', esc(tEn))}${row('Dates', esc(`${fmtEn(f.s)} – ${fmtEn(f.e)}`))}${row('Duration', `${days} day${days > 1 ? 's' : ''}`)}
 ${row('City', esc(`${cityEn}, ${cEn}`))}${row('Venue', venEn ? (vl ? `<a href="${E(vl)}">${esc(venEn)}</a>` : esc(venEn)) : null)}${row('Address', addr && addr[1] ? esc(addr[1]) : null)}
-${row('Opening hours', x.hrs ? esc(x.hrs) : f.h != null ? `${f.h}:00` : null)}${row('Organiser', x.org ? esc(x.org) : null)}${row('Edition', x.ed != null ? num(x.ed) : null)}
+${row('Opening hours', x.hrs ? esc(x.hrs) : f.h != null ? `${f.h}:00` : null)}${row('Organiser', x.org ? (orgLink(x.org) ? `<a href="${E(orgLink(x.org))}">${esc(en(x.org))}</a> <small>(${ORGP[orgSlug(x.org)].filter(g => !g.past).length} upcoming)</small>` : esc(en(x.org))) : null)}${row('Edition', x.ed != null ? num(x.ed) : null)}
 ${row('Frequency', x.cyc && cycEn[x.cyc] ? cycEn[x.cyc] : null)}${row('Audience', [0, 1, 2].includes(x.aud) ? audEn[x.aud] : null)}${row('Entry', [0, 1, 2].includes(x.fee) ? feeEn[x.fee] : null)}
 ${row('Tickets', x.tix ? esc(en(x.tix)) : null)}${row('Products', x.prod ? esc(en(x.prod)) : null)}${row('Exhibitors', x.exh != null ? num(x.exh) : null)}${row('International exhibitors', x.iexh != null ? num(x.iexh) : null)}
 ${row('Visitors', x.vis != null ? num(x.vis) : null)}${row('International visitors', x.ivis != null ? num(x.ivis) : null)}${row('Countries', x.cty != null ? num(x.cty) : null)}${row('Space', x.area != null ? num(x.area) + ' m²' : null)}
@@ -666,6 +731,25 @@ ${L2.length ? `<div class="card"><h2>By industry</h2><ul class="chips">${L2.map(
         ldCr([['Expo Atlas', '/en/'], [cEn, E(`/country/${w.k}/`)], [cityEn, E(`/city/${ci}/`)], [vEn, url]])] }));
     push(url);
   }
+
+  // Organiser pages
+  for (const k of orgKeys) {
+    const o = orgStats(k), { upO, pastO, nEn, ccs, tis, vens } = o, url = E(`/organizer/${k}/`), Q = orgFaq(o);
+    const sumEn = `${nEn} is an exhibition organiser. Expo Atlas lists ${upO.length} upcoming exhibition${upO.length === 1 ? '' : 's'} by ${nEn} in ${ccs.length} countr${ccs.length === 1 ? 'y' : 'ies'}${o.nxt ? `; the next is ${o.nxt.name} (${fmtEn(o.nxt.s)})` : ''}.`;
+    out(url, P({ title: `${nEn} exhibitions & trade shows ${yr} — dates & venues | Expo Atlas`, desc: sumEn.slice(0, 300), url,
+      body: `${crumb([['Home', '/en/'], ['Organisers', E('/organizer/')]])}<div class="card"><h1>${esc(nEn)} — exhibitions</h1><p>${esc(sumEn)}</p>
+<dl><dt>Upcoming</dt><dd>${upO.length}</dd><dt>Countries</dt><dd>${ccs.map(([c, n]) => `<a href="${E(`/country/${c}/`)}">${esc(ctryEn(c))}</a> (${n})`).join(', ')}</dd><dt>Industries</dt><dd>${tis.map(([t, n]) => `<a href="${E(`/industry/${indSlug(+t)}/`)}">${esc(en(TYPE[+t]))}</a> (${n})`).join(', ')}</dd>${vens.length ? `<dt>Venues</dt><dd>${vens.slice(0, 10).map(([v, n]) => `<a href="${E(`/venue/${v}/`)}">${esc(en(VEN[v]))}</a> (${n})`).join(', ')}</dd>` : ''}</dl></div>
+<div class="card"><h2>Upcoming exhibitions</h2>${listE(upO)}</div>${pastO.length ? `<div class="card"><h2>Past exhibitions</h2>${listE(pastO.slice(0, 30))}</div>` : ''}
+<div class="card faq"><h2>FAQ</h2>${Q.map(([, qe, , ae, link]) => `<h3 style="font-size:16px;line-height:1.5;margin:16px 0 4px">${esc(qe)}</h3><p>${esc(ae)}${link ? ` <a href="${E(link)}">→</a>` : ''}</p>`).join('')}</div>
+<div class="card"><p>Are you ${esc(nEn)}? Suggest corrections on any exhibition page, or <a href="${app('add')}">add your exhibition</a> for free.</p><a href="${E('/organizer/')}">All exhibition organisers</a></div>`,
+      jsonld: [orgLD(o, url, 'en'), ldCr([['Expo Atlas', '/en/'], ['Organisers', E('/organizer/')], [nEn, url]]), { '@context': 'https://schema.org', '@type': 'FAQPage', url: SITE + url, mainEntity: Q.map(([, qe, , ae]) => ({ '@type': 'Question', name: qe, acceptedAnswer: { '@type': 'Answer', text: ae } })) }] }));
+    push(url);
+  }
+  out(E('/organizer/'), P({ title: `Exhibition organisers worldwide ${yr} — trade show calendars | Expo Atlas`, desc: `${orgKeys.length} exhibition organisers and their upcoming trade shows, countries and industries.`, url: E('/organizer/'),
+    body: `${crumb([['Home', '/en/'], ['Guide', E('/guide/')]])}<div class="card"><h1>Exhibition organisers</h1><p>${orgKeys.length} organisers with 3+ listed exhibitions, ranked by upcoming shows.</p></div>
+<div class="card"><ul class="l">${orgKeys.map(k => { const L = ORGP[k], u = L.filter(f => !f.past).length, cs = [...new Set(L.map(f => f.cc))]; return `<li><a href="${E(`/organizer/${k}/`)}"><b>${esc(en(orgName(k)))}</b></a><br><small>${u} upcoming · ${cs.slice(0, 5).map(c => esc(ctryEn(c))).join(', ')}${cs.length > 5 ? '…' : ''}</small></li>`; }).join('')}</ul></div>`,
+    jsonld: ldCr([['Expo Atlas', '/en/'], ['Organisers', E('/organizer/')]]) }));
+  push(E('/organizer/'));
 
   // Industry + industry×country pages
   const indE = [];
@@ -738,7 +822,7 @@ ${cms.length > 1 ? `<h2>Other countries in ${mEn}</h2><ul class="chips">${cms.fi
   const ctryList = W.filter(w => fairs.some(f => f.cc === w.k)).map(w => [w.k, ctryEn(w.k)]).sort((a, b) => a[1].localeCompare(b[1], 'en'));
   out('/en/guide/', P({ title: `Exhibition guide ${yr}: by industry, month and country | Expo Atlas`, desc: `A guide to ${up.length} upcoming exhibitions and trade shows worldwide, by industry, month and country.`, url: '/en/guide/',
     body: `${crumb([['Home', '/en/']])}<div class="card"><h1>Exhibition guide</h1><p>${up.length} upcoming exhibitions worldwide, by industry, month and country. Our long-form guides are published in Arabic on <a href="/guide/">the Arabic guide page</a>.</p></div>
-<div class="card"><h2>By industry</h2><ul class="l">${indE.join('')}</ul></div><div class="card"><h2>By month</h2><ul class="l">${monE.join('')}</ul></div>
+<div class="card"><h2>Organisers</h2><p><a href="${E('/organizer/')}">${orgKeys.length} exhibition organisers and their upcoming shows</a></p></div><div class="card"><h2>By industry</h2><ul class="l">${indE.join('')}</ul></div><div class="card"><h2>By month</h2><ul class="l">${monE.join('')}</ul></div>
 <div class="card"><h2>By country</h2><ul class="l">${ctryList.map(([k, n]) => `<li><a href="${E(`/country/${k}/`)}">${esc(n)}</a></li>`).join('')}</ul></div>` }));
   push('/en/guide/');
   out('/en/', P({ title: `Expo Atlas — every trade show and exhibition in the world, with exact dates`, desc: `${up.length} upcoming exhibitions and trade shows in ${cRank0.length} countries: exact dates, venues, visitor numbers, free visit booking and calendars you can subscribe to — no sign-up.`, url: '/en/',
@@ -787,7 +871,7 @@ oldHash['/'] = oldHomeSeo ? fp(oldHomeSeo) : undefined;
 const lastmod = u => (oldMod[u] && oldHash[u] && oldHash[u] === newHash[u]) ? oldMod[u] : today;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><changefreq>${u === '/' || /^\/(city|country|venue|this-week|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><changefreq>${u === '/' || /^\/(city|country|venue|organizer|this-week|industry|month|guide\/)/.test(u) ? 'daily' : 'weekly'}</changefreq><priority>${u === '/' ? '1.0' : u.startsWith('/fairs') ? '0.7' : '0.8'}</priority></url>`).join('\n')}
 </urlset>
 `);
 // Duplicate report for the data agents (only rewritten when its content changes, no timestamps → no daily churn)
