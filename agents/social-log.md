@@ -19,3 +19,4 @@
 - 2026-12-22 | مقال: معارض الأغذية والزراعة في السعودية والخليج 2027 | https://goexpoatlas.com/guides/2026-12-22-food-agriculture-exhibitions-saudi-gulf-2027/ | مجدول
 - 2026-12-23 | معرض DUNES Expo 2027 الرياض | https://goexpoatlas.com/fairs/dunes-expo-2027-riyadh/ | مجدول
 - 2026-12-24 | مقال: دليل زيارة سيتي سكيب جلوبال 2027 الرياض | https://goexpoatlas.com/guides/2026-12-24-cityscape-global-2027-riyadh-visitor-guide/ | مجدول
+- 2026-12-25 | معرض SteelFab 2027 الشارقة | https://goexpoatlas.com/fairs/steelfab-2027-sharjah/ | مجدول
