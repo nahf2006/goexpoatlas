@@ -1266,3 +1266,10 @@
 - 2026-12-25 | شرق آسيا وأوقيانوسيا | fm | بحث: لا يوجد موثّق (Kamorale Expo أقيم 2026 بلا موعد 2027).
 - 2026-12-25 | شرق آسيا وأوقيانوسيا | ws | بحث: لا يوجد موثّق.
 - 2026-12-25 | شرق آسيا وأوقيانوسيا | to | بحث: لا يوجد موثّق.
+- 2026-12-25 | جنوب وجنوب شرق آسيا | vn | +6: MTA Vietnam (6–9 يوليو) وVietnamPrintPack وVietstock وVietnam Cycle Expo (رسمية، SECC)، Pharmedi Vietnam (المكان غير مؤكد)، Vietnam Foodexpo (مجمّعان)؛ تدقيق رسمي (chk) لـ VIATT وVIFA وAGRITECHNICA ASIA وProPak وSaigonTex؛ FHV موقعه لا يفتح؛ Vietbuild وSaigon Autotech وVietnamPlas رُفضت؛ عنوانا icehn وwtcsky.
+- 2026-12-25 | جنوب وجنوب شرق آسيا | mv | لا جديد: Hotel Asia وMaldives Marine Expo 2027 بلا تواريخ مؤكدة؛ TechEng أُضيف موقعه؛ عنوان hulcp لم يُضف (لا مصدر رسمي).
+- 2026-12-25 | جنوب وجنوب شرق آسيا | th | +5: Prolight + Sound Bangkok وin-cosmetics Asia (رسمي، BITEC)، Automation Expo باتايا (17–19 مارس، المكان غير مؤكد)، TFBO وFood Pack Asia (مجمّعان)؛ chk لـ THAIFEX-HOREC وVIV Asia وArchitect وAutomation Thailand (310 عارضاً نتيجة فعلية لدورة 2026) وASEE؛ ARHC حُذفت أرقام توقعية؛ Bangkok Gems فبراير بلا تأكيد رسمي.
+- 2026-12-25 | جنوب وجنوب شرق آسيا | my | +5: InfoComm Asia (28–30 يوليو، ميتك) وSmart Nation Expo وKLIBF 2027 (WTCKL) وMIJF يونيو (رسمية)، HOMEDEC KL (ICE + showsbee)؛ MIJF يناير وMIFF مؤكدان رسمياً؛ Energy Asia وBig Wheels وKLIMS بلا تأكيد؛ عنوان MAEPS.
+- 2026-12-25 | جنوب وجنوب شرق آسيا | id | +2: IPA Convex (26–28 مايو) وILDEX Indonesia (15–17 سبتمبر) في ICE BSD (رسمي)؛ chk لـ WHX Jakarta وIndo Intertex وSolartech؛ GIIAS وManufacturing Indonesia 2027 بلا تواريخ/مكان؛ عنوانا ICE BSD وNICE.
+- 2026-12-25 | جنوب وجنوب شرق آسيا | in | +1: ACREX India (11–13 فبراير، IEML، رسمي)؛ chk لـ Plastivision وOTM وKids India وIntersolar وMedical Fair India؛ Bharat Tex مؤكد من سفارتين بلا chk؛ KISAN حُذفت دوريته المشكوكة؛ عنوانا Helipad وHITEX.
+- 2026-12-25 | جنوب وجنوب شرق آسيا | sg | +2: Singapore Airshow 2028 (15–20 فبراير) وSIWW Water Expo 2028 (13–15 يونيو) رسمياً؛ Singapore Motorshow مؤكد من Suntec (chk).
