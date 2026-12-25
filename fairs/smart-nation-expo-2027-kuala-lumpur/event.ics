@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smart-nation-expo-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Smart Nation Expo 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/smart-nation-expo-2027-kuala-lumpur/
+DESCRIPTION:MITEC trade show and conference on smart-city and digital-tran
+ sformation solutions for Malaysia\, co-located with Data Center Asia Mala
+ ysia. — https://goexpoatlas.com/fairs/smart-nation-expo-2027-kuala-lump
+ ur/
+END:VEVENT
+END:VCALENDAR

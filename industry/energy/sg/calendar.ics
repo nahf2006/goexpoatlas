@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Singapore — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:singapore-international-energy-week-2027-singapore@goexpoatlas.com
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:Singapore International Energy Week 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/singapore-international-energy-week-2027
+ -singapore/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/singapore-internation
+ al-energy-week-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:osea-2027-offshore-energy-week-singapore@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:OSEA 2027 – Offshore Energy Week
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/osea-2027-offshore-energy-week-singapore
+ /
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/osea-2027-offshore-en
+ ergy-week-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-international-water-week-siww-water-expo-2028-singapore@goex
+ poatlas.com
+DTSTAMP:20280613T000000Z
+DTSTART;VALUE=DATE:20280613
+DTEND;VALUE=DATE:20280616
+SUMMARY:Singapore International Water Week (SIWW) – Water Expo 2028
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/singapore-international-water-week-siww-
+ water-expo-2028-singapore/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/singapore-internation
+ al-water-week-siww-water-expo-2028-singapore/
+END:VEVENT
+END:VCALENDAR

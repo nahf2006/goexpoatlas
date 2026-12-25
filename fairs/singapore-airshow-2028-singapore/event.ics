@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:singapore-airshow-2028-singapore@goexpoatlas.com
+DTSTAMP:20280215T000000Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280221
+SUMMARY:Singapore Airshow 2028
+LOCATION:Changi Exhibition Centre\, Singapore\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/singapore-airshow-2028-singapore/
+DESCRIPTION:Asia's largest biennial aerospace and defence show at Changi E
+ xhibition Centre\, with trade days followed by public flying-display days
+ . — https://goexpoatlas.com/fairs/singapore-airshow-2028-singapore/
+END:VEVENT
+END:VCALENDAR

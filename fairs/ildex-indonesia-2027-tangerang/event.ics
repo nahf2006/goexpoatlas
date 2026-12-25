@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ildex-indonesia-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:ILDEX Indonesia 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/ildex-indonesia-2027-tangerang/
+DESCRIPTION:International livestock\, dairy\, meat and aquaculture trade s
+ how at ICE BSD\, co-located with Horti & Agri Indonesia. — https://goex
+ poatlas.com/fairs/ildex-indonesia-2027-tangerang/
+END:VEVENT
+END:VCALENDAR

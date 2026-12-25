@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Thailand — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:thaifex-anuga-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270530
+SUMMARY:THAIFEX – Anuga Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/thaifex-anuga-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/thaifex-anug
+ a-asia-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:viv-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:VIV Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/viv-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-asia-202
+ 7-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-pack-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Food Pack Asia 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/food-pack-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-pack-as
+ ia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

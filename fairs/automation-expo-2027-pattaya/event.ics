@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:automation-expo-2027-pattaya@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Automation Expo 2027
+LOCATION:Pattaya\, Thailand
+URL:https://goexpoatlas.com/fairs/automation-expo-2027-pattaya/
+DESCRIPTION:Industrial automation show in Pattaya serving factories in Tha
+ iland's Eastern Economic Corridor. — https://goexpoatlas.com/fairs/auto
+ mation-expo-2027-pattaya/
+END:VEVENT
+END:VCALENDAR

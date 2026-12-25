@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vietstock-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:Vietstock 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietstock-2027-ho-chi-minh-city/
+DESCRIPTION:Vietnam's international expo and forum for feed\, livestock\, 
+ aquaculture and meat processing. — https://goexpoatlas.com/fairs/vietst
+ ock-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

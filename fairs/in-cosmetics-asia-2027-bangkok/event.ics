@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:in-cosmetics-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:in-cosmetics Asia 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/in-cosmetics-asia-2027-bangkok/
+DESCRIPTION:Asia's specialist show for cosmetic and personal-care ingredie
+ nts\, connecting suppliers with formulators and manufacturers. — https:
+ //goexpoatlas.com/fairs/in-cosmetics-asia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

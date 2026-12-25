@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:infocomm-asia-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270731
+SUMMARY:InfoComm Asia 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/infocomm-asia-2027-kuala-lumpur/
+DESCRIPTION:Asia's leading professional audiovisual trade show\, moving fr
+ om Bangkok to MITEC Kuala Lumpur for the first time in 2027. — https://
+ goexpoatlas.com/fairs/infocomm-asia-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

@@ -67,6 +67,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/thailand-in
  dustrial-fair-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
+UID:food-pack-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Food Pack Asia 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/food-pack-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-pack-as
+ ia-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
 UID:asee-asean-smart-energy-and-energy-storage-expo-2027-bangkok@goexpoatl
  as.com
 DTSTAMP:20270317T000000Z
@@ -93,6 +105,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/arhc-asean-
  rhvac-and-cleanroom-industry-expo-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
+UID:automation-expo-2027-pattaya@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Automation Expo 2027
+LOCATION:Pattaya\, Thailand
+URL:https://goexpoatlas.com/fairs/automation-expo-2027-pattaya/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automation-
+ expo-2027-pattaya/
+END:VEVENT
+BEGIN:VEVENT
 UID:bangkok-international-motor-show-2027-bangkok@goexpoatlas.com
 DTSTAMP:20270322T000000Z
 DTSTART;VALUE=DATE:20270322
@@ -105,16 +128,19 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/bangkok-internati
  onal-motor-show-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
-UID:55th-national-book-fair-2027-bangkok@goexpoatlas.com
+UID:55th-national-book-fair-and-25th-bangkok-international-book-fair-2027-
+ bangkok@goexpoatlas.com
 DTSTAMP:20270324T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270405
-SUMMARY:55th National Book Fair 2027
+SUMMARY:55th National Book Fair & 25th Bangkok International Book Fair 202
+ 7
 LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
  land
-URL:https://goexpoatlas.com/fairs/55th-national-book-fair-2027-bangkok/
+URL:https://goexpoatlas.com/fairs/55th-national-book-fair-and-25th-bangkok
+ -international-book-fair-2027-bangkok/
 DESCRIPTION:Books — https://goexpoatlas.com/fairs/55th-national-book-fai
- r-2027-bangkok/
+ r-and-25th-bangkok-international-book-fair-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
 UID:architect-27-architect-expo-2027-bangkok@goexpoatlas.com
@@ -161,6 +187,20 @@ LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
 URL:https://goexpoatlas.com/fairs/propak-asia-2027-bangkok/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-asia
  -2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:tfbo-thailand-franchise-and-business-opportunities-2027-bangkok@goexpo
+ atlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:TFBO – Thailand Franchise & Business Opportunities 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/tfbo-thailand-franchise-and-business-opp
+ ortunities-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tfbo-thaila
+ nd-franchise-and-business-opportunities-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
 UID:manufacturing-expo-2027-bangkok@goexpoatlas.com
@@ -246,6 +286,30 @@ LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
 URL:https://goexpoatlas.com/fairs/pack-print-international-2027-bangkok/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pack-print-
  international-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:prolight-sound-bangkok-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Prolight + Sound Bangkok 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/prolight-sound-bangkok-2027-bangkok/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/prolight-sou
+ nd-bangkok-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:in-cosmetics-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20271102T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:in-cosmetics Asia 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/in-cosmetics-asia-2027-bangkok/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/in-cosmetic
+ s-asia-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
 UID:metalex-2027-bangkok@goexpoatlas.com

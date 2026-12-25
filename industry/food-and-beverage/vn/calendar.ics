@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Vietnam — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agritechnica-asia-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:AGRITECHNICA ASIA Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/agritechnica-asia-vietnam-2027-ho-chi-mi
+ nh-city/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agritechnica
+ -asia-vietnam-2027-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-and-hospitality-vietnam-fhv-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Food & Hospitality Vietnam (FHV) 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/food-and-hospitality-vietnam-fhv-2027-ho
+ -chi-minh-city/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-and-hos
+ pitality-vietnam-fhv-2027-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietstock-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:Vietstock 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietstock-2027-ho-chi-minh-city/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vietstock-20
+ 27-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietnam-foodexpo-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271114
+SUMMARY:Vietnam Foodexpo 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-foodexpo-2027-ho-chi-minh-city/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vietnam-food
+ expo-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

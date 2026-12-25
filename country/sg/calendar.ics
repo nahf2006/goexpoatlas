@@ -227,4 +227,29 @@ URL:https://goexpoatlas.com/fairs/singapore-fintech-festival-2027-singapor
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/singapore-fi
  ntech-festival-2027-singapore/
 END:VEVENT
+BEGIN:VEVENT
+UID:singapore-airshow-2028-singapore@goexpoatlas.com
+DTSTAMP:20280215T000000Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280221
+SUMMARY:Singapore Airshow 2028
+LOCATION:Changi Exhibition Centre\, Singapore\, Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/singapore-airshow-2028-singapore/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/singapore
+ -airshow-2028-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-international-water-week-siww-water-expo-2028-singapore@goex
+ poatlas.com
+DTSTAMP:20280613T000000Z
+DTSTART;VALUE=DATE:20280613
+DTEND;VALUE=DATE:20280616
+SUMMARY:Singapore International Water Week (SIWW) – Water Expo 2028
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/singapore-international-water-week-siww-
+ water-expo-2028-singapore/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/singapore-internation
+ al-water-week-siww-water-expo-2028-singapore/
+END:VEVENT
 END:VCALENDAR

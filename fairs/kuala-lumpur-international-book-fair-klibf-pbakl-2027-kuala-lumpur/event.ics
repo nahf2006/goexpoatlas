@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kuala-lumpur-international-book-fair-klibf-pbakl-2027-kuala-lumpur@goe
+ xpoatlas.com
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270607
+SUMMARY:Kuala Lumpur International Book Fair (KLIBF / PBAKL) 2027
+LOCATION:World Trade Centre Kuala Lumpur (WTCKL)\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/kuala-lumpur-international-book-fair-kli
+ bf-pbakl-2027-kuala-lumpur/
+DESCRIPTION:The 44th Kuala Lumpur International Book Fair\, Malaysia's lar
+ gest book fair\, running ten days at WTC Kuala Lumpur. — https://goexpo
+ atlas.com/fairs/kuala-lumpur-international-book-fair-klibf-pbakl-2027-kua
+ la-lumpur/
+END:VEVENT
+END:VCALENDAR

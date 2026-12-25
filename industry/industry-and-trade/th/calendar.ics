@@ -127,4 +127,29 @@ URL:https://goexpoatlas.com/fairs/arhc-asean-rhvac-and-cleanroom-industry-
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/arhc-asean-
  rhvac-and-cleanroom-industry-expo-2027-bangkok/
 END:VEVENT
+BEGIN:VEVENT
+UID:automation-expo-2027-pattaya@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Automation Expo 2027
+LOCATION:Pattaya\, Thailand
+URL:https://goexpoatlas.com/fairs/automation-expo-2027-pattaya/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/automation-
+ expo-2027-pattaya/
+END:VEVENT
+BEGIN:VEVENT
+UID:tfbo-thailand-franchise-and-business-opportunities-2027-bangkok@goexpo
+ atlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:TFBO – Thailand Franchise & Business Opportunities 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/tfbo-thailand-franchise-and-business-opp
+ ortunities-2027-bangkok/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tfbo-thaila
+ nd-franchise-and-business-opportunities-2027-bangkok/
+END:VEVENT
 END:VCALENDAR

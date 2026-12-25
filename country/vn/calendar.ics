@@ -154,6 +154,18 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-ho-
  chi-minh-city-2027-ho-chi-minh-city/
 END:VEVENT
 BEGIN:VEVENT
+UID:mta-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270710
+SUMMARY:MTA Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/mta-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mta-vietnam
+ -2027-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
 UID:vietnam-ete-2027-ho-chi-minh-city@goexpoatlas.com
 DTSTAMP:20270721T000000Z
 DTSTART;VALUE=DATE:20270721
@@ -164,6 +176,19 @@ LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
 URL:https://goexpoatlas.com/fairs/vietnam-ete-2027-ho-chi-minh-city/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/vietnam-ete-2027-ho-c
  hi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietnam-cycle-expo-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270819T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270822
+SUMMARY:Vietnam Cycle Expo 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-cycle-expo-2027-ho-chi-minh-city
+ /
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/vietnam-cyc
+ le-expo-2027-ho-chi-minh-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:vietnam-international-industrial-fair-2027-hanoi@goexpoatlas.com
@@ -190,5 +215,54 @@ URL:https://goexpoatlas.com/fairs/ite-hcmc-2027-international-travel-expo-
  ho-chi-minh-city-ho-chi-minh-city/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ite-hcmc-20
  27-international-travel-expo-ho-chi-minh-city-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietnamprintpack-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270926
+SUMMARY:VietnamPrintPack 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnamprintpack-2027-ho-chi-minh-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/vietnamprin
+ tpack-2027-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:pharmedi-vietnam-2027-pharmed-and-healthcare-vietnam-ho-chi-minh-city@
+ goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Pharmedi Vietnam 2027 (Pharmed & Healthcare Vietnam)
+LOCATION:Ho Chi Minh City\, Vietnam
+URL:https://goexpoatlas.com/fairs/pharmedi-vietnam-2027-pharmed-and-health
+ care-vietnam-ho-chi-minh-city/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pharmedi-v
+ ietnam-2027-pharmed-and-healthcare-vietnam-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietstock-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:Vietstock 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietstock-2027-ho-chi-minh-city/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vietstock-20
+ 27-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietnam-foodexpo-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271114
+SUMMARY:Vietnam Foodexpo 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-foodexpo-2027-ho-chi-minh-city/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vietnam-food
+ expo-2027-ho-chi-minh-city/
 END:VEVENT
 END:VCALENDAR

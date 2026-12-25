@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vietnam-cycle-expo-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270819T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270822
+SUMMARY:Vietnam Cycle Expo 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnam-cycle-expo-2027-ho-chi-minh-city
+ /
+DESCRIPTION:12th Vietnam international exhibition for bicycles\, e-bikes\,
+  parts and accessories. — https://goexpoatlas.com/fairs/vietnam-cycle-e
+ xpo-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

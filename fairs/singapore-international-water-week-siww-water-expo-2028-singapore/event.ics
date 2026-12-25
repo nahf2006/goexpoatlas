@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:singapore-international-water-week-siww-water-expo-2028-singapore@goex
+ poatlas.com
+DTSTAMP:20280613T000000Z
+DTSTART;VALUE=DATE:20280613
+DTEND;VALUE=DATE:20280616
+SUMMARY:Singapore International Water Week (SIWW) – Water Expo 2028
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/singapore-international-water-week-siww-
+ water-expo-2028-singapore/
+DESCRIPTION:Water Expo of Singapore International Water Week\, showcasing 
+ water\, wastewater and coastal-protection solutions for utilities and ind
+ ustry. — https://goexpoatlas.com/fairs/singapore-international-water-we
+ ek-siww-water-expo-2028-singapore/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prolight-sound-bangkok-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Prolight + Sound Bangkok 2027
+LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
+ \, Thailand
+URL:https://goexpoatlas.com/fairs/prolight-sound-bangkok-2027-bangkok/
+DESCRIPTION:Trade show for pro audio\, lighting and AV systems for events 
+ and installations\, in its second edition at BITEC. — https://goexpoatl
+ as.com/fairs/prolight-sound-bangkok-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

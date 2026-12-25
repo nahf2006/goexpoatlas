@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pharmedi-vietnam-2027-pharmed-and-healthcare-vietnam-ho-chi-minh-city@
+ goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Pharmedi Vietnam 2027 (Pharmed & Healthcare Vietnam)
+LOCATION:Ho Chi Minh City\, Vietnam
+URL:https://goexpoatlas.com/fairs/pharmedi-vietnam-2027-pharmed-and-health
+ care-vietnam-ho-chi-minh-city/
+DESCRIPTION:International exhibition for pharmaceuticals\, medical equipme
+ nt and healthcare supplies in Ho Chi Minh City. — https://goexpoatlas.c
+ om/fairs/pharmedi-vietnam-2027-pharmed-and-healthcare-vietnam-ho-chi-minh
+ -city/
+END:VEVENT
+END:VCALENDAR

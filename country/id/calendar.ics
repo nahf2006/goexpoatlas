@@ -92,6 +92,20 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/inapa-2027-jakart
  a/
 END:VEVENT
 BEGIN:VEVENT
+UID:ipa-convention-and-exhibition-ipa-convex-2027-tangerang@goexpoatlas.co
+ m
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:IPA Convention & Exhibition (IPA Convex) 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/ipa-convention-and-exhibition-ipa-convex
+ -2027-tangerang/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ipa-convention-and-ex
+ hibition-ipa-convex-2027-tangerang/
+END:VEVENT
+BEGIN:VEVENT
 UID:megabuild-indonesia-2027-tangerang@goexpoatlas.com
 DTSTAMP:20270610T000000Z
 DTSTART;VALUE=DATE:20270610
@@ -171,5 +185,17 @@ LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
 URL:https://goexpoatlas.com/fairs/mining-indonesia-2027-jakarta/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mining-indo
  nesia-2027-jakarta/
+END:VEVENT
+BEGIN:VEVENT
+UID:ildex-indonesia-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:ILDEX Indonesia 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/ildex-indonesia-2027-tangerang/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ildex-indone
+ sia-2027-tangerang/
 END:VEVENT
 END:VCALENDAR

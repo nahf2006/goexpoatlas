@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Indonesia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:electric-and-power-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Electric & Power Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/electric-and-power-indonesia-2027-jakart
+ a/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/electric-and-power-in
+ donesia-2027-jakarta/
+END:VEVENT
+BEGIN:VEVENT
+UID:solartech-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Solartech Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/solartech-indonesia-2027-jakarta/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solartech-indonesia-2
+ 027-jakarta/
+END:VEVENT
+BEGIN:VEVENT
+UID:ipa-convention-and-exhibition-ipa-convex-2027-tangerang@goexpoatlas.co
+ m
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:IPA Convention & Exhibition (IPA Convex) 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/ipa-convention-and-exhibition-ipa-convex
+ -2027-tangerang/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ipa-convention-and-ex
+ hibition-ipa-convex-2027-tangerang/
+END:VEVENT
+END:VCALENDAR

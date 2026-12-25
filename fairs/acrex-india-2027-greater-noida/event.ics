@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acrex-india-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:ACREX India 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/acrex-india-2027-greater-noida/
+DESCRIPTION:South Asia's largest HVAC&R show\, run by ISHRAE and rotating 
+ between Indian cities\; the 2027 edition is at IEML Greater Noida. — ht
+ tps://goexpoatlas.com/fairs/acrex-india-2027-greater-noida/
+END:VEVENT
+END:VCALENDAR

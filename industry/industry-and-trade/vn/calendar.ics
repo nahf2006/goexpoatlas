@@ -42,4 +42,28 @@ URL:https://goexpoatlas.com/fairs/propak-vietnam-2027-ho-chi-minh-city/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-viet
  nam-2027-ho-chi-minh-city/
 END:VEVENT
+BEGIN:VEVENT
+UID:mta-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270710
+SUMMARY:MTA Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/mta-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mta-vietnam
+ -2027-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:vietnamprintpack-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270926
+SUMMARY:VietnamPrintPack 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietnamprintpack-2027-ho-chi-minh-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/vietnamprin
+ tpack-2027-ho-chi-minh-city/
+END:VEVENT
 END:VCALENDAR

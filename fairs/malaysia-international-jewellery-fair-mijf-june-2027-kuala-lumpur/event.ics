@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:malaysia-international-jewellery-fair-mijf-june-2027-kuala-lumpur@goex
+ poatlas.com
+DTSTAMP:20270626T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270630
+SUMMARY:Malaysia International Jewellery Fair (MIJF) June 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/malaysia-international-jewellery-fair-mi
+ jf-june-2027-kuala-lumpur/
+DESCRIPTION:Mid-year edition of the Malaysia International Jewellery Fair 
+ at the Kuala Lumpur Convention Centre. — https://goexpoatlas.com/fairs/
+ malaysia-international-jewellery-fair-mijf-june-2027-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

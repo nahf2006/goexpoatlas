@@ -83,6 +83,17 @@ DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/lima-2027
  -langkawi/
 END:VEVENT
 BEGIN:VEVENT
+UID:homedec-kuala-lumpur-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:HOMEDEC Kuala Lumpur 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/homedec-kuala-lumpur-2027-kuala-lumpur/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/homede
+ c-kuala-lumpur-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
 UID:international-beauty-expo-ibe-2027-kuala-lumpur@goexpoatlas.com
 DTSTAMP:20270501T000000Z
 DTSTART;VALUE=DATE:20270501
@@ -147,6 +158,19 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/itex-2027-in
  ternational-invention-innovation-and-technology-exhibition-kuala-lum/
 END:VEVENT
 BEGIN:VEVENT
+UID:kuala-lumpur-international-book-fair-klibf-pbakl-2027-kuala-lumpur@goe
+ xpoatlas.com
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270607
+SUMMARY:Kuala Lumpur International Book Fair (KLIBF / PBAKL) 2027
+LOCATION:World Trade Centre Kuala Lumpur (WTCKL)\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/kuala-lumpur-international-book-fair-kli
+ bf-pbakl-2027-kuala-lumpur/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/kuala-lumpur-internati
+ onal-book-fair-klibf-pbakl-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
 UID:malaysia-autoshow-2027-serdang@goexpoatlas.com
 DTSTAMP:20270604T000000Z
 DTSTART;VALUE=DATE:20270604
@@ -157,6 +181,19 @@ LOCATION:Malaysia Agro Exposition Park Serdang (MAEPS)\, Serdang\, Malaysi
 URL:https://goexpoatlas.com/fairs/malaysia-autoshow-2027-serdang/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/malaysia-autoshow
  -2027-serdang/
+END:VEVENT
+BEGIN:VEVENT
+UID:malaysia-international-jewellery-fair-mijf-june-2027-kuala-lumpur@goex
+ poatlas.com
+DTSTAMP:20270626T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270630
+SUMMARY:Malaysia International Jewellery Fair (MIJF) June 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/malaysia-international-jewellery-fair-mi
+ jf-june-2027-kuala-lumpur/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/malaysia-internation
+ al-jewellery-fair-mijf-june-2027-kuala-lumpur/
 END:VEVENT
 BEGIN:VEVENT
 UID:archidex-2027-kuala-lumpur@goexpoatlas.com
@@ -220,6 +257,18 @@ URL:https://goexpoatlas.com/fairs/malaysia-international-food-and-beverage
  -exhibition-mifb-2027-kuala-lumpur/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/malaysia-int
  ernational-food-and-beverage-exhibition-mifb-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:infocomm-asia-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270731
+SUMMARY:InfoComm Asia 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/infocomm-asia-2027-kuala-lumpur/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/infocomm-asi
+ a-2027-kuala-lumpur/
 END:VEVENT
 BEGIN:VEVENT
 UID:mihas-2027-malaysia-international-halal-showcase-kuala-lumpur@goexpoat
@@ -320,5 +369,17 @@ URL:https://goexpoatlas.com/fairs/pipoc-2027-mpob-international-palm-oil-c
  ongress-and-exhibition-kuala-lumpur/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/pipoc-2027-m
  pob-international-palm-oil-congress-and-exhibition-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:smart-nation-expo-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Smart Nation Expo 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/smart-nation-expo-2027-kuala-lumpur/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/smart-nation
+ -expo-2027-kuala-lumpur/
 END:VEVENT
 END:VCALENDAR

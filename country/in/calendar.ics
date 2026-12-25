@@ -190,6 +190,17 @@ DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/aero-indi
  a-2027-bengaluru/
 END:VEVENT
 BEGIN:VEVENT
+UID:acrex-india-2027-greater-noida@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:ACREX India 2027
+LOCATION:India Expo Centre & Mart\, Greater Noida\, India
+URL:https://goexpoatlas.com/fairs/acrex-india-2027-greater-noida/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ crex-india-2027-greater-noida/
+END:VEVENT
+BEGIN:VEVENT
 UID:bharat-tex-2027-new-delhi@goexpoatlas.com
 DTSTAMP:20270217T000000Z
 DTSTART;VALUE=DATE:20270217

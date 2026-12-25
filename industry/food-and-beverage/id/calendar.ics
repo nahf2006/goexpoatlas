@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Indonesia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fhi-food-and-hotel-indonesia-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270725
+SUMMARY:FHI Food & Hotel Indonesia 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/fhi-food-and-hotel-indonesia-2027-jakart
+ a/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fhi-food-and
+ -hotel-indonesia-2027-jakarta/
+END:VEVENT
+BEGIN:VEVENT
+UID:inagritech-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:INAGRITECH 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/inagritech-2027-jakarta/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/inagritech-2
+ 027-jakarta/
+END:VEVENT
+BEGIN:VEVENT
+UID:ildex-indonesia-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:ILDEX Indonesia 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/ildex-indonesia-2027-tangerang/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ildex-indone
+ sia-2027-tangerang/
+END:VEVENT
+END:VCALENDAR

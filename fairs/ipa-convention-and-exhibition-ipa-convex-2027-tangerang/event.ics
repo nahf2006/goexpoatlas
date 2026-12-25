@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ipa-convention-and-exhibition-ipa-convex-2027-tangerang@goexpoatlas.co
+ m
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:IPA Convention & Exhibition (IPA Convex) 2027
+LOCATION:Indonesia Convention Exhibition (ICE)\, BSD City\, Tangerang\, In
+ donesia
+URL:https://goexpoatlas.com/fairs/ipa-convention-and-exhibition-ipa-convex
+ -2027-tangerang/
+DESCRIPTION:51st convention and exhibition of the Indonesian Petroleum Ass
+ ociation\, the country's main upstream oil and gas gathering. — https:/
+ /goexpoatlas.com/fairs/ipa-convention-and-exhibition-ipa-convex-2027-tang
+ erang/
+END:VEVENT
+END:VCALENDAR
