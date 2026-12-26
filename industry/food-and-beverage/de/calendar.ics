@@ -128,4 +128,15 @@ URL:https://goexpoatlas.com/fairs/braubeviale-2027-nuremberg/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/braubeviale-
  2027-nuremberg/
 END:VEVENT
+BEGIN:VEVENT
+UID:anuga-foodtec-2027-cologne@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:Anuga FoodTec 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/anuga-foodtec-2027-cologne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-foodte
+ c-2027-cologne/
+END:VEVENT
 END:VCALENDAR

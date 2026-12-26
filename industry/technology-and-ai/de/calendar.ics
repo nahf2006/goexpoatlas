@@ -62,4 +62,26 @@ URL:https://goexpoatlas.com/fairs/productronica-2027-munich/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/productronic
  a-2027-munich/
 END:VEVENT
+BEGIN:VEVENT
+UID:lopec-2027-munich@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:LOPEC 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/lopec-2027-munich/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/lopec-2027-m
+ unich/
+END:VEVENT
+BEGIN:VEVENT
+UID:dmexco-2027-cologne@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:DMEXCO 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/dmexco-2027-cologne/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/dmexco-2027-
+ cologne/
+END:VEVENT
 END:VCALENDAR

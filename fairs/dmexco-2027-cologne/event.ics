@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dmexco-2027-cologne@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:DMEXCO 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/dmexco-2027-cologne/
+DESCRIPTION:Europe's leading digital marketing and tech event in Cologne\,
+  pairing an expo of ad-tech and media companies with a large conference o
+ f over 1\,000 speakers. — https://goexpoatlas.com/fairs/dmexco-2027-col
+ ogne/
+END:VEVENT
+END:VCALENDAR

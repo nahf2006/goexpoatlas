@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yhdyskuntatekniikka-yt27-2027-jyvaskyla@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:Yhdyskuntatekniikka YT27 2027
+LOCATION:Jyväskylä Paviljonki\, Jyväskylä\, Finland
+URL:https://goexpoatlas.com/fairs/yhdyskuntatekniikka-yt27-2027-jyvaskyla/
+DESCRIPTION:Finland's trade fair for municipal and infrastructure engineer
+ ing\, which moves between cities\; Jyväskylä hosts the 2027 edition aft
+ er Tampere in 2025. — https://goexpoatlas.com/fairs/yhdyskuntatekniikka
+ -yt27-2027-jyvaskyla/
+END:VEVENT
+END:VCALENDAR

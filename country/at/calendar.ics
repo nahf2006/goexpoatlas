@@ -54,6 +54,18 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
  auslbauermesse-graz-2027-graz/
 END:VEVENT
 BEGIN:VEVENT
+UID:tiroler-hausbau-and-energie-messe-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Tiroler Hausbau & Energie Messe 2027
+LOCATION:Messe Innsbruck\, Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/tiroler-hausbau-and-energie-messe-2027-i
+ nnsbruck/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
+ iroler-hausbau-and-energie-messe-2027-innsbruck/
+END:VEVENT
+BEGIN:VEVENT
 UID:bauen-wohnen-salzburg-2027-salzburg@goexpoatlas.com
 DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
@@ -145,6 +157,29 @@ URL:https://goexpoatlas.com/fairs/wohnen-and-interieur-x-bauen-and-exterie
  ur-2027-vienna/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/wohnen
  -and-interieur-x-bauen-and-exterieur-2027-vienna/
+END:VEVENT
+BEGIN:VEVENT
+UID:tiroler-fruhjahrsmesse-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Tiroler Frühjahrsmesse 2027
+LOCATION:Messe Innsbruck\, Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/tiroler-fruhjahrsmesse-2027-innsbruck/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tiroler-fru
+ hjahrsmesse-2027-innsbruck/
+END:VEVENT
+BEGIN:VEVENT
+UID:wim-wiener-immobilien-messe-2027-vienna@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:WIM – Wiener Immobilien Messe 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/wim-wiener-immobilien-messe-2027-vienna/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ im-wiener-immobilien-messe-2027-vienna/
 END:VEVENT
 BEGIN:VEVENT
 UID:handwerk-wels-2027-wels@goexpoatlas.com

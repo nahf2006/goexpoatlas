@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tiroler-hausbau-and-energie-messe-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Tiroler Hausbau & Energie Messe 2027
+LOCATION:Messe Innsbruck\, Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/tiroler-hausbau-and-energie-messe-2027-i
+ nnsbruck/
+DESCRIPTION:Tyrol's fair for house building\, renovation and energy effici
+ ency in Innsbruck\, aimed at people planning to build or upgrade a home. 
+ — https://goexpoatlas.com/fairs/tiroler-hausbau-and-energie-messe-2027-
+ innsbruck/
+END:VEVENT
+END:VCALENDAR

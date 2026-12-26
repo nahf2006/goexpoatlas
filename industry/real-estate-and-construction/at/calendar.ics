@@ -53,4 +53,28 @@ URL:https://goexpoatlas.com/fairs/com-bau-2027-dornbirn/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
  om-bau-2027-dornbirn/
 END:VEVENT
+BEGIN:VEVENT
+UID:tiroler-hausbau-and-energie-messe-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Tiroler Hausbau & Energie Messe 2027
+LOCATION:Messe Innsbruck\, Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/tiroler-hausbau-and-energie-messe-2027-i
+ nnsbruck/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
+ iroler-hausbau-and-energie-messe-2027-innsbruck/
+END:VEVENT
+BEGIN:VEVENT
+UID:wim-wiener-immobilien-messe-2027-vienna@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:WIM – Wiener Immobilien Messe 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/wim-wiener-immobilien-messe-2027-vienna/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
+ im-wiener-immobilien-messe-2027-vienna/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lopec-2027-munich@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:LOPEC 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/lopec-2027-munich/
+DESCRIPTION:The leading international exhibition and conference for printe
+ d\, flexible and organic electronics\, organised with OE-A at Munich's IC
+ M\; a conference runs 2–4 March. — https://goexpoatlas.com/fairs/lope
+ c-2027-munich/
+END:VEVENT
+END:VCALENDAR

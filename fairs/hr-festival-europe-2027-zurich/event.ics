@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hr-festival-europe-2027-zurich@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:HR Festival Europe 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/hr-festival-europe-2027-zurich/
+DESCRIPTION:Zurich's HR exhibition and conference (formerly Personal Swiss
+ )\, showcasing solutions for recruiting\, payroll\, training and the work
+ place. — https://goexpoatlas.com/fairs/hr-festival-europe-2027-zurich/
+END:VEVENT
+END:VCALENDAR

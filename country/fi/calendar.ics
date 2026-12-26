@@ -31,6 +31,18 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/matka-nordi
  c-travel-fair-2027-helsinki/
 END:VEVENT
 BEGIN:VEVENT
+UID:caravan-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Caravan 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/caravan-2027-helsinki/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/caravan-202
+ 7-helsinki/
+END:VEVENT
+BEGIN:VEVENT
 UID:educa-2027-helsinki@goexpoatlas.com
 DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -41,6 +53,18 @@ LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
 URL:https://goexpoatlas.com/fairs/educa-2027-helsinki/
 DESCRIPTION:Education — https://goexpoatlas.com/fairs/educa-2027-helsink
  i/
+END:VEVENT
+BEGIN:VEVENT
+UID:mp-27-motorcycle-show-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:MP 27 Motorcycle Show 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/mp-27-motorcycle-show-2027-helsinki/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/mp-27-motorcycle-
+ show-2027-helsinki/
 END:VEVENT
 BEGIN:VEVENT
 UID:vene-27-bat-helsinki-international-boat-show-2027-helsinki@goexpoatlas
@@ -118,6 +142,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-fair-20
  27-ruokamessut-helsinki/
 END:VEVENT
 BEGIN:VEVENT
+UID:jyvaskylan-rakennusmessut-2027-jyvaskyla@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Jyväskylän Rakennusmessut 2027
+LOCATION:Jyväskylä Paviljonki\, Jyväskylä\, Finland
+URL:https://goexpoatlas.com/fairs/jyvaskylan-rakennusmessut-2027-jyvaskyla
+ /
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/j
+ yvaskylan-rakennusmessut-2027-jyvaskyla/
+END:VEVENT
+BEGIN:VEVENT
 UID:tastepro-2027-helsinki@goexpoatlas.com
 DTSTAMP:20270407T000000Z
 DTSTART;VALUE=DATE:20270407
@@ -128,6 +164,17 @@ LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
 URL:https://goexpoatlas.com/fairs/tastepro-2027-helsinki/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tastepro-202
  7-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:yhdyskuntatekniikka-yt27-2027-jyvaskyla@goexpoatlas.com
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:Yhdyskuntatekniikka YT27 2027
+LOCATION:Jyväskylä Paviljonki\, Jyväskylä\, Finland
+URL:https://goexpoatlas.com/fairs/yhdyskuntatekniikka-yt27-2027-jyvaskyla/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/y
+ hdyskuntatekniikka-yt27-2027-jyvaskyla/
 END:VEVENT
 BEGIN:VEVENT
 UID:kuljetus-logistiikka-transport-logistics-2027-helsinki@goexpoatlas.com

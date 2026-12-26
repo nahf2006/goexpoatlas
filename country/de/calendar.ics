@@ -140,6 +140,29 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fruit-logist
  ica-2027-berlin/
 END:VEVENT
 BEGIN:VEVENT
+UID:reisen-and-caravaning-hamburg-2027-hamburg@goexpoatlas.com
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:REISEN & CARAVANING Hamburg 2027
+LOCATION:Hamburg Messe\, Hamburg\, Germany
+URL:https://goexpoatlas.com/fairs/reisen-and-caravaning-hamburg-2027-hambu
+ rg/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/reisen-and-
+ caravaning-hamburg-2027-hamburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:f-re-e-2027-munich@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:f.re.e 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/f-re-e-2027-munich/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/f-re-e-2027
+ -munich/
+END:VEVENT
+BEGIN:VEVENT
 UID:r-t-2027-stuttgart@goexpoatlas.com
 DTSTAMP:20270215T000000Z
 DTSTART;VALUE=DATE:20270215
@@ -217,6 +240,17 @@ DESCRIPTION:Education — https://goexpoatlas.com/fairs/didacta-2027-hanov
  er/
 END:VEVENT
 BEGIN:VEVENT
+UID:anuga-foodtec-2027-cologne@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:Anuga FoodTec 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/anuga-foodtec-2027-cologne/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-foodte
+ c-2027-cologne/
+END:VEVENT
+BEGIN:VEVENT
 UID:enforce-tac-2027-nuremberg@goexpoatlas.com
 DTSTAMP:20270301T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -226,6 +260,17 @@ LOCATION:Messe Nürnberg\, Nuremberg\, Germany
 URL:https://goexpoatlas.com/fairs/enforce-tac-2027-nuremberg/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/enforce-t
  ac-2027-nuremberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:lopec-2027-munich@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:LOPEC 2027
+LOCATION:Messe München\, Munich\, Germany
+URL:https://goexpoatlas.com/fairs/lopec-2027-munich/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/lopec-2027-m
+ unich/
 END:VEVENT
 BEGIN:VEVENT
 UID:iwa-outdoorclassics-2027-nuremberg@goexpoatlas.com
@@ -634,6 +679,17 @@ LOCATION:Messe Friedrichshafen\, Friedrichshafen\, Germany
 URL:https://goexpoatlas.com/fairs/interboot-2027-friedrichshafen/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/interboot-2
  027-friedrichshafen/
+END:VEVENT
+BEGIN:VEVENT
+UID:dmexco-2027-cologne@goexpoatlas.com
+DTSTAMP:20270922T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:DMEXCO 2027
+LOCATION:Koelnmesse\, Cologne\, Germany
+URL:https://goexpoatlas.com/fairs/dmexco-2027-cologne/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/dmexco-2027-
+ cologne/
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-real-2027-munich@goexpoatlas.com

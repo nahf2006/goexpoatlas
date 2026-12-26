@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wim-wiener-immobilien-messe-2027-vienna@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:WIM – Wiener Immobilien Messe 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/wim-wiener-immobilien-messe-2027-vienna/
+DESCRIPTION:Vienna's public real-estate fair for buying\, renting\, invest
+ ing in and financing homes\, where visitors meet developers\, agents and 
+ lenders. — https://goexpoatlas.com/fairs/wim-wiener-immobilien-messe-20
+ 27-vienna/
+END:VEVENT
+END:VCALENDAR

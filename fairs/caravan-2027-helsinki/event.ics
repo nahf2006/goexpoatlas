@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caravan-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Caravan 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/caravan-2027-helsinki/
+DESCRIPTION:Finland's main caravan and motorhome fair\, held alongside the
+  Matka travel fair at Helsinki Expo and Convention Centre\, with a trade 
+ day on 21 January. — https://goexpoatlas.com/fairs/caravan-2027-helsink
+ i/
+END:VEVENT
+END:VCALENDAR

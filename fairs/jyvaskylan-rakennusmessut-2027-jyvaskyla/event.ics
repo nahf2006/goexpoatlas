@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jyvaskylan-rakennusmessut-2027-jyvaskyla@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Jyväskylän Rakennusmessut 2027
+LOCATION:Jyväskylä Paviljonki\, Jyväskylä\, Finland
+URL:https://goexpoatlas.com/fairs/jyvaskylan-rakennusmessut-2027-jyvaskyla
+ /
+DESCRIPTION:Central Finland's building and renovation fair for homeowners 
+ and self-builders\, held at Paviljonki in Jyväskylä. — https://goexpo
+ atlas.com/fairs/jyvaskylan-rakennusmessut-2027-jyvaskyla/
+END:VEVENT
+END:VCALENDAR

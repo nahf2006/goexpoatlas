@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Austria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:handwerk-wels-2027-wels@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:HANDWERK Wels 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/handwerk-wels-2027-wels/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/handwerk-we
+ ls-2027-wels/
+END:VEVENT
+BEGIN:VEVENT
+UID:schau-vorarlberger-fruhjahrsmesse-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:SCHAU! Vorarlberger Frühjahrsmesse 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/schau-vorarlberger-fruhjahrsmesse-2027-d
+ ornbirn/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/schau-vorar
+ lberger-fruhjahrsmesse-2027-dornbirn/
+END:VEVENT
+BEGIN:VEVENT
+UID:tiroler-fruhjahrsmesse-2027-innsbruck@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Tiroler Frühjahrsmesse 2027
+LOCATION:Messe Innsbruck\, Innsbruck\, Austria
+URL:https://goexpoatlas.com/fairs/tiroler-fruhjahrsmesse-2027-innsbruck/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tiroler-fru
+ hjahrsmesse-2027-innsbruck/
+END:VEVENT
+END:VCALENDAR

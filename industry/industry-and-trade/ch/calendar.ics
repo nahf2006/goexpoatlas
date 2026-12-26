@@ -63,4 +63,26 @@ URL:https://goexpoatlas.com/fairs/sindex-2027-bern/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/sindex-2027
  -bern/
 END:VEVENT
+BEGIN:VEVENT
+UID:ilmac-basel-2027-basel@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:ILMAC Basel 2027
+LOCATION:Messe Basel\, Basel\, Switzerland
+URL:https://goexpoatlas.com/fairs/ilmac-basel-2027-basel/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ilmac-basel
+ -2027-basel/
+END:VEVENT
+BEGIN:VEVENT
+UID:hr-festival-europe-2027-zurich@goexpoatlas.com
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:HR Festival Europe 2027
+LOCATION:Messe Zürich\, Zurich\, Switzerland
+URL:https://goexpoatlas.com/fairs/hr-festival-europe-2027-zurich/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hr-festival
+ -europe-2027-zurich/
+END:VEVENT
 END:VCALENDAR

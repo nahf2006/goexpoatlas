@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ilmac-basel-2027-basel@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:ILMAC Basel 2027
+LOCATION:Messe Basel\, Basel\, Switzerland
+URL:https://goexpoatlas.com/fairs/ilmac-basel-2027-basel/
+DESCRIPTION:Switzerland's largest meeting place for the chemistry and life
+ -sciences industry\, held in Basel since 1959 and showcasing lab and proc
+ ess technology for pharma and chemicals. — https://goexpoatlas.com/fair
+ s/ilmac-basel-2027-basel/
+END:VEVENT
+END:VCALENDAR

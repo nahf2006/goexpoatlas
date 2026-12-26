@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mp-27-motorcycle-show-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:MP 27 Motorcycle Show 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/mp-27-motorcycle-show-2027-helsinki/
+DESCRIPTION:Finland's big annual motorcycle show in Helsinki\, where impor
+ ters present new models alongside custom-bike and tuned-moped areas popul
+ ar with young visitors\; around 1\,000 vehicles are on show. — https://
+ goexpoatlas.com/fairs/mp-27-motorcycle-show-2027-helsinki/
+END:VEVENT
+END:VCALENDAR
