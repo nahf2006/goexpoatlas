@@ -1,7 +1,11 @@
 /data.js
   Cache-Control: no-cache
+  Content-Type: application/javascript; charset=utf-8
 /config.js
   Cache-Control: no-cache
+  Content-Type: application/javascript; charset=utf-8
+/landmarks.js
+  Content-Type: application/javascript; charset=utf-8
 /
   Cache-Control: no-cache
 /index.html
