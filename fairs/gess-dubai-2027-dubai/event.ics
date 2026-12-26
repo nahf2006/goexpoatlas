@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gess-dubai-2027-dubai@goexpoatlas.com
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:GESS Dubai 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/gess-dubai-2027-dubai/
+DESCRIPTION:The Middle East's leading exhibition and conference for educat
+ ion supplies and solutions\, in the Sheikh Saeed Halls and The Arena at D
+ ubai World Trade Centre. — https://goexpoatlas.com/fairs/gess-dubai-202
+ 7-dubai/
+END:VEVENT
+END:VCALENDAR

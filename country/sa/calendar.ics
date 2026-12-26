@@ -36,7 +36,7 @@ DTSTAMP:20270126T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:Saudi Franchise Expo 2027
-LOCATION:Riyadh\, Saudi Arabia
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
 URL:https://goexpoatlas.com/fairs/saudi-franchise-expo-2027-riyadh/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/saudi-franc
  hise-expo-2027-riyadh/
@@ -52,17 +52,6 @@ LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi A
 URL:https://goexpoatlas.com/fairs/cityscape-global-2027-riyadh/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
  ityscape-global-2027-riyadh/
-END:VEVENT
-BEGIN:VEVENT
-UID:fomex-2027-riyadh@goexpoatlas.com
-DTSTAMP:20270201T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270204
-SUMMARY:FOMEX 2027
-LOCATION:Riyadh\, Saudi Arabia
-URL:https://goexpoatlas.com/fairs/fomex-2027-riyadh/
-DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/fomex-2027-r
- iyadh/
 END:VEVENT
 BEGIN:VEVENT
 UID:world-water-forum-2027-riyadh@goexpoatlas.com
@@ -736,6 +725,28 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/stationery-
  and-paper-expo-saudi-arabia-2027-riyadh/
 END:VEVENT
 BEGIN:VEVENT
+UID:pvpc-global-2027-dammam@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:PVPC Global 2027
+LOCATION:Dhahran International Exhibitions Center\, Dammam\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/pvpc-global-2027-dammam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/pvpc-global
+ -2027-dammam/
+END:VEVENT
+BEGIN:VEVENT
+UID:refrigeration-expo-2027-dammam@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Refrigeration Expo 2027
+LOCATION:Dhahran International Exhibitions Center\, Dammam\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/refrigeration-expo-2027-dammam/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/refrigerati
+ on-expo-2027-dammam/
+END:VEVENT
+BEGIN:VEVENT
 UID:big-5-construct-saudi-2027-riyadh@goexpoatlas.com
 DTSTAMP:20270919T000000Z
 DTSTART;VALUE=DATE:20270919
@@ -924,6 +935,17 @@ LOCATION:Riyadh\, Saudi Arabia
 URL:https://goexpoatlas.com/fairs/intersec-saudi-arabia-2027-riyadh/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/intersec-
  saudi-arabia-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
+UID:fomex-2027-riyadh@goexpoatlas.com
+DTSTAMP:20271031T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271103
+SUMMARY:FOMEX 2027
+LOCATION:Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/fomex-2027-riyadh/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/fomex-2027-r
+ iyadh/
 END:VEVENT
 BEGIN:VEVENT
 UID:concrete-and-facade-saudi-arabia-2027-riyadh@goexpoatlas.com

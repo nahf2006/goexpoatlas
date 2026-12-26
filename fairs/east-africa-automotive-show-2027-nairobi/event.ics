@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:east-africa-automotive-show-2027-nairobi@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:East Africa Automotive Show 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/east-africa-automotive-show-2027-nairobi
+ /
+DESCRIPTION:New auto parts and aftermarket show in Nairobi from the organi
+ sers of the West Africa Automotive Show\, with its first edition at Sarit
+  Expo Centre. — https://goexpoatlas.com/fairs/east-africa-automotive-sh
+ ow-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

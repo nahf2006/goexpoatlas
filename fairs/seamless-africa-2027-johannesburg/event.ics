@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seamless-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271027
+SUMMARY:Seamless Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/seamless-africa-2027-johannesburg/
+DESCRIPTION:Payments\, fintech\, e-commerce and retail exhibition and conf
+ erence in Johannesburg. — https://goexpoatlas.com/fairs/seamless-africa
+ -2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

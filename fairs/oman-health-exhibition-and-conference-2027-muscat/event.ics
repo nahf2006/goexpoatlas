@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oman-health-exhibition-and-conference-2027-muscat@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:Oman Health Exhibition & Conference 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-health-exhibition-and-conference-20
+ 27-muscat/
+DESCRIPTION:Oman's annual healthcare exhibition and conference\, held unde
+ r Ministry of Health supervision\, showcasing medical equipment\, hospita
+ l solutions and health services at OCEC. — https://goexpoatlas.com/fair
+ s/oman-health-exhibition-and-conference-2027-muscat/
+END:VEVENT
+END:VCALENDAR

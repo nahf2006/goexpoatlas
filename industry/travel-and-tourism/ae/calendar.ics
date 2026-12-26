@@ -41,4 +41,16 @@ URL:https://goexpoatlas.com/fairs/the-hotel-show-dubai-2027-dubai/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/the-hotel-s
  how-dubai-2027-dubai/
 END:VEVENT
+BEGIN:VEVENT
+UID:entertainment-and-leisure-mena-2027-dubai@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:Entertainment & Leisure MENA 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/entertainment-and-leisure-mena-2027-duba
+ i/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/entertainme
+ nt-and-leisure-mena-2027-dubai/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Qatar — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agriteq-2027-doha@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270119
+SUMMARY:AgriteQ 2027
+LOCATION:Katara Cultural Village\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/agriteq-2027-doha/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agriteq-2027
+ -doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:halal-expo-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Halal Expo Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/halal-expo-qatar-2027-doha/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/halal-expo-q
+ atar-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Food Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/food-qatar-2027-doha/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-qatar-2
+ 027-doha/
+END:VEVENT
+END:VCALENDAR

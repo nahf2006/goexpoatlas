@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Food Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/food-qatar-2027-doha/
+DESCRIPTION:B2B food and beverage show in Doha covering products\, process
+ ing and packaging\, held alongside Hospitality Qatar. — https://goexpoa
+ tlas.com/fairs/food-qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

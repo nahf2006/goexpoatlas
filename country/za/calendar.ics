@@ -57,6 +57,20 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/africa-energy-indaba-
  2027-cape-town/
 END:VEVENT
 BEGIN:VEVENT
+UID:cape-industrial-technology-exhibition-cite-2027-cape-town@goexpoatlas.
+ com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Cape Industrial Technology Exhibition (CITE) 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/cape-industrial-technology-exhibition-ci
+ te-2027-cape-town/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cape-indust
+ rial-technology-exhibition-cite-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
 UID:solar-and-storage-live-africa-2027-johannesburg@goexpoatlas.com
 DTSTAMP:20270316T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -189,6 +203,32 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  ig-5-construct-south-africa-2027-johannesburg/
 END:VEVENT
 BEGIN:VEVENT
+UID:hotel-and-hospitality-expo-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Hotel & Hospitality Expo Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/hotel-and-hospitality-expo-africa-2027-c
+ ape-town/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hotel-and-h
+ ospitality-expo-africa-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:anuga-select-south-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Anuga Select South Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/anuga-select-south-africa-2027-cape-town
+ /
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-select
+ -south-africa-2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
 UID:ifat-africa-2027-johannesburg@goexpoatlas.com
 DTSTAMP:20270706T000000Z
 DTSTART;VALUE=DATE:20270706
@@ -227,13 +267,24 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/africa-auto
  mation-technology-fair-aatf-2027-johannesburg/
 END:VEVENT
 BEGIN:VEVENT
+UID:manufacturing-indaba-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:Manufacturing Indaba 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/manufacturing-indaba-2027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/manufacturi
+ ng-indaba-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:kite-kwazulu-natal-industrial-technology-exhibition-2027-durban@goexpo
  atlas.com
 DTSTAMP:20270727T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 SUMMARY:KITE – KwaZulu-Natal Industrial Technology Exhibition 2027
-LOCATION:Durban\, South Africa
+LOCATION:Durban Exhibition Centre\, Durban\, South Africa
 URL:https://goexpoatlas.com/fairs/kite-kwazulu-natal-industrial-technology
  -exhibition-2027-durban/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kite-kwazul
@@ -274,6 +325,17 @@ URL:https://goexpoatlas.com/fairs/whx-world-health-expo-johannesburg-2027-
  johannesburg/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-world-
  health-expo-johannesburg-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271027
+SUMMARY:Seamless Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/seamless-africa-2027-johannesburg/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/seamless-afr
+ ica-2027-johannesburg/
 END:VEVENT
 BEGIN:VEVENT
 UID:automechanika-johannesburg-2027-johannesburg@goexpoatlas.com

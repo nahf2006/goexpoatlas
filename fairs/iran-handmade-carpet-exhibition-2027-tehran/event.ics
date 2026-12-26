@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iran-handmade-carpet-exhibition-2027-tehran@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Iran Handmade Carpet Exhibition 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-handmade-carpet-exhibition-2027-teh
+ ran/
+DESCRIPTION:33rd Iran Handmade Carpet Exhibition in Tehran\, bringing toge
+ ther weavers\, traders and exporters from across Iran's provinces. — ht
+ tps://goexpoatlas.com/fairs/iran-handmade-carpet-exhibition-2027-tehran/
+END:VEVENT
+END:VCALENDAR

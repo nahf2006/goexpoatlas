@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paper-and-tissue-show-abu-dhabi-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Paper & Tissue Show Abu Dhabi 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/paper-and-tissue-show-abu-dhabi-2027-abu
+ -dhabi/
+DESCRIPTION:International trade show for paper\, tissue and hygiene produc
+ ts and their machinery at ADNEC Abu Dhabi\, formerly known as Paper & Tis
+ sue One Show. — https://goexpoatlas.com/fairs/paper-and-tissue-show-abu
+ -dhabi-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

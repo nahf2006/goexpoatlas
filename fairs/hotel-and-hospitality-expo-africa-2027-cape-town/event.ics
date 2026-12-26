@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hotel-and-hospitality-expo-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Hotel & Hospitality Expo Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/hotel-and-hospitality-expo-africa-2027-c
+ ape-town/
+DESCRIPTION:Cape Town hotel and hospitality trade show\, formerly The Hote
+ l Show Africa\, co-located with Anuga Select South Africa. — https://go
+ expoatlas.com/fairs/hotel-and-hospitality-expo-africa-2027-cape-town/
+END:VEVENT
+END:VCALENDAR

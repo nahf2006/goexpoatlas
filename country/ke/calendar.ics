@@ -54,6 +54,19 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medexpo-ke
  nya-2027-nairobi/
 END:VEVENT
 BEGIN:VEVENT
+UID:asfw-nairobi-2027-africa-sourcing-and-fashion-week-nairobi@goexpoatlas
+ .com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:ASFW Nairobi 2027 – Africa Sourcing and Fashion Week
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/asfw-nairobi-2027-africa-sourcing-and-fa
+ shion-week-nairobi/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/asfw-nairobi-2027-af
+ rica-sourcing-and-fashion-week-nairobi/
+END:VEVENT
+BEGIN:VEVENT
 UID:iftex-2027-nairobi@goexpoatlas.com
 DTSTAMP:20270602T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -207,5 +220,17 @@ LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
 URL:https://goexpoatlas.com/fairs/big-5-construct-kenya-2027-nairobi/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  ig-5-construct-kenya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:east-africa-automotive-show-2027-nairobi@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:East Africa Automotive Show 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/east-africa-automotive-show-2027-nairobi
+ /
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/east-africa-autom
+ otive-show-2027-nairobi/
 END:VEVENT
 END:VCALENDAR

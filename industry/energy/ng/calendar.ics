@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Nigeria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nog-energy-week-2027-abuja@goexpoatlas.com
+DTSTAMP:20270629T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:NOG Energy Week 2027
+LOCATION:Bola Ahmed Tinubu International Conference Centre\, Abuja\, Abuja
+ \, Nigeria
+URL:https://goexpoatlas.com/fairs/nog-energy-week-2027-abuja/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/nog-energy-week-2027-
+ abuja/
+END:VEVENT
+BEGIN:VEVENT
+UID:saipec-2027-sub-saharan-africa-international-petroleum-exhibition-and-
+ conference@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:SAIPEC 2027 – Sub-Saharan Africa International Petroleum Exhibit
+ ion & Conference
+LOCATION:Eko Convention Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/saipec-2027-sub-saharan-africa-internati
+ onal-petroleum-exhibition-and-conference/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/saipec-2027-sub-sahar
+ an-africa-international-petroleum-exhibition-and-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:nigeria-energy-2027-lagos@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Nigeria Energy 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-energy-2027-lagos/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/nigeria-energy-2027-l
+ agos/
+END:VEVENT
+END:VCALENDAR

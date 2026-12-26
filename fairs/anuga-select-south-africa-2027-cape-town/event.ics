@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anuga-select-south-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Anuga Select South Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/anuga-select-south-africa-2027-cape-town
+ /
+DESCRIPTION:Koelnmesse's first Anuga-brand show in Africa\, the successor 
+ to the Africa Food Show (formerly Africa's Big 7) in Cape Town. — https
+ ://goexpoatlas.com/fairs/anuga-select-south-africa-2027-cape-town/
+END:VEVENT
+END:VCALENDAR

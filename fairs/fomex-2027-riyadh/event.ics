@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fomex-2027-riyadh@goexpoatlas.com
-DTSTAMP:20270201T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270204
+DTSTAMP:20271031T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271103
 SUMMARY:FOMEX 2027
 LOCATION:Riyadh\, Saudi Arabia
 URL:https://goexpoatlas.com/fairs/fomex-2027-riyadh/
 DESCRIPTION:Future of Media Exhibition held alongside the Saudi Media Foru
  m in Riyadh\, showcasing broadcast\, production and digital-media technol
- ogy. — https://goexpoatlas.com/fairs/fomex-2027-riyadh/
+ ogy. The sixth edition was moved from February to 31 October – 2 Novemb
+ er 2027. — https://goexpoatlas.com/fairs/fomex-2027-riyadh/
 END:VEVENT
 END:VCALENDAR

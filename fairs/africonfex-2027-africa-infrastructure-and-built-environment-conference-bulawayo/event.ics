@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:africonfex-2027-africa-infrastructure-and-built-environment-conference
+ -bulawayo@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:AfriConfex 2027 – Africa Infrastructure and Built Environment Co
+ nference
+LOCATION:Zimbabwe International Conference & Exhibition Smart City (ZICES)
+ \, Bulawayo\, Zimbabwe
+URL:https://goexpoatlas.com/fairs/africonfex-2027-africa-infrastructure-an
+ d-built-environment-conference-bulawayo/
+DESCRIPTION:African infrastructure and built-environment conference and ex
+ hibition in Bulawayo\, organised by the ZITF Company\, with exhibitor sta
+ nds and business meetings. — https://goexpoatlas.com/fairs/africonfex-2
+ 027-africa-infrastructure-and-built-environment-conference-bulawayo/
+END:VEVENT
+END:VCALENDAR

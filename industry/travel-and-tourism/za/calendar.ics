@@ -42,4 +42,17 @@ URL:https://goexpoatlas.com/fairs/wtm-africa-2027-cape-town/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/wtm-africa-
  2027-cape-town/
 END:VEVENT
+BEGIN:VEVENT
+UID:hotel-and-hospitality-expo-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Hotel & Hospitality Expo Africa 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/hotel-and-hospitality-expo-africa-2027-c
+ ape-town/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hotel-and-h
+ ospitality-expo-africa-2027-cape-town/
+END:VEVENT
 END:VCALENDAR

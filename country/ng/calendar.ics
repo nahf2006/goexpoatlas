@@ -68,6 +68,28 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
  vacr-nigeria-2027-lagos/
 END:VEVENT
 BEGIN:VEVENT
+UID:pharma-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Pharma West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/pharma-west-africa-2027-lagos/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pharma-wes
+ t-africa-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-horeca-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Mega Horeca Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/mega-horeca-nigeria-2027-lagos/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/mega-horeca
+ -nigeria-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
 UID:growtech-west-africa-2027-lagos@goexpoatlas.com
 DTSTAMP:20270427T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -190,6 +212,28 @@ LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
 URL:https://goexpoatlas.com/fairs/the-big-5-construct-nigeria-2027-lagos/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/t
  he-big-5-construct-nigeria-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:nigeria-mining-week-2027-abuja@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Nigeria Mining Week 2027
+LOCATION:Abuja Continental Hotel\, Abuja\, Abuja\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-mining-week-2027-abuja/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nigeria-min
+ ing-week-2027-abuja/
+END:VEVENT
+BEGIN:VEVENT
+UID:nigeria-energy-2027-lagos@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Nigeria Energy 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-energy-2027-lagos/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/nigeria-energy-2027-l
+ agos/
 END:VEVENT
 BEGIN:VEVENT
 UID:intra-african-trade-fair-2027-iatf2027-lagos@goexpoatlas.com

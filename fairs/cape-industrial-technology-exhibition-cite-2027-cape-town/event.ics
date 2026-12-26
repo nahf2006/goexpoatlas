@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cape-industrial-technology-exhibition-cite-2027-cape-town@goexpoatlas.
+ com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Cape Industrial Technology Exhibition (CITE) 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/cape-industrial-technology-exhibition-ci
+ te-2027-cape-town/
+DESCRIPTION:First edition of a Western Cape industrial technology show mod
+ elled on Durban's KITE\, held alongside Securex in Cape Town. — https:/
+ /goexpoatlas.com/fairs/cape-industrial-technology-exhibition-cite-2027-ca
+ pe-town/
+END:VEVENT
+END:VCALENDAR

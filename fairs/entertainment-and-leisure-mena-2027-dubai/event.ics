@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:entertainment-and-leisure-mena-2027-dubai@goexpoatlas.com
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:Entertainment & Leisure MENA 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/entertainment-and-leisure-mena-2027-duba
+ i/
+DESCRIPTION:The MENA entertainment and leisure trade show\, the rebranded 
+ successor of the long-running DEAL Dubai\, bringing together ride\, attra
+ ction and family-entertainment suppliers at Dubai World Trade Centre. —
+  https://goexpoatlas.com/fairs/entertainment-and-leisure-mena-2027-dubai/
+END:VEVENT
+END:VCALENDAR

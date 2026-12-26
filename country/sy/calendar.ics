@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:syria-hitech-2027-damascus@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270502
+SUMMARY:Syria HiTech 2027
+LOCATION:Damascus International Fairground\, Damascus\, Syria
+URL:https://goexpoatlas.com/fairs/syria-hitech-2027-damascus/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/syria-hitech
+ -2027-damascus/
+END:VEVENT
+BEGIN:VEVENT
 UID:buildex-syria-2027-damascus@goexpoatlas.com
 DTSTAMP:20270527T000000Z
 DTSTART;VALUE=DATE:20270527

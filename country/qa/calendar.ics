@@ -75,6 +75,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/halal-expo-q
  atar-2027-doha/
 END:VEVENT
 BEGIN:VEVENT
+UID:qatar-beauty-and-wellcare-show-2027-doha@goexpoatlas.com
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Qatar Beauty & Wellcare Show 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-beauty-and-wellcare-show-2027-doha
+ /
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/qatar-beaut
+ y-and-wellcare-show-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
 UID:doha-jewellery-and-watches-exhibition-2027-doha@goexpoatlas.com
 DTSTAMP:20270426T000000Z
 DTSTART;VALUE=DATE:20270426
@@ -98,6 +110,18 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/p
  roject-qatar-2027-doha/
 END:VEVENT
 BEGIN:VEVENT
+UID:qatar-smart-manufacturing-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:Qatar Smart Manufacturing Exhibition 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-smart-manufacturing-exhibition-202
+ 7-doha/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/qatar-smart
+ -manufacturing-exhibition-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
 UID:cityscape-qatar-2027-doha@goexpoatlas.com
 DTSTAMP:20271012T000000Z
 DTSTART;VALUE=DATE:20271012
@@ -118,5 +142,16 @@ LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
 URL:https://goexpoatlas.com/fairs/hospitality-qatar-2027-doha/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hospitality
  -qatar-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Food Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/food-qatar-2027-doha/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-qatar-2
+ 027-doha/
 END:VEVENT
 END:VCALENDAR

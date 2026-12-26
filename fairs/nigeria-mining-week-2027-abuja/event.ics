@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nigeria-mining-week-2027-abuja@goexpoatlas.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Nigeria Mining Week 2027
+LOCATION:Abuja Continental Hotel\, Abuja\, Abuja\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-mining-week-2027-abuja/
+DESCRIPTION:Nigeria's mining conference and expo in Abuja\, with a pre-con
+ ference day on 4 October and main conference and expo days on 5–6 Octob
+ er. — https://goexpoatlas.com/fairs/nigeria-mining-week-2027-abuja/
+END:VEVENT
+END:VCALENDAR

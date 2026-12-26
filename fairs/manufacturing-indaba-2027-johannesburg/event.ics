@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:manufacturing-indaba-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:Manufacturing Indaba 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+URL:https://goexpoatlas.com/fairs/manufacturing-indaba-2027-johannesburg/
+DESCRIPTION:Annual manufacturing conference and exhibition in Johannesburg
+  bringing together manufacturers\, policymakers and industrial technology
+  suppliers. — https://goexpoatlas.com/fairs/manufacturing-indaba-2027-j
+ ohannesburg/
+END:VEVENT
+END:VCALENDAR

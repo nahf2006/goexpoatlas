@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:refrigeration-expo-2027-dammam@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Refrigeration Expo 2027
+LOCATION:Dhahran International Exhibitions Center\, Dammam\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/refrigeration-expo-2027-dammam/
+DESCRIPTION:Exhibition for refrigeration and cold-chain technology at Dhah
+ ran Expo\, co-located with PVPC Global. — https://goexpoatlas.com/fairs
+ /refrigeration-expo-2027-dammam/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:qatar-smart-manufacturing-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:Qatar Smart Manufacturing Exhibition 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/qatar-smart-manufacturing-exhibition-202
+ 7-doha/
+DESCRIPTION:Exhibition for smart manufacturing and Industry 4.0 technology
+  in Doha\, co-located with the Project Qatar construction show. — https
+ ://goexpoatlas.com/fairs/qatar-smart-manufacturing-exhibition-2027-doha/
+END:VEVENT
+END:VCALENDAR

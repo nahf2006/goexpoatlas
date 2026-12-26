@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-rail-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Global Rail 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/global-rail-2027-abu-dhabi/
+DESCRIPTION:Rail and transport infrastructure exhibition and conference in
+  Abu Dhabi\, bringing operators\, rolling-stock and infrastructure suppli
+ ers and national pavilions to ADNEC. — https://goexpoatlas.com/fairs/gl
+ obal-rail-2027-abu-dhabi/
+END:VEVENT
+END:VCALENDAR

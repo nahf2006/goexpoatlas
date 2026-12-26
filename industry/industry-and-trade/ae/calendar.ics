@@ -129,4 +129,38 @@ URL:https://goexpoatlas.com/fairs/fespa-middle-east-2027-dubai/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fespa-middl
  e-east-2027-dubai/
 END:VEVENT
+BEGIN:VEVENT
+UID:paper-and-tissue-show-abu-dhabi-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Paper & Tissue Show Abu Dhabi 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/paper-and-tissue-show-abu-dhabi-2027-abu
+ -dhabi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/paper-and-t
+ issue-show-abu-dhabi-2027-abu-dhabi/
+END:VEVENT
+BEGIN:VEVENT
+UID:lubricant-expo-middle-east-2027-dubai@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Lubricant Expo Middle East 2027
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/lubricant-expo-middle-east-2027-dubai/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/lubricant-e
+ xpo-middle-east-2027-dubai/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-rail-2027-abu-dhabi@goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Global Rail 2027
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, United Arab Emirates
+URL:https://goexpoatlas.com/fairs/global-rail-2027-abu-dhabi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/global-rail
+ -2027-abu-dhabi/
+END:VEVENT
 END:VCALENDAR

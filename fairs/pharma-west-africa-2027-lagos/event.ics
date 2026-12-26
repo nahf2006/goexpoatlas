@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pharma-west-africa-2027-lagos@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Pharma West Africa 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/pharma-west-africa-2027-lagos/
+DESCRIPTION:West African pharmaceutical trade show bringing manufacturers\
+ , importers\, distributors and pharmacists together at the Landmark Centr
+ e\, Lagos. — https://goexpoatlas.com/fairs/pharma-west-africa-2027-lago
+ s/
+END:VEVENT
+END:VCALENDAR

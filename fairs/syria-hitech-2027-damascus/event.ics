@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:syria-hitech-2027-damascus@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270502
+SUMMARY:Syria HiTech 2027
+LOCATION:Damascus International Fairground\, Damascus\, Syria
+URL:https://goexpoatlas.com/fairs/syria-hitech-2027-damascus/
+DESCRIPTION:Annual ICT exhibition at the Damascus Fairground showcasing co
+ mputers\, networks\, banking and office solutions and multimedia technolo
+ gy for trade and public visitors. — https://goexpoatlas.com/fairs/syria
+ -hitech-2027-damascus/
+END:VEVENT
+END:VCALENDAR

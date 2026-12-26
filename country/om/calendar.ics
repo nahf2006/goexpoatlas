@@ -88,4 +88,38 @@ URL:https://goexpoatlas.com/fairs/oman-petroleum-and-energy-show-opes-2027
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/oman-petroleum-and-en
  ergy-show-opes-2027-muscat/
 END:VEVENT
+BEGIN:VEVENT
+UID:oman-sustainability-week-2027-muscat@goexpoatlas.com
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:Oman Sustainability Week 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-sustainability-week-2027-muscat/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/oman-sustainability-w
+ eek-2027-muscat/
+END:VEVENT
+BEGIN:VEVENT
+UID:oman-health-exhibition-and-conference-2027-muscat@goexpoatlas.com
+DTSTAMP:20270920T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:Oman Health Exhibition & Conference 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/oman-health-exhibition-and-conference-20
+ 27-muscat/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/oman-healt
+ h-exhibition-and-conference-2027-muscat/
+END:VEVENT
+BEGIN:VEVENT
+UID:project-oman-2027-muscat@goexpoatlas.com
+DTSTAMP:20271108T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271111
+SUMMARY:Project Oman 2027
+LOCATION:Oman Convention & Exhibition Centre\, Muscat\, Oman
+URL:https://goexpoatlas.com/fairs/project-oman-2027-muscat/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/p
+ roject-oman-2027-muscat/
+END:VEVENT
 END:VCALENDAR

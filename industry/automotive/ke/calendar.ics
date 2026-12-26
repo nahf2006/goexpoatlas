@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Kenya — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:autoexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Autoexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/autoexpo-kenya-2027-nairobi/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/autoexpo-kenya-20
+ 27-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-expo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:EV Expo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/ev-expo-kenya-2027-nairobi/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/ev-expo-kenya-202
+ 7-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:east-africa-automotive-show-2027-nairobi@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:East Africa Automotive Show 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/east-africa-automotive-show-2027-nairobi
+ /
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/east-africa-autom
+ otive-show-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

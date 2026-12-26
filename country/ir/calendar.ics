@@ -42,6 +42,18 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tehran-inte
  rnational-tourism-exhibition-2027-tehran/
 END:VEVENT
 BEGIN:VEVENT
+UID:iran-handmade-carpet-exhibition-2027-tehran@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+SUMMARY:Iran Handmade Carpet Exhibition 2027
+LOCATION:Tehran International Permanent Fairground\, Tehran\, Iran
+URL:https://goexpoatlas.com/fairs/iran-handmade-carpet-exhibition-2027-teh
+ ran/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/iran-h
+ andmade-carpet-exhibition-2027-tehran/
+END:VEVENT
+BEGIN:VEVENT
 UID:iran-agrofood-2027-tehran@goexpoatlas.com
 DTSTAMP:20270510T000000Z
 DTSTART;VALUE=DATE:20270510

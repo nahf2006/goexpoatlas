@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nigeria-energy-2027-lagos@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Nigeria Energy 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-energy-2027-lagos/
+DESCRIPTION:Informa's leading power and energy exhibition for West Africa 
+ at the Landmark Centre\, Lagos. — https://goexpoatlas.com/fairs/nigeria
+ -energy-2027-lagos/
+END:VEVENT
+END:VCALENDAR

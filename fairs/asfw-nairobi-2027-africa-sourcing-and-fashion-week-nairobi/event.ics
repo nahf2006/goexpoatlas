@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:asfw-nairobi-2027-africa-sourcing-and-fashion-week-nairobi@goexpoatlas
+ .com
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:ASFW Nairobi 2027 – Africa Sourcing and Fashion Week
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/asfw-nairobi-2027-africa-sourcing-and-fa
+ shion-week-nairobi/
+DESCRIPTION:East Africa's textile\, apparel and leather sourcing fair (als
+ o known as EATLW)\, hosting Messe Frankfurt's Texworld\, Apparel Sourcing
+  and Texprocess platforms from 2027. — https://goexpoatlas.com/fairs/as
+ fw-nairobi-2027-africa-sourcing-and-fashion-week-nairobi/
+END:VEVENT
+END:VCALENDAR
