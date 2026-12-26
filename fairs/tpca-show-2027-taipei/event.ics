@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tpca-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:TPCA Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/tpca-show-2027-taipei/
+DESCRIPTION:Taiwan's printed circuit board show presenting PCB materials\,
+  equipment and electronics manufacturing technologies. — https://goexpo
+ atlas.com/fairs/tpca-show-2027-taipei/
+END:VEVENT
+END:VCALENDAR

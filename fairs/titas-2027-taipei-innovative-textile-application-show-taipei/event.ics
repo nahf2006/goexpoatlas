@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:titas-2027-taipei-innovative-textile-application-show-taipei@goexpoatl
+ as.com
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:TITAS 2027 – Taipei Innovative Textile Application Show
+LOCATION:Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/titas-2027-taipei-innovative-textile-app
+ lication-show-taipei/
+DESCRIPTION:Taipei show for innovative textiles featuring functional and s
+ ustainable fabrics\, fibres and the textile supply chain. — https://goe
+ xpoatlas.com/fairs/titas-2027-taipei-innovative-textile-application-show-
+ taipei/
+END:VEVENT
+END:VCALENDAR

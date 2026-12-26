@@ -297,6 +297,17 @@ DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/intercharm-
  korea-2027-seoul/
 END:VEVENT
 BEGIN:VEVENT
+UID:korea-build-week-coex-2027-seoul@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:KOREA BUILD WEEK (COEX) 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-build-week-coex-2027-seoul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ orea-build-week-coex-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
 UID:cphi-korea-2027-seoul@goexpoatlas.com
 DTSTAMP:20270824T000000Z
 DTSTART;VALUE=DATE:20270824

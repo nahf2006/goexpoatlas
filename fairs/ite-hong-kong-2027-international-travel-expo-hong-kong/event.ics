@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ite-hong-kong-2027-international-travel-expo-hong-kong@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:ITE Hong Kong 2027 (International Travel Expo)
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/ite-hong-kong-2027-international-travel-
+ expo-hong-kong/
+DESCRIPTION:Hong Kong's international travel expo combining trade days wit
+ h public days\, plus a dedicated MICE travel section. — https://goexpoa
+ tlas.com/fairs/ite-hong-kong-2027-international-travel-expo-hong-kong/
+END:VEVENT
+END:VCALENDAR

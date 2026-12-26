@@ -227,6 +227,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/australian-
  manufacturing-week-2027-melbourne/
 END:VEVENT
 BEGIN:VEVENT
+UID:australian-tourism-exchange-2027-ate27-sydney@goexpoatlas.com
+DTSTAMP:20270516T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270521
+SUMMARY:Australian Tourism Exchange 2027 (ATE27)
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/australian-tourism-exchange-2027-ate27-s
+ ydney/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/australian-
+ tourism-exchange-2027-ate27-sydney/
+END:VEVENT
+BEGIN:VEVENT
 UID:sanctuary-cove-international-boat-show-2027-gold-coast@goexpoatlas.com
 DTSTAMP:20270520T000000Z
 DTSTART;VALUE=DATE:20270520
@@ -505,6 +517,18 @@ URL:https://goexpoatlas.com/fairs/imarc-2027-international-mining-and-reso
  urces-conference-expo-sydney/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/imarc-2027-
  international-mining-and-resources-conference-expo-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-build-expo-2027-melbourne@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:Melbourne Build Expo 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/melbourne-build-expo-2027-melbourne/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ elbourne-build-expo-2027-melbourne/
 END:VEVENT
 BEGIN:VEVENT
 UID:good-food-and-wine-show-brisbane-2027-brisbane@goexpoatlas.com

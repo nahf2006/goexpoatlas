@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-tea-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270812T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270815
+SUMMARY:HKTDC Hong Kong International Tea Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-tea-fair-2
+ 027-hong-kong/
+DESCRIPTION:HKTDC trade fair for tea\, tea products and teaware\, held alo
+ ngside Food Expo. — https://goexpoatlas.com/fairs/hktdc-hong-kong-inter
+ national-tea-fair-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

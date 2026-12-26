@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in China — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:beijing-international-new-quality-automotive-and-future-smart-mobility
+ -exhibitio@goexpoatlas.com
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270406
+SUMMARY:Beijing International New-Quality Automotive & Future Smart Mobili
+ ty Exhibition (Beijing Auto Show) 2027
+LOCATION:China International Exhibition Center (Shunyi Hall)\, Beijing\, B
+ eijing\, China
+URL:https://goexpoatlas.com/fairs/beijing-international-new-quality-automo
+ tive-and-future-smart-mobility-exhibitio/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/beijing-internati
+ onal-new-quality-automotive-and-future-smart-mobility-exhibitio/
+END:VEVENT
+BEGIN:VEVENT
+UID:auto-shanghai-2027-shanghai@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270503
+SUMMARY:Auto Shanghai 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/auto-shanghai-2027-shanghai/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/auto-shanghai-202
+ 7-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:amr-2027-auto-maintenance-and-repair-expo-75th-edition-beijing@goexpoa
+ tlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:AMR 2027 – Auto Maintenance and Repair Expo (75th edition)
+LOCATION:Capital International Exhibition & Convention Center\, Beijing\, 
+ Beijing\, China
+URL:https://goexpoatlas.com/fairs/amr-2027-auto-maintenance-and-repair-exp
+ o-75th-edition-beijing/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/amr-2027-auto-mai
+ ntenance-and-repair-expo-75th-edition-beijing/
+END:VEVENT
+END:VCALENDAR

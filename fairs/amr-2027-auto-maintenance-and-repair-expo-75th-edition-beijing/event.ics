@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amr-2027-auto-maintenance-and-repair-expo-75th-edition-beijing@goexpoa
+ tlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:AMR 2027 – Auto Maintenance and Repair Expo (75th edition)
+LOCATION:Capital International Exhibition & Convention Center\, Beijing\, 
+ Beijing\, China
+URL:https://goexpoatlas.com/fairs/amr-2027-auto-maintenance-and-repair-exp
+ o-75th-edition-beijing/
+DESCRIPTION:Beijing expo for automotive maintenance and repair\, featuring
+  workshop equipment\, diagnostic tools and aftermarket services. — http
+ s://goexpoatlas.com/fairs/amr-2027-auto-maintenance-and-repair-expo-75th-
+ edition-beijing/
+END:VEVENT
+END:VCALENDAR

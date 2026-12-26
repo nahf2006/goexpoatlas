@@ -218,6 +218,31 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/hktdc-hong
  -kong-international-medical-and-healthcare-fair-2027-hong-kong/
 END:VEVENT
 BEGIN:VEVENT
+UID:vinexpo-asia-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Vinexpo Asia 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/vinexpo-asia-2027-hong-kong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vinexpo-asia
+ -2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:ite-hong-kong-2027-international-travel-expo-hong-kong@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:ITE Hong Kong 2027 (International Travel Expo)
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/ite-hong-kong-2027-international-travel-
+ expo-hong-kong/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ite-hong-ko
+ ng-2027-international-travel-expo-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
 UID:hktdc-food-expo-2027-hong-kong@goexpoatlas.com
 DTSTAMP:20270812T000000Z
 DTSTART;VALUE=DATE:20270812
@@ -228,6 +253,31 @@ LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
 URL:https://goexpoatlas.com/fairs/hktdc-food-expo-2027-hong-kong/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hktdc-food-e
  xpo-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-tea-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270812T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270815
+SUMMARY:HKTDC Hong Kong International Tea Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-tea-fair-2
+ 027-hong-kong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hktdc-hong-k
+ ong-international-tea-fair-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-home-delights-expo-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270812T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270817
+SUMMARY:HKTDC Home Delights Expo 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-home-delights-expo-2027-hong-kong/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/hktdc-
+ home-delights-expo-2027-hong-kong/
 END:VEVENT
 BEGIN:VEVENT
 UID:asia-fruit-logistica-2027-hong-kong@goexpoatlas.com
@@ -264,6 +314,19 @@ URL:https://goexpoatlas.com/fairs/jewellery-and-gem-world-hong-kong-2027-h
  ong-kong/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/jewellery-and-gem-wo
  rld-hong-kong-2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-show-hong-kong-2027-part-1-hong-kong@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Mega Show Hong Kong 2027 – Part 1
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/mega-show-hong-kong-2027-part-1-hong-kon
+ g/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mega-show-h
+ ong-kong-2027-part-1-hong-kong/
 END:VEVENT
 BEGIN:VEVENT
 UID:cosmoprof-asia-2027-hong-kong@goexpoatlas.com

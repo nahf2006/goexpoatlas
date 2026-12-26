@@ -88,4 +88,17 @@ URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-licensing-
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/hktdc-hong-
  kong-international-licensing-show-2027-hong-kong/
 END:VEVENT
+BEGIN:VEVENT
+UID:mega-show-hong-kong-2027-part-1-hong-kong@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Mega Show Hong Kong 2027 – Part 1
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/mega-show-hong-kong-2027-part-1-hong-kon
+ g/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mega-show-h
+ ong-kong-2027-part-1-hong-kong/
+END:VEVENT
 END:VCALENDAR

@@ -133,6 +133,20 @@ DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cibe-2027-s
  pring-china-guangzhou-international-beauty-expo-guangzhou/
 END:VEVENT
 BEGIN:VEVENT
+UID:amr-2027-auto-maintenance-and-repair-expo-75th-edition-beijing@goexpoa
+ tlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:AMR 2027 – Auto Maintenance and Repair Expo (75th edition)
+LOCATION:Capital International Exhibition & Convention Center\, Beijing\, 
+ Beijing\, China
+URL:https://goexpoatlas.com/fairs/amr-2027-auto-maintenance-and-repair-exp
+ o-75th-edition-beijing/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/amr-2027-auto-mai
+ ntenance-and-repair-expo-75th-edition-beijing/
+END:VEVENT
+BEGIN:VEVENT
 UID:shenzhen-international-furniture-fair-shenzhen-creative-week-2027-shen
  zhen@goexpoatlas.com
 DTSTAMP:20270315T000000Z
@@ -642,6 +656,20 @@ URL:https://goexpoatlas.com/fairs/chinajoy-2027-china-digital-entertainmen
  t-expo-shanghai/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/chinajoy-202
  7-china-digital-entertainment-expo-shanghai/
+END:VEVENT
+BEGIN:VEVENT
+UID:intertextile-shanghai-home-textiles-autumn-edition-2027-shanghai@goexp
+ oatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Intertextile Shanghai Home Textiles – Autumn Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-home-textiles-autu
+ mn-edition-2027-shanghai/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/intert
+ extile-shanghai-home-textiles-autumn-edition-2027-shanghai/
 END:VEVENT
 BEGIN:VEVENT
 UID:intertextile-shanghai-apparel-fabrics-autumn-edition-2027-shanghai@goe

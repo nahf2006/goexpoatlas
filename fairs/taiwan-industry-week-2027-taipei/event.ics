@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taiwan-industry-week-2027-taipei@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Taiwan Industry Week 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taiwan-industry-week-2027-taipei/
+DESCRIPTION:Industrial week grouping specialised shows on metal technology
+ \, subcontracting\, HVAC\, occupational safety and engineering. — https
+ ://goexpoatlas.com/fairs/taiwan-industry-week-2027-taipei/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:melbourne-build-expo-2027-melbourne@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:Melbourne Build Expo 2027
+LOCATION:Melbourne Convention and Exhibition Centre\, Melbourne\, Australi
+ a
+URL:https://goexpoatlas.com/fairs/melbourne-build-expo-2027-melbourne/
+DESCRIPTION:Construction trade expo in Melbourne gathering contractors\, a
+ rchitects\, developers and suppliers of building materials and technology
+ . — https://goexpoatlas.com/fairs/melbourne-build-expo-2027-melbourne/
+END:VEVENT
+END:VCALENDAR

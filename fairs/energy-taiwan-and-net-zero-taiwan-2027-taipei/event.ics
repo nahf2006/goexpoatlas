@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:energy-taiwan-and-net-zero-taiwan-2027-taipei@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Energy Taiwan & Net-Zero Taiwan 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/energy-taiwan-and-net-zero-taiwan-2027-t
+ aipei/
+DESCRIPTION:Taiwan's smart energy and net-zero show covering solar\, wind\
+ , storage\, hydrogen and decarbonisation solutions. — https://goexpoatl
+ as.com/fairs/energy-taiwan-and-net-zero-taiwan-2027-taipei/
+END:VEVENT
+END:VCALENDAR

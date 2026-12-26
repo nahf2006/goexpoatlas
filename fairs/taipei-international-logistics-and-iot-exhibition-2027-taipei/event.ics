@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taipei-international-logistics-and-iot-exhibition-2027-taipei@goexpoat
+ las.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Taipei International Logistics & IoT Exhibition 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-international-logistics-and-iot-e
+ xhibition-2027-taipei/
+DESCRIPTION:Taipei's logistics and IoT exhibition showing warehousing\, ma
+ terial handling and automated storage solutions during automation week. 
+ — https://goexpoatlas.com/fairs/taipei-international-logistics-and-iot-
+ exhibition-2027-taipei/
+END:VEVENT
+END:VCALENDAR

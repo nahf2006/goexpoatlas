@@ -91,4 +91,18 @@ URL:https://goexpoatlas.com/fairs/shenzhen-international-furniture-fair-sh
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/shenzh
  en-international-furniture-fair-shenzhen-creative-week-2027-shenzhen/
 END:VEVENT
+BEGIN:VEVENT
+UID:intertextile-shanghai-home-textiles-autumn-edition-2027-shanghai@goexp
+ oatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Intertextile Shanghai Home Textiles – Autumn Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-home-textiles-autu
+ mn-edition-2027-shanghai/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/intert
+ extile-shanghai-home-textiles-autumn-edition-2027-shanghai/
+END:VEVENT
 END:VCALENDAR

@@ -55,4 +55,29 @@ URL:https://goexpoatlas.com/fairs/prowine-hong-kong-2027-hong-kong/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prowine-hong
  -kong-2027-hong-kong/
 END:VEVENT
+BEGIN:VEVENT
+UID:vinexpo-asia-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Vinexpo Asia 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/vinexpo-asia-2027-hong-kong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vinexpo-asia
+ -2027-hong-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-hong-kong-international-tea-fair-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270812T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270815
+SUMMARY:HKTDC Hong Kong International Tea Fair 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/hktdc-hong-kong-international-tea-fair-2
+ 027-hong-kong/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hktdc-hong-k
+ ong-international-tea-fair-2027-hong-kong/
+END:VEVENT
 END:VCALENDAR

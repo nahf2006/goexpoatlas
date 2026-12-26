@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mega-show-hong-kong-2027-part-1-hong-kong@goexpoatlas.com
+DTSTAMP:20271020T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Mega Show Hong Kong 2027 – Part 1
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/mega-show-hong-kong-2027-part-1-hong-kon
+ g/
+DESCRIPTION:Large sourcing fair for gifts\, housewares\, toys and seasonal
+  products aimed at buyers ahead of the yearly buying season. — https://
+ goexpoatlas.com/fairs/mega-show-hong-kong-2027-part-1-hong-kong/
+END:VEVENT
+END:VCALENDAR

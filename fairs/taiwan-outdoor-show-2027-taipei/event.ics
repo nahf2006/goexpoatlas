@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taiwan-outdoor-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20271001T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271005
+SUMMARY:Taiwan Outdoor Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taiwan-outdoor-show-2027-taipei/
+DESCRIPTION:Taiwan's outdoor show for camping\, hiking and outdoor leisure
+  equipment. — https://goexpoatlas.com/fairs/taiwan-outdoor-show-2027-ta
+ ipei/
+END:VEVENT
+END:VCALENDAR

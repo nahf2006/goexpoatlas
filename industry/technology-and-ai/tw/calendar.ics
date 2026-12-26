@@ -86,4 +86,15 @@ URL:https://goexpoatlas.com/fairs/taipei-photography-and-video-device-exhi
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/taipei-photo
  graphy-and-video-device-exhibition-2027-taipei/
 END:VEVENT
+BEGIN:VEVENT
+UID:tpca-show-2027-taipei@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:TPCA Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/tpca-show-2027-taipei/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tpca-show-20
+ 27-taipei/
+END:VEVENT
 END:VCALENDAR

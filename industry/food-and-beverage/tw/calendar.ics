@@ -44,4 +44,17 @@ URL:https://goexpoatlas.com/fairs/chan-chao-taipei-international-wine-and-
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/chan-chao-ta
  ipei-international-wine-and-spirits-festival-spring-2027-taipei/
 END:VEVENT
+BEGIN:VEVENT
+UID:taiwan-international-fisheries-and-seafood-show-2027-taipei@goexpoatla
+ s.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:Taiwan International Fisheries & Seafood Show 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taiwan-international-fisheries-and-seafo
+ od-show-2027-taipei/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/taiwan-inter
+ national-fisheries-and-seafood-show-2027-taipei/
+END:VEVENT
 END:VCALENDAR

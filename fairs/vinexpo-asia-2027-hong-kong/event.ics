@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vinexpo-asia-2027-hong-kong@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Vinexpo Asia 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR China
+URL:https://goexpoatlas.com/fairs/vinexpo-asia-2027-hong-kong/
+DESCRIPTION:Asia's leading trade fair for wine and spirits\, returning to 
+ Hong Kong where it will now be held every year from 2027. — https://goe
+ xpoatlas.com/fairs/vinexpo-asia-2027-hong-kong/
+END:VEVENT
+END:VCALENDAR

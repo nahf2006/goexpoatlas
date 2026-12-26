@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:korea-build-week-coex-2027-seoul@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:KOREA BUILD WEEK (COEX) 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-build-week-coex-2027-seoul/
+DESCRIPTION:The summer Seoul edition of Korea Build Week\, presenting buil
+ ding materials\, interior finishes and architectural technology in COEX H
+ alls B1 and D. — https://goexpoatlas.com/fairs/korea-build-week-coex-20
+ 27-seoul/
+END:VEVENT
+END:VCALENDAR

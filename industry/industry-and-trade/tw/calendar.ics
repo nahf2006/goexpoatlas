@@ -53,4 +53,28 @@ URL:https://goexpoatlas.com/fairs/tairos-2027-taiwan-automation-intelligen
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tairos-2027
  -taiwan-automation-intelligence-and-robot-show-taipei/
 END:VEVENT
+BEGIN:VEVENT
+UID:taipei-international-logistics-and-iot-exhibition-2027-taipei@goexpoat
+ las.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Taipei International Logistics & IoT Exhibition 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taipei-international-logistics-and-iot-e
+ xhibition-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/taipei-inte
+ rnational-logistics-and-iot-exhibition-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:taiwan-industry-week-2027-taipei@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Taiwan Industry Week 2027
+LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
+URL:https://goexpoatlas.com/fairs/taiwan-industry-week-2027-taipei/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/taiwan-indu
+ stry-week-2027-taipei/
+END:VEVENT
 END:VCALENDAR

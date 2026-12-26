@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intertextile-shanghai-home-textiles-autumn-edition-2027-shanghai@goexp
+ oatlas.com
+DTSTAMP:20270825T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Intertextile Shanghai Home Textiles – Autumn Edition 2027
+LOCATION:National Exhibition and Convention Center (Shanghai)\, Shanghai\,
+  China
+URL:https://goexpoatlas.com/fairs/intertextile-shanghai-home-textiles-autu
+ mn-edition-2027-shanghai/
+DESCRIPTION:The large autumn edition of Intertextile Shanghai Home Textile
+ s\, showing upholstery fabrics\, curtains and bedding. — https://goexpo
+ atlas.com/fairs/intertextile-shanghai-home-textiles-autumn-edition-2027-s
+ hanghai/
+END:VEVENT
+END:VCALENDAR
