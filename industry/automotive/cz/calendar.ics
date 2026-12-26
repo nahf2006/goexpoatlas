@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/for-caravan-2027-prague/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/for-caravan-2027-
  prague/
 END:VEVENT
+BEGIN:VEVENT
+UID:caravaning-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20271104T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:Caravaning Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/caravaning-brno-2027-brno/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravaning-brno-2
+ 027-brno/
+END:VEVENT
 END:VCALENDAR

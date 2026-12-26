@@ -186,6 +186,32 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/caex-m
  ebel-and-decor-2027-tashkent/
 END:VEVENT
 BEGIN:VEVENT
+UID:intelligent-building-expo-tashkent-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Intelligent Building Expo Tashkent 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/intelligent-building-expo-tashkent-2027-
+ tashkent/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ ntelligent-building-expo-tashkent-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
+UID:plast-central-asia-and-mould-central-asia-2027-tashkent@goexpoatlas.co
+ m
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Plast Central Asia & Mould Central Asia 2027
+LOCATION:Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/plast-central-asia-and-mould-central-asi
+ a-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plast-centr
+ al-asia-and-mould-central-asia-2027-tashkent/
+END:VEVENT
+BEGIN:VEVENT
 UID:plastex-uzbekistan-2027-tashkent@goexpoatlas.com
 DTSTAMP:20270921T000000Z
 DTSTART;VALUE=DATE:20270921

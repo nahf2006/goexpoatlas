@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:goelectric-expo-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270624T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270627
+SUMMARY:GoElectric Expo 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/goelectric-expo-2027-plovdiv/
+DESCRIPTION:Exhibition and conference on e-mobility and clean energy at In
+ ternational Fair Plovdiv\, showing electric vehicles and charging infrast
+ ructure. — https://goexpoatlas.com/fairs/goelectric-expo-2027-plovdiv/
+END:VEVENT
+END:VCALENDAR

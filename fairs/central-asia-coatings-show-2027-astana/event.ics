@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:central-asia-coatings-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Central Asia Coatings Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-coatings-show-2027-astana/
+DESCRIPTION:International paints\, coatings and surface technology exhibit
+ ion at the EXPO centre in Astana\, held alongside the same organiser's co
+ ncrete and chemicals shows. — https://goexpoatlas.com/fairs/central-asi
+ a-coatings-show-2027-astana/
+END:VEVENT
+END:VCALENDAR

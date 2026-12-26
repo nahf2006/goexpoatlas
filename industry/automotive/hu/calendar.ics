@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Hungary — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:automotive-hungary-2027-budapest@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:AUTOMOTIVE HUNGARY 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/automotive-hungary-2027-budapest/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automotive-hungar
+ y-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravan-salon-budapest-2027-budapest@goexpoatlas.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Caravan Salon Budapest 2027
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/caravan-salon-budapest-2027-budapest/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravan-salon-bud
+ apest-2027-budapest/
+END:VEVENT
+BEGIN:VEVENT
+UID:amts-2027-automobil-and-tuning-show-budapest@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:AMTS 2027 – Automobil & Tuning Show
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/amts-2027-automobil-and-tuning-show-buda
+ pest/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/amts-2027-automob
+ il-and-tuning-show-budapest/
+END:VEVENT
+END:VCALENDAR

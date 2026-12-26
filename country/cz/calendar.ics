@@ -85,6 +85,17 @@ DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/for-fishing
  -2027-prague/
 END:VEVENT
 BEGIN:VEVENT
+UID:for-boat-2027-prague@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:FOR BOAT 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/for-boat-2027-prague/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/for-boat-20
+ 27-prague/
+END:VEVENT
+BEGIN:VEVENT
 UID:motocykl-praha-2027-prague@goexpoatlas.com
 DTSTAMP:20270304T000000Z
 DTSTART;VALUE=DATE:20270304
@@ -218,6 +229,50 @@ DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/idet-2027
  -brno/
 END:VEVENT
 BEGIN:VEVENT
+UID:pyros-2027-brno@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:PYROS 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/pyros-2027-brno/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/pyros-202
+ 7-brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:iset-2027-brno@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:ISET 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/iset-2027-brno/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/iset-2027
+ -brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:vodovody-kanalizace-vod-ka-2027-brno@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:VODOVODY–KANALIZACE (VOD-KA) 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/vodovody-kanalizace-vod-ka-2027-brno/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/vodovody-ka
+ nalizace-vod-ka-2027-brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:urbis-2027-brno@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:URBIS 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/urbis-2027-brno/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/urbis-2027-b
+ rno/
+END:VEVENT
+BEGIN:VEVENT
 UID:msv-2027-international-engineering-fair-brno@goexpoatlas.com
 DTSTAMP:20270914T000000Z
 DTSTART;VALUE=DATE:20270914
@@ -239,6 +294,17 @@ LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
 URL:https://goexpoatlas.com/fairs/pragodent-2027-prague/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pragodent-
  2027-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravaning-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20271104T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:Caravaning Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/caravaning-brno-2027-brno/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravaning-brno-2
+ 027-brno/
 END:VEVENT
 BEGIN:VEVENT
 UID:truck-and-cargo-expo-2027-prague@goexpoatlas.com

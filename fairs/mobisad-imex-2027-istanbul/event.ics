@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mobisad-imex-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271003
+SUMMARY:MOBISAD-IMEX 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/mobisad-imex-2027-istanbul/
+DESCRIPTION:The 7th international exhibition of mobile communication\, con
+ sumer electronics and new technologies at Istanbul Expo Center\, held alo
+ ngside the ISAF security fair. — https://goexpoatlas.com/fairs/mobisad-
+ imex-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

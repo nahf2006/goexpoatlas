@@ -42,4 +42,16 @@ URL:https://goexpoatlas.com/fairs/aquatherm-almaty-2027-almaty/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  quatherm-almaty-2027-almaty/
 END:VEVENT
+BEGIN:VEVENT
+UID:central-asia-concrete-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Central Asia Concrete Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-concrete-show-2027-astana/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ entral-asia-concrete-show-2027-astana/
+END:VEVENT
 END:VCALENDAR

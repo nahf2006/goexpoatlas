@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beoplantfair-2027-international-fair-of-horticulture-belgrade@goexpoat
+ las.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:Beoplantfair 2027 – International Fair of Horticulture
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/beoplantfair-2027-international-fair-of-
+ horticulture-belgrade/
+DESCRIPTION:The 32nd international horticulture fair "Garden in the Heart 
+ of the City" in Belgrade\, covering flowers\, seedlings\, seeds and green
+ -space landscaping. — https://goexpoatlas.com/fairs/beoplantfair-2027-i
+ nternational-fair-of-horticulture-belgrade/
+END:VEVENT
+END:VCALENDAR

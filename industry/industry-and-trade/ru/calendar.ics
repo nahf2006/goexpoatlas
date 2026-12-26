@@ -184,4 +184,49 @@ URL:https://goexpoatlas.com/fairs/analitika-expo-2027-moscow/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/analitika-e
  xpo-2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:petindustry-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:PETINDUSTRY 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/petindustry-2027-saint-petersburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/petindustry
+ -2027-saint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:weldex-2027-moscow@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271016
+SUMMARY:Weldex 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/weldex-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/weldex-2027
+ -moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:cemat-russia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:CeMAT RUSSIA 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cemat-russia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cemat-russi
+ a-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecwatech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:ECWATECH 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/ecwatech-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ecwatech-20
+ 27-moscow/
+END:VEVENT
 END:VCALENDAR

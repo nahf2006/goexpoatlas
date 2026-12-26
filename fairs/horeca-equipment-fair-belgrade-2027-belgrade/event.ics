@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:horeca-equipment-fair-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:HORECA Equipment Fair Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/horeca-equipment-fair-belgrade-2027-belg
+ rade/
+DESCRIPTION:The 22nd international hotel and catering equipment fair at Be
+ lgrade Fair (Halls 2A and 2C)\, held alongside the Tourism Fair. — http
+ s://goexpoatlas.com/fairs/horeca-equipment-fair-belgrade-2027-belgrade/
+END:VEVENT
+END:VCALENDAR

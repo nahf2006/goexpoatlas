@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-industry-fair-celje-2027-celje@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:International Industry Fair Celje 2027
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/international-industry-fair-celje-2027-c
+ elje/
+DESCRIPTION:Specialist industry fair in Celje\, billed as SE Europe's larg
+ est professional show for production technology and mechanical engineerin
+ g\, covering tooling\, CNC\, robotics and automation. — https://goexpoa
+ tlas.com/fairs/international-industry-fair-celje-2027-celje/
+END:VEVENT
+END:VCALENDAR

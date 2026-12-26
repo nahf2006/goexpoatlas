@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Serbia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:agro-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:Agro Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/agro-belgrade-2027-belgrade/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agro-belgrad
+ e-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:18th-national-beekeeping-fair-drzavni-pcelarski-sajam-2027-belgrade@go
+ expoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:18th National Beekeeping Fair (Državni pčelarski sajam) 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/18th-national-beekeeping-fair-drzavni-pc
+ elarski-sajam-2027-belgrade/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/18th-nationa
+ l-beekeeping-fair-drzavni-pcelarski-sajam-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:beoplantfair-2027-international-fair-of-horticulture-belgrade@goexpoat
+ las.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:Beoplantfair 2027 – International Fair of Horticulture
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/beoplantfair-2027-international-fair-of-
+ horticulture-belgrade/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/beoplantfair
+ -2027-international-fair-of-horticulture-belgrade/
+END:VEVENT
+END:VCALENDAR

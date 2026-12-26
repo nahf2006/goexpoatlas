@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smtech-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:SMTECH Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/smtech-eurasia-2027-istanbul/
+DESCRIPTION:Second edition of Tüyap's sheet-metal and metalworking techno
+ logy fair in Istanbul\, run with the Turkish machine-tool manufacturers' 
+ association TIAD and showing cutting\, bending\, die and surface-treatmen
+ t equipment. — https://goexpoatlas.com/fairs/smtech-eurasia-2027-istanb
+ ul/
+END:VEVENT
+END:VCALENDAR

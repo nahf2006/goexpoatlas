@@ -357,6 +357,28 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/expomed-eu
  rasia-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:world-of-mobility-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:World of Mobility 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/world-of-mobility-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-of-mobility-202
+ 7-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:izkitap-izmir-book-fair-2027-izmir@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270426
+SUMMARY:İZKİTAP İzmir Book Fair 2027
+LOCATION:Kültürpark İzmir\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/izkitap-izmir-book-fair-2027-izmir/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/izkitap-izmir-book-fai
+ r-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
 UID:turkeybuild-istanbul-2027-istanbul@goexpoatlas.com
 DTSTAMP:20270427T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -411,6 +433,17 @@ LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
 URL:https://goexpoatlas.com/fairs/asansor-istanbul-2027-istanbul/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  sansor-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:eskisehir-book-fair-2027-eskisehir@goexpoatlas.com
+DTSTAMP:20270508T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270517
+SUMMARY:Eskişehir Book Fair 2027
+LOCATION:ETO Eskişehir Fair Center (Tüyap)\, Eskişehir\, Türkiye
+URL:https://goexpoatlas.com/fairs/eskisehir-book-fair-2027-eskisehir/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/eskisehir-book-fair-20
+ 27-eskisehir/
 END:VEVENT
 BEGIN:VEVENT
 UID:minex-izmir-2027-izmir@goexpoatlas.com
@@ -502,6 +535,28 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/zuchex
  -2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:isaf-international-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271003
+SUMMARY:ISAF International 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/isaf-international-2027-istanbul/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/isaf-inte
+ rnational-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:mobisad-imex-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271003
+SUMMARY:MOBISAD-IMEX 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/mobisad-imex-2027-istanbul/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/mobisad-imex
+ -2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
 UID:woodtech-intermob-2027-istanbul@goexpoatlas.com
 DTSTAMP:20271009T000000Z
 DTSTART;VALUE=DATE:20271009
@@ -545,6 +600,17 @@ LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
 URL:https://goexpoatlas.com/fairs/maktek-konya-2027-konya/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/maktek-kony
  a-2027-konya/
+END:VEVENT
+BEGIN:VEVENT
+UID:smtech-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:SMTECH Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/smtech-eurasia-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/smtech-eura
+ sia-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-charge-show-2027-istanbul@goexpoatlas.com

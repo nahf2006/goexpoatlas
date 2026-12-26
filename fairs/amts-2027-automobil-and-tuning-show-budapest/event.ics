@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amts-2027-automobil-and-tuning-show-budapest@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:AMTS 2027 – Automobil & Tuning Show
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/amts-2027-automobil-and-tuning-show-buda
+ pest/
+DESCRIPTION:The Automobil & Tuning Show (AMTS) at HUNGEXPO Budapest\, a pu
+ blic show for cars\, tuning and motorsport fans. — https://goexpoatlas.
+ com/fairs/amts-2027-automobil-and-tuning-show-budapest/
+END:VEVENT
+END:VCALENDAR

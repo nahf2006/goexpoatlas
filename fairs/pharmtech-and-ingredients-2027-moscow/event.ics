@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pharmtech-and-ingredients-2027-moscow@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271127
+SUMMARY:Pharmtech & Ingredients 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/pharmtech-and-ingredients-2027-moscow/
+DESCRIPTION:International fair of pharmaceutical production equipment and 
+ ingredients at Crocus Expo\, Moscow\, linking machinery and raw-material 
+ suppliers with Eurasian drug makers. — https://goexpoatlas.com/fairs/ph
+ armtech-and-ingredients-2027-moscow/
+END:VEVENT
+END:VCALENDAR

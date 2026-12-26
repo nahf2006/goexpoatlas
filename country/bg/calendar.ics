@@ -151,4 +151,26 @@ URL:https://goexpoatlas.com/fairs/bulmedica-buldental-2027-sofia/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/bulmedica-
  buldental-2027-sofia/
 END:VEVENT
+BEGIN:VEVENT
+UID:bata-agro-2027-stara-zagora@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+SUMMARY:BATA AGRO 2027
+LOCATION:Stara Zagora\, Bulgaria
+URL:https://goexpoatlas.com/fairs/bata-agro-2027-stara-zagora/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/bata-agro-20
+ 27-stara-zagora/
+END:VEVENT
+BEGIN:VEVENT
+UID:goelectric-expo-2027-plovdiv@goexpoatlas.com
+DTSTAMP:20270624T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270627
+SUMMARY:GoElectric Expo 2027
+LOCATION:International Fair Plovdiv\, Plovdiv\, Bulgaria
+URL:https://goexpoatlas.com/fairs/goelectric-expo-2027-plovdiv/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/goelectric-expo-2
+ 027-plovdiv/
+END:VEVENT
 END:VCALENDAR

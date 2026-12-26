@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expert-security-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Expert Security 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/expert-security-2027-kyiv/
+DESCRIPTION:Security and protection technology exhibition at Kyiv IEC\, he
+ ld alongside the International Industrial Forum and Protection Technologi
+ es. — https://goexpoatlas.com/fairs/expert-security-2027-kyiv/
+END:VEVENT
+END:VCALENDAR

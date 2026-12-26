@@ -185,4 +185,15 @@ URL:https://goexpoatlas.com/fairs/replast-eurasia-2027-istanbul/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/replast-eur
  asia-2027-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:smtech-eurasia-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:SMTECH Eurasia 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/smtech-eurasia-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/smtech-eura
+ sia-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

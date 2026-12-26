@@ -65,4 +65,40 @@ URL:https://goexpoatlas.com/fairs/kazakhstan-machinery-fair-kmf-2027-astan
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kazakhstan-
  machinery-fair-kmf-2027-astana/
 END:VEVENT
+BEGIN:VEVENT
+UID:central-asia-coatings-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Central Asia Coatings Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-coatings-show-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/central-asi
+ a-coatings-show-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:united-chemical-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:United Chemical Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/united-chemical-show-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/united-chem
+ ical-show-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:kiosh-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:KIOSH 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/kiosh-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kiosh-2027-
+ astana/
+END:VEVENT
 END:VCALENDAR

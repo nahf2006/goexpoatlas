@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nautic-hunting-and-fishing-show-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270406
+SUMMARY:Nautic\, Hunting & Fishing Show Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/nautic-hunting-and-fishing-show-belgrade
+ -2027-belgrade/
+DESCRIPTION:The 47th nautical\, hunting and fishing show in Halls 1 and 4 
+ of Belgrade Fair\, featuring boats\, engines\, hunting\, fishing\, diving
+  and camping gear. — https://goexpoatlas.com/fairs/nautic-hunting-and-f
+ ishing-show-belgrade-2027-belgrade/
+END:VEVENT
+END:VCALENDAR

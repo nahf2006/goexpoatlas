@@ -43,6 +43,18 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tourism-fai
  r-belgrade-2027-belgrade/
 END:VEVENT
 BEGIN:VEVENT
+UID:horeca-equipment-fair-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:HORECA Equipment Fair Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/horeca-equipment-fair-belgrade-2027-belg
+ rade/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horeca-equi
+ pment-fair-belgrade-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
 UID:belgrade-international-motor-show-2027-belgrade@goexpoatlas.com
 DTSTAMP:20270317T000000Z
 DTSTART;VALUE=DATE:20270317
@@ -55,6 +67,31 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/belgrade-internat
  ional-motor-show-2027-belgrade/
 END:VEVENT
 BEGIN:VEVENT
+UID:nautic-hunting-and-fishing-show-belgrade-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270406
+SUMMARY:Nautic\, Hunting & Fishing Show Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/nautic-hunting-and-fishing-show-belgrade
+ -2027-belgrade/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/nautic-hunt
+ ing-and-fishing-show-belgrade-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-touch-of-paris-convention-and-fair-of-cosmetics-2027-belgrade@goex
+ poatlas.com
+DTSTAMP:20270403T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:The Touch of Paris – Convention and Fair of Cosmetics 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/the-touch-of-paris-convention-and-fair-o
+ f-cosmetics-2027-belgrade/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/the-touch-o
+ f-paris-convention-and-fair-of-cosmetics-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
 UID:seebbe-building-trade-fair-2027-belgrade@goexpoatlas.com
 DTSTAMP:20270420T000000Z
 DTSTART;VALUE=DATE:20270420
@@ -65,6 +102,19 @@ URL:https://goexpoatlas.com/fairs/seebbe-building-trade-fair-2027-belgrade
  /
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
  eebbe-building-trade-fair-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
+UID:beoplantfair-2027-international-fair-of-horticulture-belgrade@goexpoat
+ las.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:Beoplantfair 2027 – International Fair of Horticulture
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/beoplantfair-2027-international-fair-of-
+ horticulture-belgrade/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/beoplantfair
+ -2027-international-fair-of-horticulture-belgrade/
 END:VEVENT
 BEGIN:VEVENT
 UID:international-fair-of-technics-and-technical-achievements-2027-belgrad

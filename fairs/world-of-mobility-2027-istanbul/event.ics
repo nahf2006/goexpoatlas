@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-of-mobility-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:World of Mobility 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/world-of-mobility-2027-istanbul/
+DESCRIPTION:The 18th international mobility products and services fair at 
+ Tüyap Istanbul\, covering fuel retail\, lubricants\, LPG/CNG\, EV chargi
+ ng\, forecourt shop products and car-wash technology. — https://goexpoa
+ tlas.com/fairs/world-of-mobility-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

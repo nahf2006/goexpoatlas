@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Slovenia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ifam-slovenia-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:IFAM Slovenia 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/ifam-slovenia-2027-ljubljana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifam-sloven
+ ia-2027-ljubljana/
+END:VEVENT
+BEGIN:VEVENT
+UID:mos-2027-international-trade-and-business-fair-celje@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270920
+SUMMARY:MOS 2027 – International Trade and Business Fair
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/mos-2027-international-trade-and-busines
+ s-fair-celje/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mos-2027-in
+ ternational-trade-and-business-fair-celje/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-industry-fair-celje-2027-celje@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:International Industry Fair Celje 2027
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/international-industry-fair-celje-2027-c
+ elje/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ al-industry-fair-celje-2027-celje/
+END:VEVENT
+END:VCALENDAR

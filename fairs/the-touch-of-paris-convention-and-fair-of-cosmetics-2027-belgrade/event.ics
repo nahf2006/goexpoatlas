@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-touch-of-paris-convention-and-fair-of-cosmetics-2027-belgrade@goex
+ poatlas.com
+DTSTAMP:20270403T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:The Touch of Paris – Convention and Fair of Cosmetics 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/the-touch-of-paris-convention-and-fair-o
+ f-cosmetics-2027-belgrade/
+DESCRIPTION:The Touch of Paris cosmetics convention and fair in Hall 3 of 
+ Belgrade Fair\, held twice a year for the beauty\, hairdressing and aesth
+ etics trades. — https://goexpoatlas.com/fairs/the-touch-of-paris-conven
+ tion-and-fair-of-cosmetics-2027-belgrade/
+END:VEVENT
+END:VCALENDAR

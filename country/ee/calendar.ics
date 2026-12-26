@@ -62,4 +62,15 @@ URL:https://goexpoatlas.com/fairs/tallinn-foodfair-2027-tallinn/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tallinn-food
  fair-2027-tallinn/
 END:VEVENT
+BEGIN:VEVENT
+UID:ehitus-ja-sisustus-2027-tartu@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:Ehitus ja Sisustus 2027
+LOCATION:Tartu Näitused Fair Centre\, Tartu\, Estonia
+URL:https://goexpoatlas.com/fairs/ehitus-ja-sisustus-2027-tartu/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
+ hitus-ja-sisustus-2027-tartu/
+END:VEVENT
 END:VCALENDAR

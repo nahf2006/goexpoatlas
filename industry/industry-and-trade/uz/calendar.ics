@@ -40,4 +40,17 @@ URL:https://goexpoatlas.com/fairs/o-zupack-2027-tashkent/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/o-zupack-20
  27-tashkent/
 END:VEVENT
+BEGIN:VEVENT
+UID:plast-central-asia-and-mould-central-asia-2027-tashkent@goexpoatlas.co
+ m
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Plast Central Asia & Mould Central Asia 2027
+LOCATION:Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/plast-central-asia-and-mould-central-asi
+ a-2027-tashkent/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plast-centr
+ al-asia-and-mould-central-asia-2027-tashkent/
+END:VEVENT
 END:VCALENDAR

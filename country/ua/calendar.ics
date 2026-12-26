@@ -40,4 +40,27 @@ URL:https://goexpoatlas.com/fairs/aquatherm-kyiv-2027-kyiv/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  quatherm-kyiv-2027-kyiv/
 END:VEVENT
+BEGIN:VEVENT
+UID:international-industrial-forum-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:International Industrial Forum 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/international-industrial-forum-2027-kyiv
+ /
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ al-industrial-forum-2027-kyiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:expert-security-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Expert Security 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/expert-security-2027-kyiv/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/expert-se
+ curity-2027-kyiv/
+END:VEVENT
 END:VCALENDAR

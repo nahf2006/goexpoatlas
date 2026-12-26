@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vodovody-kanalizace-vod-ka-2027-brno@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:VODOVODY–KANALIZACE (VOD-KA) 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/vodovody-kanalizace-vod-ka-2027-brno/
+DESCRIPTION:Trade fair for the water supply and sewerage sector\, returnin
+ g to Brno after 16 years with the Czech water association SOVAK as main h
+ ost\, alongside URBIS. — https://goexpoatlas.com/fairs/vodovody-kanaliz
+ ace-vod-ka-2027-brno/
+END:VEVENT
+END:VCALENDAR

@@ -13,7 +13,8 @@ DTSTAMP:20270108T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270110
 SUMMARY:Informativa 2027
-LOCATION:Ljubljana\, Slovenia
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
 URL:https://goexpoatlas.com/fairs/informativa-2027-ljubljana/
 DESCRIPTION:Education — https://goexpoatlas.com/fairs/informativa-2027-l
  jubljana/
@@ -114,6 +115,18 @@ URL:https://goexpoatlas.com/fairs/march-fairs-celje-2027-fit-and-well-days
  -of-hunt-and-sport-shooting-apis-sloveni/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/march-fairs
  -celje-2027-fit-and-well-days-of-hunt-and-sport-shooting-apis-sloveni/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-industry-fair-celje-2027-celje@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:International Industry Fair Celje 2027
+LOCATION:Celje Fair (Celjski sejem)\, Celje\, Slovenia
+URL:https://goexpoatlas.com/fairs/international-industry-fair-celje-2027-c
+ elje/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
+ al-industry-fair-celje-2027-celje/
 END:VEVENT
 BEGIN:VEVENT
 UID:mos-2027-international-trade-and-business-fair-celje@goexpoatlas.com

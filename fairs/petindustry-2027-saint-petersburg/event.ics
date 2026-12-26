@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:petindustry-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:PETINDUSTRY 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/petindustry-2027-saint-petersburg/
+DESCRIPTION:International business fair for pet products and services at E
+ xpoForum\, St Petersburg\, serving manufacturers\, retailers and service 
+ providers\, with the North-West Veterinary Congress alongside. — https:
+ //goexpoatlas.com/fairs/petindustry-2027-saint-petersburg/
+END:VEVENT
+END:VCALENDAR

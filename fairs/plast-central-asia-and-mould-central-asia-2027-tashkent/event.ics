@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plast-central-asia-and-mould-central-asia-2027-tashkent@goexpoatlas.co
+ m
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Plast Central Asia & Mould Central Asia 2027
+LOCATION:Tashkent\, Uzbekistan
+URL:https://goexpoatlas.com/fairs/plast-central-asia-and-mould-central-asi
+ a-2027-tashkent/
+DESCRIPTION:International plastics and mould-making exhibition for Central
+  Asia in Tashkent\, organised by BMCA\, covering injection and extrusion 
+ machinery\, moulds and raw materials. — https://goexpoatlas.com/fairs/p
+ last-central-asia-and-mould-central-asia-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

@@ -189,6 +189,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prodexpo-202
  7-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:petindustry-2027-saint-petersburg@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:PETINDUSTRY 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/petindustry-2027-saint-petersburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/petindustry
+ -2027-saint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:textillegprom-2027-moscow@goexpoatlas.com
 DTSTAMP:20270310T000000Z
 DTSTART;VALUE=DATE:20270310
@@ -432,6 +444,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
  tt-expo-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:comvex-2027-moscow@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:COMvex 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/comvex-2027-moscow/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/comvex-2027-mosco
+ w/
+END:VEVENT
+BEGIN:VEVENT
 UID:russian-elevator-week-2027-moscow@goexpoatlas.com
 DTSTAMP:20270607T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -519,6 +542,17 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/mims-automobility
  -2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:ecwatech-2027-moscow@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:ECWATECH 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/ecwatech-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ecwatech-20
+ 27-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:worldfood-moscow-2027-moscow@goexpoatlas.com
 DTSTAMP:20270914T000000Z
 DTSTART;VALUE=DATE:20270914
@@ -528,6 +562,17 @@ LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/worldfood-moscow-2027-moscow/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/worldfood-mo
  scow-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:cemat-russia-2027-moscow@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:CeMAT RUSSIA 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cemat-russia-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/cemat-russi
+ a-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:mir-detstva-2027-moscow@goexpoatlas.com
@@ -585,6 +630,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroprodmash
  -2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:weldex-2027-moscow@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271016
+SUMMARY:Weldex 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/weldex-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/weldex-2027
+ -moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:intercharm-2027-moscow@goexpoatlas.com
 DTSTAMP:20271013T000000Z
 DTSTART;VALUE=DATE:20271013
@@ -629,6 +685,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metal-expo-
  2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:mir-klimata-2027-climate-world-moscow@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Mir Klimata 2027 (Climate World)
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mir-klimata-2027-climate-world-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ ir-klimata-2027-climate-world-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:mebel-2027-moscow@goexpoatlas.com
 DTSTAMP:20271122T000000Z
 DTSTART;VALUE=DATE:20271122
@@ -638,6 +705,17 @@ LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/mebel-2027-moscow/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/mebel-
  2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:pharmtech-and-ingredients-2027-moscow@goexpoatlas.com
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271127
+SUMMARY:Pharmtech & Ingredients 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/pharmtech-and-ingredients-2027-moscow/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pharmtech-
+ and-ingredients-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:russian-healthcare-week-2027-zdravookhraneniye-moscow@goexpoatlas.com

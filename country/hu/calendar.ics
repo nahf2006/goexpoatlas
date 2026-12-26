@@ -73,6 +73,19 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravan-salon-bud
  apest-2027-budapest/
 END:VEVENT
 BEGIN:VEVENT
+UID:amts-2027-automobil-and-tuning-show-budapest@goexpoatlas.com
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:AMTS 2027 – Automobil & Tuning Show
+LOCATION:HUNGEXPO Budapest Congress and Exhibition Center\, Budapest\, Hun
+ gary
+URL:https://goexpoatlas.com/fairs/amts-2027-automobil-and-tuning-show-buda
+ pest/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/amts-2027-automob
+ il-and-tuning-show-budapest/
+END:VEVENT
+BEGIN:VEVENT
 UID:construma-2027-budapest@goexpoatlas.com
 DTSTAMP:20270408T000000Z
 DTSTART;VALUE=DATE:20270408

@@ -8,6 +8,42 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:central-asia-coatings-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Central Asia Coatings Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-coatings-show-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/central-asi
+ a-coatings-show-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:central-asia-concrete-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Central Asia Concrete Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-concrete-show-2027-astana/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ entral-asia-concrete-show-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:united-chemical-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:United Chemical Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/united-chemical-show-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/united-chem
+ ical-show-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
 UID:agritek-farmtek-astana-2027-astana@goexpoatlas.com
 DTSTAMP:20270310T000000Z
 DTSTART;VALUE=DATE:20270310
@@ -77,6 +113,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kazakhstan-
  machinery-fair-kmf-2027-astana/
 END:VEVENT
 BEGIN:VEVENT
+UID:flora-expo-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Flora Expo Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/flora-expo-astana-2027-astana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/flora-expo-a
+ stana-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
 UID:automechanika-astana-2027-astana@goexpoatlas.com
 DTSTAMP:20270414T000000Z
 DTSTART;VALUE=DATE:20270414
@@ -121,6 +169,18 @@ LOCATION:Astana\, Kazakhstan
 URL:https://goexpoatlas.com/fairs/interfood-astana-2027-astana/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/interfood-as
  tana-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:kiosh-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:KIOSH 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/kiosh-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kiosh-2027-
+ astana/
 END:VEVENT
 BEGIN:VEVENT
 UID:kazdentexpo-2027-almaty@goexpoatlas.com

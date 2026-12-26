@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eskisehir-book-fair-2027-eskisehir@goexpoatlas.com
+DTSTAMP:20270508T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270517
+SUMMARY:Eskişehir Book Fair 2027
+LOCATION:ETO Eskişehir Fair Center (Tüyap)\, Eskişehir\, Türkiye
+URL:https://goexpoatlas.com/fairs/eskisehir-book-fair-2027-eskisehir/
+DESCRIPTION:The 6th Eskişehir Book Fair\, organised by Tüyap with the Tu
+ rkish Publishers Association\, gathering around 400 publishers and NGOs a
+ nd hundreds of authors over nine days. — https://goexpoatlas.com/fairs/
+ eskisehir-book-fair-2027-eskisehir/
+END:VEVENT
+END:VCALENDAR

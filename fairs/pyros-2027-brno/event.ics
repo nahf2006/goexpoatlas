@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pyros-2027-brno@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:PYROS 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/pyros-2027-brno/
+DESCRIPTION:Specialist international fair of fire-fighting and rescue equi
+ pment and services in Brno\, first held in 1972 and staged alongside IDET
+  and ISET. — https://goexpoatlas.com/fairs/pyros-2027-brno/
+END:VEVENT
+END:VCALENDAR

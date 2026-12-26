@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaf-international-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271003
+SUMMARY:ISAF International 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/isaf-international-2027-istanbul/
+DESCRIPTION:The 31st international exhibition for security\, fire safety\,
+  smart buildings and occupational health at Istanbul Expo Center\, co-loc
+ ated with MOBISAD-IMEX and Data Center Eurasia. — https://goexpoatlas.c
+ om/fairs/isaf-international-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

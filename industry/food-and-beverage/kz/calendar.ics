@@ -52,4 +52,16 @@ URL:https://goexpoatlas.com/fairs/interfood-astana-2027-astana/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/interfood-as
  tana-2027-astana/
 END:VEVENT
+BEGIN:VEVENT
+UID:flora-expo-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Flora Expo Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/flora-expo-astana-2027-astana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/flora-expo-a
+ stana-2027-astana/
+END:VEVENT
 END:VCALENDAR

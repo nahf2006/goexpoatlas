@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:central-asia-concrete-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:Central Asia Concrete Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/central-asia-concrete-show-2027-astana/
+DESCRIPTION:Cement\, concrete and dry-mix exhibition in Astana with produc
+ tion equipment\, aimed at building-materials makers and contractors acros
+ s Central Asia. — https://goexpoatlas.com/fairs/central-asia-concrete-s
+ how-2027-astana/
+END:VEVENT
+END:VCALENDAR

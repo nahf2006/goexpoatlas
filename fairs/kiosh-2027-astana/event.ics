@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kiosh-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:KIOSH 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/kiosh-2027-astana/
+DESCRIPTION:Kazakhstan International Occupational Safety and Health Confer
+ ence and Exhibition at the EXPO centre in Astana\, run by Iteca with inte
+ rnational partner ICA Events Group. — https://goexpoatlas.com/fairs/kio
+ sh-2027-astana/
+END:VEVENT
+END:VCALENDAR

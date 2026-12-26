@@ -51,4 +51,15 @@ URL:https://goexpoatlas.com/fairs/foodtech-2027-plovdiv/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodtech-202
  7-plovdiv/
 END:VEVENT
+BEGIN:VEVENT
+UID:bata-agro-2027-stara-zagora@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+SUMMARY:BATA AGRO 2027
+LOCATION:Stara Zagora\, Bulgaria
+URL:https://goexpoatlas.com/fairs/bata-agro-2027-stara-zagora/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/bata-agro-20
+ 27-stara-zagora/
+END:VEVENT
 END:VCALENDAR

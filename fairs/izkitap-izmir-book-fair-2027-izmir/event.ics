@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:izkitap-izmir-book-fair-2027-izmir@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270426
+SUMMARY:İZKİTAP İzmir Book Fair 2027
+LOCATION:Kültürpark İzmir\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/izkitap-izmir-book-fair-2027-izmir/
+DESCRIPTION:İzmir's book fair run by the municipal company İZFAŞ in the
+  city-centre Kültürpark\, a ten-day event with publishers\, author meet
+ ings and literary programmes. — https://goexpoatlas.com/fairs/izkitap-i
+ zmir-book-fair-2027-izmir/
+END:VEVENT
+END:VCALENDAR

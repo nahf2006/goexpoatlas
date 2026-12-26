@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ehitus-ja-sisustus-2027-tartu@goexpoatlas.com
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:Ehitus ja Sisustus 2027
+LOCATION:Tartu Näitused Fair Centre\, Tartu\, Estonia
+URL:https://goexpoatlas.com/fairs/ehitus-ja-sisustus-2027-tartu/
+DESCRIPTION:Autumn construction and interior fair at the Tartu fair centre
+ \, aimed at homeowners and builders in southern Estonia. — https://goex
+ poatlas.com/fairs/ehitus-ja-sisustus-2027-tartu/
+END:VEVENT
+END:VCALENDAR

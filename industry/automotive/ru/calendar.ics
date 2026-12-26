@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/comtrans-2027-kazan/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/comtrans-2027-kaz
  an/
 END:VEVENT
+BEGIN:VEVENT
+UID:comvex-2027-moscow@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:COMvex 2027
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/comvex-2027-moscow/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/comvex-2027-mosco
+ w/
+END:VEVENT
 END:VCALENDAR

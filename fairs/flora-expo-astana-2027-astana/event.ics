@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:flora-expo-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Flora Expo Astana 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/flora-expo-astana-2027-astana/
+DESCRIPTION:Floriculture\, horticulture and landscaping exhibition at the 
+ EXPO centre in Astana\, held alongside the Grow Expo greenhouse-technolog
+ y show. — https://goexpoatlas.com/fairs/flora-expo-astana-2027-astana/
+END:VEVENT
+END:VCALENDAR

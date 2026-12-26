@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:united-chemical-show-2027-astana@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:United Chemical Show 2027
+LOCATION:EXPO International Exhibition Centre (Korme)\, Astana\, Astana\, 
+ Kazakhstan
+URL:https://goexpoatlas.com/fairs/united-chemical-show-2027-astana/
+DESCRIPTION:Trade show for chemical-industry technology\, equipment and ma
+ terials at the EXPO centre in Astana. — https://goexpoatlas.com/fairs/u
+ nited-chemical-show-2027-astana/
+END:VEVENT
+END:VCALENDAR

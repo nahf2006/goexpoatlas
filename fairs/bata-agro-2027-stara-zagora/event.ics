@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bata-agro-2027-stara-zagora@goexpoatlas.com
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+SUMMARY:BATA AGRO 2027
+LOCATION:Stara Zagora\, Bulgaria
+URL:https://goexpoatlas.com/fairs/bata-agro-2027-stara-zagora/
+DESCRIPTION:Bulgaria's largest open-air agricultural show\, held on the St
+ ara Zagora airfield with live field demonstrations of farm machinery. —
+  https://goexpoatlas.com/fairs/bata-agro-2027-stara-zagora/
+END:VEVENT
+END:VCALENDAR

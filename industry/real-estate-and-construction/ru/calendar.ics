@@ -98,4 +98,15 @@ URL:https://goexpoatlas.com/fairs/stone-industry-2027-moscow/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
  tone-industry-2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:mir-klimata-2027-climate-world-moscow@goexpoatlas.com
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Mir Klimata 2027 (Climate World)
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/mir-klimata-2027-climate-world-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
+ ir-klimata-2027-climate-world-moscow/
+END:VEVENT
 END:VCALENDAR

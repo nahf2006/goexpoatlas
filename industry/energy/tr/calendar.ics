@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/ev-charge-show-2027-istanbul/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ev-charge-show-2027-i
  stanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:world-of-mobility-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:World of Mobility 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/world-of-mobility-2027-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-of-mobility-202
+ 7-istanbul/
+END:VEVENT
 END:VCALENDAR

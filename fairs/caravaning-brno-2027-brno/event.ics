@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caravaning-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20271104T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:Caravaning Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/caravaning-brno-2027-brno/
+DESCRIPTION:International caravan and motorhome show at the Brno Exhibitio
+ n Centre\, with talks\, technical advice\, a used-caravan market and a Ca
+ ravan Park area. — https://goexpoatlas.com/fairs/caravaning-brno-2027-b
+ rno/
+END:VEVENT
+END:VCALENDAR

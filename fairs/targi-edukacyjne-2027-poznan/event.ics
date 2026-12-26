@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:targi-edukacyjne-2027-poznan@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Targi Edukacyjne 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/targi-edukacyjne-2027-poznan/
+DESCRIPTION:Poznań's education fair\, in its 30th edition\, bringing over
+  200 schools\, universities and research institutions to students and tea
+ chers\, held alongside the Poznań Book Fair. — https://goexpoatlas.com
+ /fairs/targi-edukacyjne-2027-poznan/
+END:VEVENT
+END:VCALENDAR

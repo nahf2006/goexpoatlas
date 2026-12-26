@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intelligent-building-expo-tashkent-2027-tashkent@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:Intelligent Building Expo Tashkent 2027
+LOCATION:CAEx Uzbekistan International Exhibition Centre\, Tashkent\, Uzbe
+ kistan
+URL:https://goexpoatlas.com/fairs/intelligent-building-expo-tashkent-2027-
+ tashkent/
+DESCRIPTION:International exhibition of modern building-services technolog
+ y at CAEx Tashkent\, Messe Frankfurt's first technical fair in Uzbekistan
+ \, run by BMCA under licence. — https://goexpoatlas.com/fairs/intellige
+ nt-building-expo-tashkent-2027-tashkent/
+END:VEVENT
+END:VCALENDAR

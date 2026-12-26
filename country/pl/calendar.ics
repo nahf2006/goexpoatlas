@@ -229,6 +229,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrotech-202
  7-kielce/
 END:VEVENT
 BEGIN:VEVENT
+UID:targi-edukacyjne-2027-poznan@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Targi Edukacyjne 2027
+LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
+URL:https://goexpoatlas.com/fairs/targi-edukacyjne-2027-poznan/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/targi-edukacyjne-2
+ 027-poznan/
+END:VEVENT
+BEGIN:VEVENT
 UID:sport-expo-2027-krakow@goexpoatlas.com
 DTSTAMP:20270313T000000Z
 DTSTART;VALUE=DATE:20270313
