@@ -110,6 +110,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
  vac-r-egypt-expo-2027-cairo/
 END:VEVENT
 BEGIN:VEVENT
+UID:healthy-and-organic-show-2027-cairo@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Healthy & Organic Show 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/healthy-and-organic-show-2027-cairo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/healthy-and-
+ organic-show-2027-cairo/
+END:VEVENT
+BEGIN:VEVENT
 UID:fi-africa-and-propak-mena-2027-cairo@goexpoatlas.com
 DTSTAMP:20270601T000000Z
 DTSTART;VALUE=DATE:20270601

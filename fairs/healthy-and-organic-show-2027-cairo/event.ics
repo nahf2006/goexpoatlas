@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:healthy-and-organic-show-2027-cairo@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Healthy & Organic Show 2027
+LOCATION:Egypt International Exhibition Center\, Cairo\, Egypt
+URL:https://goexpoatlas.com/fairs/healthy-and-organic-show-2027-cairo/
+DESCRIPTION:First edition of the international healthy and organic food sh
+ ow\, bringing together 12 sectors from farm to shelf in Hall 3 of Egypt I
+ nternational Exhibition Center. — https://goexpoatlas.com/fairs/healthy
+ -and-organic-show-2027-cairo/
+END:VEVENT
+END:VCALENDAR
