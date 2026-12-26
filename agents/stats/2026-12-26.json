@@ -1,0 +1,229 @@
+{
+ "for_day": "2026-12-26",
+ "fetched_at_utc": "2026-12-26T21:30:18Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-26",
+   "views": 86,
+   "visitors": 27,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 11,
+     "views": 11
+    },
+    {
+     "country": "IN",
+     "visitors": 3,
+     "views": 16
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 46
+    },
+    {
+     "country": "SG",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "IQ",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "BD",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "US",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "BR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "KH",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#explore",
+     "views": 13
+    },
+    {
+     "path": "/",
+     "views": 10
+    },
+    {
+     "path": "/#f-healthy-and-organic-show-2027-cairo",
+     "views": 6
+    },
+    {
+     "path": "/#c-eg-cai",
+     "views": 5
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 3
+    },
+    {
+     "path": "/#f-hvac-r-egypt-expo-2027-cairo",
+     "views": 2
+    },
+    {
+     "path": "/#f-windows-doors-and-facades-saudi-arabia-2027-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/fairs/healthy-and-organic-show-2027-cairo/",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/convergence-india-2027-new-delhi/",
+     "views": 2
+    },
+    {
+     "path": "/en/country/sa/",
+     "views": 2
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 20
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 7
+    }
+   ],
+   "total_all_time": 1681
+  },
+  "day_before": {
+   "day": "2026-12-25",
+   "views": 48,
+   "visitors": 20,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 11,
+     "views": 18
+    },
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 20
+    },
+    {
+     "country": "MR",
+     "visitors": 3,
+     "views": 6
+    },
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 2
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 15
+    },
+    {
+     "path": "/#join",
+     "views": 3
+    },
+    {
+     "path": "/#f-nouakchott-international-book-fair-2026-nouakchott",
+     "views": 3
+    },
+    {
+     "path": "/#f-fidak-2026-foire-internationale-de-dakar-dakar",
+     "views": 2
+    },
+    {
+     "path": "/#explore",
+     "views": 2
+    },
+    {
+     "path": "/fairs/vibrant-gujarat-global-trade-show-2027-gandhinagar/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/world-of-coffee-dubai-2027-dubai/",
+     "views": 1
+    },
+    {
+     "path": "/#c-sa",
+     "views": 1
+    },
+    {
+     "path": "/fairs/air-cargo-africa-and-transport-logistic-africa-2027-nairobi/",
+     "views": 1
+    },
+    {
+     "path": "/month/2027-10/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 11
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 9
+    },
+    {
+     "source": "chatgpt.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1681
+  },
+  "today_so_far": {
+   "day": "2026-12-27",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1681
+  }
+ }
+}
