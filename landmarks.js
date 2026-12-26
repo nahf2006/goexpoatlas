@@ -91,7 +91,7 @@
     const g = I[ti] || I[12];
     const tile = encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><g fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".09" transform="translate(16 16)">${g}</g></svg>`);
     const big = encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".16">${g}</g></svg>`);
-    return `background-image:url('data:image/svg+xml,${big}'),url('data:image/svg+xml,${tile}'),radial-gradient(500px 300px at 100% 0%,#ff6a3d40,transparent 60%),linear-gradient(160deg,#0f5866,#0a3f4a);background-repeat:no-repeat,repeat,no-repeat,no-repeat;background-position:right -40px bottom -40px,0 0,0 0,0 0;background-size:300px 300px,96px 96px,auto,auto`;
+    return `background-image:url('data:image/svg+xml,${big}'),url('data:image/svg+xml,${tile}'),radial-gradient(500px 300px at 100% 0%,#b0502b40,transparent 60%),linear-gradient(160deg,#2a4a5e,#1f3a4d);background-repeat:no-repeat,repeat,no-repeat,no-repeat;background-position:right -40px bottom -40px,0 0,0 0,0 0;background-size:300px 300px,96px 96px,auto,auto`;
   };
   window.industryIcon = ti => `<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${I[ti] || I[12]}</g></svg>`;
 })();
@@ -124,17 +124,17 @@ const LCC={"sa":"ruh","ae":"dxb","eg":"cai","tr":"ist","de":"ber","fr":"par","es
     ['1489944440615-453fc2b6a9a9', '1522778119026-d647f0596c20', '1762013315117-1c8005ad2b41'],
   ];
   window.industryPhotos = ti => (PH[ti] || PH[12]).map(U);
-  const css = `.badge.ph{background:#0a3f4a!important;isolation:isolate}
+  const css = `.badge.ph{background:#1f3a4d!important;isolation:isolate}
 .badge.ph:before{z-index:2}
 .bph{position:absolute!important;inset:0;z-index:0;overflow:hidden;border-radius:inherit}
 .bph .im{position:absolute;inset:-6%;background-size:cover;background-position:center;opacity:0;transform:scale(1.08) translate3d(var(--px,0),var(--py,0),0);transition:opacity 1.4s ease,transform .6s cubic-bezier(.2,.7,.2,1);will-change:transform,opacity}
 .bph .im.on{opacity:1;animation:kb 14s ease-in-out infinite alternate}
 @keyframes kb{to{background-position:60% 40%;scale:1.08}}
-.badge .bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06262d33 0%,#06262d22 18%,#0a3f4acc 34%,#0a3f4aee 55%,#06262d 100%),radial-gradient(600px 300px at 100% 0%,#ff6a3d40,transparent 60%)}
-.scene .bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06262d99 0%,transparent 40%,transparent 60%,#06262daa 100%),linear-gradient(270deg,#06262dcc 0%,transparent 55%)}
-[dir=ltr] .scene .bph:after{background:linear-gradient(180deg,#06262d99 0%,transparent 40%,transparent 60%,#06262daa 100%),linear-gradient(90deg,#06262dcc 0%,transparent 55%)}
+.badge .bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#14283833 0%,#14283822 18%,#1f3a4dcc 34%,#1f3a4dee 55%,#142838 100%),radial-gradient(600px 300px at 100% 0%,#b0502b40,transparent 60%)}
+.scene .bph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#14283899 0%,transparent 40%,transparent 60%,#142838aa 100%),linear-gradient(270deg,#142838cc 0%,transparent 55%)}
+[dir=ltr] .scene .bph:after{background:linear-gradient(180deg,#14283899 0%,transparent 40%,transparent 60%,#142838aa 100%),linear-gradient(90deg,#142838cc 0%,transparent 55%)}
 .badge.ph>*:not(.bph){position:relative;z-index:1}
-.scene.ph{height:clamp(240px,34vw,380px);background:#0a3f4a}
+.scene.ph{height:clamp(240px,34vw,380px);background:#1f3a4d}
 .scene.ph:before,.scene.ph:after{display:none}
 .scene.ph .sc-t{z-index:2}
 .scene .bph .im{background-position:50% 22%}.scene .bph .im.on{animation-name:kbs}
@@ -142,7 +142,7 @@ const LCC={"sa":"ruh","ae":"dxb","eg":"cai","tr":"ist","de":"ber","fr":"par","es
 .bdots{position:absolute!important;top:16px;inset-inline-start:18px;z-index:3!important;display:flex;gap:7px}
 .scene .bdots{top:auto;bottom:16px}
 .bdots button{width:10px;height:10px;padding:0;border-radius:99px;border:0;background:#ffffff66;cursor:pointer;transition:width .3s,background .3s}
-.bdots button.on{width:26px;background:#ffc857}
+.bdots button.on{width:26px;background:#e7c08a}
 .badge.ph{padding-top:170px}.badge.ph h2{text-shadow:0 2px 18px #000a}
 @media(max-width:600px){.badge.ph{padding-top:130px}.scene.ph{height:240px}}
 @media(prefers-reduced-motion:reduce){.bph .im.on{animation:none}.bph .im{transition:opacity .4s}}`;

@@ -63,14 +63,14 @@ fairs.forEach(f => {
   used.add(s); f.slug = s;
 });
 
-const CSS = `*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.7;color:#13262b;background:#f6fafa}
-a{color:#0e5560}header{background:#0b3d45;color:#fff;padding:14px 18px}header a{color:#fff;text-decoration:none;font-weight:700}
-main{max-width:860px;margin:0 auto;padding:18px}.card{background:#fff;border:1px solid #d7e5e7;border-radius:16px;padding:18px;margin:14px 0}
+const CSS = `*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.7;color:#1f2a33;background:#f6f4ee}
+a{color:#2a4a5e}header{background:#1f3a4d;color:#fff;padding:14px 18px}header a{color:#fff;text-decoration:none;font-weight:700}
+main{max-width:860px;margin:0 auto;padding:18px}.card{background:#fff;border:1px solid #ddd8cc;border-radius:16px;padding:18px;margin:14px 0}
 h1{font-size:26px;line-height:1.3;margin:6px 0 8px}h2{font-size:20px;margin:18px 0 8px}dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}
-dt{color:#5b7378}dd{margin:0;font-weight:600}.cta{display:inline-block;background:#ff6b3d;color:#fff;font-weight:700;border-radius:12px;padding:12px 18px;text-decoration:none;margin:6px 0}
-.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:20px;padding:3px 12px;background:#2e9e6b;color:#fff}.tag.g{background:#ddd;color:#444}.tag.r{background:#d64545}.tag.y{background:#f6b73c;color:#3a2600}
-.en{direction:ltr;text-align:left}.ok{color:#1f7a52;font-weight:600;font-size:14px;margin:6px 0}.fx label{display:block;margin:10px 0;font-size:14px;color:#5b7378}.fx input,.fx select,.fx textarea{display:block;width:100%;margin-top:4px;padding:9px 10px;border:1px solid #c9dadd;border-radius:10px;font:inherit;color:#13262b;background:#fff}.fx .ck input{display:inline;width:auto;margin:0 0 0 6px}.fx button{border:0;cursor:pointer;font:inherit;font-weight:700}#fix summary{cursor:pointer;font-weight:700;color:#0e5560}.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}.chips a{display:inline-block;padding:5px 12px;border-radius:20px;background:#fff;border:1px solid #d7e5e7;text-decoration:none;font-size:14px}ul.l{list-style:none;padding:0;margin:0}ul.l li{padding:10px 0;border-bottom:1px solid #e6eff0}small,.mut{color:#5b7378}
-footer{text-align:center;color:#5b7378;font-size:14px;padding:24px}dd{min-width:0;overflow-wrap:anywhere}@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:0}dt{margin-top:10px;font-size:14px}}`;
+dt{color:#55616a}dd{margin:0;font-weight:600}.cta{display:inline-block;background:#b0502b;color:#fff;font-weight:700;border-radius:12px;padding:12px 18px;text-decoration:none;margin:6px 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:20px;padding:3px 12px;background:#3f6b4a;color:#fff}.tag.g{background:#ddd;color:#444}.tag.r{background:#d64545}.tag.y{background:#f6b73c;color:#3a2600}
+.en{direction:ltr;text-align:left}.ok{color:#3f6b4a;font-weight:600;font-size:14px;margin:6px 0}.fx label{display:block;margin:10px 0;font-size:14px;color:#55616a}.fx input,.fx select,.fx textarea{display:block;width:100%;margin-top:4px;padding:9px 10px;border:1px solid #d6d0c3;border-radius:10px;font:inherit;color:#1f2a33;background:#fff}.fx .ck input{display:inline;width:auto;margin:0 0 0 6px}.fx button{border:0;cursor:pointer;font:inherit;font-weight:700}#fix summary{cursor:pointer;font-weight:700;color:#2a4a5e}.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}.chips a{display:inline-block;padding:5px 12px;border-radius:20px;background:#fff;border:1px solid #ddd8cc;text-decoration:none;font-size:14px}ul.l{list-style:none;padding:0;margin:0}ul.l li{padding:10px 0;border-bottom:1px solid #ece8de}small,.mut{color:#55616a}
+footer{text-align:center;color:#55616a;font-size:14px;padding:24px}dd{min-width:0;overflow-wrap:anywhere}@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:0}dt{margin-top:10px;font-size:14px}}`;
 
 // Pages that also exist in English under /en/ (same path). Arabic stays x-default.
 const hasEn = u => u === '/' || /^\/(fairs|city|country|venue|organizer|exhibitor-lists|industry|month|this-week)\//.test(u) || u === '/guide/';
@@ -245,7 +245,7 @@ const DUPS = [];
     const sim = dupSim(a.name, b.name); if (sim >= 0.6) DUPS.push([a, b, sim]); } }
 // ---- "Verified against the official source" date (x.chk, set by the data agents) ----
 const chkOk = f => /^\d{4}-\d{2}-\d{2}$/.test(f.x.chk || '') && dt(f.x.chk) <= now ? dt(f.x.chk) : null;
-const chkMark = f => chkOk(f) ? ` <span title="تم التحقق من المصدر الرسمي · Verified" style="color:#1f7a52">✔️</span>` : '';
+const chkMark = f => chkOk(f) ? ` <span title="تم التحقق من المصدر الرسمي · Verified" style="color:#3f6b4a">✔️</span>` : '';
 // ---- Venue coordinates + plain (untracked) hotels-nearby link ----
 const geoOf = k => { const a = ADDR && ADDR[k]; return a && /^-?\d+(\.\d+)?,\s*-?\d+(\.\d+)?$/.test(a[2] || '') ? a[2].split(',').map(Number) : null; };
 const hotelsUrl = (venEn, cityEn, geo) => geo ? `https://www.google.com/maps/search/hotels/@${geo[0]},${geo[1]},15z` : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('hotels near ' + (venEn ? venEn + ', ' : '') + cityEn);
@@ -655,7 +655,7 @@ urls.push('/guide/');
   const E = u => '/en' + u, P = o => page({ ...o, lang: 'en' });
   const app = h => `/?lang=en#${h}`;
   const stEn = f => { const [sc, , sE] = status(f); return `<span class="tag ${sc}">${esc(sE)}</span>`; };
-  const chkEn = f => chkOk(f) ? ` <span title="Verified against the official source" style="color:#1f7a52">✔️</span>` : '';
+  const chkEn = f => chkOk(f) ? ` <span title="Verified against the official source" style="color:#3f6b4a">✔️</span>` : '';
   const whereEn = f => `${en(CITY[f.ci])}, ${ctryEn(f.cc)}`;
   const listE = (L, sub = f => whereEn(f)) => `<ul class="l">${L.map(f => { const k = [f.x.vis ? `${num(f.x.vis)} visitors` : '', f.x.exh ? `${num(f.x.exh)} exhibitors` : ''].filter(Boolean).join(' · '); return `<li><a href="${E(`/fairs/${f.slug}/`)}"><b>${esc(f.name)}</b></a>${chkEn(f)}<br><small>${esc(fmtEn(f.s))} – ${esc(fmtEn(f.e))} · ${esc(sub(f))}${k ? ' · ' + k : ''}</small> ${stEn(f)}</li>`; }).join('')}</ul>`;
   const byMonthE = L => { const g = {}; L.forEach(f => (g[mKey(f.s)] = g[mKey(f.s)] || []).push(f)); return Object.entries(g).map(([k, A]) => `<h2>${MEN[+k.slice(5) - 1]} ${k.slice(0, 4)}</h2>${listE(A)}`).join(''); };
@@ -876,7 +876,7 @@ const today = iso(now);
 
 // ---------- Home page: crawlable static block (the app itself renders with JavaScript) ----------
 const cRank = W.map(w => ({ k: w.k, n: up.filter(f => f.cc === w.k).length })).filter(c => c.n).sort((a, b) => b.n - a.n);
-const homeBody = `<!--SEO:BODY--><section class="band" id="browse"><div class="wrap"><style>#browse{background:#f2f8f8}#browse h2{font-size:22px;margin:0 0 6px}#browse h3{font-size:17px;margin:22px 0 8px}#browse .ch{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}#browse .ch a{display:inline-block;padding:6px 12px;border-radius:20px;background:#fff;border:1px solid #d7e5e7;color:#0e5560;text-decoration:none;font-size:14px}#browse .ch a:hover{border-color:var(--coral,#ff6b3d)}#browse .nx{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}#browse .nx a{display:block;background:#fff;border:1px solid #d7e5e7;border-radius:12px;padding:10px 12px;color:#13262b;text-decoration:none}#browse .nx small{color:#5b7378}#browse summary{cursor:pointer;margin:12px 0 8px;color:#0e5560;font-weight:700}</style>
+const homeBody = `<!--SEO:BODY--><section class="band" id="browse"><div class="wrap"><style>#browse{background:#f1ede4}#browse h2{font-size:22px;margin:0 0 6px}#browse h3{font-size:17px;margin:22px 0 8px}#browse .ch{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}#browse .ch a{display:inline-block;padding:6px 12px;border-radius:20px;background:#fff;border:1px solid #ddd8cc;color:#2a4a5e;text-decoration:none;font-size:14px}#browse .ch a:hover{border-color:var(--coral,#b0502b)}#browse .nx{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}#browse .nx a{display:block;background:#fff;border:1px solid #ddd8cc;border-radius:12px;padding:10px 12px;color:#1f2a33;text-decoration:none}#browse .nx small{color:#55616a}#browse summary{cursor:pointer;margin:12px 0 8px;color:#2a4a5e;font-weight:700}</style>
 <h2>تصفّح المعارض · Browse exhibitions</h2><p>${up.length} معرض قادم في ${cRank.length} دولة · ${up.length} upcoming exhibitions in ${cRank.length} countries. <a href="/guide/">دليل المعارض · Guide</a></p>
 <p><a href="/this-week/"><b>🟢 معارض هذا الأسبوع والجارية الآن (${onNow.length + soon.length})</b> · Exhibitions this week</a>${XL.length ? ` · <a href="/exhibitor-lists/">📋 قوائم العارضين المجانية (${XL.length}) · Free exhibitor lists</a>` : ''}</p>
 <h3>أقرب المعارض · Next exhibitions</h3><ul class="nx">${up.slice(0, 12).map(f => `<li><a href="/fairs/${f.slug}/"><b>${esc(f.name)}</b><br><small>${esc(fmtAr(f.s))} · ${esc(where(f))}</small></a></li>`).join('')}</ul>
