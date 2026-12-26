@@ -1322,3 +1322,8 @@
 - 2026-12-26 | أفريقيا جنوب الصحراء | ga | أوسيان 2027 الدورة 11 في ليبرفيل: أبريل 2027 فقط بلا أيام (gabonmediatime). Gabon Wood Show بلا دورة 2027 معلنة.
 - 2026-12-26 | أفريقيا جنوب الصحراء | gm | لا تواريخ لمعرض غامبيا الدولي (GCCI) 2027 ولا لمعرض بانجول الدولي (BITF) 2027.
 - 2026-12-26 | أفريقيا جنوب الصحراء | ls | لا معرض 2027 بتواريخ مؤكدة في ماسيرو.
+- 2026-12-27 | أوروبا الغربية والشمالية | de | تأكيد INHORGENTA (أُضيف عدد الدول 35) وINTERMOT رسمياً (الساعات)؛ أُضيف Anuga FoodTec وf.re.e وLOPEC وDMEXCO وREISEN & CARAVANING Hamburg 2027؛ DOMOTEX وMotek صارا كل سنتين (الدورة القادمة 2028)، وEMO 2027 في ميلانو.
+- 2026-12-27 | أوروبا الغربية والشمالية | ch | تأكيد FESPO (500 عارض، 25000 م²) وصالون جنيف للكتاب رسمياً؛ أُضيف ILMAC Basel وHR Festival Europe 2027؛ BAUMAG: خلاف 21–23 (messen.de) مقابل 21–24 يناير (Baublatt) فلم يُعدّل؛ رُفض transport-CH (بلا مصدر رسمي) وAuto Zürich وHabitat-Jardin وSwiss'Expo (بلا مواعيد 2027).
+- 2026-12-27 | أوروبا الغربية والشمالية | at | تأكيد Hohe Jagd (500 عارض، 60 دولة) وBOOT TULLN وcom:bau وBauen+Wohnen رسمياً، وإثراء Vienna Drive وAgrarmesse؛ أُضيف Tiroler Frühjahrsmesse وTiroler Hausbau & Energie Messe وWIM فيينا 2027؛ رُفض SMART Automation Austria (تضارب المكان)؛ أُضيف عنوانا Messe Graz وMesse Innsbruck.
+- 2026-12-27 | أوروبا الغربية والشمالية | fi | تأكيد Verkosto (المصدر صار الرسمي، 191 عارضاً) وMatka (1000 عارض، 60 دولة) وVene وOutdoor وKevätmessut وGolfmessut وNordic Marine رسمياً؛ أُضيف MP 27 وCaravan 2027 وJyväskylän Rakennusmessut وYT27؛ معارض تامبيري الأخرى مصدرها eventseye فقط فرُفضت؛ أُضيف عنوان Paviljonki.
+- 2026-12-27 | أوروبا الغربية والشمالية | sm | لا يوجد موثّق: San Marino Comics بلا مواعيد 2027، وSposi Expo «سبتمبر 2027؟» بلا أيام.
