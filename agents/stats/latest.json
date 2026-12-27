@@ -1,6 +1,6 @@
 {
  "for_day": "2026-12-27",
- "fetched_at_utc": "2026-12-27T21:30:59Z",
+ "fetched_at_utc": "2026-12-27T21:57:50Z",
  "stats": {
   "yesterday": {
    "day": "2026-12-27",
@@ -56,7 +56,7 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1689
+   "total_all_time": 1690
   },
   "day_before": {
    "day": "2026-12-26",
@@ -181,20 +181,29 @@
      "visitors": 7
     }
    ],
-   "total_all_time": 1689
+   "total_all_time": 1690
   },
   "today_so_far": {
    "day": "2026-12-28",
-   "views": 1,
-   "visitors": 1,
+   "views": 2,
+   "visitors": 2,
    "countries": [
     {
      "country": "CN",
      "visitors": 1,
      "views": 1
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 1
     }
    ],
    "pages": [
+    {
+     "path": "/industry/books/",
+     "views": 1
+    },
     {
      "path": "/fairs/aquatherm-almaty-2027-almaty/",
      "views": 1
@@ -202,11 +211,15 @@
    ],
    "sources": [
     {
+     "source": "google.com",
+     "visitors": 1
+    },
+    {
      "source": "m.baidu.com",
      "visitors": 1
     }
    ],
-   "total_all_time": 1689
+   "total_all_time": 1690
   }
  }
 }
