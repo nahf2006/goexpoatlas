@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cifs-colombo-international-yarn-and-fabric-show-2027-colombo@goexpoatl
+ as.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:CIFS – Colombo International Yarn & Fabric Show 2027
+LOCATION:Sri Lanka Exhibition & Convention Centre (SLECC)\, Colombo\, Sri 
+ Lanka
+URL:https://goexpoatlas.com/fairs/cifs-colombo-international-yarn-and-fabr
+ ic-show-2027-colombo/
+DESCRIPTION:Colombo yarn and fabric show serving Sri Lanka's apparel maker
+ s\, part of the March textile cluster. — https://goexpoatlas.com/fairs/
+ cifs-colombo-international-yarn-and-fabric-show-2027-colombo/
+END:VEVENT
+END:VCALENDAR

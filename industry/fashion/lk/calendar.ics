@@ -42,4 +42,18 @@ URL:https://goexpoatlas.com/fairs/intex-south-asia-sri-lanka-2027-colombo/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/intex-south-asia-sri
  -lanka-2027-colombo/
 END:VEVENT
+BEGIN:VEVENT
+UID:cifs-colombo-international-yarn-and-fabric-show-2027-colombo@goexpoatl
+ as.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:CIFS – Colombo International Yarn & Fabric Show 2027
+LOCATION:Sri Lanka Exhibition & Convention Centre (SLECC)\, Colombo\, Sri 
+ Lanka
+URL:https://goexpoatlas.com/fairs/cifs-colombo-international-yarn-and-fabr
+ ic-show-2027-colombo/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cifs-colombo-interna
+ tional-yarn-and-fabric-show-2027-colombo/
+END:VEVENT
 END:VCALENDAR

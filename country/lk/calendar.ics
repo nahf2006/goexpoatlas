@@ -43,6 +43,44 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/textech-sri-lanka-20
  27-colombo/
 END:VEVENT
 BEGIN:VEVENT
+UID:dye-chem-sri-lanka-expo-2027-colombo@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Dye+Chem Sri Lanka Expo 2027
+LOCATION:Sri Lanka Exhibition & Convention Centre (SLECC)\, Colombo\, Sri 
+ Lanka
+URL:https://goexpoatlas.com/fairs/dye-chem-sri-lanka-expo-2027-colombo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/dye-chem-sr
+ i-lanka-expo-2027-colombo/
+END:VEVENT
+BEGIN:VEVENT
+UID:cifs-colombo-international-yarn-and-fabric-show-2027-colombo@goexpoatl
+ as.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:CIFS – Colombo International Yarn & Fabric Show 2027
+LOCATION:Sri Lanka Exhibition & Convention Centre (SLECC)\, Colombo\, Sri 
+ Lanka
+URL:https://goexpoatlas.com/fairs/cifs-colombo-international-yarn-and-fabr
+ ic-show-2027-colombo/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cifs-colombo-interna
+ tional-yarn-and-fabric-show-2027-colombo/
+END:VEVENT
+BEGIN:VEVENT
+UID:hotel-show-colombo-2027-colombo@goexpoatlas.com
+DTSTAMP:20270604T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:Hotel Show Colombo 2027
+LOCATION:Bandaranaike Memorial International Conference Hall (BMICH)\, Col
+ ombo\, Sri Lanka
+URL:https://goexpoatlas.com/fairs/hotel-show-colombo-2027-colombo/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hotel-show-
+ colombo-2027-colombo/
+END:VEVENT
+BEGIN:VEVENT
 UID:intex-south-asia-sri-lanka-2027-colombo@goexpoatlas.com
 DTSTAMP:20270804T000000Z
 DTSTART;VALUE=DATE:20270804

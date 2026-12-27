@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solar-pakistan-2027-lahore-lahore@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:Solar Pakistan 2027 (Lahore)
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/solar-pakistan-2027-lahore-lahore/
+DESCRIPTION:Fakt's solar power exhibition and conference in Lahore\, with 
+ suppliers from China\, Germany\, Japan\, Korea\, Türkiye and beyond. —
+  https://goexpoatlas.com/fairs/solar-pakistan-2027-lahore-lahore/
+END:VEVENT
+END:VCALENDAR

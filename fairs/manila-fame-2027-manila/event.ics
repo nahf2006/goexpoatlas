@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:manila-fame-2027-manila@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Manila FAME 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/manila-fame-2027-manila/
+DESCRIPTION:The Philippines' flagship design and craft trade fair for home
+ \, fashion and lifestyle products\, run by the government agency CITEM in
+  its 75th edition. — https://goexpoatlas.com/fairs/manila-fame-2027-man
+ ila/
+END:VEVENT
+END:VCALENDAR

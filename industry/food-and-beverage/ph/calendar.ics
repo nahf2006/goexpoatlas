@@ -62,4 +62,16 @@ URL:https://goexpoatlas.com/fairs/aquaculture-philippines-2027-manila/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/aquaculture-
  philippines-2027-manila/
 END:VEVENT
+BEGIN:VEVENT
+UID:mafbex-2027-manila-foods-and-beverages-expo-manila@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:MAFBEX 2027 – Manila Foods and Beverages Expo
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/mafbex-2027-manila-foods-and-beverages-e
+ xpo-manila/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/mafbex-2027-
+ manila-foods-and-beverages-expo-manila/
+END:VEVENT
 END:VCALENDAR

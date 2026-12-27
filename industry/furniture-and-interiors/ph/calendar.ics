@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Philippines — Expo Atl
+ as
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:philippine-international-furniture-show-pifs-2027-manila@goexpoatlas.c
+ om
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Philippine International Furniture Show (PIFS) 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/philippine-international-furniture-show-
+ pifs-2027-manila/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/philip
+ pine-international-furniture-show-pifs-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:manila-fame-2027-manila@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Manila FAME 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/manila-fame-2027-manila/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/manila
+ -fame-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:interior-and-design-manila-2027-manila@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Interior & Design Manila 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/interior-and-design-manila-2027-manila/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interi
+ or-and-design-manila-2027-manila/
+END:VEVENT
+END:VCALENDAR

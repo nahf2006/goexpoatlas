@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interior-and-design-manila-2027-manila@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Interior & Design Manila 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/interior-and-design-manila-2027-manila/
+DESCRIPTION:Philippine interior design show for designers\, architects and
+  buyers\, held alongside the PIFS furniture show at SMX Manila. — https
+ ://goexpoatlas.com/fairs/interior-and-design-manila-2027-manila/
+END:VEVENT
+END:VCALENDAR

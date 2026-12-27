@@ -54,6 +54,17 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/philip
  pine-international-furniture-show-pifs-2027-manila/
 END:VEVENT
 BEGIN:VEVENT
+UID:interior-and-design-manila-2027-manila@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Interior & Design Manila 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/interior-and-design-manila-2027-manila/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/interi
+ or-and-design-manila-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
 UID:worldbex-2027-manila@goexpoatlas.com
 DTSTAMP:20270311T000000Z
 DTSTART;VALUE=DATE:20270311
@@ -136,6 +147,18 @@ DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmobeaute
  -philippines-2027-manila/
 END:VEVENT
 BEGIN:VEVENT
+UID:mafbex-2027-manila-foods-and-beverages-expo-manila@goexpoatlas.com
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:MAFBEX 2027 – Manila Foods and Beverages Expo
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/mafbex-2027-manila-foods-and-beverages-e
+ xpo-manila/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/mafbex-2027-
+ manila-foods-and-beverages-expo-manila/
+END:VEVENT
+BEGIN:VEVENT
 UID:philmarine-2027-manila@goexpoatlas.com
 DTSTAMP:20270616T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -192,6 +215,19 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wire-and-ca
  ble-show-philippines-2027-manila/
 END:VEVENT
 BEGIN:VEVENT
+UID:adas-2027-asian-defense-and-security-exhibition-manila@goexpoatlas.com
+DTSTAMP:20270628T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:ADAS 2027 – Asian Defense & Security Exhibition
+LOCATION:SMX Center for International Trade and Exhibitions (SMXCITE)\, Pa
+ say\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/adas-2027-asian-defense-and-security-exh
+ ibition-manila/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/adas-2027
+ -asian-defense-and-security-exhibition-manila/
+END:VEVENT
+BEGIN:VEVENT
 UID:wofex-manila-2027-manila@goexpoatlas.com
 DTSTAMP:20270804T000000Z
 DTSTART;VALUE=DATE:20270804
@@ -212,5 +248,16 @@ LOCATION:SMX Convention Center Manila\, Manila\, Philippines
 URL:https://goexpoatlas.com/fairs/medical-philippines-2027-manila/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medical-ph
  ilippines-2027-manila/
+END:VEVENT
+BEGIN:VEVENT
+UID:manila-fame-2027-manila@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Manila FAME 2027
+LOCATION:World Trade Center Metro Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/manila-fame-2027-manila/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/manila
+ -fame-2027-manila/
 END:VEVENT
 END:VCALENDAR

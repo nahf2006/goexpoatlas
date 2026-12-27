@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dye-chem-sri-lanka-expo-2027-colombo@goexpoatlas.com
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Dye+Chem Sri Lanka Expo 2027
+LOCATION:Sri Lanka Exhibition & Convention Centre (SLECC)\, Colombo\, Sri 
+ Lanka
+URL:https://goexpoatlas.com/fairs/dye-chem-sri-lanka-expo-2027-colombo/
+DESCRIPTION:Dyes\, fine and specialty chemicals show for Sri Lanka's texti
+ le industry\, co-located with Textech and CIFS. — https://goexpoatlas.c
+ om/fairs/dye-chem-sri-lanka-expo-2027-colombo/
+END:VEVENT
+END:VCALENDAR

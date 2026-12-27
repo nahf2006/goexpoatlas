@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adas-2027-asian-defense-and-security-exhibition-manila@goexpoatlas.com
+DTSTAMP:20270628T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:ADAS 2027 – Asian Defense & Security Exhibition
+LOCATION:SMX Center for International Trade and Exhibitions (SMXCITE)\, Pa
+ say\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/adas-2027-asian-defense-and-security-exh
+ ibition-manila/
+DESCRIPTION:The Philippines' defence\, security\, crisis and disaster mana
+ gement exhibition and conference\, serving armed forces modernisation and
+  drawing national pavilions. — https://goexpoatlas.com/fairs/adas-2027-
+ asian-defense-and-security-exhibition-manila/
+END:VEVENT
+END:VCALENDAR
