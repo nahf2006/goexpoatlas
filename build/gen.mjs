@@ -85,7 +85,7 @@ const page = ({ title, desc, url, body, jsonld, lang }) => `<!DOCTYPE html>
 <script>(function(){try{var s=localStorage,q=location.search;if(/[?&]me=1/.test(q))s.setItem('expoMe','1');if(/[?&]me=0/.test(q))s.removeItem('expoMe');if(s.getItem('expoMe')||navigator.webdriver)return;var v=s.getItem('expoVid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);s.setItem('expoVid',v)}var d=0,t=0,i,go=function(){if(d)return;d=1;clearInterval(i);fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname,r:document.referrer,v:v})}).catch(function(){})};['pointerdown','scroll','keydown','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});i=setInterval(function(){if(document.visibilityState==='visible'&&++t>=5)go()},1000)}catch(e){}})()</script>
 ${lang === 'en' ? `<footer>Expo Atlas — <a href="/en/">goexpoatlas.com</a> · <a href="/?lang=en#explore">Explore all exhibitions</a> · <a href="/en/guide/">Exhibition guide</a> · <a href="/?lang=en#add">Add your exhibition</a> · <a href="https://x.com/goexpoatlas" rel="noopener me">𝕏 @goexpoatlas</a> · <a href="https://www.linkedin.com/company/goexpoatlas" rel="noopener me">in LinkedIn</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer>` : `<footer>أطلس المعارض · Expo Atlas — <a href="/">goexpoatlas.com</a> · <a href="/#explore">استكشف كل المعارض</a> · <a href="/guide/">دليل المعارض</a> · <a href="/#add">أضف معرضك</a> · <a href="https://x.com/goexpoatlas" rel="noopener me">𝕏 @goexpoatlas</a> · <a href="https://www.linkedin.com/company/goexpoatlas" rel="noopener me">in LinkedIn</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer>`}</body></html>`;
 
-const status = f => f.past ? ['g', 'انتهى', 'Ended'] : f.x.st === 2 ? ['r', 'ملغي', 'Cancelled'] : f.x.st === 1 ? ['y', 'مؤجّل', 'Postponed'] : f.x.book === 0 ? ['g', 'غير متاح للتسجيل', 'Registration not available'] : ['', 'متاح للحجز', 'Open for booking'];
+const status = f => f.past ? ['g', 'انتهى', 'Ended'] : f.x.st === 2 ? ['r', 'ملغي', 'Cancelled'] : f.x.st === 1 ? ['y', 'مؤجّل', 'Postponed'] : f.x.book === 0 ? ['g', 'غير متاح للتسجيل', 'Registration not available'] : f.x.fee === 0 ? ['', 'الدخول مجاني', 'Free entry'] : ['', 'متاح للحجز', 'Open for booking'];
 const audAr = ['للمختصين فقط', 'مفتوح للجمهور', 'للمختصين والجمهور'], audEn = ['Trade visitors only', 'Open to the public', 'Trade and public'];
 const feeAr = ['مجاني', 'مدفوع', 'مجاني مع تسجيل مسبق'], feeEn = ['Free', 'Paid', 'Free with pre-registration'];
 const cycAr = { y: 'سنوي', '2y': 'كل سنتين', '3y': 'كل 3 سنوات', '4y': 'كل 4 سنوات', h: 'مرتين في السنة', o: 'مرة واحدة' };
@@ -189,7 +189,10 @@ const faq = (f, o) => {
   if (nxt) Q.push([`متى الدورة القادمة من ${nm0}؟`, `When is the next edition?`,
     `الدورة القادمة: ${nxt.name} من ${fmtAr(nxt.s)} إلى ${fmtAr(nxt.e)}.`, `The next edition, ${nxt.name}, runs from ${fmtEn(nxt.s)} to ${fmtEn(nxt.e)}.`, `/fairs/${nxt.slug}/`]);
   else if (x.cyc && cycAr[x.cyc] && x.cyc !== 'o') Q.push([`كم مرة يقام ${nm0}؟`, `How often is ${nm0} held?`, `دورية المعرض: ${cycAr[x.cyc]}.`, `Frequency: ${cycEn[x.cyc].toLowerCase()}.`]);
-  if (!f.past && x.st !== 2 && x.book !== 0) Q.push([`كيف أخطط لزيارة ${f.name}؟`, `How do I plan my visit to ${f.name}?`,
+  if (!f.past && x.st !== 2 && x.book !== 0 && x.fee === 0) Q.push([`هل أحتاج تسجيل لحضور ${f.name}؟`, `Do I need to register for ${f.name}?`,
+    `لا، الدخول مجاني وبدون تسجيل حسب بيانات المنظّم، تقدر تحضر مباشرة في أوقات المعرض. يمكنك إضافة المعرض إلى تقويمك، وتأكد من موقع المنظّم قبل الحضور.`,
+    `No — according to the organiser, entry is free with no registration: just turn up during opening hours. You can add the fair to your calendar; check the organiser's website before you go.`]);
+  else if (!f.past && x.st !== 2 && x.book !== 0) Q.push([`كيف أخطط لزيارة ${f.name}؟`, `How do I plan my visit to ${f.name}?`,
     `يمكنك حجز زيارتك مجاناً عبر أطلس المعارض، وإضافة المعرض إلى تقويمك، والاطلاع على معارض ${tAr} الأخرى في ${cityAr} في الفترة نفسها.`,
     `You can book your visit for free on Expo Atlas, add the fair to your calendar, and see other ${tEn} exhibitions in ${cityEn} around the same dates.`]);
   const html2 = `<div class="card faq"><h2>أسئلة شائعة · FAQ</h2>${Q.map(([qa, qe, aa, ae, link]) => `<h3 style="font-size:16px;line-height:1.5;margin:16px 0 4px">${esc(qa)}<span class="en" style="display:block">${esc(qe)}</span></h3><p>${esc(aa)}${link ? ` <a href="${link}">←</a>` : ''}</p><p class="en">${esc(ae)}</p>`).join('')}</div>`;
@@ -278,7 +281,7 @@ for (const f of fairs) {
   const body = `<p class="mut"><a href="/">الرئيسية</a> › <a href="/country/${f.cc}/">${esc(cAr)}</a> › <a href="/city/${f.ci}/">${esc(cityAr)}</a></p>
 <div class="card"><span class="tag ${sc}">${esc(sAr)} · ${esc(sEn)}</span>
 <h1>${esc(f.name)}</h1>${chkOk(f) ? `<p class="ok">✔️ تم التحقق من المصدر الرسمي في ${esc(fmtAr(chkOk(f)))} · <span class="en">Verified against the official source on ${esc(fmtEn(chkOk(f)))}</span></p>` : ''}<p>${esc(descAr)}</p><p class="en">${esc(descEn)}</p>
-${f.past || x.st === 2 || x.book === 0 ? '' : `<a class="cta" href="/#f-${f.slug}">احجز زيارتك مجاناً · Book your visit</a>`}</div>
+${f.past || x.st === 2 || x.book === 0 ? '' : x.fee === 0 ? `<p class="ok">✅ الدخول مجاني بدون تسجيل — تقدر تحضر مباشرة في أوقات المعرض. تأكد من موقع المنظّم قبل الحضور.<br><span class="en">Free entry, no registration needed — just turn up during opening hours. Check the organiser's website before you go.</span></p>` : `<a class="cta" href="/#f-${f.slug}">احجز زيارتك مجاناً · Book your visit</a>`}</div>
 <div class="card"><dl>
 ${row('القطاع', 'Industry', esc(tAr + ' · ' + tEn))}
 ${row('التاريخ', 'Dates', esc(`${fmtAr(f.s)} – ${fmtAr(f.e)}`) + `<br><span class="en">${esc(fmtEn(f.s) + ' – ' + fmtEn(f.e))}</span>`)}
@@ -679,7 +682,7 @@ urls.push('/guide/');
     const body = `${crumb([['Home', '/en/'], [cEn, E(`/country/${f.cc}/`)], [cityEn, E(`/city/${f.ci}/`)]])}
 <div class="card">${stEn(f)}
 <h1>${esc(f.name)}</h1>${chkOk(f) ? `<p class="ok">✔️ Verified against the official source on ${esc(fmtEn(chkOk(f)))}</p>` : ''}<p>${esc(descEn)}</p>
-${f.past || x.st === 2 || x.book === 0 ? '' : `<a class="cta" href="${app('f-' + f.slug)}">Book your visit — free</a>`}</div>
+${f.past || x.st === 2 || x.book === 0 ? '' : x.fee === 0 ? `<p class="ok">✅ Free entry, no registration needed — just turn up during opening hours. Check the organiser's website before you go.</p>` : `<a class="cta" href="${app('f-' + f.slug)}">Book your visit — free</a>`}</div>
 <div class="card"><dl>
 ${row('Industry', esc(tEn))}${row('Dates', esc(`${fmtEn(f.s)} – ${fmtEn(f.e)}`))}${row('Duration', `${days} day${days > 1 ? 's' : ''}`)}
 ${row('City', esc(`${cityEn}, ${cEn}`))}${row('Venue', venEn ? (vl ? `<a href="${E(vl)}">${esc(venEn)}</a>` : esc(venEn)) : null)}${row('Address', addr && addr[1] ? esc(addr[1]) : null)}
