@@ -1,8 +1,64 @@
 {
- "for_day": "2026-12-26",
- "fetched_at_utc": "2026-12-26T21:57:38Z",
+ "for_day": "2026-12-27",
+ "fetched_at_utc": "2026-12-27T21:30:59Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-27",
+   "views": 7,
+   "visitors": 7,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "BR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/city/ruh/",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/parousies-2027-athens/",
+     "views": 1
+    },
+    {
+     "path": "/month/2027-02/de/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 6
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1689
+  },
+  "day_before": {
    "day": "2026-12-26",
    "views": 86,
    "visitors": 27,
@@ -125,105 +181,32 @@
      "visitors": 7
     }
    ],
-   "total_all_time": 1681
+   "total_all_time": 1689
   },
-  "day_before": {
-   "day": "2026-12-25",
-   "views": 48,
-   "visitors": 20,
+  "today_so_far": {
+   "day": "2026-12-28",
+   "views": 1,
+   "visitors": 1,
    "countries": [
     {
      "country": "CN",
-     "visitors": 11,
-     "views": 18
-    },
-    {
-     "country": "SA",
-     "visitors": 3,
-     "views": 20
-    },
-    {
-     "country": "MR",
-     "visitors": 3,
-     "views": 6
-    },
-    {
-     "country": "US",
-     "visitors": 2,
-     "views": 2
-    },
-    {
-     "country": "EG",
      "visitors": 1,
-     "views": 2
+     "views": 1
     }
    ],
    "pages": [
     {
-     "path": "/",
-     "views": 15
-    },
-    {
-     "path": "/#join",
-     "views": 3
-    },
-    {
-     "path": "/#f-nouakchott-international-book-fair-2026-nouakchott",
-     "views": 3
-    },
-    {
-     "path": "/#f-fidak-2026-foire-internationale-de-dakar-dakar",
-     "views": 2
-    },
-    {
-     "path": "/#explore",
-     "views": 2
-    },
-    {
-     "path": "/fairs/vibrant-gujarat-global-trade-show-2027-gandhinagar/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/world-of-coffee-dubai-2027-dubai/",
-     "views": 1
-    },
-    {
-     "path": "/#c-sa",
-     "views": 1
-    },
-    {
-     "path": "/fairs/air-cargo-africa-and-transport-logistic-africa-2027-nairobi/",
-     "views": 1
-    },
-    {
-     "path": "/month/2027-10/",
+     "path": "/fairs/aquatherm-almaty-2027-almaty/",
      "views": 1
     }
    ],
    "sources": [
     {
-     "source": "direct",
-     "visitors": 11
-    },
-    {
      "source": "m.baidu.com",
-     "visitors": 9
-    },
-    {
-     "source": "chatgpt.com",
      "visitors": 1
     }
    ],
-   "total_all_time": 1681
-  },
-  "today_so_far": {
-   "day": "2026-12-27",
-   "views": 0,
-   "visitors": 0,
-   "countries": [],
-   "pages": [],
-   "sources": [],
-   "total_all_time": 1681
+   "total_all_time": 1689
   }
  }
 }
