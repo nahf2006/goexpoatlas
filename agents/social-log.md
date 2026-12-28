@@ -22,3 +22,4 @@
 - 2026-12-25 | معرض SteelFab 2027 الشارقة | https://goexpoatlas.com/fairs/steelfab-2027-sharjah/ | مجدول
 - 2026-12-26 | معارض الأسبوع الجاي: Nouakchott International Book Fair 2026 نواكشوط، 31st Dhaka International Trade Fair 2027 دكا، FACETS Sri Lanka 2027 كولومبو | https://goexpoatlas.com/#explore | مجدول
 - 2026-12-27 | مقال: معارض التقنية والذكاء الاصطناعي في السعودية والخليج 2027 | https://goexpoatlas.com/guides/2026-12-27-technology-ai-exhibitions-saudi-gulf-2027/ | مجدول
+- 2026-12-28 | معرض Foodex Saudi 2027 الرياض | https://goexpoatlas.com/fairs/foodex-saudi-2027-riyadh/ | مجدول
