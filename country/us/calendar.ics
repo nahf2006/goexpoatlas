@@ -516,6 +516,17 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/nab-show-202
  7-las-vegas/
 END:VEVENT
 BEGIN:VEVENT
+UID:sea-air-space-2027-washington-d-c@goexpoatlas.com
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270408
+SUMMARY:Sea-Air-Space 2027
+LOCATION:Washington\, D.C.\, United States
+URL:https://goexpoatlas.com/fairs/sea-air-space-2027-washington-d-c/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/sea-air-s
+ pace-2027-washington-d-c/
+END:VEVENT
+BEGIN:VEVENT
 UID:rsac-2027-conference-san-francisco@goexpoatlas.com
 DTSTAMP:20270405T000000Z
 DTSTART;VALUE=DATE:20270405
@@ -620,6 +631,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mro-america
  s-2027-orlando/
 END:VEVENT
 BEGIN:VEVENT
+UID:international-pizza-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:International Pizza Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/international-pizza-expo-2027-las-vegas/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/internationa
+ l-pizza-expo-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
 UID:promat-2027-chicago@goexpoatlas.com
 DTSTAMP:20270419T000000Z
 DTSTART;VALUE=DATE:20270419
@@ -687,6 +709,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hd-expo-con
  ference-2027-las-vegas/
 END:VEVENT
 BEGIN:VEVENT
+UID:sof-week-2027-tampa@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:SOF Week 2027
+LOCATION:Tampa Convention Center\, Tampa\, United States
+URL:https://goexpoatlas.com/fairs/sof-week-2027-tampa/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/sof-week-
+ 2027-tampa/
+END:VEVENT
+BEGIN:VEVENT
 UID:automate-2027-las-vegas@goexpoatlas.com
 DTSTAMP:20270510T000000Z
 DTSTART;VALUE=DATE:20270510
@@ -708,6 +741,17 @@ URL:https://goexpoatlas.com/fairs/act-expo-2027-advanced-clean-transportat
  ion-las-vegas/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/act-expo-2027-adv
  anced-clean-transportation-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:xponential-2027-miami@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:XPONENTIAL 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/xponential-2027-miami/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/xponential-2
+ 027-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:sweets-and-snacks-expo-2027-indianapolis@goexpoatlas.com

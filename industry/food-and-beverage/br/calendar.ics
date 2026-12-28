@@ -163,4 +163,15 @@ URL:https://goexpoatlas.com/fairs/fi-south-america-2027-sao-paulo/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fi-south-ame
  rica-2027-sao-paulo/
 END:VEVENT
+BEGIN:VEVENT
+UID:victam-latam-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:VICTAM LatAm 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/victam-latam-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/victam-latam
+ -2027-sao-paulo/
+END:VEVENT
 END:VCALENDAR

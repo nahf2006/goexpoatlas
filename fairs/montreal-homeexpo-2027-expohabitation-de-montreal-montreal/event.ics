@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:montreal-homeexpo-2027-expohabitation-de-montreal-montreal@goexpoatlas
+ .com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Montreal HomeExpo 2027 (ExpoHabitation de Montréal)
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://goexpoatlas.com/fairs/montreal-homeexpo-2027-expohabitation-de
+ -montreal-montreal/
+DESCRIPTION:Winter home and renovation show at Montreal's Palais des congr
+ ès\, bringing contractors and building and decor suppliers together with
+  homeowners. — https://goexpoatlas.com/fairs/montreal-homeexpo-2027-exp
+ ohabitation-de-montreal-montreal/
+END:VEVENT
+END:VCALENDAR

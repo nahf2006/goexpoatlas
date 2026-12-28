@@ -44,6 +44,19 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ids-to
  ronto-2027-interior-design-show-toronto/
 END:VEVENT
 BEGIN:VEVENT
+UID:montreal-homeexpo-2027-expohabitation-de-montreal-montreal@goexpoatlas
+ .com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Montreal HomeExpo 2027 (ExpoHabitation de Montréal)
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://goexpoatlas.com/fairs/montreal-homeexpo-2027-expohabitation-de
+ -montreal-montreal/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/montre
+ al-homeexpo-2027-expohabitation-de-montreal-montreal/
+END:VEVENT
+BEGIN:VEVENT
 UID:buildex-vancouver-2027-vancouver@goexpoatlas.com
 DTSTAMP:20270210T000000Z
 DTSTART;VALUE=DATE:20270210
@@ -91,6 +104,28 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/toronto-motorcycl
  e-and-powersport-show-2027-toronto/
 END:VEVENT
 BEGIN:VEVENT
+UID:bc-home-garden-show-2027-vancouver@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:BC Home + Garden Show 2027
+LOCATION:BC Place Stadium\, Vancouver\, Vancouver\, Canada
+URL:https://goexpoatlas.com/fairs/bc-home-garden-show-2027-vancouver/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/bc-hom
+ e-garden-show-2027-vancouver/
+END:VEVENT
+BEGIN:VEVENT
+UID:calgary-home-garden-show-2027-calgary@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Calgary Home + Garden Show 2027
+LOCATION:BMO Centre\, Calgary\, Calgary\, Canada
+URL:https://goexpoatlas.com/fairs/calgary-home-garden-show-2027-calgary/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/calgar
+ y-home-garden-show-2027-calgary/
+END:VEVENT
+BEGIN:VEVENT
 UID:national-home-show-2027-toronto@goexpoatlas.com
 DTSTAMP:20270305T000000Z
 DTSTART;VALUE=DATE:20270305
@@ -124,6 +159,20 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/rc-show-2027
  -mississauga/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-national-home-show-montreal-2027-salon-national-de-l-habitation-mo
+ ntreal@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:The National Home Show Montreal 2027 (Salon national de l'habitati
+ on)
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://goexpoatlas.com/fairs/the-national-home-show-montreal-2027-sal
+ on-national-de-l-habitation-montreal/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/the-na
+ tional-home-show-montreal-2027-salon-national-de-l-habitation-montreal/
+END:VEVENT
+BEGIN:VEVENT
 UID:canada-s-farm-show-2027-regina@goexpoatlas.com
 DTSTAMP:20270316T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -133,6 +182,40 @@ LOCATION:REAL District\, Regina\, Regina\, Canada
 URL:https://goexpoatlas.com/fairs/canada-s-farm-show-2027-regina/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/canada-s-far
  m-show-2027-regina/
+END:VEVENT
+BEGIN:VEVENT
+UID:edmonton-home-garden-show-2027-edmonton@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Edmonton Home + Garden Show 2027
+LOCATION:Edmonton EXPO Centre\, Edmonton\, Canada
+URL:https://goexpoatlas.com/fairs/edmonton-home-garden-show-2027-edmonton/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/edmont
+ on-home-garden-show-2027-edmonton/
+END:VEVENT
+BEGIN:VEVENT
+UID:ottawa-home-and-garden-show-2027-ottawa@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Ottawa Home & Garden Show 2027
+LOCATION:Cohere Centre (formerly EY Centre)\, Ottawa\, Ottawa\, Canada
+URL:https://goexpoatlas.com/fairs/ottawa-home-and-garden-show-2027-ottawa/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ottawa
+ -home-and-garden-show-2027-ottawa/
+END:VEVENT
+BEGIN:VEVENT
+UID:toronto-sportsmen-s-show-2027-mississauga@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Toronto Sportsmen's Show 2027
+LOCATION:The International Centre\, Mississauga\, Mississauga\, Canada
+URL:https://goexpoatlas.com/fairs/toronto-sportsmen-s-show-2027-mississaug
+ a/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/toronto-spo
+ rtsmen-s-show-2027-mississauga/
 END:VEVENT
 BEGIN:VEVENT
 UID:spring-cottage-life-show-2027-mississauga@goexpoatlas.com
@@ -157,6 +240,17 @@ URL:https://goexpoatlas.com/fairs/cpma-convention-and-trade-show-2027-vanc
  ouver/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/cpma-convent
  ion-and-trade-show-2027-vancouver/
+END:VEVENT
+BEGIN:VEVENT
+UID:alberta-equipment-expo-2027-edmonton@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Alberta Equipment Expo 2027
+LOCATION:Edmonton EXPO Centre\, Edmonton\, Canada
+URL:https://goexpoatlas.com/fairs/alberta-equipment-expo-2027-edmonton/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ lberta-equipment-expo-2027-edmonton/
 END:VEVENT
 BEGIN:VEVENT
 UID:sial-canada-2027-toronto@goexpoatlas.com

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sea-air-space-2027-washington-d-c@goexpoatlas.com
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270408
+SUMMARY:Sea-Air-Space 2027
+LOCATION:Washington\, D.C.\, United States
+URL:https://goexpoatlas.com/fairs/sea-air-space-2027-washington-d-c/
+DESCRIPTION:The largest maritime defense exposition in the U.S.\, produced
+  by the Navy League and bringing industry together with Navy\, Marine Cor
+ ps and Coast Guard leadership near Washington\, D.C. — https://goexpoat
+ las.com/fairs/sea-air-space-2027-washington-d-c/
+END:VEVENT
+END:VCALENDAR

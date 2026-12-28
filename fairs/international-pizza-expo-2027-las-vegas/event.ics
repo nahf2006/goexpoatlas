@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-pizza-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:International Pizza Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/international-pizza-expo-2027-las-vegas/
+DESCRIPTION:The pizza industry's largest trade show\, held in the LVCC Wes
+ t Hall for pizzeria and Italian restaurant operators and distributors\, w
+ ith an education program running Apr 11–15. — https://goexpoatlas.com
+ /fairs/international-pizza-expo-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

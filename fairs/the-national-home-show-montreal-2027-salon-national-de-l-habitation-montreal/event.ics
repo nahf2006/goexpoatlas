@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-national-home-show-montreal-2027-salon-national-de-l-habitation-mo
+ ntreal@goexpoatlas.com
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:The National Home Show Montreal 2027 (Salon national de l'habitati
+ on)
+LOCATION:Palais des congrès de Montréal\, Montreal\, Canada
+URL:https://goexpoatlas.com/fairs/the-national-home-show-montreal-2027-sal
+ on-national-de-l-habitation-montreal/
+DESCRIPTION:Quebec's largest consumer home show\, held each March at Montr
+ eal's Palais des congrès\, covering construction\, renovation\, interior
+  design and landscaping. — https://goexpoatlas.com/fairs/the-national-h
+ ome-show-montreal-2027-salon-national-de-l-habitation-montreal/
+END:VEVENT
+END:VCALENDAR

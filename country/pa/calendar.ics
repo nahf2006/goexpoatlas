@@ -88,4 +88,15 @@ URL:https://goexpoatlas.com/fairs/expo-feria-mundial-zona-libre-de-colon-2
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expo-feria-
  mundial-zona-libre-de-colon-2027-panama-city/
 END:VEVENT
+BEGIN:VEVENT
+UID:toc-americas-2027-panama-city@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:TOC Americas 2027
+LOCATION:Panama Convention Center\, Amador\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/toc-americas-2027-panama-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/toc-america
+ s-2027-panama-city/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expo-optica-expo-abioptica-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:Expo Óptica (Expo Abióptica) 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/expo-optica-expo-abioptica-2027-sao-paul
+ o/
+DESCRIPTION:Trade fair for Brazil's optical and eyewear sector\, organised
+  by the Brazilian optical industry association at Expo Center Norte. — 
+ https://goexpoatlas.com/fairs/expo-optica-expo-abioptica-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

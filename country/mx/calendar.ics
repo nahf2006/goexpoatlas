@@ -121,6 +121,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fabtech-mex
  ico-2027-monterrey/
 END:VEVENT
 BEGIN:VEVENT
+UID:expopublicitas-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:EXPOPUBLICITAS 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/expopublicitas-2027-mexico-city/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/expopublici
+ tas-2027-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
 UID:expo-electrica-internacional-2027-mexico-city@goexpoatlas.com
 DTSTAMP:20270525T000000Z
 DTSTART;VALUE=DATE:20270525
@@ -156,6 +168,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/intertraffi
  c-americas-2027-mexico-city/
 END:VEVENT
 BEGIN:VEVENT
+UID:exphotel-cancun-2027-cancun@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Exphotel Cancún 2027
+LOCATION:Cancún\, Mexico
+URL:https://goexpoatlas.com/fairs/exphotel-cancun-2027-cancun/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/exphotel-ca
+ ncun-2027-cancun/
+END:VEVENT
+BEGIN:VEVENT
 UID:expo-seguridad-mexico-2027-mexico-city@goexpoatlas.com
 DTSTAMP:20270622T000000Z
 DTSTART;VALUE=DATE:20270622
@@ -166,6 +189,19 @@ LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
 URL:https://goexpoatlas.com/fairs/expo-seguridad-mexico-2027-mexico-city/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/expo-segu
  ridad-mexico-2027-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:mexico-hospitality-expo-powered-by-hostelco-2027-guadalajara@goexpoatl
+ as.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:México Hospitality Expo powered by Hostelco 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/mexico-hospitality-expo-powered-by-hoste
+ lco-2027-guadalajara/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/mexico-hosp
+ itality-expo-powered-by-hostelco-2027-guadalajara/
 END:VEVENT
 BEGIN:VEVENT
 UID:ina-paace-automechanika-mexico-2027-mexico-city@goexpoatlas.com
@@ -179,6 +215,18 @@ URL:https://goexpoatlas.com/fairs/ina-paace-automechanika-mexico-2027-mexi
  co-city/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/ina-paace-automec
  hanika-mexico-2027-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:ibtm-americas-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270820
+SUMMARY:ibtm Americas 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/ibtm-americas-2027-mexico-city/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ibtm-americ
+ as-2027-mexico-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:abastur-2027-mexico-city@goexpoatlas.com

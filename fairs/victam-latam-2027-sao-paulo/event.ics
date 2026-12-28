@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:victam-latam-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:VICTAM LatAm 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/victam-latam-2027-sao-paulo/
+DESCRIPTION:Latin America's exhibition for the animal feed and grain proce
+ ssing industries\, returning to São Paulo for its third edition. — htt
+ ps://goexpoatlas.com/fairs/victam-latam-2027-sao-paulo/
+END:VEVENT
+END:VCALENDAR

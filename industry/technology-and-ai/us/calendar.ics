@@ -99,4 +99,15 @@ URL:https://goexpoatlas.com/fairs/satellite-2027-satshow-week-washington-d
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/satellite-20
  27-satshow-week-washington-d-c/
 END:VEVENT
+BEGIN:VEVENT
+UID:xponential-2027-miami@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:XPONENTIAL 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/xponential-2027-miami/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/xponential-2
+ 027-miami/
+END:VEVENT
 END:VCALENDAR

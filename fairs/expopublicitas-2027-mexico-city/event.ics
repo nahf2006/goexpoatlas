@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expopublicitas-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:EXPOPUBLICITAS 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/expopublicitas-2027-mexico-city/
+DESCRIPTION:Professional advertising and marketing exhibition in Mexico Ci
+ ty featuring suppliers of printing\, signage\, promotional products\, Mar
+ Tech and event technology. — https://goexpoatlas.com/fairs/expopublicit
+ as-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

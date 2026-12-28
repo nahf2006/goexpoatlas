@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toc-americas-2027-panama-city@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:TOC Americas 2027
+LOCATION:Panama Convention Center\, Amador\, Panama City\, Panama
+URL:https://goexpoatlas.com/fairs/toc-americas-2027-panama-city/
+DESCRIPTION:Regional conference and exhibition for the ports\, container-t
+ erminal and supply-chain industry of the Americas\, held in Panama City n
+ ear the Canal. — https://goexpoatlas.com/fairs/toc-americas-2027-panama
+ -city/
+END:VEVENT
+END:VCALENDAR

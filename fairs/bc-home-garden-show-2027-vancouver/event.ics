@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc-home-garden-show-2027-vancouver@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:BC Home + Garden Show 2027
+LOCATION:BC Place Stadium\, Vancouver\, Vancouver\, Canada
+URL:https://goexpoatlas.com/fairs/bc-home-garden-show-2027-vancouver/
+DESCRIPTION:British Columbia's main spring home and garden show\, held at 
+ BC Place Stadium in Vancouver with renovation\, design and garden exhibit
+ ors. — https://goexpoatlas.com/fairs/bc-home-garden-show-2027-vancouver
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:calgary-home-garden-show-2027-calgary@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Calgary Home + Garden Show 2027
+LOCATION:BMO Centre\, Calgary\, Calgary\, Canada
+URL:https://goexpoatlas.com/fairs/calgary-home-garden-show-2027-calgary/
+DESCRIPTION:Calgary's annual home and garden show at the BMO Centre\, Stam
+ pede Park\, featuring renovation\, building and landscaping products and 
+ services. — https://goexpoatlas.com/fairs/calgary-home-garden-show-2027
+ -calgary/
+END:VEVENT
+END:VCALENDAR

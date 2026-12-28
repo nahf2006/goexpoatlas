@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:exphotel-cancun-2027-cancun@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Exphotel Cancún 2027
+LOCATION:Cancún\, Mexico
+URL:https://goexpoatlas.com/fairs/exphotel-cancun-2027-cancun/
+DESCRIPTION:Supplier fair for hotels and restaurants in Cancún\, aimed at
+  hotel owners\, managers and chefs from Mexico's southeast. — https://g
+ oexpoatlas.com/fairs/exphotel-cancun-2027-cancun/
+END:VEVENT
+END:VCALENDAR

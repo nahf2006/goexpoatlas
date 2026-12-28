@@ -158,4 +158,15 @@ URL:https://goexpoatlas.com/fairs/world-pork-expo-2027-des-moines/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-pork-e
  xpo-2027-des-moines/
 END:VEVENT
+BEGIN:VEVENT
+UID:international-pizza-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:International Pizza Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/international-pizza-expo-2027-las-vegas/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/internationa
+ l-pizza-expo-2027-las-vegas/
+END:VEVENT
 END:VCALENDAR

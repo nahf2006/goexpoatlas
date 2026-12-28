@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ottawa-home-and-garden-show-2027-ottawa@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Ottawa Home & Garden Show 2027
+LOCATION:Cohere Centre (formerly EY Centre)\, Ottawa\, Ottawa\, Canada
+URL:https://goexpoatlas.com/fairs/ottawa-home-and-garden-show-2027-ottawa/
+DESCRIPTION:Ottawa's spring home and garden show at the Cohere Centre\, wi
+ th renovation\, building\, garden and interior design suppliers. — http
+ s://goexpoatlas.com/fairs/ottawa-home-and-garden-show-2027-ottawa/
+END:VEVENT
+END:VCALENDAR

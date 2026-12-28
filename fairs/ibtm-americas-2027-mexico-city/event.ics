@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ibtm-americas-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270820
+SUMMARY:ibtm Americas 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/ibtm-americas-2027-mexico-city/
+DESCRIPTION:Trade show for the meetings\, incentives and events (MICE) ind
+ ustry in the Americas\, matching hosted buyers with destinations\, hotels
+  and event suppliers in Mexico City. — https://goexpoatlas.com/fairs/ib
+ tm-americas-2027-mexico-city/
+END:VEVENT
+END:VCALENDAR

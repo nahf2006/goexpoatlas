@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:xponential-2027-miami@goexpoatlas.com
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:XPONENTIAL 2027
+LOCATION:Miami Beach Convention Center\, Miami\, United States
+URL:https://goexpoatlas.com/fairs/xponential-2027-miami/
+DESCRIPTION:The leading global event for uncrewed systems\, robotics and a
+ utonomy\, co-hosted by AUVSI and Messe Düsseldorf North America\, moving
+  to the Miami Beach Convention Center in 2027 with exhibits May 18–20. 
+ — https://goexpoatlas.com/fairs/xponential-2027-miami/
+END:VEVENT
+END:VCALENDAR

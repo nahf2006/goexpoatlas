@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Mexico — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tianguis-turistico-mexico-2027-puebla@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:Tianguis Turístico México 2027
+LOCATION:Centro Expositor de Puebla\, Puebla\, Mexico
+URL:https://goexpoatlas.com/fairs/tianguis-turistico-mexico-2027-puebla/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/tianguis-tu
+ ristico-mexico-2027-puebla/
+END:VEVENT
+BEGIN:VEVENT
+UID:abastur-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270904
+SUMMARY:ABASTUR 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/abastur-2027-mexico-city/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/abastur-202
+ 7-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:ibtm-americas-2027-mexico-city@goexpoatlas.com
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270820
+SUMMARY:ibtm Americas 2027
+LOCATION:Centro Banamex (Centro Citibanamex)\, Mexico City\, Mexico City\,
+  Mexico
+URL:https://goexpoatlas.com/fairs/ibtm-americas-2027-mexico-city/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ibtm-americ
+ as-2027-mexico-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:exphotel-cancun-2027-cancun@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Exphotel Cancún 2027
+LOCATION:Cancún\, Mexico
+URL:https://goexpoatlas.com/fairs/exphotel-cancun-2027-cancun/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/exphotel-ca
+ ncun-2027-cancun/
+END:VEVENT
+BEGIN:VEVENT
+UID:mexico-hospitality-expo-powered-by-hostelco-2027-guadalajara@goexpoatl
+ as.com
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:México Hospitality Expo powered by Hostelco 2027
+LOCATION:Expo Guadalajara\, Guadalajara\, Mexico
+URL:https://goexpoatlas.com/fairs/mexico-hospitality-expo-powered-by-hoste
+ lco-2027-guadalajara/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/mexico-hosp
+ itality-expo-powered-by-hostelco-2027-guadalajara/
+END:VEVENT
+END:VCALENDAR

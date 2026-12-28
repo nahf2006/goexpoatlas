@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alberta-equipment-expo-2027-edmonton@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Alberta Equipment Expo 2027
+LOCATION:Edmonton EXPO Centre\, Edmonton\, Canada
+URL:https://goexpoatlas.com/fairs/alberta-equipment-expo-2027-edmonton/
+DESCRIPTION:Heavy equipment show at the Edmonton EXPO Centre covering cons
+ truction\, earthmoving\, forestry\, infrastructure and roadbuilding machi
+ nery. — https://goexpoatlas.com/fairs/alberta-equipment-expo-2027-edmon
+ ton/
+END:VEVENT
+END:VCALENDAR

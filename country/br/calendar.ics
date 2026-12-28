@@ -144,6 +144,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anuga-select
  -brazil-2027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
+UID:expo-optica-expo-abioptica-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:Expo Óptica (Expo Abióptica) 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/expo-optica-expo-abioptica-2027-sao-paul
+ o/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/expo-optica-expo-abi
+ optica-2027-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
 UID:intermodal-south-america-2027-sao-paulo@goexpoatlas.com
 DTSTAMP:20270413T000000Z
 DTSTART;VALUE=DATE:20270413
@@ -543,6 +555,17 @@ LOCATION:São Paulo Expo\, São Paulo\, Brazil
 URL:https://goexpoatlas.com/fairs/febrava-2027-sao-paulo/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/febrava-202
  7-sao-paulo/
+END:VEVENT
+BEGIN:VEVENT
+UID:victam-latam-2027-sao-paulo@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:VICTAM LatAm 2027
+LOCATION:Expo Center Norte\, São Paulo\, Brazil
+URL:https://goexpoatlas.com/fairs/victam-latam-2027-sao-paulo/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/victam-latam
+ -2027-sao-paulo/
 END:VEVENT
 BEGIN:VEVENT
 UID:abrafati-show-2027-sao-paulo@goexpoatlas.com

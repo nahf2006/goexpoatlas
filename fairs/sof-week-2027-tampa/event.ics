@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sof-week-2027-tampa@goexpoatlas.com
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:SOF Week 2027
+LOCATION:Tampa Convention Center\, Tampa\, United States
+URL:https://goexpoatlas.com/fairs/sof-week-2027-tampa/
+DESCRIPTION:The annual convention and exhibition of the special operations
+  community in Tampa\, co-hosted by USSOCOM and the Global SOF Foundation\
+ , with exhibits at the Tampa Convention Center\, nearby hotels and Peter 
+ O. Knight Airport. — https://goexpoatlas.com/fairs/sof-week-2027-tampa/
+END:VEVENT
+END:VCALENDAR
