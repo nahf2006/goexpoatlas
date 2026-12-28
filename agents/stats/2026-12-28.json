@@ -1,0 +1,187 @@
+{
+ "for_day": "2026-12-28",
+ "fetched_at_utc": "2026-12-28T21:37:42Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-28",
+   "views": 40,
+   "visitors": 15,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 5,
+     "views": 9
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 23
+    },
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "IN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "PT",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#explore",
+     "views": 12
+    },
+    {
+     "path": "/",
+     "views": 6
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 3
+    },
+    {
+     "path": "/country/sa/",
+     "views": 2
+    },
+    {
+     "path": "/#f-maison-chic-expo-riyadh-2027-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/#join",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/zimbabwe-international-trade-fair-zitf-2027-bulawayo/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/beauty-and-hair-expo-zagreb-2027-zagreb/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/interphex-week-tokyo-2027-tokyo/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/home-expo-2027-luxembourg/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 10
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 2
+    },
+    {
+     "source": "chatgpt.com",
+     "visitors": 1
+    },
+    {
+     "source": "duckduckgo.com",
+     "visitors": 1
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    },
+    {
+     "source": "t.co",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1701
+  },
+  "day_before": {
+   "day": "2026-12-27",
+   "views": 7,
+   "visitors": 7,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "BR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/city/ruh/",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/parousies-2027-athens/",
+     "views": 1
+    },
+    {
+     "path": "/month/2027-02/de/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 6
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1701
+  },
+  "today_so_far": {
+   "day": "2026-12-29",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1701
+  }
+ }
+}

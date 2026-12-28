@@ -1,8 +1,124 @@
 {
- "for_day": "2026-12-27",
- "fetched_at_utc": "2026-12-27T21:57:50Z",
+ "for_day": "2026-12-28",
+ "fetched_at_utc": "2026-12-28T21:37:42Z",
  "stats": {
   "yesterday": {
+   "day": "2026-12-28",
+   "views": 40,
+   "visitors": 15,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 5,
+     "views": 9
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 23
+    },
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "IN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "PT",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#explore",
+     "views": 12
+    },
+    {
+     "path": "/",
+     "views": 6
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 3
+    },
+    {
+     "path": "/country/sa/",
+     "views": 2
+    },
+    {
+     "path": "/#f-maison-chic-expo-riyadh-2027-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/#join",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/zimbabwe-international-trade-fair-zitf-2027-bulawayo/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/beauty-and-hair-expo-zagreb-2027-zagreb/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/interphex-week-tokyo-2027-tokyo/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/home-expo-2027-luxembourg/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 10
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 2
+    },
+    {
+     "source": "chatgpt.com",
+     "visitors": 1
+    },
+    {
+     "source": "duckduckgo.com",
+     "visitors": 1
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    },
+    {
+     "source": "t.co",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1701
+  },
+  "day_before": {
    "day": "2026-12-27",
    "views": 7,
    "visitors": 7,
@@ -56,170 +172,16 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1690
-  },
-  "day_before": {
-   "day": "2026-12-26",
-   "views": 86,
-   "visitors": 27,
-   "countries": [
-    {
-     "country": "CN",
-     "visitors": 11,
-     "views": 11
-    },
-    {
-     "country": "IN",
-     "visitors": 3,
-     "views": 16
-    },
-    {
-     "country": "SA",
-     "visitors": 2,
-     "views": 46
-    },
-    {
-     "country": "SG",
-     "visitors": 2,
-     "views": 2
-    },
-    {
-     "country": "EG",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "IQ",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "BD",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "US",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "BR",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "DZ",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "KH",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "MA",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "TN",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/#explore",
-     "views": 13
-    },
-    {
-     "path": "/",
-     "views": 10
-    },
-    {
-     "path": "/#f-healthy-and-organic-show-2027-cairo",
-     "views": 6
-    },
-    {
-     "path": "/#c-eg-cai",
-     "views": 5
-    },
-    {
-     "path": "/#c-sa-ruh",
-     "views": 3
-    },
-    {
-     "path": "/#f-hvac-r-egypt-expo-2027-cairo",
-     "views": 2
-    },
-    {
-     "path": "/#f-windows-doors-and-facades-saudi-arabia-2027-riyadh",
-     "views": 2
-    },
-    {
-     "path": "/fairs/healthy-and-organic-show-2027-cairo/",
-     "views": 2
-    },
-    {
-     "path": "/en/fairs/convergence-india-2027-new-delhi/",
-     "views": 2
-    },
-    {
-     "path": "/en/country/sa/",
-     "views": 2
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 20
-    },
-    {
-     "source": "m.baidu.com",
-     "visitors": 7
-    }
-   ],
-   "total_all_time": 1690
+   "total_all_time": 1701
   },
   "today_so_far": {
-   "day": "2026-12-28",
-   "views": 2,
-   "visitors": 2,
-   "countries": [
-    {
-     "country": "CN",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "MA",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/industry/books/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/aquatherm-almaty-2027-almaty/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "google.com",
-     "visitors": 1
-    },
-    {
-     "source": "m.baidu.com",
-     "visitors": 1
-    }
-   ],
-   "total_all_time": 1690
+   "day": "2026-12-29",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1701
   }
  }
 }
