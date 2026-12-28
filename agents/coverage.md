@@ -1390,3 +1390,21 @@
 - 2026-12-28 | الشرق الأوسط وشمال أفريقيا | ae | معلومات الحضور: WHX Dubai مدفوع (من 279 درهماً) مع reg وchk؛ Intersec للمختصين مع reg وchk؛ IDEX تسجيل مسبق مجاني إلزامي (fee:2)
 - 2026-12-28 | الشرق الأوسط وشمال أفريقيا | eg | Egypt Coatings Show صُحّح fee من 0 إلى 2 (تسجيل زوار مسبق، للمختصين فقط)
 - 2026-12-28 | الشرق الأوسط وشمال أفريقيا | ma | Halieutis ما زال متعارض: 27 يناير (لوماتان، ليبراسيون) أو 28 يناير (لافي إيكو، FNH ديسمبر)؛ 585 عارضاً مسجلاً حتى الآن من 59 دولة (رقم مبدئي لم يُعتمد)
+- 2026-12-28 | الأمريكتان | us | دُقّق رسمياً 11 معرضاً (Atlanta Market وPOWERGEN وSHOT وCosmoprof Miami وNAMM وNY NOW وMiami Boat Show وToy Fair وWWETT وSurf Expo) وصُحّحت معلومات الحضور (fee/reg/tix)؛ أُزيل fee:2 عن Surf Expo (تسجيل المشترين في الموقع بـ35$). أُضيف 4 (Pizza Expo وSOF Week وXPONENTIAL رسمياً؛ Sea-Air-Space بلا مكان مؤكد). MAGIC: مكان 2027 ما زال غير مؤكد رسمياً؛ SPIE: سياسة الدخول المجاني بنص 2025 فلم تُغيَّر. أُضيف عنوان AmericasMart.
+- 2026-12-28 | الأمريكتان | ca | دُقّق رسمياً Montreal Auto Show وToronto Boat Show وOutdoor Adventure Show وBUILDEX وIDS (chk، تذاكر وروابط شراء)؛ أُضيف 8 معارض منزل وأنشطة خارجية رسمياً (Marketplace Events) في مونتريال وفانكوفر وكالغاري وإدمونتون وأوتاوا وميسيساغا؛ 6 معارض أخرى مؤرخة رسمياً مؤجلة للتشغيل القادم. أُضيف عنوانا BC Place وEdmonton EXPO Centre.
+- 2026-12-28 | الأمريكتان | mx | أُضيف ibtm Americas وEXPOPUBLICITAS وExphotel Cancún (رسمياً) وMéxico Hospitality Expo (من موقع Expo Guadalajara)؛ Expo Mueble الشتوي مؤكد مع رابط التسجيل.
+- 2026-12-28 | الأمريكتان | br | Show Rural: fee:0 مؤكد رسمياً (دخول حر بلا تسجيل)؛ CIOSP صار مدفوعاً (fee:1)، وABCASA وExpo Revestir تسجيل مجاني إلزامي (fee:2)؛ أُضيف VICTAM LatAm وExpo Óptica. ITB Americas وFEICON Rio وTransposul وExpopetro مرفوضة (مصدر واحد).
+- 2026-12-28 | الأمريكتان | ec | لا جديد: IPLAS غواياكيل (29 سبتمبر 2027) في دليل واحد فقط، وTravelmart بلا تواريخ.
+- 2026-12-28 | الأمريكتان | gt | لا إضافة: New World Crafts (1–2 أبريل) وManufexport (27–28 أكتوبر 2027) من وكالة AGN فقط بلا تأكيد من AGEXPORT.
+- 2026-12-28 | الأمريكتان | cu | لا يوجد موثّق: FIHAV وFITCuba ومعرض هافانا للكتاب بلا تواريخ 2027.
+- 2026-12-28 | الأمريكتان | ag | Antigua Charter Yacht Show 2027 مؤكد رسمياً (chk) مع رابط التسجيل؛ أُضيف عنوان Nelson's Dockyard بلا إحداثيات.
+- 2026-12-28 | الأمريكتان | tt | T&T Energy Conference فيه معرض تجاري، لكن تواريخ ومكان 2027 غير مؤكدة رسمياً (الموقع الرسمي تعذّر فتحه، ومكان 2026 كان Atlantic Plaza لا Hyatt).
+- 2026-12-28 | الأمريكتان | ht | لا يوجد موثّق: لا معارض بتواريخ 2027.
+- 2026-12-28 | الأمريكتان | bb | لا إضافة: Caribbean Travel Marketplace 2027 من مصادر إخبارية فقط وهو سوق مواعيد B2B.
+- 2026-12-28 | الأمريكتان | sv | لا يوجد موثّق: CIFCO وTradeExpo بلا تواريخ 2027.
+- 2026-12-28 | الأمريكتان | ar | لا جديد؛ FIL Buenos Aires 2027 مؤكد بمصدر ثانٍ (La Nación)؛ FIMAQH وarteBA وFIT بلا مصدر رسمي. أُضيف عنوان BA Ferial بلا إحداثيات.
+- 2026-12-28 | الأمريكتان | cl | لا جديد: Exponor التالي 2028، وFood & Service وFexmin بلا تواريخ؛ ExpoVivienda: eventseye 4 يونيو مقابل 16–18 أبريل صحفياً، لم يُغيَّر.
+- 2026-12-28 | الأمريكتان | pe | لا جديد: Expo Ingredients/FoodTech في أدلة فقط، وFIL Lima 2027 بلا تاريخ. أُضيف عنوان Jockey Exhibition Center بلا إحداثيات.
+- 2026-12-28 | الأمريكتان | pa | أُضيف TOC Americas 2027 (26–28 أكتوبر)؛ Expo Logística مؤكد رسمياً (chk) مع رابط التسجيل.
+- 2026-12-28 | الأمريكتان | hn | لا جديد؛ تنبيه: Cafexpo 2027 (19–20 مارس) من دليل واحد وقد يكون إسقاطاً، يحتاج تأكيد IHCAFE.
+- 2026-12-28 | الأمريكتان | jm | Expo Jamaica 2027 مؤكد حكومياً (JIS، chk).
