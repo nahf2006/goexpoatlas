@@ -196,6 +196,7 @@ form.in button{min-height:46px;border:0;border-radius:12px;background:var(--cora
 <script src="config.js"></script>
 <script src="data.js?v=9" charset="utf-8"></script>
 <script src="landmarks.js?v=7"></script>
+<script src="search.js?v=1" charset="utf-8"></script>
 <script>
 {
 const LANGS=[['ar','العربية'],['en','English'],['fr','Français'],['es','Español'],['ru','Русский'],['zh','中文'],['de','Deutsch'],['tr','Türkçe'],['pt','Português'],['hi','हिन्दी'],['ur','اردو'],['id','Bahasa Indonesia'],['ja','日本語'],['ko','한국어']];
@@ -406,10 +407,10 @@ function home(){
   <p><a class="cta" style="display:inline-flex;width:auto;text-decoration:none" href="#explore">${esc(t('allE'))}</a></p>
   <h2>${esc(t('pickC'))}</h2><p style="color:var(--mut)">${esc(yl('subC'))}</p>
   <input id="cq" class="cq" type="search" placeholder="${esc(t('findC'))}" aria-label="${esc(t('findC'))}">
-  <div class="grid" id="cg">${L.map(({w,a,n})=>{let en='';try{en=EN.of(w.k.toUpperCase())}catch(e){}return`<a class="card ccty" href="#c-${w.k}" data-q="${esc((n+' '+w.k+' '+en).toLowerCase())}"><span class="flg-bg" aria-hidden="true">${flag(w.k)}</span><span class="flg" aria-hidden="true" data-cc="${w.k.toUpperCase()}">${flag(w.k)}</span><h3>${esc(n)}</h3><div class="n">${a.toLocaleString(LOC[lang])}</div><small>${esc(t('inCities',{c:w.c.length}))}</small></a>`}).join('')}</div>
+  <div class="grid" id="cg">${L.map(({w,a,n})=>{let en='';try{en=EN.of(w.k.toUpperCase())}catch(e){}return`<a class="card ccty" href="#c-${w.k}" data-q="${esc((n+' '+w.k+' '+en).toLowerCase()+' '+XS.countryNames(w.k))}"><span class="flg-bg" aria-hidden="true">${flag(w.k)}</span><span class="flg" aria-hidden="true" data-cc="${w.k.toUpperCase()}">${flag(w.k)}</span><h3>${esc(n)}</h3><div class="n">${a.toLocaleString(LOC[lang])}</div><small>${esc(t('inCities',{c:w.c.length}))}</small></a>`}).join('')}</div>
   <p class="ad" id="cnone" hidden>${esc(t('noC'))}</p><p class="note">${esc(t('globalNote',{d:fmt(UPD,{day:'numeric',month:'long',year:'numeric'})}))}</p>`;
   document.getElementById('hs').addEventListener('submit',e=>{e.preventDefault();EXQ.q=document.getElementById('hq').value;EXQ.n=30;location.hash='explore'});
-  const q=document.getElementById('cq');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;document.querySelectorAll('#cg .card').forEach(c=>{const ok=!v||c.dataset.q.includes(v);c.hidden=!ok;if(ok)n++});document.getElementById('cnone').hidden=n>0})}
+  const q=document.getElementById('cq');q.addEventListener('input',()=>{const v=XS.norm(q.value);let n=0;document.querySelectorAll('#cg .card').forEach(c=>{const ok=!v||c.dataset.q.includes(v);c.hidden=!ok;if(ok)n++});document.getElementById('cnone').hidden=n>0})}
 function cities(w){
   const R=w.c.map(k=>{const L=fairs(year,w.k,k);return{k,a:L.length,u:L.filter(x=>!x.past&&!x.nb).length}}),mx=Math.max(1,...R.map(d=>d.a));
   // كروت المدن: صورة المدينة (أو صورة أكبر قطاع فيها)، عدد المعارض، الأقرب، وأكثر القطاعات
@@ -534,10 +535,9 @@ async function saveAdd(e){
     msg.textContent=t('aOk');msg.classList.add('good');document.getElementById('af').reset()}
   catch(err){msg.textContent=t('fail');msg.classList.add('bad');btn.disabled=false}}
 function allUp(){if(cache.__up)return cache.__up;return cache.__up=W.flatMap(w=>w.c.flatMap(k=>fairs(0,w.k,k).map(x=>({x,w})))).sort((a,b)=>a.x.s-b.x.s)}
-// البحث: كل كلمة لحالها بأي ترتيب، يشمل الوصف (فيه الاسم بالعربي)، ويتجاهل الهمزات والتشكيل وة/ه وى/ي
-const qNorm=z=>String(z).normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0640]/g,'').toLowerCase().replace(/\u0671/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
-const qWords=z=>{const a=qNorm(z).split(/\s+/).filter(Boolean),b=a.filter(w=>!/^(ال)?(معرض|معارض)$/.test(w));return b.length?b:a};
-function qOk(x,w,q){if(!q.length)return true;if(x.__hl!==lang){const d=x.x||{};x.__hl=lang;x.__h=qNorm([fname(x),cityN(x.ci),ctry(w.k),CITY[x.ci]||'',typeN(x.ti),d.prod||'',d.org||'',d.desc||''].join(' '))}return q.every(k=>x.__h.includes(k))}
+// البحث بكل لغات الموقع (search.js): الدول والمدن والقطاعات والكلمات ونطق الأسماء
+const XS=window.EXPOSEARCH;
+XS.init({types:()=>TYPE,cities:()=>Object.entries(CITY),countries:()=>W.map(w=>w.k),name:fname,fairs:()=>allUp().map(({x,w})=>({x,cc:w.k}))});
 function exploreView(){
   const A=allUp(),months=[...new Set(A.map(({x})=>`${x.s.getFullYear()}-${pad(x.s.getMonth()+1)}`))].sort().slice(0,18),cs=[...new Set(A.map(({w})=>w.k))].map(k=>[k,ctry(k)]).sort((a,b)=>a[1].localeCompare(b[1])),ts=[...new Set(A.map(({x})=>x.ti))].sort((a,b)=>a-b);
   V.innerHTML=crumbs([['',t('expl')]])+`<h2>${esc(t('exH'))}</h2>
@@ -552,19 +552,20 @@ function exploreView(){
   <p class="rescount" id="xn" aria-live="polite"></p><div class="rows cards" id="xr"></div><button class="morebtn" id="xmore" hidden>${esc(t('more'))}</button><p class="note">${esc(t('globalNote',{d:fmt(UPD,{day:'numeric',month:'long',year:'numeric'})}))}</p>`;
   const inM=(x,m)=>`${x.s.getFullYear()}-${pad(x.s.getMonth()+1)}`===m||(x.s<=new Date(+m.slice(0,4),+m.slice(5)-1,1)&&x.e>=new Date(+m.slice(0,4),+m.slice(5)-1,1));
   const audOk=(x,a)=>x.x&&(x.x.aud===a||x.x.aud===2&&a!==2),free=x=>x.x&&(x.x.fee===0||x.x.fee===2);
-  const mt=(x,w,q,sk)=>(sk==='t'||EXQ.ti<0||x.ti===EXQ.ti)&&(sk==='m'||!EXQ.m||inM(x,EXQ.m))&&(sk==='c'||!EXQ.c||w.k===EXQ.c)&&(sk==='a'||EXQ.a<0||audOk(x,EXQ.a))&&(!EXQ.o||(!x.nb&&!x.st))&&(sk==='f'||!EXQ.fr||free(x))&&(sk==='s'||!EXQ.sv||FAV.has(favKey(x)))&&qOk(x,w,q);
+  const mt=(x,w,q,sk)=>(sk==='t'||EXQ.ti<0||x.ti===EXQ.ti)&&(sk==='m'||!EXQ.m||inM(x,EXQ.m))&&(sk==='c'||!EXQ.c||w.k===EXQ.c)&&(sk==='a'||EXQ.a<0||audOk(x,EXQ.a))&&(!EXQ.o||(!x.nb&&!x.st))&&(sk==='f'||!EXQ.fr||free(x))&&(sk==='s'||!EXQ.sv||FAV.has(favKey(x)))&&(!q||XS.match(x,w.k,q,lang));
   const nf=n=>n.toLocaleString(LOC[lang]);
-  const facet=(id,sk,cnt)=>{const S=document.getElementById(id),q=qWords(EXQ.q),B=A.filter(({x,w})=>mt(x,w,q,sk));[...S.options].forEach((o,i)=>{if(!i)return;if(o.dataset.b==null)o.dataset.b=o.textContent;const n=cnt(B,o.value);o.textContent=`${o.dataset.b} (${nf(n)})`;o.disabled=!n&&!o.selected})};
-  const draw=()=>{const q=qWords(EXQ.q);const R=A.filter(({x,w})=>mt(x,w,q));
+  const facet=(id,sk,cnt)=>{const S=document.getElementById(id),q=EXQ.q.trim(),B=A.filter(({x,w})=>mt(x,w,q,sk));[...S.options].forEach((o,i)=>{if(!i)return;if(o.dataset.b==null)o.dataset.b=o.textContent;const n=cnt(B,o.value);o.textContent=`${o.dataset.b} (${nf(n)})`;o.disabled=!n&&!o.selected})};
+  const draw=()=>{const q=EXQ.q.trim();const R=A.filter(({x,w})=>mt(x,w,q));
     facet('xt','t',(B,v)=>B.filter(({x})=>x.ti===+v).length);facet('xm','m',(B,v)=>B.filter(({x})=>inM(x,v)).length);facet('xc','c',(B,v)=>B.filter(({w})=>w.k===v).length);facet('xa','a',(B,v)=>B.filter(({x})=>audOk(x,+v)).length);
     const fb=document.getElementById('xf'),sb=document.getElementById('xsv');fb.textContent=`🎟️ ${t('fFree')} (${nf(A.filter(({x,w})=>mt(x,w,q,'f')&&free(x)).length)})`;fb.setAttribute('aria-pressed',EXQ.fr);sb.textContent=`${t('fSaved')} (${nf(A.filter(({x})=>FAV.has(favKey(x))).length)})`;sb.setAttribute('aria-pressed',EXQ.sv);
+    if(q&&EXQ.so==='d'){const k=new Map(R.map(o=>[o,XS.rank(o.x,o.w.k,q,lang)]));R.sort((a,b)=>k.get(a)-k.get(b)||a.x.s-b.x.s)}
     if(EXQ.so!=='d'){const f=EXQ.so==='v'?'vis':'exh';R.sort((a,b)=>((b.x.x&&b.x.x[f])||0)-((a.x.x&&a.x.x[f])||0)||a.x.s-b.x.s)}
     document.getElementById('xn').textContent=t('nF',{n:R.length});
     document.getElementById('xr').innerHTML=R.length?R.slice(0,EXQ.n).map(({x})=>fcard(x,true)).join(''):`<div class="ad">${esc(t(EXQ.sv&&!FAV.size?'noSv':'noRes'))}</div>`;
     document.getElementById('xmore').hidden=R.length<=EXQ.n};
   const on=(id,ev,f)=>document.getElementById(id).addEventListener(ev,e=>{f(e.target);EXQ.n=30;draw()});
   on('xq','input',e=>EXQ.q=e.value);on('xt','change',e=>EXQ.ti=+e.value);on('xm','change',e=>EXQ.m=e.value);on('xc','change',e=>EXQ.c=e.value);on('xa','change',e=>EXQ.a=+e.value);on('xo','change',e=>EXQ.o=e.checked);on('xs','change',e=>EXQ.so=e.value);on('xf','click',()=>EXQ.fr=!EXQ.fr);on('xsv','click',()=>EXQ.sv=!EXQ.sv);onFav=()=>{if(EXQ.sv)draw();else{const sb=document.getElementById('xsv');if(sb)sb.textContent=`${t('fSaved')} (${nf(A.filter(({x})=>FAV.has(favKey(x))).length)})`}};
-  document.getElementById('xmore').addEventListener('click',()=>{EXQ.n+=30;draw()});draw()}
+  document.getElementById('xmore').addEventListener('click',()=>{EXQ.n+=30;draw()});draw();setTimeout(()=>{try{XS.warm(lang)}catch(e){}},400)}
 // عدّاد الزوار: ما يسجّل إلا بعد تفاعل أو 5 ثواني والصفحة ظاهرة، ويتجاهل المتصفحات الآلية وزياراتك (?me=1 يستثنيك، ?me=0 يرجّعك)
 let HQ=[],HOK=0,HON=0,HV='';
 function hitSend(p){fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p,r:document.referrer,v:HV})}).catch(()=>{})}
