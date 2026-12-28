@@ -42,6 +42,18 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/holiday-wor
  ld-show-dublin-2027-dublin/
 END:VEVENT
 BEGIN:VEVENT
+UID:the-wedding-show-at-the-rds-january-2027-dublin@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:The Wedding Show at the RDS January 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/the-wedding-show-at-the-rds-january-2027
+ -dublin/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/the-wedding-show-at-
+ the-rds-january-2027-dublin/
+END:VEVENT
+BEGIN:VEVENT
 UID:european-motor-show-2027-dublin@goexpoatlas.com
 DTSTAMP:20270130T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -51,6 +63,17 @@ LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
 URL:https://goexpoatlas.com/fairs/european-motor-show-2027-dublin/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/european-motor-sh
  ow-2027-dublin/
+END:VEVENT
+BEGIN:VEVENT
+UID:irish-running-show-2027-dublin@goexpoatlas.com
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Irish Running Show 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/irish-running-show-2027-dublin/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/irish-runni
+ ng-show-2027-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:catex-2027-dublin@goexpoatlas.com

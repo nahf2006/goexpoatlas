@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mydog-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270107
+SUMMARY:MyDOG 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/mydog-2027-gothenburg/
+DESCRIPTION:MyDOG is the Nordic region's big annual dog event at Svenska M
+ ässan in Gothenburg over the Epiphany weekend. It combines two internati
+ onal dog shows with more than 9\,000 dogs from most of the world's breeds
+ \, plus police-dog demonstrations\, talks and a shopping area for dog pro
+ ducts. — https://goexpoatlas.com/fairs/mydog-2027-gothenburg/
+END:VEVENT
+END:VCALENDAR

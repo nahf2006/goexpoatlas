@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-cleaning-show-2027-london@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:The Cleaning Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-cleaning-show-2027-london/
+DESCRIPTION:The Cleaning Show is Britain's dedicated trade event for the c
+ leaning and hygiene sector\, covering equipment\, chemicals and facilitie
+ s-management solutions. Co-produced with the British Cleaning Council\, i
+ t runs for three days at ExCeL London. — https://goexpoatlas.com/fairs/
+ the-cleaning-show-2027-london/
+END:VEVENT
+END:VCALENDAR

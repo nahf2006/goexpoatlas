@@ -40,4 +40,17 @@ URL:https://goexpoatlas.com/fairs/ttg-travel-experience-2027-rimini/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ttg-travel-
  experience-2027-rimini/
 END:VEVENT
+BEGIN:VEVENT
+UID:hospitality-il-salone-dell-accoglienza-2027-riva-del-garda@goexpoatlas
+ .com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hospitality – Il Salone dell'Accoglienza 2027
+LOCATION:Riva del Garda Exhibition Centre\, Riva del Garda\, Italy
+URL:https://goexpoatlas.com/fairs/hospitality-il-salone-dell-accoglienza-2
+ 027-riva-del-garda/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hospitality
+ -il-salone-dell-accoglienza-2027-riva-del-garda/
+END:VEVENT
 END:VCALENDAR

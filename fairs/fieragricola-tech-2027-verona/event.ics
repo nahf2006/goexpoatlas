@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fieragricola-tech-2027-verona@goexpoatlas.com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fieragricola Tech 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/fieragricola-tech-2027-verona/
+DESCRIPTION:Veronafiere's two-day event on farming innovation\, held at th
+ e Palaexpo Conference Centre inside the Verona fairground. It focuses on 
+ digital agriculture\, AI\, space technology and on-farm energy. — https
+ ://goexpoatlas.com/fairs/fieragricola-tech-2027-verona/
+END:VEVENT
+END:VCALENDAR

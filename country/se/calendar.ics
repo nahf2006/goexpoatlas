@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:mydog-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270107
+SUMMARY:MyDOG 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/mydog-2027-gothenburg/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/mydog-2027-
+ gothenburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:formex-january-2027-stockholm@goexpoatlas.com
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -103,6 +114,28 @@ LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
 URL:https://goexpoatlas.com/fairs/sportfiskemassan-2027-stockholm/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/sportfiskem
  assan-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:eurohorse-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270329
+SUMMARY:EuroHorse 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/eurohorse-2027-gothenburg/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/eurohorse-2
+ 027-gothenburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:nordbygg-vast-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:Nordbygg Väst 2027
+LOCATION:Åbymässan\, Mölndal (Gothenburg)\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/nordbygg-vast-2027-gothenburg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/n
+ ordbygg-vast-2027-gothenburg/
 END:VEVENT
 BEGIN:VEVENT
 UID:elmia-game-fair-2027-jonkoping@goexpoatlas.com

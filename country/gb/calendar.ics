@@ -88,6 +88,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/packaging-i
  nnovations-and-empack-2027-birmingham/
 END:VEVENT
 BEGIN:VEVENT
+UID:100-optical-2027-london@goexpoatlas.com
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270302
+SUMMARY:100% Optical 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/100-optical-2027-london/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/100-optica
+ l-2027-london/
+END:VEVENT
+BEGIN:VEVENT
 UID:crufts-2027-birmingham@goexpoatlas.com
 DTSTAMP:20270304T000000Z
 DTSTART;VALUE=DATE:20270304
@@ -131,6 +142,17 @@ LOCATION:ExCeL London\, London\, United Kingdom
 URL:https://goexpoatlas.com/fairs/the-london-book-fair-2027-london/
 DESCRIPTION:Books — https://goexpoatlas.com/fairs/the-london-book-fair-2
  027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-cleaning-show-2027-london@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:The Cleaning Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-cleaning-show-2027-london/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/the-cleanin
+ g-show-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:ideal-home-show-2027-london@goexpoatlas.com

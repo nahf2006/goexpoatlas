@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:esxence-2027-milan@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:Esxence 2027
+LOCATION:Allianz MiCo Milano\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/esxence-2027-milan/
+DESCRIPTION:The leading international event for artistic and niche perfume
+ ry\, held at Allianz MiCo in Milan with hundreds of independent brands. T
+ he first three days are for trade\, with the public admitted on the final
+  day by ticket. — https://goexpoatlas.com/fairs/esxence-2027-milan/
+END:VEVENT
+END:VCALENDAR

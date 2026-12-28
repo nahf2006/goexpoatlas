@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fiets-en-wandelbeurs-gent-2027-ghent@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:Fiets en Wandelbeurs Gent 2027
+LOCATION:Flanders Expo\, Ghent\, Belgium
+URL:https://goexpoatlas.com/fairs/fiets-en-wandelbeurs-gent-2027-ghent/
+DESCRIPTION:The Ghent Hike & Bike Fair is the Belgian edition of the activ
+ e-holiday show\, held at Flanders Expo. Tour operators and destinations p
+ resent ideas for walking and cycling holidays along with the gear to go w
+ ith them. — https://goexpoatlas.com/fairs/fiets-en-wandelbeurs-gent-202
+ 7-ghent/
+END:VEVENT
+END:VCALENDAR

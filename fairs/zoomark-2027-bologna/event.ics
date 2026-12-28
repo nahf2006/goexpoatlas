@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zoomark-2027-bologna@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Zoomark 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/zoomark-2027-bologna/
+DESCRIPTION:International pet food and pet care trade show in Bologna\; th
+ e 2025 edition drew 1\,268 exhibitors from 56 countries over 90\,000 m².
+  The 2027 edition moves to a three-day format for retailers\, distributor
+ s and vets. — https://goexpoatlas.com/fairs/zoomark-2027-bologna/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tissue-world-lisbon-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tissue World Lisbon 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/tissue-world-lisbon-2027-lisbon/
+DESCRIPTION:Tissue World Lisbon is an international exhibition and confere
+ nce for the tissue paper industry\, held at FIL Lisbon for the first time
+  in 2027. It brings together tissue makers\, machinery and pulp suppliers
+ \, with an open exhibition stage and the industry awards night. — https
+ ://goexpoatlas.com/fairs/tissue-world-lisbon-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

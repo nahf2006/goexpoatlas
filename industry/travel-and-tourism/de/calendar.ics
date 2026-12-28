@@ -63,4 +63,15 @@ URL:https://goexpoatlas.com/fairs/reisen-and-caravaning-hamburg-2027-hambu
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/reisen-and-
  caravaning-hamburg-2027-hamburg/
 END:VEVENT
+BEGIN:VEVENT
+UID:reise-camping-2027-essen@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270301
+SUMMARY:REISE + CAMPING 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/reise-camping-2027-essen/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/reise-campi
+ ng-2027-essen/
+END:VEVENT
 END:VCALENDAR

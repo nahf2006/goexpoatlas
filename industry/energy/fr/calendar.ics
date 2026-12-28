@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in France — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pollutec-2027-lyon@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271016
+SUMMARY:Pollutec 2027
+LOCATION:Eurexpo Lyon\, Lyon\, France
+URL:https://goexpoatlas.com/fairs/pollutec-2027-lyon/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/pollutec-2027-lyon/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-nuclear-exhibition-2027-paris@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:World Nuclear Exhibition 2027
+LOCATION:Paris Nord Villepinte\, Paris\, France
+URL:https://goexpoatlas.com/fairs/world-nuclear-exhibition-2027-paris/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-nuclear-exhibit
+ ion-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:hyvolution-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Hyvolution Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/hyvolution-paris-2027-paris/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/hyvolution-paris-2027
+ -paris/
+END:VEVENT
+END:VCALENDAR

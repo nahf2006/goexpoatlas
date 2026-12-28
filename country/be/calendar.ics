@@ -85,6 +85,28 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  atibouw-2027-brussels/
 END:VEVENT
 BEGIN:VEVENT
+UID:fugare-2027-kortrijk@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Fugare 2027
+LOCATION:Kortrijk Xpo\, Kortrijk\, Belgium
+URL:https://goexpoatlas.com/fairs/fugare-2027-kortrijk/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fugare-2027
+ -kortrijk/
+END:VEVENT
+BEGIN:VEVENT
+UID:fiets-en-wandelbeurs-gent-2027-ghent@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:Fiets en Wandelbeurs Gent 2027
+LOCATION:Flanders Expo\, Ghent\, Belgium
+URL:https://goexpoatlas.com/fairs/fiets-en-wandelbeurs-gent-2027-ghent/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fiets-en-wa
+ ndelbeurs-gent-2027-ghent/
+END:VEVENT
+BEGIN:VEVENT
 UID:horecatel-2027-marche-en-famenne@goexpoatlas.com
 DTSTAMP:20270314T000000Z
 DTSTART;VALUE=DATE:20270314

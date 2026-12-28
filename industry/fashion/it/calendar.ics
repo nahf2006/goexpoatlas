@@ -119,4 +119,26 @@ URL:https://goexpoatlas.com/fairs/pitti-filati-january-2027-florence/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-filati-january
  -2027-florence/
 END:VEVENT
+BEGIN:VEVENT
+UID:milano-unica-2027-milan@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Milano Unica 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/milano-unica-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/milano-unica-2027-mi
+ lan/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-one-milano-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270223
+SUMMARY:The One Milano February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/the-one-milano-february-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/the-one-milano-febru
+ ary-2027-milan/
+END:VEVENT
 END:VCALENDAR

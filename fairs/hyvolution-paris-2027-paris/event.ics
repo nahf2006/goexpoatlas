@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hyvolution-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Hyvolution Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/hyvolution-paris-2027-paris/
+DESCRIPTION:Hyvolution Paris is France's dedicated hydrogen trade show\, c
+ overing production\, electrolysers\, storage and mobility. It brings tech
+ nology suppliers\, industrial users and public bodies together at Paris E
+ xpo Porte de Versailles to advance decarbonisation projects. — https://
+ goexpoatlas.com/fairs/hyvolution-paris-2027-paris/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:100-optical-2027-london@goexpoatlas.com
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270302
+SUMMARY:100% Optical 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/100-optical-2027-london/
+DESCRIPTION:100% Optical is the UK's largest optical trade show\, bringing
+  together eyewear brands\, lens makers and eye-examination equipment supp
+ liers. Alongside 250+ exhibitors it offers 110+ hours of CPD for optometr
+ ists and eyewear catwalk shows at ExCeL London. — https://goexpoatlas.c
+ om/fairs/100-optical-2027-london/
+END:VEVENT
+END:VCALENDAR

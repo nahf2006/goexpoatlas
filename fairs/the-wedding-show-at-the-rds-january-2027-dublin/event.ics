@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-wedding-show-at-the-rds-january-2027-dublin@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:The Wedding Show at the RDS January 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/the-wedding-show-at-the-rds-january-2027
+ -dublin/
+DESCRIPTION:The Wedding Show at the RDS gathers hundreds of wedding suppli
+ ers in Hall 1 of the RDS in Dublin and runs twice a year. Couples can com
+ pare dresses\, venues\, photographers and planning services under one roo
+ f. — https://goexpoatlas.com/fairs/the-wedding-show-at-the-rds-january-
+ 2027-dublin/
+END:VEVENT
+END:VCALENDAR

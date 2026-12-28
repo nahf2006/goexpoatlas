@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salon-international-de-la-plongee-sous-marine-2027-paris@goexpoatlas.c
+ om
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Salon International de la Plongée Sous-Marine 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-international-de-la-plongee-sous-m
+ arine-2027-paris/
+DESCRIPTION:The Paris International Dive Show gathers France's diving comm
+ unity around equipment makers\, dive centres and dive-travel destinations
+  worldwide. Its 28th edition fills Pavilion 4 at Paris Expo Porte de Vers
+ ailles over four days. — https://goexpoatlas.com/fairs/salon-internatio
+ nal-de-la-plongee-sous-marine-2027-paris/
+END:VEVENT
+END:VCALENDAR

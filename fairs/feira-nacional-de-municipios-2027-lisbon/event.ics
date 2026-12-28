@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feira-nacional-de-municipios-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Feira Nacional de Municípios 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/feira-nacional-de-municipios-2027-lisbon
+ /
+DESCRIPTION:The National Municipalities Fair is a new show at FIL Lisbon\,
+  organised by Fundação AIP with the Portuguese National Association of 
+ Municipalities to showcase municipal projects and good practice. It marks
+  50 years of democratic local government and runs alongside the Portugal 
+ Smart Cities Summit. — https://goexpoatlas.com/fairs/feira-nacional-de-
+ municipios-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:empack-and-logistics-and-automation-porto-2027-porto@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:Empack and Logistics & Automation Porto 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/empack-and-logistics-and-automation-port
+ o-2027-porto/
+DESCRIPTION:Empack and Logistics & Automation Porto is a combined trade sh
+ ow for packaging\, intralogistics and automation at Exponor near Porto. I
+ t targets packaging and supply-chain managers from industry\, retail and 
+ distribution\, alongside a conference programme. — https://goexpoatlas.
+ com/fairs/empack-and-logistics-and-automation-porto-2027-porto/
+END:VEVENT
+END:VCALENDAR

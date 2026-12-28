@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reise-camping-2027-essen@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270301
+SUMMARY:REISE + CAMPING 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/reise-camping-2027-essen/
+DESCRIPTION:REISE + CAMPING is Messe Essen's five-day consumer show for tr
+ avel and camping\, presenting destinations\, caravans and motorhomes. It 
+ runs alongside FAHRRAD Essen\, so holiday-makers\, campers and cyclists c
+ an plan trips under one roof. — https://goexpoatlas.com/fairs/reise-cam
+ ping-2027-essen/
+END:VEVENT
+END:VCALENDAR

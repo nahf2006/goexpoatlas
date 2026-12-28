@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:irish-running-show-2027-dublin@goexpoatlas.com
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Irish Running Show 2027
+LOCATION:RDS (Royal Dublin Society)\, Ballsbridge\, Dublin\, Ireland
+URL:https://goexpoatlas.com/fairs/irish-running-show-2027-dublin/
+DESCRIPTION:The Irish Running Show is Dublin's first dedicated running exp
+ o\, held over two days at the RDS. More than a hundred running brands exh
+ ibit alongside clubs\, race organisers and speakers. — https://goexpoat
+ las.com/fairs/irish-running-show-2027-dublin/
+END:VEVENT
+END:VCALENDAR

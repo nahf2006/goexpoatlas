@@ -64,4 +64,15 @@ URL:https://goexpoatlas.com/fairs/advanced-engineering-2027-birmingham/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/advanced-en
  gineering-2027-birmingham/
 END:VEVENT
+BEGIN:VEVENT
+UID:the-cleaning-show-2027-london@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:The Cleaning Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-cleaning-show-2027-london/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/the-cleanin
+ g-show-2027-london/
+END:VEVENT
 END:VCALENDAR

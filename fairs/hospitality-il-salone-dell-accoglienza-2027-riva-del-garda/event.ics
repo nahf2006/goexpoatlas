@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hospitality-il-salone-dell-accoglienza-2027-riva-del-garda@goexpoatlas
+ .com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hospitality – Il Salone dell'Accoglienza 2027
+LOCATION:Riva del Garda Exhibition Centre\, Riva del Garda\, Italy
+URL:https://goexpoatlas.com/fairs/hospitality-il-salone-dell-accoglienza-2
+ 027-riva-del-garda/
+DESCRIPTION:Hospitality and food-service trade show in Riva del Garda on L
+ ake Garda\; its 50th edition in 2026 gathered over 750 exhibitors. It tar
+ gets hoteliers\, restaurant and bar operators and wellness centres\, as w
+ ell as designers and architects. — https://goexpoatlas.com/fairs/hospit
+ ality-il-salone-dell-accoglienza-2027-riva-del-garda/
+END:VEVENT
+END:VCALENDAR

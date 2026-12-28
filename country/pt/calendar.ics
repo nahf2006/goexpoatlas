@@ -97,6 +97,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sagalexpo-20
  27-lisbon/
 END:VEVENT
 BEGIN:VEVENT
+UID:tissue-world-lisbon-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tissue World Lisbon 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/tissue-world-lisbon-2027-lisbon/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tissue-worl
+ d-lisbon-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
 UID:tektonica-2027-lisbon@goexpoatlas.com
 DTSTAMP:20270422T000000Z
 DTSTART;VALUE=DATE:20270422
@@ -118,6 +129,42 @@ URL:https://goexpoatlas.com/fairs/sil-salao-imobiliario-de-portugal-2027-l
  isbon/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
  il-salao-imobiliario-de-portugal-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:empack-and-logistics-and-automation-porto-2027-porto@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:Empack and Logistics & Automation Porto 2027
+LOCATION:Exponor\, Porto\, Portugal
+URL:https://goexpoatlas.com/fairs/empack-and-logistics-and-automation-port
+ o-2027-porto/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/empack-and-
+ logistics-and-automation-porto-2027-porto/
+END:VEVENT
+BEGIN:VEVENT
+UID:portugal-smart-cities-summit-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Portugal Smart Cities Summit 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/portugal-smart-cities-summit-2027-lisbon
+ /
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/portugal-sma
+ rt-cities-summit-2027-lisbon/
+END:VEVENT
+BEGIN:VEVENT
+UID:feira-nacional-de-municipios-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Feira Nacional de Municípios 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/feira-nacional-de-municipios-2027-lisbon
+ /
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/feira-nacio
+ nal-de-municipios-2027-lisbon/
 END:VEVENT
 BEGIN:VEVENT
 UID:itf-intertex-portugal-2027-porto@goexpoatlas.com

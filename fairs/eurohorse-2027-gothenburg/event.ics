@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eurohorse-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270329
+SUMMARY:EuroHorse 2027
+LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/eurohorse-2027-gothenburg/
+DESCRIPTION:EuroHorse is the large equestrian fair at Svenska Mässan in G
+ othenburg\, held alongside the Gothenburg Horse Show. In 2027 it coincide
+ s with the FEI World Cup Finals in jumping\, dressage and vaulting at the
+  neighbouring Scandinavium arena. — https://goexpoatlas.com/fairs/euroh
+ orse-2027-gothenburg/
+END:VEVENT
+END:VCALENDAR

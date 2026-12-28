@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:milano-unica-2027-milan@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Milano Unica 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/milano-unica-2027-milan/
+DESCRIPTION:Italy's show for high-end fabrics and trims for fashion\, pres
+ enting upcoming-season collections at Fiera Milano Rho. Entry is limited 
+ to accredited buyers\, press and fashion schools\, with a badge required.
+  — https://goexpoatlas.com/fairs/milano-unica-2027-milan/
+END:VEVENT
+END:VCALENDAR

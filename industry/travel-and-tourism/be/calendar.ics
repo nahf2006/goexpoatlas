@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Belgium — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:horecatel-2027-marche-en-famenne@goexpoatlas.com
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270318
+SUMMARY:Horecatel 2027
+LOCATION:WEX Wallonie Expo\, Marche-en-Famenne\, Marche-en-Famenne\, Belgi
+ um
+URL:https://goexpoatlas.com/fairs/horecatel-2027-marche-en-famenne/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/horecatel-2
+ 027-marche-en-famenne/
+END:VEVENT
+BEGIN:VEVENT
+UID:vakantie-expo-antwerpen-2027-antwerp@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Vakantie Expo Antwerpen 2027
+LOCATION:Antwerp Expo\, Antwerp\, Belgium
+URL:https://goexpoatlas.com/fairs/vakantie-expo-antwerpen-2027-antwerp/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/vakantie-ex
+ po-antwerpen-2027-antwerp/
+END:VEVENT
+BEGIN:VEVENT
+UID:fiets-en-wandelbeurs-gent-2027-ghent@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:Fiets en Wandelbeurs Gent 2027
+LOCATION:Flanders Expo\, Ghent\, Belgium
+URL:https://goexpoatlas.com/fairs/fiets-en-wandelbeurs-gent-2027-ghent/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fiets-en-wa
+ ndelbeurs-gent-2027-ghent/
+END:VEVENT
+END:VCALENDAR

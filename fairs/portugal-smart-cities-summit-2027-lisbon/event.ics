@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:portugal-smart-cities-summit-2027-lisbon@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Portugal Smart Cities Summit 2027
+LOCATION:FIL - Feira Internacional de Lisboa\, Lisbon\, Portugal
+URL:https://goexpoatlas.com/fairs/portugal-smart-cities-summit-2027-lisbon
+ /
+DESCRIPTION:Portugal Smart Cities Summit is an exhibition and conference a
+ t FIL Lisbon showcasing technology and sustainability solutions for citie
+ s and municipalities. The 2027 edition runs alongside the newly launched 
+ National Municipalities Fair. — https://goexpoatlas.com/fairs/portugal-
+ smart-cities-summit-2027-lisbon/
+END:VEVENT
+END:VCALENDAR

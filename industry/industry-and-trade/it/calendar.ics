@@ -62,4 +62,15 @@ URL:https://goexpoatlas.com/fairs/emo-milano-2027-milan/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/emo-milano-
  2027-milan/
 END:VEVENT
+BEGIN:VEVENT
+UID:zoomark-2027-bologna@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Zoomark 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/zoomark-2027-bologna/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/zoomark-202
+ 7-bologna/
+END:VEVENT
 END:VCALENDAR

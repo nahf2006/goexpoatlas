@@ -20,6 +20,19 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/maison
  -and-objet-paris-january-2027-paris/
 END:VEVENT
 BEGIN:VEVENT
+UID:salon-international-de-la-plongee-sous-marine-2027-paris@goexpoatlas.c
+ om
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Salon International de la Plongée Sous-Marine 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/salon-international-de-la-plongee-sous-m
+ arine-2027-paris/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/salon-inter
+ national-de-la-plongee-sous-marine-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
 UID:salon-international-de-la-lingerie-2027-paris@goexpoatlas.com
 DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
@@ -41,6 +54,17 @@ LOCATION:Paris Expo Porte de Versailles\, Paris\, France
 URL:https://goexpoatlas.com/fairs/who-s-next-paris-january-2027-paris/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/who-s-next-paris-jan
  uary-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:hyvolution-paris-2027-paris@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Hyvolution Paris 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+URL:https://goexpoatlas.com/fairs/hyvolution-paris-2027-paris/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/hyvolution-paris-2027
+ -paris/
 END:VEVENT
 BEGIN:VEVENT
 UID:sirha-lyon-2027-lyon@goexpoatlas.com

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nordbygg-vast-2027-gothenburg@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:Nordbygg Väst 2027
+LOCATION:Åbymässan\, Mölndal (Gothenburg)\, Gothenburg\, Sweden
+URL:https://goexpoatlas.com/fairs/nordbygg-vast-2027-gothenburg/
+DESCRIPTION:Nordbygg Väst is a new regional meeting place for the constru
+ ction and property sectors in western Sweden\, launched by the organisers
+  of Stockholm's Nordbygg. The first edition is held at Åbymässan in Mö
+ lndal\, just south of Gothenburg\, for suppliers\, decision-makers and pr
+ ofessionals. — https://goexpoatlas.com/fairs/nordbygg-vast-2027-gothenb
+ urg/
+END:VEVENT
+END:VCALENDAR

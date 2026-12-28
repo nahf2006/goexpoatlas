@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fugare-2027-kortrijk@goexpoatlas.com
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Fugare 2027
+LOCATION:Kortrijk Xpo\, Kortrijk\, Belgium
+URL:https://goexpoatlas.com/fairs/fugare-2027-kortrijk/
+DESCRIPTION:Fugare is the international pigeon-racing fair at Kortrijk Xpo
+ . More than a hundred suppliers from several countries present feed\, lof
+ t equipment and timing systems to fanciers and breeders. — https://goex
+ poatlas.com/fairs/fugare-2027-kortrijk/
+END:VEVENT
+END:VCALENDAR

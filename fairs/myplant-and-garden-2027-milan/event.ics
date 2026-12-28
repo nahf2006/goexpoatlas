@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:myplant-and-garden-2027-milan@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Myplant & Garden 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/myplant-and-garden-2027-milan/
+DESCRIPTION:Professional international show for plants\, flowers and garde
+ ning at Fiera Milano Rho\, holding its 11th edition in February 2027. It 
+ brings together nurseries\, flower growers\, garden-supply makers\, green
+ -space specialists and garden retail. — https://goexpoatlas.com/fairs/m
+ yplant-and-garden-2027-milan/
+END:VEVENT
+END:VCALENDAR

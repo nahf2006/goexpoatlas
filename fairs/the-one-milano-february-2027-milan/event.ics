@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-one-milano-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270223
+SUMMARY:The One Milano February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/the-one-milano-february-2027-milan/
+DESCRIPTION:Fiera Milano's show for high-end outerwear\, leather and fur f
+ ashion at Rho\, running alongside the February footwear\, bags and access
+ ories fairs. It targets premium-store buyers from Italy and abroad. — h
+ ttps://goexpoatlas.com/fairs/the-one-milano-february-2027-milan/
+END:VEVENT
+END:VCALENDAR
