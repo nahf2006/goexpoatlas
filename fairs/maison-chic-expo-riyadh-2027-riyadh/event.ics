@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:maison-chic-expo-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270124
+SUMMARY:Maison Chic Expo Riyadh 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/maison-chic-expo-riyadh-2027-riyadh/
+DESCRIPTION:Maison Chic brings home accessories and giftware to The Arena 
+ Riyadh\, showing new decor ideas ahead of Ramadan. Visitors register thro
+ ugh the Sunaidi Expo app. — https://goexpoatlas.com/fairs/maison-chic-e
+ xpo-riyadh-2027-riyadh/
+END:VEVENT
+END:VCALENDAR

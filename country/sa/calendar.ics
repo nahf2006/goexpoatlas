@@ -20,6 +20,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/dunes-expo-
  2027-riyadh/
 END:VEVENT
 BEGIN:VEVENT
+UID:maison-chic-expo-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270124
+SUMMARY:Maison Chic Expo Riyadh 2027
+LOCATION:The Arena Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/maison-chic-expo-riyadh-2027-riyadh/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/maison
+ -chic-expo-riyadh-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
 UID:foodex-saudi-2027-riyadh@goexpoatlas.com
 DTSTAMP:20270126T000000Z
 DTSTART;VALUE=DATE:20270126
