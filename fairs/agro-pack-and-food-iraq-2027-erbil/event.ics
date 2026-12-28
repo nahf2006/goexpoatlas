@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agro-pack-and-food-iraq-2027-erbil@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Agro Pack & Food Iraq 2027
+LOCATION:Erbil International Fairground\, Erbil\, Iraq
+URL:https://goexpoatlas.com/fairs/agro-pack-and-food-iraq-2027-erbil/
+DESCRIPTION:Erbil's international trade fair for food\, packaging and agri
+ culture\, co-organised by So Fuar and fairtrade\; the 2026 edition drew 2
+ 86 exhibitors from 20 countries alongside Plast Iraq. — https://goexpoa
+ tlas.com/fairs/agro-pack-and-food-iraq-2027-erbil/
+END:VEVENT
+END:VCALENDAR

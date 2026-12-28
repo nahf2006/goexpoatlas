@@ -8,17 +8,6 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:dardeco-2026-tunis@goexpoatlas.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Dardéco 2026
-LOCATION:Parc des Expositions du Kram\, Tunis\, Tunisia
-URL:https://goexpoatlas.com/fairs/dardeco-2026-tunis/
-DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dardec
- o-2026-tunis/
-END:VEVENT
-BEGIN:VEVENT
 UID:salon-du-meuble-de-tunis-2027-tunis@goexpoatlas.com
 DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:biomed-israel-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:BIOMED Israel 2027
+LOCATION:Tel Aviv\, Israel
+URL:https://goexpoatlas.com/fairs/biomed-israel-2027-tel-aviv/
+DESCRIPTION:The 25th National Life Sciences & Technology Week\, a conferen
+ ce and exhibition in Tel Aviv for biotech\, medical-device companies and 
+ investors. — https://goexpoatlas.com/fairs/biomed-israel-2027-tel-aviv/
+END:VEVENT
+END:VCALENDAR

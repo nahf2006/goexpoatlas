@@ -68,4 +68,15 @@ URL:https://goexpoatlas.com/fairs/defense-tech-expo-2027-tel-aviv/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/defense-t
  ech-expo-2027-tel-aviv/
 END:VEVENT
+BEGIN:VEVENT
+UID:biomed-israel-2027-tel-aviv@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:BIOMED Israel 2027
+LOCATION:Tel Aviv\, Israel
+URL:https://goexpoatlas.com/fairs/biomed-israel-2027-tel-aviv/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/biomed-isr
+ ael-2027-tel-aviv/
+END:VEVENT
 END:VCALENDAR

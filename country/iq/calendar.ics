@@ -63,4 +63,15 @@ URL:https://goexpoatlas.com/fairs/erbil-build-expo-2027-erbil/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e
  rbil-build-expo-2027-erbil/
 END:VEVENT
+BEGIN:VEVENT
+UID:agro-pack-and-food-iraq-2027-erbil@goexpoatlas.com
+DTSTAMP:20271122T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Agro Pack & Food Iraq 2027
+LOCATION:Erbil International Fairground\, Erbil\, Iraq
+URL:https://goexpoatlas.com/fairs/agro-pack-and-food-iraq-2027-erbil/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agro-pack-an
+ d-food-iraq-2027-erbil/
+END:VEVENT
 END:VCALENDAR
