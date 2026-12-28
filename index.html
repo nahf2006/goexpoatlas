@@ -534,6 +534,10 @@ async function saveAdd(e){
     msg.textContent=t('aOk');msg.classList.add('good');document.getElementById('af').reset()}
   catch(err){msg.textContent=t('fail');msg.classList.add('bad');btn.disabled=false}}
 function allUp(){if(cache.__up)return cache.__up;return cache.__up=W.flatMap(w=>w.c.flatMap(k=>fairs(0,w.k,k).map(x=>({x,w})))).sort((a,b)=>a.x.s-b.x.s)}
+// البحث: كل كلمة لحالها بأي ترتيب، يشمل الوصف (فيه الاسم بالعربي)، ويتجاهل الهمزات والتشكيل وة/ه وى/ي
+const qNorm=z=>String(z).normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0640]/g,'').toLowerCase().replace(/\u0671/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
+const qWords=z=>{const a=qNorm(z).split(/\s+/).filter(Boolean),b=a.filter(w=>!/^(ال)?(معرض|معارض)$/.test(w));return b.length?b:a};
+function qOk(x,w,q){if(!q.length)return true;if(x.__hl!==lang){const d=x.x||{};x.__hl=lang;x.__h=qNorm([fname(x),cityN(x.ci),ctry(w.k),CITY[x.ci]||'',typeN(x.ti),d.prod||'',d.org||'',d.desc||''].join(' '))}return q.every(k=>x.__h.includes(k))}
 function exploreView(){
   const A=allUp(),months=[...new Set(A.map(({x})=>`${x.s.getFullYear()}-${pad(x.s.getMonth()+1)}`))].sort().slice(0,18),cs=[...new Set(A.map(({w})=>w.k))].map(k=>[k,ctry(k)]).sort((a,b)=>a[1].localeCompare(b[1])),ts=[...new Set(A.map(({x})=>x.ti))].sort((a,b)=>a-b);
   V.innerHTML=crumbs([['',t('expl')]])+`<h2>${esc(t('exH'))}</h2>
@@ -548,10 +552,10 @@ function exploreView(){
   <p class="rescount" id="xn" aria-live="polite"></p><div class="rows cards" id="xr"></div><button class="morebtn" id="xmore" hidden>${esc(t('more'))}</button><p class="note">${esc(t('globalNote',{d:fmt(UPD,{day:'numeric',month:'long',year:'numeric'})}))}</p>`;
   const inM=(x,m)=>`${x.s.getFullYear()}-${pad(x.s.getMonth()+1)}`===m||(x.s<=new Date(+m.slice(0,4),+m.slice(5)-1,1)&&x.e>=new Date(+m.slice(0,4),+m.slice(5)-1,1));
   const audOk=(x,a)=>x.x&&(x.x.aud===a||x.x.aud===2&&a!==2),free=x=>x.x&&(x.x.fee===0||x.x.fee===2);
-  const mt=(x,w,q,sk)=>(sk==='t'||EXQ.ti<0||x.ti===EXQ.ti)&&(sk==='m'||!EXQ.m||inM(x,EXQ.m))&&(sk==='c'||!EXQ.c||w.k===EXQ.c)&&(sk==='a'||EXQ.a<0||audOk(x,EXQ.a))&&(!EXQ.o||(!x.nb&&!x.st))&&(sk==='f'||!EXQ.fr||free(x))&&(sk==='s'||!EXQ.sv||FAV.has(favKey(x)))&&(!q||[fname(x),cityN(x.ci),ctry(w.k),(CITY[x.ci]||''),typeN(x.ti),x.x&&x.x.prod||'',x.x&&x.x.org||''].join(' ').toLowerCase().includes(q));
+  const mt=(x,w,q,sk)=>(sk==='t'||EXQ.ti<0||x.ti===EXQ.ti)&&(sk==='m'||!EXQ.m||inM(x,EXQ.m))&&(sk==='c'||!EXQ.c||w.k===EXQ.c)&&(sk==='a'||EXQ.a<0||audOk(x,EXQ.a))&&(!EXQ.o||(!x.nb&&!x.st))&&(sk==='f'||!EXQ.fr||free(x))&&(sk==='s'||!EXQ.sv||FAV.has(favKey(x)))&&qOk(x,w,q);
   const nf=n=>n.toLocaleString(LOC[lang]);
-  const facet=(id,sk,cnt)=>{const S=document.getElementById(id),q=EXQ.q.trim().toLowerCase(),B=A.filter(({x,w})=>mt(x,w,q,sk));[...S.options].forEach((o,i)=>{if(!i)return;if(o.dataset.b==null)o.dataset.b=o.textContent;const n=cnt(B,o.value);o.textContent=`${o.dataset.b} (${nf(n)})`;o.disabled=!n&&!o.selected})};
-  const draw=()=>{const q=EXQ.q.trim().toLowerCase();const R=A.filter(({x,w})=>mt(x,w,q));
+  const facet=(id,sk,cnt)=>{const S=document.getElementById(id),q=qWords(EXQ.q),B=A.filter(({x,w})=>mt(x,w,q,sk));[...S.options].forEach((o,i)=>{if(!i)return;if(o.dataset.b==null)o.dataset.b=o.textContent;const n=cnt(B,o.value);o.textContent=`${o.dataset.b} (${nf(n)})`;o.disabled=!n&&!o.selected})};
+  const draw=()=>{const q=qWords(EXQ.q);const R=A.filter(({x,w})=>mt(x,w,q));
     facet('xt','t',(B,v)=>B.filter(({x})=>x.ti===+v).length);facet('xm','m',(B,v)=>B.filter(({x})=>inM(x,v)).length);facet('xc','c',(B,v)=>B.filter(({w})=>w.k===v).length);facet('xa','a',(B,v)=>B.filter(({x})=>audOk(x,+v)).length);
     const fb=document.getElementById('xf'),sb=document.getElementById('xsv');fb.textContent=`🎟️ ${t('fFree')} (${nf(A.filter(({x,w})=>mt(x,w,q,'f')&&free(x)).length)})`;fb.setAttribute('aria-pressed',EXQ.fr);sb.textContent=`${t('fSaved')} (${nf(A.filter(({x})=>FAV.has(favKey(x))).length)})`;sb.setAttribute('aria-pressed',EXQ.sv);
     if(EXQ.so!=='d'){const f=EXQ.so==='v'?'vis':'exh';R.sort((a,b)=>((b.x.x&&b.x.x[f])||0)-((a.x.x&&a.x.x[f])||0)||a.x.s-b.x.s)}
