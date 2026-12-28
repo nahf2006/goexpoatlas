@@ -52,4 +52,15 @@ URL:https://goexpoatlas.com/fairs/beton-2027-istanbul/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  eton-2027-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:haftek-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:HAFTEK 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/haftek-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ aftek-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

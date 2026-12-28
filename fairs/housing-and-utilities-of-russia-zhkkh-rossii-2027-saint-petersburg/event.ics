@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:housing-and-utilities-of-russia-zhkkh-rossii-2027-saint-petersburg@goe
+ xpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Housing and Utilities of Russia (ZhKKh Rossii) 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/housing-and-utilities-of-russia-zhkkh-ro
+ ssii-2027-saint-petersburg/
+DESCRIPTION:ZhKKh Rossii\, the international housing and utilities exhibit
+ ion at ExpoForum\, St Petersburg\, held alongside the Ecology of the Big 
+ City forum and showing water\, heating\, waste and infrastructure-moderni
+ sation solutions. — https://goexpoatlas.com/fairs/housing-and-utilities
+ -of-russia-zhkkh-rossii-2027-saint-petersburg/
+END:VEVENT
+END:VCALENDAR

@@ -229,4 +229,40 @@ URL:https://goexpoatlas.com/fairs/ecwatech-2027-moscow/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ecwatech-20
  27-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:skrepka-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Skrepka Expo 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/skrepka-expo-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/skrepka-exp
+ o-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:mashexpo-siberia-2027-novosibirsk@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:MashExpo Siberia 2027
+LOCATION:Novosibirsk Expocentre International Exhibition Centre\, Novosibi
+ rsk\, Russia
+URL:https://goexpoatlas.com/fairs/mashexpo-siberia-2027-novosibirsk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mashexpo-si
+ beria-2027-novosibirsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:metalworking-welding-ural-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Metalworking. Welding — Ural 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/metalworking-welding-ural-2027-yekaterin
+ burg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalworkin
+ g-welding-ural-2027-yekaterinburg/
+END:VEVENT
 END:VCALENDAR

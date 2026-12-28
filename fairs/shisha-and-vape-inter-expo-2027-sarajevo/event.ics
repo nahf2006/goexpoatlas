@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:shisha-and-vape-inter-expo-2027-sarajevo@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:SHISHA&VAPE INTER EXPO 2027
+LOCATION:Hotel Hills Congress & Termal Spa Resort\, Ilidža\, Sarajevo\, S
+ arajevo\, Bosnia & Herzegovina
+URL:https://goexpoatlas.com/fairs/shisha-and-vape-inter-expo-2027-sarajevo
+ /
+DESCRIPTION:SHISHA&VAPE INTER EXPO in Sarajevo\, the inaugural trade show 
+ for shisha\, vaping and nicotine pouches in Southeast Europe\, held at th
+ e Hotel Hills Congress Center in Ilidža. Mornings are B2B-only with a fr
+ ee verified trade pass\; adults 18+ can buy tickets at the door for the a
+ fternoon public hours. — https://goexpoatlas.com/fairs/shisha-and-vape-
+ inter-expo-2027-sarajevo/
+END:VEVENT
+END:VCALENDAR

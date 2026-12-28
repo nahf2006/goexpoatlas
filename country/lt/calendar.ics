@@ -8,6 +8,30 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:lithuanian-higher-education-fair-2027-kaunas@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Lithuanian Higher Education Fair 2027
+LOCATION:Žalgiris Arena\, Kaunas\, Kaunas\, Lithuania
+URL:https://goexpoatlas.com/fairs/lithuanian-higher-education-fair-2027-ka
+ unas/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/lithuanian-higher-
+ education-fair-2027-kaunas/
+END:VEVENT
+BEGIN:VEVENT
+UID:sveikata-ir-grozis-wellness-and-beauty-2027-kaunas@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Sveikata ir grožis (Wellness and Beauty) 2027
+LOCATION:Žalgiris Arena\, Kaunas\, Kaunas\, Lithuania
+URL:https://goexpoatlas.com/fairs/sveikata-ir-grozis-wellness-and-beauty-2
+ 027-kaunas/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/sveikata-ir
+ -grozis-wellness-and-beauty-2027-kaunas/
+END:VEVENT
+BEGIN:VEVENT
 UID:life-sciences-baltics-2027-kaunas@goexpoatlas.com
 DTSTAMP:20270427T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -41,6 +65,18 @@ LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
 URL:https://goexpoatlas.com/fairs/vilnius-book-fair-2027-vilnius/
 DESCRIPTION:Books — https://goexpoatlas.com/fairs/vilnius-book-fair-2027
  -vilnius/
+END:VEVENT
+BEGIN:VEVENT
+UID:artvilnius-2027-vilnius@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:ArtVilnius 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/artvilnius-2027-vilnius/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/artvilniu
+ s-2027-vilnius/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltic-days-of-dentistry-2027-vilnius@goexpoatlas.com

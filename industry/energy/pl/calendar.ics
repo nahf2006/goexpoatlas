@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:enex-2027-kielce@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:ENEX 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/enex-2027-kielce/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/enex-2027-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-gas-2027-kielce@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:EXPO-GAS 2027
+LOCATION:Targi Kielce (Expo Kielce)\, Kielce\, Poland
+URL:https://goexpoatlas.com/fairs/expo-gas-2027-kielce/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/expo-gas-2027-kielce/
+END:VEVENT
+BEGIN:VEVENT
+UID:solar-energy-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Solar Energy Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/solar-energy-expo-2027-warsaw/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-energy-expo-202
+ 7-warsaw/
+END:VEVENT
+END:VCALENDAR

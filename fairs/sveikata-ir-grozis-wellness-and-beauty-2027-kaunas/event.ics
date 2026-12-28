@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sveikata-ir-grozis-wellness-and-beauty-2027-kaunas@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Sveikata ir grožis (Wellness and Beauty) 2027
+LOCATION:Žalgiris Arena\, Kaunas\, Kaunas\, Lithuania
+URL:https://goexpoatlas.com/fairs/sveikata-ir-grozis-wellness-and-beauty-2
+ 027-kaunas/
+DESCRIPTION:Kaunas's Health and Beauty fair (Sveikata ir grožis) at Žalg
+ iris Arena\, split into a beauty section for hair\, skin\, nail care and 
+ salon equipment and a health section for rehabilitation\, supplements and
+  healthy eating. — https://goexpoatlas.com/fairs/sveikata-ir-grozis-wel
+ lness-and-beauty-2027-kaunas/
+END:VEVENT
+END:VCALENDAR

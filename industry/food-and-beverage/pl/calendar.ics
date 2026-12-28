@@ -96,4 +96,15 @@ URL:https://goexpoatlas.com/fairs/pomorskie-agro-expo-2027-gdansk/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/pomorskie-ag
  ro-expo-2027-gdansk/
 END:VEVENT
+BEGIN:VEVENT
+UID:wine-warsaw-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Wine Warsaw Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/wine-warsaw-expo-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wine-warsaw-
+ expo-2027-warsaw/
+END:VEVENT
 END:VCALENDAR

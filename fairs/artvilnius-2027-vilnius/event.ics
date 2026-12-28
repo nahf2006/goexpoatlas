@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:artvilnius-2027-vilnius@goexpoatlas.com
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:ArtVilnius 2027
+LOCATION:LITEXPO Lithuanian Exhibition and Congress Centre\, Vilnius\, Lit
+ huania
+URL:https://goexpoatlas.com/fairs/artvilnius-2027-vilnius/
+DESCRIPTION:ArtVilnius\, the international contemporary art fair at LITEXP
+ O\, the Baltics' largest art fair bringing Lithuanian and European galler
+ ies together with collector programmes and a public audience. — https:/
+ /goexpoatlas.com/fairs/artvilnius-2027-vilnius/
+END:VEVENT
+END:VCALENDAR

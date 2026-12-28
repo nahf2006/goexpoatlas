@@ -41,4 +41,15 @@ URL:https://goexpoatlas.com/fairs/rebuild-garabagh-2027-baku/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
  ebuild-garabagh-2027-baku/
 END:VEVENT
+BEGIN:VEVENT
+UID:road-and-traffic-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Road & Traffic 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/road-and-traffic-2027-baku/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ oad-and-traffic-2027-baku/
+END:VEVENT
 END:VCALENDAR

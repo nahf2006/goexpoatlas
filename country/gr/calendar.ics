@@ -31,6 +31,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/zootechnia-2
  027-thessaloniki/
 END:VEVENT
 BEGIN:VEVENT
+UID:athens-fashion-trade-show-2027-athens@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Athens Fashion Trade Show 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/athens-fashion-trade-show-2027-athens/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/athens-fashion-trade
+ -show-2027-athens/
+END:VEVENT
+BEGIN:VEVENT
 UID:expotrof-2027-athens@goexpoatlas.com
 DTSTAMP:20270130T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -133,6 +144,17 @@ LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
 URL:https://goexpoatlas.com/fairs/oenotelia-2027-athens/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/oenotelia-20
  27-athens/
+END:VEVENT
+BEGIN:VEVENT
+UID:premium-real-estate-expo-2027-athens@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Premium Real Estate Expo 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/premium-real-estate-expo-2027-athens/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/p
+ remium-real-estate-expo-2027-athens/
 END:VEVENT
 BEGIN:VEVENT
 UID:defea-2027-athens@goexpoatlas.com

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lifex-2027-baku@goexpoatlas.com
+DTSTAMP:20271118T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:LIFEX 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/lifex-2027-baku/
+DESCRIPTION:LIFEX is Azerbaijan's international lifestyle and consumer goo
+ ds exhibition at Baku Expo Center\, spanning home and interiors\, electro
+ nics\, smart tech\, furniture and HoReCa/retail solutions. Organised by I
+ teca Caspian\, it closes Baku's exhibition season in November. — https:
+ //goexpoatlas.com/fairs/lifex-2027-baku/
+END:VEVENT
+END:VCALENDAR

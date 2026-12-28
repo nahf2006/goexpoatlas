@@ -24,7 +24,7 @@ DTSTAMP:20270609T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270612
 SUMMARY:LeShow 2027
-LOCATION:Expocentre Fairgrounds\, Moscow\, Moscow\, Russia
+LOCATION:Main Stage Exhibition Hall\, Moscow\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/leshow-2027-moscow/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/leshow-2027-moscow/
 END:VEVENT
@@ -63,5 +63,28 @@ URL:https://goexpoatlas.com/fairs/junwex-st-petersburg-2027-saint-petersbu
  rg/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/junwex-st-petersburg
  -2027-saint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:cjf-child-and-junior-fashion-2027-spring-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:CJF – Child and Junior Fashion 2027. Spring
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cjf-child-and-junior-fashion-2027-spring
+ -moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cjf-child-and-junior
+ -fashion-2027-spring-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:junwex-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:JUNWEX Moscow 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/junwex-moscow-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/junwex-moscow-2027-m
+ oscow/
 END:VEVENT
 END:VCALENDAR

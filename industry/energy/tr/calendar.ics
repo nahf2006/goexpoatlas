@@ -51,4 +51,17 @@ URL:https://goexpoatlas.com/fairs/world-of-mobility-2027-istanbul/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-of-mobility-202
  7-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:icci-2027-international-energy-and-environment-fair-and-conference-ist
+ anbul@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:ICCI 2027 International Energy and Environment Fair and Conference
+LOCATION:WOW Istanbul Hotel & Convention Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/icci-2027-international-energy-and-envir
+ onment-fair-and-conference-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/icci-2027-internation
+ al-energy-and-environment-fair-and-conference-istanbul/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plastex-caspian-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Plastex Caspian 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/plastex-caspian-2027-baku/
+DESCRIPTION:Plastex Caspian is Azerbaijan's international plastics and rub
+ ber exhibition at Baku Expo Center\, showing raw materials\, processing m
+ achinery\, moulds and recycling technology. It runs within Caspian Constr
+ uction Week alongside BakuBuild and Aquatherm Baku. — https://goexpoatl
+ as.com/fairs/plastex-caspian-2027-baku/
+END:VEVENT
+END:VCALENDAR

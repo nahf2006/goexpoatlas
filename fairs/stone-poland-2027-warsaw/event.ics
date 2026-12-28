@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stone-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Stone Poland 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/stone-poland-2027-warsaw/
+DESCRIPTION:The 3rd Stone Poland international fair of natural stone and s
+ tonework machinery at Ptak Warsaw Expo\, showing marble\, granite and aut
+ omated processing lines to architects and contractors\, alongside Concret
+ e Expo in Construction Technologies Week. — https://goexpoatlas.com/fai
+ rs/stone-poland-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

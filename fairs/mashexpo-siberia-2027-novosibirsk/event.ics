@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mashexpo-siberia-2027-novosibirsk@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:MashExpo Siberia 2027
+LOCATION:Novosibirsk Expocentre International Exhibition Centre\, Novosibi
+ rsk\, Russia
+URL:https://goexpoatlas.com/fairs/mashexpo-siberia-2027-novosibirsk/
+DESCRIPTION:MashExpo Siberia\, the metalworking and welding machinery fair
+  at Novosibirsk Expocentre\, where suppliers from Russia\, Belarus and Ch
+ ina show machine tools\, tooling and robots to Siberian manufacturers\, w
+ ith a regional welders' competition. — https://goexpoatlas.com/fairs/ma
+ shexpo-siberia-2027-novosibirsk/
+END:VEVENT
+END:VCALENDAR

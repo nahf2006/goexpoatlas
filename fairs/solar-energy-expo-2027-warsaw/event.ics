@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solar-energy-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Solar Energy Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/solar-energy-expo-2027-warsaw/
+DESCRIPTION:The 6th Solar Energy Expo at Ptak Warsaw Expo\, held within Wa
+ rsaw Energy Week alongside cable\, hydrogen and lighting shows. The 2026 
+ edition drew over 21\,000 visitors interested in photovoltaics and energy
+  storage. — https://goexpoatlas.com/fairs/solar-energy-expo-2027-warsaw
+ /
+END:VEVENT
+END:VCALENDAR

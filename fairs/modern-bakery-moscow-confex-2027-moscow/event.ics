@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:modern-bakery-moscow-confex-2027-moscow@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270327
+SUMMARY:Modern Bakery Moscow | Confex 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/modern-bakery-moscow-confex-2027-moscow/
+DESCRIPTION:Modern Bakery Moscow and Confex\, the bakery and confectionery
+  equipment and ingredients fair at Timiryazev Center\, co-located with GO
+ TOVO for ready-to-eat food\; the 2026 edition had 232 exhibitors. — htt
+ ps://goexpoatlas.com/fairs/modern-bakery-moscow-confex-2027-moscow/
+END:VEVENT
+END:VCALENDAR

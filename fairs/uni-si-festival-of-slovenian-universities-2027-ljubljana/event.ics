@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uni-si-festival-of-slovenian-universities-2027-ljubljana@goexpoatlas.c
+ om
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:UNI-SI Festival of Slovenian Universities 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/uni-si-festival-of-slovenian-universitie
+ s-2027-ljubljana/
+DESCRIPTION:The UNI-SI Festival of Slovenian Universities at GR Ljubljana 
+ brings all eight Slovenian universities and 400+ study programmes togethe
+ r for prospective students\, with free admission. — https://goexpoatlas
+ .com/fairs/uni-si-festival-of-slovenian-universities-2027-ljubljana/
+END:VEVENT
+END:VCALENDAR

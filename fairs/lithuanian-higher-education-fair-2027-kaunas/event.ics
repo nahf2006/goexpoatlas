@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lithuanian-higher-education-fair-2027-kaunas@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Lithuanian Higher Education Fair 2027
+LOCATION:Žalgiris Arena\, Kaunas\, Kaunas\, Lithuania
+URL:https://goexpoatlas.com/fairs/lithuanian-higher-education-fair-2027-ka
+ unas/
+DESCRIPTION:Lithuania's Higher Education Fair (Aukštųjų mokyklų mugė)
+  at Žalgiris Arena in Kaunas\, a one-day free event where universities\,
+  colleges and vocational schools present programmes and admissions to stu
+ dents\, parents and teachers. — https://goexpoatlas.com/fairs/lithuania
+ n-higher-education-fair-2027-kaunas/
+END:VEVENT
+END:VCALENDAR

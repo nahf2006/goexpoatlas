@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rosbuild-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:RosBuild 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/rosbuild-2027-moscow/
+DESCRIPTION:RosBuild\, Expocentre's building and finishing materials fair 
+ at Timiryazev Center\, held within Russian Construction Week\, which brin
+ gs developers and manufacturers together under the Russian Chamber of Com
+ merce and Industry. — https://goexpoatlas.com/fairs/rosbuild-2027-mosco
+ w/
+END:VEVENT
+END:VCALENDAR

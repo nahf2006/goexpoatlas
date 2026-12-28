@@ -73,4 +73,15 @@ URL:https://goexpoatlas.com/fairs/global-ingredients-show-2027-moscow/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/global-ingre
  dients-show-2027-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:modern-bakery-moscow-confex-2027-moscow@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270327
+SUMMARY:Modern Bakery Moscow | Confex 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/modern-bakery-moscow-confex-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/modern-baker
+ y-moscow-confex-2027-moscow/
+END:VEVENT
 END:VCALENDAR

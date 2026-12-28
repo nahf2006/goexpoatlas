@@ -119,4 +119,26 @@ URL:https://goexpoatlas.com/fairs/drema-2027-poznan/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/drema-2027-
  poznan/
 END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-metaltech-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Warsaw MetalTech 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-metaltech-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/warsaw-meta
+ ltech-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:remadays-warsaw-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:RemaDays Warsaw 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/remadays-warsaw-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/remadays-wa
+ rsaw-2027-warsaw/
+END:VEVENT
 END:VCALENDAR

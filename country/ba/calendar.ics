@@ -21,6 +21,19 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/internation
  al-economy-fair-mostar-2027-mostar/
 END:VEVENT
 BEGIN:VEVENT
+UID:shisha-and-vape-inter-expo-2027-sarajevo@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:SHISHA&VAPE INTER EXPO 2027
+LOCATION:Hotel Hills Congress & Termal Spa Resort\, Ilidža\, Sarajevo\, S
+ arajevo\, Bosnia & Herzegovina
+URL:https://goexpoatlas.com/fairs/shisha-and-vape-inter-expo-2027-sarajevo
+ /
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/shisha-and-
+ vape-inter-expo-2027-sarajevo/
+END:VEVENT
+BEGIN:VEVENT
 UID:ekobis-2027-bihac@goexpoatlas.com
 DTSTAMP:20270902T000000Z
 DTSTART;VALUE=DATE:20270902

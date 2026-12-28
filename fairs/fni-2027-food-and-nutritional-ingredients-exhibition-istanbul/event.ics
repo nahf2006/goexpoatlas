@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fni-2027-food-and-nutritional-ingredients-exhibition-istanbul@goexpoat
+ las.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:FNI 2027 Food & Nutritional Ingredients Exhibition
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/fni-2027-food-and-nutritional-ingredient
+ s-exhibition-istanbul/
+DESCRIPTION:FNI\, the 7th Food & Nutritional Ingredients exhibition at Ist
+ anbul Expo Center\, showing ingredients\, additives\, raw materials and p
+ roduction technologies to food manufacturers\, co-located with CHCI and P
+ harmaist. — https://goexpoatlas.com/fairs/fni-2027-food-and-nutritional
+ -ingredients-exhibition-istanbul/
+END:VEVENT
+END:VCALENDAR

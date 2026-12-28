@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:icci-2027-international-energy-and-environment-fair-and-conference-ist
+ anbul@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:ICCI 2027 International Energy and Environment Fair and Conference
+LOCATION:WOW Istanbul Hotel & Convention Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/icci-2027-international-energy-and-envir
+ onment-fair-and-conference-istanbul/
+DESCRIPTION:ICCI\, Istanbul's international energy and environment fair an
+ d conference\, holds its 30th edition at WOW Istanbul Hotel\, bringing po
+ wer producers and cogeneration\, renewables and energy-storage suppliers 
+ together with conference sessions on the energy transition and grids. —
+  https://goexpoatlas.com/fairs/icci-2027-international-energy-and-environ
+ ment-fair-and-conference-istanbul/
+END:VEVENT
+END:VCALENDAR

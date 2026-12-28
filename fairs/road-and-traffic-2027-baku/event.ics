@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:road-and-traffic-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Road & Traffic 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/road-and-traffic-2027-baku/
+DESCRIPTION:Road & Traffic is the Caspian international road infrastructur
+ e and public transport exhibition at Baku Expo Center\, gathering supplie
+ rs of road-building technology\, traffic management and smart mobility sy
+ stems. Its 15th edition runs within Caspian Construction Week in October.
+  — https://goexpoatlas.com/fairs/road-and-traffic-2027-baku/
+END:VEVENT
+END:VCALENDAR

@@ -111,6 +111,29 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/miof-2027-
  moscow-international-optical-fair-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:cjf-child-and-junior-fashion-2027-spring-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:CJF – Child and Junior Fashion 2027. Spring
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cjf-child-and-junior-fashion-2027-spring
+ -moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cjf-child-and-junior
+ -fashion-2027-spring-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:skrepka-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Skrepka Expo 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/skrepka-expo-2027-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/skrepka-exp
+ o-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:artdom-2027-moscow@goexpoatlas.com
 DTSTAMP:20270218T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -178,6 +201,17 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/inlegmash-2027-mosco
  w/
 END:VEVENT
 BEGIN:VEVENT
+UID:rosbuild-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:RosBuild 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/rosbuild-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ osbuild-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:prodexpo-2027-moscow@goexpoatlas.com
 DTSTAMP:20270301T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -187,6 +221,18 @@ LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/prodexpo-2027-moscow/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prodexpo-202
  7-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:mashexpo-siberia-2027-novosibirsk@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:MashExpo Siberia 2027
+LOCATION:Novosibirsk Expocentre International Exhibition Centre\, Novosibi
+ rsk\, Russia
+URL:https://goexpoatlas.com/fairs/mashexpo-siberia-2027-novosibirsk/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mashexpo-si
+ beria-2027-novosibirsk/
 END:VEVENT
 BEGIN:VEVENT
 UID:petindustry-2027-saint-petersburg@goexpoatlas.com
@@ -256,6 +302,33 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/composite-e
  xpo-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:metalworking-welding-ural-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Metalworking. Welding — Ural 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/metalworking-welding-ural-2027-yekaterin
+ burg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalworkin
+ g-welding-ural-2027-yekaterinburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:housing-and-utilities-of-russia-zhkkh-rossii-2027-saint-petersburg@goe
+ xpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Housing and Utilities of Russia (ZhKKh Rossii) 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/housing-and-utilities-of-russia-zhkkh-ro
+ ssii-2027-saint-petersburg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ ousing-and-utilities-of-russia-zhkkh-rossii-2027-saint-petersburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:beaunity-by-intercharm-2027-moscow@goexpoatlas.com
 DTSTAMP:20270323T000000Z
 DTSTART;VALUE=DATE:20270323
@@ -265,6 +338,17 @@ LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/beaunity-by-intercharm-2027-moscow/
 DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beaunity-by
  -intercharm-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:modern-bakery-moscow-confex-2027-moscow@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270327
+SUMMARY:Modern Bakery Moscow | Confex 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/modern-bakery-moscow-confex-2027-moscow/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/modern-baker
+ y-moscow-confex-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:mosbuild-2027-moscow@goexpoatlas.com
@@ -481,7 +565,7 @@ DTSTAMP:20270609T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270612
 SUMMARY:LeShow 2027
-LOCATION:Expocentre Fairgrounds\, Moscow\, Moscow\, Russia
+LOCATION:Main Stage Exhibition Hall\, Moscow\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/leshow-2027-moscow/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/leshow-2027-moscow/
 END:VEVENT
@@ -628,6 +712,17 @@ LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/agroprodmash-2027-moscow/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agroprodmash
  -2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:junwex-moscow-2027-moscow@goexpoatlas.com
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:JUNWEX Moscow 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/junwex-moscow-2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/junwex-moscow-2027-m
+ oscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:weldex-2027-moscow@goexpoatlas.com

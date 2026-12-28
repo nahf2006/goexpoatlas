@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:remadays-warsaw-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:RemaDays Warsaw 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/remadays-warsaw-2027-warsaw/
+DESCRIPTION:The 22nd RemaDays Warsaw\, the leading advertising and printin
+ g fair in Central and Eastern Europe\, held within Warsaw Marketing Week 
+ at Ptak Warsaw Expo. The 2026 edition recorded nearly 29\,600 participant
+ s. — https://goexpoatlas.com/fairs/remadays-warsaw-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

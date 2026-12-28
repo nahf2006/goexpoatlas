@@ -40,6 +40,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kids-expo-r
  iga-2027-riga/
 END:VEVENT
 BEGIN:VEVENT
+UID:petexpo-2027-riga@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:PETEXPO 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/petexpo-2027-riga/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/petexpo-2027
+ -riga/
+END:VEVENT
+BEGIN:VEVENT
 UID:outdoor-riga-2027-riga@goexpoatlas.com
 DTSTAMP:20270319T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -137,6 +148,17 @@ LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
 URL:https://goexpoatlas.com/fairs/baltic-beauty-2027-riga/
 DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/baltic-beau
  ty-2027-riga/
+END:VEVENT
+BEGIN:VEVENT
+UID:zooexpo-2027-riga@goexpoatlas.com
+DTSTAMP:20271113T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271115
+SUMMARY:ZOOEXPO 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/zooexpo-2027-riga/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/zooexpo-2027
+ -riga/
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-industry-2027-riga@goexpoatlas.com

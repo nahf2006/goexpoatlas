@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concrete-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Concrete Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/concrete-expo-2027-warsaw/
+DESCRIPTION:The 3rd Concrete Expo at Ptak Warsaw Expo\, covering concrete 
+ production and processing for ready-mix and precast plants and constructi
+ on firms\, co-located with Stone Poland and Parking Tech Expo. — https:
+ //goexpoatlas.com/fairs/concrete-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

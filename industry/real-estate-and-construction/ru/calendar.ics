@@ -109,4 +109,29 @@ URL:https://goexpoatlas.com/fairs/mir-klimata-2027-climate-world-moscow/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/m
  ir-klimata-2027-climate-world-moscow/
 END:VEVENT
+BEGIN:VEVENT
+UID:rosbuild-2027-moscow@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:RosBuild 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/rosbuild-2027-moscow/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
+ osbuild-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:housing-and-utilities-of-russia-zhkkh-rossii-2027-saint-petersburg@goe
+ xpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Housing and Utilities of Russia (ZhKKh Rossii) 2027
+LOCATION:ExpoForum Convention and Exhibition Centre\, St Petersburg\, Sain
+ t Petersburg\, Russia
+URL:https://goexpoatlas.com/fairs/housing-and-utilities-of-russia-zhkkh-ro
+ ssii-2027-saint-petersburg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ ousing-and-utilities-of-russia-zhkkh-rossii-2027-saint-petersburg/
+END:VEVENT
 END:VCALENDAR

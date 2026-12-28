@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:premium-real-estate-expo-2027-athens@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Premium Real Estate Expo 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/premium-real-estate-expo-2027-athens/
+DESCRIPTION:Premium Real Estate Expo in Athens brings developers\, investo
+ rs\, brokers and property managers from Greece and abroad to Hall 1 of Me
+ tropolitan Expo. It is organised by RM International\, the company behind
+  the Expotrof food show. — https://goexpoatlas.com/fairs/premium-real-e
+ state-expo-2027-athens/
+END:VEVENT
+END:VCALENDAR

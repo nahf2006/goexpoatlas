@@ -53,4 +53,26 @@ URL:https://goexpoatlas.com/fairs/autostrada-new-infrastructure-2027-kielc
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  utostrada-new-infrastructure-2027-kielce/
 END:VEVENT
+BEGIN:VEVENT
+UID:stone-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Stone Poland 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/stone-poland-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ tone-poland-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:concrete-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Concrete Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/concrete-expo-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ oncrete-expo-2027-warsaw/
+END:VEVENT
 END:VCALENDAR

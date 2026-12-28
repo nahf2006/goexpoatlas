@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:metalworking-welding-ural-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Metalworking. Welding — Ural 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/metalworking-welding-ural-2027-yekaterin
+ burg/
+DESCRIPTION:Metalworking. Welding — Ural at Ekaterinburg-Expo\, showing 
+ machine tools and welding equipment under power in pavilions 1 and 3\, co
+ -located with the Metallurgy. Litmash show in pavilion 2. — https://goe
+ xpoatlas.com/fairs/metalworking-welding-ural-2027-yekaterinburg/
+END:VEVENT
+END:VCALENDAR

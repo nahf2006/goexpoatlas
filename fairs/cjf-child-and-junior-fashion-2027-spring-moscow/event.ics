@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cjf-child-and-junior-fashion-2027-spring-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:CJF – Child and Junior Fashion 2027. Spring
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cjf-child-and-junior-fashion-2027-spring
+ -moscow/
+DESCRIPTION:Spring edition of CJF\, Moscow's children's and junior fashion
+  trade fair in the Nemchinov Hall of Timiryazev Center\, where kidswear a
+ nd footwear makers from Russia\, Belarus\, China\, Turkey and Central Asi
+ a show collections to retail buyers. — https://goexpoatlas.com/fairs/cj
+ f-child-and-junior-fashion-2027-spring-moscow/
+END:VEVENT
+END:VCALENDAR

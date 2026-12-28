@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:skrepka-expo-2027-moscow@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Skrepka Expo 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/skrepka-expo-2027-moscow/
+DESCRIPTION:34th Skrepka Expo\, a B2B fair for stationery\, souvenirs and 
+ toys in the Vavilov Hall of Timiryazev Center\, including the Kids Russia
+  salon for children's goods. — https://goexpoatlas.com/fairs/skrepka-ex
+ po-2027-moscow/
+END:VEVENT
+END:VCALENDAR

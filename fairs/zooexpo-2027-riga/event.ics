@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zooexpo-2027-riga@goexpoatlas.com
+DTSTAMP:20271113T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271115
+SUMMARY:ZOOEXPO 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/zooexpo-2027-riga/
+DESCRIPTION:ZOOEXPO\, Riga's autumn pet fair at Ķīpsala\, with an intern
+ ational dog show in Hall 2 and a cat and exotic-animal show in Hall 1 alo
+ ngside pet-product stands. — https://goexpoatlas.com/fairs/zooexpo-2027
+ -riga/
+END:VEVENT
+END:VCALENDAR

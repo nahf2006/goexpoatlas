@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-forum-by-cosmoprof-ljubljana-2027-ljubljana@goexpoatlas.com
+DTSTAMP:20270403T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:BEAUTY FORUM by COSMOPROF Ljubljana 2027
+LOCATION:Ljubljana Exhibition and Convention Centre (Gospodarsko razstavi
+ šče)\, Ljubljana\, Slovenia
+URL:https://goexpoatlas.com/fairs/beauty-forum-by-cosmoprof-ljubljana-2027
+ -ljubljana/
+DESCRIPTION:BEAUTY FORUM by COSMOPROF Ljubljana\, Slovenia's main beauty-i
+ ndustry fair at GR Ljubljana\, gathering skincare\, hair\, nail and aesth
+ etic brands with lectures and the live Nail Cup Slovenia contest. — htt
+ ps://goexpoatlas.com/fairs/beauty-forum-by-cosmoprof-ljubljana-2027-ljubl
+ jana/
+END:VEVENT
+END:VCALENDAR

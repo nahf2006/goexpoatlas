@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:moldagrotech-spring-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Moldagrotech Spring 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/moldagrotech-spring-2027-chisinau/
+DESCRIPTION:Moldagrotech Spring in Chișinău is an international speciali
+ sed fair of machinery\, equipment and technology for the agro-industrial 
+ sector\, opening Moldova's farming season with Ministry of Agriculture su
+ pport. Its spring 2026 edition drew exhibitors from 8 countries. — http
+ s://goexpoatlas.com/fairs/moldagrotech-spring-2027-chisinau/
+END:VEVENT
+END:VCALENDAR

@@ -76,6 +76,28 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/r
  omtherm-2027-bucharest/
 END:VEVENT
 BEGIN:VEVENT
+UID:expo-flowers-and-garden-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Expo Flowers & Garden 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/expo-flowers-and-garden-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expo-flowers
+ -and-garden-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:agraria-2027-cluj-napoca@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:AGRARIA 2027
+LOCATION:Tetarom III Industrial Park\, Jucu (Cluj)\, Cluj-Napoca\, Romania
+URL:https://goexpoatlas.com/fairs/agraria-2027-cluj-napoca/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agraria-2027
+ -cluj-napoca/
+END:VEVENT
+BEGIN:VEVENT
 UID:digital-metal-and-tib-2027-bucharest@goexpoatlas.com
 DTSTAMP:20270511T000000Z
 DTSTART;VALUE=DATE:20270511

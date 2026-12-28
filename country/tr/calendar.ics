@@ -79,6 +79,19 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/if-wedding-fashion-i
  zmir-2027-izmir/
 END:VEVENT
 BEGIN:VEVENT
+UID:icci-2027-international-energy-and-environment-fair-and-conference-ist
+ anbul@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:ICCI 2027 International Energy and Environment Fair and Conference
+LOCATION:WOW Istanbul Hotel & Convention Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/icci-2027-international-energy-and-envir
+ onment-fair-and-conference-istanbul/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/icci-2027-internation
+ al-energy-and-environment-fair-and-conference-istanbul/
+END:VEVENT
+BEGIN:VEVENT
 UID:atrax-2027-istanbul@goexpoatlas.com
 DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
@@ -133,6 +146,17 @@ LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
 URL:https://goexpoatlas.com/fairs/emitt-2027-istanbul/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/emitt-2027-
  istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:bosphorus-boat-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bosphorus Boat Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/bosphorus-boat-show-2027-istanbul/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/bosphorus-boat-sh
+ ow-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
 UID:exposhipping-istanbul-2027-istanbul@goexpoatlas.com
@@ -201,6 +225,17 @@ LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
 URL:https://goexpoatlas.com/fairs/aymod-march-2027-istanbul/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/aymod-march-2027-ist
  anbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:haftek-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:HAFTEK 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/haftek-2027-istanbul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ aftek-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
 UID:franchise-istanbul-expo-2027-istanbul@goexpoatlas.com
@@ -424,6 +459,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/middle-east-
  food-fair-mff-2027-gaziantep/
 END:VEVENT
 BEGIN:VEVENT
+UID:anfas-fresh-antalya-2027-antalya@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:ANFAŞ Fresh Antalya 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-fresh-antalya-2027-antalya/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/anfas-fresh-
+ antalya-2027-antalya/
+END:VEVENT
+BEGIN:VEVENT
 UID:asansor-istanbul-2027-istanbul@goexpoatlas.com
 DTSTAMP:20270506T000000Z
 DTSTART;VALUE=DATE:20270506
@@ -510,6 +556,32 @@ LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
 URL:https://goexpoatlas.com/fairs/viv-turkey-2027-istanbul/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/viv-turkey-2
  027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:chci-2027-cosmetics-and-home-care-ingredients-exhibition-istanbul@goex
+ poatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:CHCI 2027 Cosmetics & Home Care Ingredients Exhibition
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/chci-2027-cosmetics-and-home-care-ingred
+ ients-exhibition-istanbul/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/chci-2027-c
+ osmetics-and-home-care-ingredients-exhibition-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:fni-2027-food-and-nutritional-ingredients-exhibition-istanbul@goexpoat
+ las.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:FNI 2027 Food & Nutritional Ingredients Exhibition
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/fni-2027-food-and-nutritional-ingredient
+ s-exhibition-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fni-2027-foo
+ d-and-nutritional-ingredients-exhibition-istanbul/
 END:VEVENT
 BEGIN:VEVENT
 UID:ttm-turkiye-textile-machinery-exhibition-2027-istanbul@goexpoatlas.com

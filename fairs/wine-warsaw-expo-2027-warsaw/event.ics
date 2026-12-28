@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wine-warsaw-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Wine Warsaw Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/wine-warsaw-expo-2027-warsaw/
+DESCRIPTION:The 4th Wine Warsaw Expo for wine producers\, traders and wine
+ making technology\, held within European HoReCa Week at Ptak Warsaw Expo 
+ with sommelier workshops and industry conferences. — https://goexpoatla
+ s.com/fairs/wine-warsaw-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

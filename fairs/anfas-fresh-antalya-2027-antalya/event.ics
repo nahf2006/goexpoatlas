@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anfas-fresh-antalya-2027-antalya@goexpoatlas.com
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:ANFAŞ Fresh Antalya 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/anfas-fresh-antalya-2027-antalya/
+DESCRIPTION:ANFAŞ Fresh Antalya\, the 7th edition of the fresh fruit and 
+ vegetable technologies fair at Anfaş Expo Center\, covering produce\, pa
+ ckaging\, storage and logistics for Türkiye's Mediterranean horticulture
+  sector\; it was moved from September 2026 to May 2027. — https://goexp
+ oatlas.com/fairs/anfas-fresh-antalya-2027-antalya/
+END:VEVENT
+END:VCALENDAR

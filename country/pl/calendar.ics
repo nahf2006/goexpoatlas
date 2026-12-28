@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:solar-energy-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Solar Energy Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/solar-energy-expo-2027-warsaw/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-energy-expo-202
+ 7-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:tsw-2027-kielce@goexpoatlas.com
 DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
@@ -30,6 +41,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/polagra-prem
  iery-2027-poznan/
 END:VEVENT
 BEGIN:VEVENT
+UID:warsaw-metaltech-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Warsaw MetalTech 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-metaltech-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/warsaw-meta
+ ltech-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:budma-2027-poznan@goexpoatlas.com
 DTSTAMP:20270126T000000Z
 DTSTART;VALUE=DATE:20270126
@@ -39,6 +61,17 @@ LOCATION:Poznań International Fair Grounds (MTP)\, Poznań\, Poland
 URL:https://goexpoatlas.com/fairs/budma-2027-poznan/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  udma-2027-poznan/
+END:VEVENT
+BEGIN:VEVENT
+UID:remadays-warsaw-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:RemaDays Warsaw 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/remadays-warsaw-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/remadays-wa
+ rsaw-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
 UID:warsaw-fleet-expo-2027-warsaw@goexpoatlas.com
@@ -95,6 +128,28 @@ LOCATION:AmberExpo Exhibition and Convention Centre\, Gdańsk\, Gdańsk\,
 URL:https://goexpoatlas.com/fairs/pomorskie-agro-expo-2027-gdansk/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/pomorskie-ag
  ro-expo-2027-gdansk/
+END:VEVENT
+BEGIN:VEVENT
+UID:stone-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Stone Poland 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/stone-poland-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ tone-poland-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:concrete-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Concrete Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/concrete-expo-2027-warsaw/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
+ oncrete-expo-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-sweet-2027-warsaw@goexpoatlas.com
@@ -206,6 +261,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/eurogastro-
  2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
+UID:wine-warsaw-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Wine Warsaw Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/wine-warsaw-expo-2027-warsaw/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wine-warsaw-
+ expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:amberif-spring-2027-gdansk@goexpoatlas.com
 DTSTAMP:20270311T000000Z
 DTSTART;VALUE=DATE:20270311
@@ -249,6 +315,18 @@ LOCATION:EXPO Kraków\, Kraków\, Poland
 URL:https://goexpoatlas.com/fairs/sport-expo-2027-krakow/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/sport-expo-
  2027-krakow/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-security-and-defence-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Warsaw Security & Defence Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-security-and-defence-expo-2027-wa
+ rsaw/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/warsaw-se
+ curity-and-defence-expo-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
 UID:warsaw-motorcycle-show-2027-warsaw@goexpoatlas.com

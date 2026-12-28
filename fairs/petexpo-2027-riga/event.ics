@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:petexpo-2027-riga@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:PETEXPO 2027
+LOCATION:Ķīpsala International Exhibition Centre (BT 1)\, Riga\, Latvia
+URL:https://goexpoatlas.com/fairs/petexpo-2027-riga/
+DESCRIPTION:PETEXPO at Ķīpsala in Riga\, the Baltics' largest pet fair\,
+  combining international dog and cat shows and working-dog demonstrations
+  with pet food and grooming products. — https://goexpoatlas.com/fairs/p
+ etexpo-2027-riga/
+END:VEVENT
+END:VCALENDAR

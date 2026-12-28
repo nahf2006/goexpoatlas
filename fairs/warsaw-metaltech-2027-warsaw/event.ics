@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-metaltech-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Warsaw MetalTech 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-metaltech-2027-warsaw/
+DESCRIPTION:The 5th Warsaw MetalTech fair for metalworking machines\, tool
+ s and technologies\, part of Warsaw Manufacturing Week at Ptak Warsaw Exp
+ o. The 2026 edition attracted over 6\,300 professionals from 25 countries
+ . — https://goexpoatlas.com/fairs/warsaw-metaltech-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

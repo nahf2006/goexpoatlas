@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Romania — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:indagra-and-indagra-food-2027-bucharest@goexpoatlas.com
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:Indagra & Indagra Food 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/indagra-and-indagra-food-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/indagra-and-
+ indagra-food-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:expo-flowers-and-garden-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Expo Flowers & Garden 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/expo-flowers-and-garden-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expo-flowers
+ -and-garden-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:agraria-2027-cluj-napoca@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:AGRARIA 2027
+LOCATION:Tetarom III Industrial Park\, Jucu (Cluj)\, Cluj-Napoca\, Romania
+URL:https://goexpoatlas.com/fairs/agraria-2027-cluj-napoca/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agraria-2027
+ -cluj-napoca/
+END:VEVENT
+END:VCALENDAR

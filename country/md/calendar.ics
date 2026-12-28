@@ -30,6 +30,17 @@ DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-mold
  ova-2027-chisinau/
 END:VEVENT
 BEGIN:VEVENT
+UID:moldagrotech-spring-2027-chisinau@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Moldagrotech Spring 2027
+LOCATION:IEC Moldexpo\, Chișinău\, Chișinău\, Moldova
+URL:https://goexpoatlas.com/fairs/moldagrotech-spring-2027-chisinau/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/moldagrotech
+ -spring-2027-chisinau/
+END:VEVENT
+BEGIN:VEVENT
 UID:moldconstruct-2027-chisinau@goexpoatlas.com
 DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401

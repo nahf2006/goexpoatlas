@@ -40,4 +40,26 @@ URL:https://goexpoatlas.com/fairs/azerbaijan-mining-expo-2027-baku/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/azerbaijan-
  mining-expo-2027-baku/
 END:VEVENT
+BEGIN:VEVENT
+UID:plastex-caspian-2027-baku@goexpoatlas.com
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Plastex Caspian 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/plastex-caspian-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plastex-cas
+ pian-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
+UID:lifex-2027-baku@goexpoatlas.com
+DTSTAMP:20271118T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:LIFEX 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/lifex-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/lifex-2027-
+ baku/
+END:VEVENT
 END:VCALENDAR

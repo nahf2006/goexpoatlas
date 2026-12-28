@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bosphorus-boat-show-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bosphorus Boat Show 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/bosphorus-boat-show-2027-istanbul/
+DESCRIPTION:Bosphorus Boat Show is Türkiye's largest boat show\, run by t
+ he yacht and boat builders' association YATED on land at Istanbul Expo Ce
+ nter in Yeşilköy\, featuring motor and sailing yachts\, catamarans\, sp
+ eedboats and jet skis alongside engines\, marine equipment\, diving and f
+ ishing gear\, leasing and insurance firms. — https://goexpoatlas.com/fa
+ irs/bosphorus-boat-show-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:athens-fashion-trade-show-2027-athens@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Athens Fashion Trade Show 2027
+LOCATION:Metropolitan Expo\, Athens\, Athens\, Greece
+URL:https://goexpoatlas.com/fairs/athens-fashion-trade-show-2027-athens/
+DESCRIPTION:Athens Fashion Trade Show at Metropolitan Expo is a seasonal p
+ latform bringing buyers\, retailers and wholesalers together with fashion
+  designers and suppliers from Greece and South-East Europe. It runs twice
+  a year alongside the Mostra Rota home-décor show. — https://goexpoatl
+ as.com/fairs/athens-fashion-trade-show-2027-athens/
+END:VEVENT
+END:VCALENDAR

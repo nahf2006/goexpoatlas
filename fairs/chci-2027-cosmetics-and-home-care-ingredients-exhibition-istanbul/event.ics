@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chci-2027-cosmetics-and-home-care-ingredients-exhibition-istanbul@goex
+ poatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:CHCI 2027 Cosmetics & Home Care Ingredients Exhibition
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/chci-2027-cosmetics-and-home-care-ingred
+ ients-exhibition-istanbul/
+DESCRIPTION:CHCI\, the 8th Cosmetics & Home Care Ingredients exhibition at
+  Istanbul Expo Center and Türkiye's only show dedicated to raw materials
+  and ingredients for cosmetics\, soap and detergents\, co-located with FN
+ I and Pharmaist. — https://goexpoatlas.com/fairs/chci-2027-cosmetics-an
+ d-home-care-ingredients-exhibition-istanbul/
+END:VEVENT
+END:VCALENDAR

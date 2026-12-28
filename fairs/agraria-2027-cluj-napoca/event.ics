@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agraria-2027-cluj-napoca@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:AGRARIA 2027
+LOCATION:Tetarom III Industrial Park\, Jucu (Cluj)\, Cluj-Napoca\, Romania
+URL:https://goexpoatlas.com/fairs/agraria-2027-cluj-napoca/
+DESCRIPTION:AGRARIA at Jucu near Cluj-Napoca is Transylvania's main farm s
+ how\, run by DLG\, featuring agricultural machinery\, farm inputs and the
+  Zootehnica livestock show. Entry is free with online registration or by 
+ ticket at the gate. — https://goexpoatlas.com/fairs/agraria-2027-cluj-n
+ apoca/
+END:VEVENT
+END:VCALENDAR
