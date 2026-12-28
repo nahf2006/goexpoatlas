@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:madex-2027-international-maritime-defense-industry-exhibition-busan@go
+ expoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:MADEX 2027 – International Maritime Defense Industry Exhibition
+LOCATION:BEXCO Busan\, Busan\, South Korea
+URL:https://goexpoatlas.com/fairs/madex-2027-international-maritime-defens
+ e-industry-exhibition-busan/
+DESCRIPTION:MADEX\, Busan's biennial maritime defence exhibition backed by
+  the ROK Navy\, gathering shipbuilders and naval systems suppliers. 2–4
+  June are business days for defence professionals and officials\; 5 June 
+ is a public day. — https://goexpoatlas.com/fairs/madex-2027-internation
+ al-maritime-defense-industry-exhibition-busan/
+END:VEVENT
+END:VCALENDAR

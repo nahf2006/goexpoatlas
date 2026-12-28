@@ -241,6 +241,19 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/smart-tech-k
  orea-stk-2027-seoul/
 END:VEVENT
 BEGIN:VEVENT
+UID:madex-2027-international-maritime-defense-industry-exhibition-busan@go
+ expoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:MADEX 2027 – International Maritime Defense Industry Exhibition
+LOCATION:BEXCO Busan\, Busan\, South Korea
+URL:https://goexpoatlas.com/fairs/madex-2027-international-maritime-defens
+ e-industry-exhibition-busan/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/madex-202
+ 7-international-maritime-defense-industry-exhibition-busan/
+END:VEVENT
+BEGIN:VEVENT
 UID:seoul-food-2027-goyang@goexpoatlas.com
 DTSTAMP:20270608T000000Z
 DTSTART;VALUE=DATE:20270608
