@@ -21,6 +21,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/investing-i
  n-african-mining-indaba-2027-cape-town/
 END:VEVENT
 BEGIN:VEVENT
+UID:sigma-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:SiGMA Africa 2027
+LOCATION:Grand Arena\, GrandWest\, Cape Town\, Cape Town\, South Africa
+URL:https://goexpoatlas.com/fairs/sigma-africa-2027-cape-town/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/sigma-africa
+ -2027-cape-town/
+END:VEVENT
+BEGIN:VEVENT
 UID:investec-cape-town-art-fair-2027-cape-town@goexpoatlas.com
 DTSTAMP:20270219T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -43,6 +54,19 @@ LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
 URL:https://goexpoatlas.com/fairs/meetings-africa-2027-johannesburg/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/meetings-af
  rica-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravan-and-overland-show-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Caravan & Overland Show 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/caravan-and-overland-show-2027-johannesb
+ urg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravan-and-overl
+ and-show-2027-johannesburg/
 END:VEVENT
 BEGIN:VEVENT
 UID:africa-energy-indaba-2027-cape-town@goexpoatlas.com
@@ -119,6 +143,18 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/comic-con
  -cape-town-2027-cape-town/
 END:VEVENT
 BEGIN:VEVENT
+UID:huntex-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270429T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270503
+SUMMARY:HuntEx 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/huntex-2027-johannesburg/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/huntex-2027
+ -johannesburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:africa-s-travel-indaba-2027-durban@goexpoatlas.com
 DTSTAMP:20270510T000000Z
 DTSTART;VALUE=DATE:20270510
@@ -152,6 +188,19 @@ LOCATION:NAMPO Park\, Bothaville\, Bothaville\, South Africa
 URL:https://goexpoatlas.com/fairs/nampo-harvest-day-2027-bothaville/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/nampo-harves
  t-day-2027-bothaville/
+END:VEVENT
+BEGIN:VEVENT
+UID:allfashion-sourcing-cape-town-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:allfashion sourcing Cape Town 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/allfashion-sourcing-cape-town-2027-cape-
+ town/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/allfashion-sourcing-
+ cape-town-2027-cape-town/
 END:VEVENT
 BEGIN:VEVENT
 UID:securex-africa-2027-johannesburg@goexpoatlas.com
@@ -201,6 +250,31 @@ URL:https://goexpoatlas.com/fairs/big-5-construct-south-africa-2027-johann
  esburg/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
  ig-5-construct-south-africa-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:south-africa-infrastructure-expo-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:South Africa Infrastructure Expo 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/south-africa-infrastructure-expo-2027-jo
+ hannesburg/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ outh-africa-infrastructure-expo-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:aero-south-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:AERO South Africa 2027
+LOCATION:Lanseria International Airport\, Johannesburg\, Johannesburg\, So
+ uth Africa
+URL:https://goexpoatlas.com/fairs/aero-south-africa-2027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aero-south-
+ africa-2027-johannesburg/
 END:VEVENT
 BEGIN:VEVENT
 UID:hotel-and-hospitality-expo-africa-2027-cape-town@goexpoatlas.com

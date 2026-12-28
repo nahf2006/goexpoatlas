@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:huntex-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270429T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270503
+SUMMARY:HuntEx 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/huntex-2027-johannesburg/
+DESCRIPTION:South Africa's leading hunting\, sport-shooting and outdoor-li
+ festyle show\, with a VIP day followed by three public days. — https://
+ goexpoatlas.com/fairs/huntex-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

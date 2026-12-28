@@ -41,4 +41,15 @@ URL:https://goexpoatlas.com/fairs/growtech-west-africa-2027-lagos/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/growtech-wes
  t-africa-2027-lagos/
 END:VEVENT
+BEGIN:VEVENT
+UID:nigeria-halal-expo-2027-lagos@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Nigeria Halal Expo 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-halal-expo-2027-lagos/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/nigeria-hala
+ l-expo-2027-lagos/
+END:VEVENT
 END:VCALENDAR

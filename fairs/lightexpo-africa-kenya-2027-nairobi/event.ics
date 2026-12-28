@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lightexpo-africa-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Lightexpo Africa Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/lightexpo-africa-kenya-2027-nairobi/
+DESCRIPTION:East Africa's lighting\, LED and electrical fittings show\, pa
+ rt of Expogroup's July cluster at Carnivore Grounds. — https://goexpoat
+ las.com/fairs/lightexpo-africa-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

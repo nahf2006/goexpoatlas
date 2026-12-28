@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:powerelec-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Powerelec Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/powerelec-nigeria-2027-lagos/
+DESCRIPTION:Lagos trade show for solar\, storage and electrical power equi
+ pment aimed at distributors\, installers and project developers. — http
+ s://goexpoatlas.com/fairs/powerelec-nigeria-2027-lagos/
+END:VEVENT
+END:VCALENDAR

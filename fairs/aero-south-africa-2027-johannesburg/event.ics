@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aero-south-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:AERO South Africa 2027
+LOCATION:Lanseria International Airport\, Johannesburg\, Johannesburg\, So
+ uth Africa
+URL:https://goexpoatlas.com/fairs/aero-south-africa-2027-johannesburg/
+DESCRIPTION:South Africa's general-aviation show held airside at Lanseria 
+ International Airport\, with demo flights and a pre-owned aircraft area. 
+ — https://goexpoatlas.com/fairs/aero-south-africa-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

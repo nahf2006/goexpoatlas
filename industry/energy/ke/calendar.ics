@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energy exhibitions in Kenya — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:power-and-energy-africa-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Power & Energy Africa Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/power-and-energy-africa-kenya-2027-nairo
+ bi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/power-and-energy-afri
+ ca-kenya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:solar-africa-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+SUMMARY:Solar Africa Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/solar-africa-kenya-2027-nairobi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-africa-kenya-20
+ 27-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:lightexpo-africa-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Lightexpo Africa Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/lightexpo-africa-kenya-2027-nairobi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/lightexpo-africa-keny
+ a-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

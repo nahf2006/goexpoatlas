@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:power-and-electricity-expo-ivory-coast-2027-abidjan@goexpoatlas.com
+DTSTAMP:20270902T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+SUMMARY:Power & Electricity Expo Ivory Coast 2027
+LOCATION:Parc des Expositions d'Abidjan\, Abidjan\, Côte d’Ivoire
+URL:https://goexpoatlas.com/fairs/power-and-electricity-expo-ivory-coast-2
+ 027-abidjan/
+DESCRIPTION:Power and electricity trade fair in Abidjan serving Côte d'Iv
+ oire and francophone West Africa's energy sector. — https://goexpoatlas
+ .com/fairs/power-and-electricity-expo-ivory-coast-2027-abidjan/
+END:VEVENT
+END:VCALENDAR

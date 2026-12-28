@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afriglass-windex-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:AfriGlass / Windex Africa 2027
+LOCATION:Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/afriglass-windex-africa-2027-nairobi/
+DESCRIPTION:First dedicated African trade fair for the glass\, window and 
+ door industry\, in Nairobi. — https://goexpoatlas.com/fairs/afriglass-w
+ index-africa-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

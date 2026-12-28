@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caravan-and-overland-show-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Caravan & Overland Show 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/caravan-and-overland-show-2027-johannesb
+ urg/
+DESCRIPTION:Consumer show for caravans\, trailers\, 4x4s and overlanding g
+ ear in Midrand. — https://goexpoatlas.com/fairs/caravan-and-overland-sh
+ ow-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

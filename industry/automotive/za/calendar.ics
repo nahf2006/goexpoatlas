@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in South Africa — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:festival-of-motoring-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festival of Motoring 2027
+LOCATION:Kyalami Grand Prix Circuit\, Midrand\, Johannesburg\, South Afric
+ a
+URL:https://goexpoatlas.com/fairs/festival-of-motoring-2027-johannesburg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/festival-of-motor
+ ing-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:automechanika-johannesburg-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Automechanika Johannesburg 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/automechanika-johannesburg-2027-johannes
+ burg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-joh
+ annesburg-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:caravan-and-overland-show-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Caravan & Overland Show 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/caravan-and-overland-show-2027-johannesb
+ urg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/caravan-and-overl
+ and-show-2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

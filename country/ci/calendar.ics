@@ -30,6 +30,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/africa-ceo-
  forum-2027-abidjan/
 END:VEVENT
 BEGIN:VEVENT
+UID:power-and-electricity-expo-ivory-coast-2027-abidjan@goexpoatlas.com
+DTSTAMP:20270902T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+SUMMARY:Power & Electricity Expo Ivory Coast 2027
+LOCATION:Parc des Expositions d'Abidjan\, Abidjan\, Côte d’Ivoire
+URL:https://goexpoatlas.com/fairs/power-and-electricity-expo-ivory-coast-2
+ 027-abidjan/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/power-and-electricity
+ -expo-ivory-coast-2027-abidjan/
+END:VEVENT
+BEGIN:VEVENT
 UID:archibat-2027-abidjan@goexpoatlas.com
 DTSTAMP:20271014T000000Z
 DTSTART;VALUE=DATE:20271014

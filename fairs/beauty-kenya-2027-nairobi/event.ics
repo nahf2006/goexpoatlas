@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beauty-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270521T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:Beauty Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/beauty-kenya-2027-nairobi/
+DESCRIPTION:East African trade fair for cosmetics\, hair care and salon eq
+ uipment\; 8th edition at Sarit Expo Centre. — https://goexpoatlas.com/f
+ airs/beauty-kenya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

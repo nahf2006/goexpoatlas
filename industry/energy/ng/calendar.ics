@@ -44,4 +44,41 @@ URL:https://goexpoatlas.com/fairs/nigeria-energy-2027-lagos/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/nigeria-energy-2027-l
  agos/
 END:VEVENT
+BEGIN:VEVENT
+UID:solar-and-storage-live-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:Solar & Storage Live Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-nigeria-2027-lago
+ s/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-and-storage-liv
+ e-nigeria-2027-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:powerelec-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Powerelec Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/powerelec-nigeria-2027-lagos/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/powerelec-nigeria-202
+ 7-lagos/
+END:VEVENT
+BEGIN:VEVENT
+UID:nigeria-international-new-energy-and-power-industry-expo-nnepie-2027-l
+ agos@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:Nigeria International New Energy & Power Industry Expo (NNEPIE) 20
+ 27
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-international-new-energy-and-pow
+ er-industry-expo-nnepie-2027-lagos/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/nigeria-international
+ -new-energy-and-power-industry-expo-nnepie-2027-lagos/
+END:VEVENT
 END:VCALENDAR

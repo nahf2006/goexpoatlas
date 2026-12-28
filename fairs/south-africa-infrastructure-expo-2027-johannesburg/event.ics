@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:south-africa-infrastructure-expo-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:South Africa Infrastructure Expo 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/south-africa-infrastructure-expo-2027-jo
+ hannesburg/
+DESCRIPTION:South Africa's public-infrastructure expo covering power\, wat
+ er\, transport and smart cities\, held at Gallagher alongside Big 5 Const
+ ruct. — https://goexpoatlas.com/fairs/south-africa-infrastructure-expo-
+ 2027-johannesburg/
+END:VEVENT
+END:VCALENDAR

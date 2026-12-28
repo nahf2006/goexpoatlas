@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Kenya — Expo Atla
+ s
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:buildexpo-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Buildexpo Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/buildexpo-kenya-2027-nairobi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ uildexpo-kenya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-5-construct-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:Big 5 Construct Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/big-5-construct-kenya-2027-nairobi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ig-5-construct-kenya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:afriglass-windex-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:AfriGlass / Windex Africa 2027
+LOCATION:Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/afriglass-windex-africa-2027-nairobi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ friglass-windex-africa-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

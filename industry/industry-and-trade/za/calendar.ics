@@ -84,4 +84,16 @@ URL:https://goexpoatlas.com/fairs/manufacturing-indaba-2027-johannesburg/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/manufacturi
  ng-indaba-2027-johannesburg/
 END:VEVENT
+BEGIN:VEVENT
+UID:aero-south-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:AERO South Africa 2027
+LOCATION:Lanseria International Airport\, Johannesburg\, Johannesburg\, So
+ uth Africa
+URL:https://goexpoatlas.com/fairs/aero-south-africa-2027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aero-south-
+ africa-2027-johannesburg/
+END:VEVENT
 END:VCALENDAR

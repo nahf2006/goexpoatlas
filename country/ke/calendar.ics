@@ -32,6 +32,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/propak-east
  -africa-2027-nairobi/
 END:VEVENT
 BEGIN:VEVENT
+UID:afriglass-windex-africa-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:AfriGlass / Windex Africa 2027
+LOCATION:Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/afriglass-windex-africa-2027-nairobi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
+ friglass-windex-africa-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
 UID:gulfood360-kenya-2027-nairobi@goexpoatlas.com
 DTSTAMP:20270504T000000Z
 DTSTART;VALUE=DATE:20270504
@@ -52,6 +63,17 @@ LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
 URL:https://goexpoatlas.com/fairs/medexpo-kenya-2027-nairobi/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/medexpo-ke
  nya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:beauty-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270521T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:Beauty Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/beauty-kenya-2027-nairobi/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-keny
+ a-2027-nairobi/
 END:VEVENT
 BEGIN:VEVENT
 UID:asfw-nairobi-2027-africa-sourcing-and-fashion-week-nairobi@goexpoatlas
@@ -154,6 +176,17 @@ LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
 URL:https://goexpoatlas.com/fairs/afriwood-kenya-2027-nairobi/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/afriwood-ke
  nya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:lightexpo-africa-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270704
+SUMMARY:Lightexpo Africa Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/lightexpo-africa-kenya-2027-nairobi/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/lightexpo-africa-keny
+ a-2027-nairobi/
 END:VEVENT
 BEGIN:VEVENT
 UID:autoexpo-kenya-2027-nairobi@goexpoatlas.com

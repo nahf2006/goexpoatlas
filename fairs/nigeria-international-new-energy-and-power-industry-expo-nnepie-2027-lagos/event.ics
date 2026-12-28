@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nigeria-international-new-energy-and-power-industry-expo-nnepie-2027-l
+ agos@goexpoatlas.com
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270918
+SUMMARY:Nigeria International New Energy & Power Industry Expo (NNEPIE) 20
+ 27
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/nigeria-international-new-energy-and-pow
+ er-industry-expo-nnepie-2027-lagos/
+DESCRIPTION:New-energy and power-equipment fair in Lagos with strong Chine
+ se manufacturer participation and a co-located lighting expo. — https:/
+ /goexpoatlas.com/fairs/nigeria-international-new-energy-and-power-industr
+ y-expo-nnepie-2027-lagos/
+END:VEVENT
+END:VCALENDAR

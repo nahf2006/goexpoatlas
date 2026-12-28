@@ -7,4 +7,15 @@ X-WR-CALNAME:Exhibitions in Togo — Expo Atlas
 X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:elearning-africa-2027-lome@goexpoatlas.com
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:eLearning Africa 2027
+LOCATION:Lomé\, Togo
+URL:https://goexpoatlas.com/fairs/elearning-africa-2027-lome/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/elearning-africa-2
+ 027-lome/
+END:VEVENT
 END:VCALENDAR

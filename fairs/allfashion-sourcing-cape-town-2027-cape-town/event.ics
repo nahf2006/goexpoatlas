@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:allfashion-sourcing-cape-town-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:allfashion sourcing Cape Town 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, S
+ outh Africa
+URL:https://goexpoatlas.com/fairs/allfashion-sourcing-cape-town-2027-cape-
+ town/
+DESCRIPTION:Messe Frankfurt's apparel\, textile and footwear sourcing fair
+  in Cape Town\, with business matchmaking\, runway shows and a young desi
+ gner competition. — https://goexpoatlas.com/fairs/allfashion-sourcing-c
+ ape-town-2027-cape-town/
+END:VEVENT
+END:VCALENDAR

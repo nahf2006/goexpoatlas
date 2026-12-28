@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solar-and-storage-live-nigeria-2027-lagos@goexpoatlas.com
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:Solar & Storage Live Nigeria 2027
+LOCATION:Landmark Centre\, Victoria Island\, Lagos\, Lagos\, Nigeria
+URL:https://goexpoatlas.com/fairs/solar-and-storage-live-nigeria-2027-lago
+ s/
+DESCRIPTION:Terrapinn's solar\, battery storage and EV-charging show in La
+ gos\, free to attend with registration. — https://goexpoatlas.com/fairs
+ /solar-and-storage-live-nigeria-2027-lagos/
+END:VEVENT
+END:VCALENDAR

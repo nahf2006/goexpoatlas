@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sigma-africa-2027-cape-town@goexpoatlas.com
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:SiGMA Africa 2027
+LOCATION:Grand Arena\, GrandWest\, Cape Town\, Cape Town\, South Africa
+URL:https://goexpoatlas.com/fairs/sigma-africa-2027-cape-town/
+DESCRIPTION:Africa's iGaming and betting summit and expo in Cape Town\, br
+ inging together operators\, regulators\, tech suppliers and affiliates. 
+ — https://goexpoatlas.com/fairs/sigma-africa-2027-cape-town/
+END:VEVENT
+END:VCALENDAR
