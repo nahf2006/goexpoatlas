@@ -23,3 +23,4 @@
 - 2026-12-26 | معارض الأسبوع الجاي: Nouakchott International Book Fair 2026 نواكشوط، 31st Dhaka International Trade Fair 2027 دكا، FACETS Sri Lanka 2027 كولومبو | https://goexpoatlas.com/#explore | مجدول
 - 2026-12-27 | مقال: معارض التقنية والذكاء الاصطناعي في السعودية والخليج 2027 | https://goexpoatlas.com/guides/2026-12-27-technology-ai-exhibitions-saudi-gulf-2027/ | مجدول
 - 2026-12-28 | معرض Foodex Saudi 2027 الرياض | https://goexpoatlas.com/fairs/foodex-saudi-2027-riyadh/ | مجدول
+- 2026-12-29 | مقال: أهم معارض السعودية والخليج في مارس 2027 | https://goexpoatlas.com/guides/2026-12-29-saudi-gulf-exhibitions-march-2027/ | مجدول
