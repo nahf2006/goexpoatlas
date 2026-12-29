@@ -1487,3 +1487,18 @@
 - 2026-12-29 | شرق آسيا وأوقيانوسيا | ws | بحث عميق: لا يوجد موثّق (Samoa Tourism Exchange 2026 انتهى، لا تواريخ 2027).
 - 2026-12-29 | شرق آسيا وأوقيانوسيا | to | بحث عميق: لا يوجد موثّق (Tonga Career Expo 2026 انتهى).
 - 2026-12-29 | شرق آسيا وأوقيانوسيا | sb | بحث عميق: لا يوجد موثّق (المعرض التجاري الوطني 2026 أُقيم 8 سبتمبر في هونيارا؛ لا تاريخ 2027).
+- 2026-12-29 | جنوب وجنوب شرق آسيا | th | +2: Cybersec Asia (20–21 يناير، QSNCC؛ 3 مصادر) وMeat Pro Asia (10–12 مارس، إمباكت، رسمي chk)؛ تدقيق رسمي (chk) لـ THAIFEX-HOREC (+reg) وVIV Asia (ed:18) وAutomation Thailand (fee:2+reg، حُذفت الساعات لأنها TBC) وASEE (حُذف fee:0 غير المثبت)؛ Thailand Industrial Fair حُذف fee:0 (مصدر دليل فقط)؛ Automation Expo Pattaya حُذف vis المخالف للرسمي. رُفض Smart Retail Expo (3–5 مقابل 4–5 مارس) وBangkok RHVAC (Eventbrite+دليل) وTITF وKind+Jugend ASEAN وLOUPE (تضارب). Bangkok Gems فبراير ما زال بلا تأكيد رسمي (ed:75). منظّمون: Messe Frankfurt، VNU؛ مراكز: IMPACT، BITEC (فاضي)؛ QSNCC محجوب.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | lk | تدقيق رسمي EDB (chk) لـ FACETS 2027 وSri Lanka Expo 2027؛ لا جديد موثّق (Jaffna ITF مصدر واحد، EDEX بلا تواريخ). مراكز: BMICH/SLECC عبر tradefairdates وeventseye.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | bd | +1: BATEXPO 2027 (20–21 مارس، United Convention Center؛ BSS + Daily Sun). chk لـ DITF 2027 (موقع EPB) وBTKG 2027 (ed:2). باقي للفحص: IPF Bangladesh (eventseye 20 يناير مقابل 30 مارس عندنا)، Pharma Bangladesh Expo (أدلة فقط 6–8 مايو). رُفض GAPEXPO وGTB وDenim Expo (تضارب/مصدر واحد). منظّمون: EPB، Chan Chao، CEMS؛ مراكز: ICCB، BCFEC.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | np | +1: Hotel Expo 2027 (16–17 يناير، Royal Tulip كاتماندو؛ 3 مصادر صحفية). Nepal Wood/Buildcon/Medical Show متطابقة في الأدلة لكن مواقع Futurex محجوبة فلا chk. مراكز: Bhrikutimandap عبر tradefairdates.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | bn | +1: Consumer Fair & Trade Expo الـ34 (27–31 يناير، ICC بيراكاس؛ كتيّب المنظّم + borneotradepulse).
+- 2026-12-29 | جنوب وجنوب شرق آسيا | kh | لا جديد: CAMAUTO 2027 متضارب (15–17 مقابل 28–30 سبتمبر)؛ معارض CamBuild المصاحبة وسلسلة Chan Chao بلا مصدر رسمي.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | tl | لا يوجد موثّق: Dili International Trade Expo آخر دورة 2025.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | la | لا يوجد موثّق: معارض فيينتيان كلها دورات 2026.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | bt | لا يوجد موثّق: BITM 2027 مصدر واحد؛ Construction & Wood Expo «أبريل 2027؟».
+- 2026-12-29 | جنوب وجنوب شرق آسيا | af | لا يوجد موثّق لعام 2027.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | in | تدقيق رسمي (chk) لـ IIJS Signature (fee:1+reg)، NDWBF (hrs)، IMTEX (reg)، India Energy Week، Aero India، Bharat Tex (hrs+reg). باقي للفحص: Kids India (تقويم سفارة برن 18 مارس مقابل 4–6 مارس)، نهاية Vibrant Gujarat Trade Show (13 يناير غير مؤكد)، AAHAR (ITPO محجوب). رُفض CEWE وIndusfood Manufacturing.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | my | +2: AISSE 2027 (26–28 يناير، ميتك؛ رسمي + Bernama، بلا chk لوجود إشعار إعادة جدولة لم يُقرأ) وDRT Show Malaysia (19–21 فبراير، KLCC؛ قائمة ICE الإيطالية + breakingtravelnews). مراكز: MITEC عبر قوائم.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | vn | +1: HAWAEXPO 2027 (3–6 مارس، SECC؛ تقويم SECC الرسمي chk). VIATT chk. مراكز: SECC.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | sg | مراجعة سريعة بلا جديد؛ معارض Singapore EXPO الاستهلاكية (بيع تجزئة) لم تُضف. عنوان Changi Exhibition Centre.
+- 2026-12-29 | جنوب وجنوب شرق آسيا | id | مراجعة سريعة بلا جديد؛ IIETE 2027 مصدر واحد.
