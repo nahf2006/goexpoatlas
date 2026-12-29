@@ -1,0 +1,278 @@
+{
+ "for_day": "2026-12-29",
+ "fetched_at_utc": "2026-12-29T21:38:43Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-29",
+   "views": 36,
+   "visitors": 26,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 9,
+     "views": 9
+    },
+    {
+     "country": "IQ",
+     "visitors": 2,
+     "views": 6
+    },
+    {
+     "country": "DZ",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "TH",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "IN",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "CD",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "VN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "GB",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "HK",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "JP",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "NL",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SY",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/venue/kif/",
+     "views": 10
+    },
+    {
+     "path": "/fairs/iqdex-2027-baghdad/",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/bouwbeurs-2027-utrecht/",
+     "views": 2
+    },
+    {
+     "path": "/#f-iqdex-2027-baghdad",
+     "views": 2
+    },
+    {
+     "path": "/en/month/2027-08/kr/",
+     "views": 2
+    },
+    {
+     "path": "/guides/2026-12-24-cityscape-global-2027-riyadh-visitor-guide/",
+     "views": 2
+    },
+    {
+     "path": "/en/month/2027-02/es/",
+     "views": 1
+    },
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/cphi-korea-2027-seoul/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 20
+    },
+    {
+     "source": "bing.com",
+     "visitors": 5
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    },
+    {
+     "source": "perplexity.ai",
+     "visitors": 1
+    },
+    {
+     "source": "t.co",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1726
+  },
+  "day_before": {
+   "day": "2026-12-28",
+   "views": 40,
+   "visitors": 15,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 5,
+     "views": 9
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 23
+    },
+    {
+     "country": "CN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "IN",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "PT",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "TR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#explore",
+     "views": 12
+    },
+    {
+     "path": "/",
+     "views": 6
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 3
+    },
+    {
+     "path": "/country/sa/",
+     "views": 2
+    },
+    {
+     "path": "/#f-maison-chic-expo-riyadh-2027-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/#join",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/zimbabwe-international-trade-fair-zitf-2027-bulawayo/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/beauty-and-hair-expo-zagreb-2027-zagreb/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/interphex-week-tokyo-2027-tokyo/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/home-expo-2027-luxembourg/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 10
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 2
+    },
+    {
+     "source": "chatgpt.com",
+     "visitors": 1
+    },
+    {
+     "source": "duckduckgo.com",
+     "visitors": 1
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    },
+    {
+     "source": "t.co",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1726
+  },
+  "today_so_far": {
+   "day": "2026-12-30",
+   "views": 0,
+   "visitors": 0,
+   "countries": [],
+   "pages": [],
+   "sources": [],
+   "total_all_time": 1726
+  }
+ }
+}
