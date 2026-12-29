@@ -8,6 +8,18 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:cybersec-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270122
+SUMMARY:Cybersec Asia 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/cybersec-asia-2027-bangkok/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/cybersec-asi
+ a-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
 UID:bangkok-gems-and-jewelry-fair-february-2027-bangkok@goexpoatlas.com
 DTSTAMP:20270223T000000Z
 DTSTART;VALUE=DATE:20270223
@@ -77,6 +89,17 @@ LOCATION:Bangkok International Trade & Exhibition Centre (BITEC)\, Bangkok
 URL:https://goexpoatlas.com/fairs/food-pack-asia-2027-bangkok/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-pack-as
  ia-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
+UID:meat-pro-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Meat Pro Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/meat-pro-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/meat-pro-asi
+ a-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
 UID:asee-asean-smart-energy-and-energy-storage-expo-2027-bangkok@goexpoatl

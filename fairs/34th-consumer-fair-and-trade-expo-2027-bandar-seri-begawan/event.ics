@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:34th-consumer-fair-and-trade-expo-2027-bandar-seri-begawan@goexpoatlas
+ .com
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+SUMMARY:34th Consumer Fair & Trade Expo 2027
+LOCATION:International Convention Centre (ICC)\, Berakas\, Bandar Seri Beg
+ awan\, Brunei
+URL:https://goexpoatlas.com/fairs/34th-consumer-fair-and-trade-expo-2027-b
+ andar-seri-begawan/
+DESCRIPTION:The 34th Consumer Fair & Trade Expo is Brunei's largest consum
+ er show\, bringing local MSMEs and exhibitors from across Asia to the Int
+ ernational Convention Centre in Berakas. — https://goexpoatlas.com/fair
+ s/34th-consumer-fair-and-trade-expo-2027-bandar-seri-begawan/
+END:VEVENT
+END:VCALENDAR

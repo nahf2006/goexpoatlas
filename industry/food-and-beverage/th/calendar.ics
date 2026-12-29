@@ -41,4 +41,15 @@ URL:https://goexpoatlas.com/fairs/food-pack-asia-2027-bangkok/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-pack-as
  ia-2027-bangkok/
 END:VEVENT
+BEGIN:VEVENT
+UID:meat-pro-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Meat Pro Asia 2027
+LOCATION:IMPACT Muang Thong Thani\, Bangkok\, Thailand
+URL:https://goexpoatlas.com/fairs/meat-pro-asia-2027-bangkok/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/meat-pro-asi
+ a-2027-bangkok/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hotel-expo-2027-kathmandu@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Hotel Expo 2027
+LOCATION:Royal Tulip Kathmandu\, Kathmandu\, Nepal
+URL:https://goexpoatlas.com/fairs/hotel-expo-2027-kathmandu/
+DESCRIPTION:Hotel Expo 2027\, organised by the Hotel Association Nepal\, i
+ s a two-day Kathmandu showcase of local and international suppliers to Ne
+ pal's hospitality sector. — https://goexpoatlas.com/fairs/hotel-expo-20
+ 27-kathmandu/
+END:VEVENT
+END:VCALENDAR

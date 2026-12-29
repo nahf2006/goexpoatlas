@@ -21,6 +21,31 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/malaysia-internation
  al-jewellery-fair-mijf-2027-kuala-lumpur/
 END:VEVENT
 BEGIN:VEVENT
+UID:aisse-2027-asia-international-security-summit-and-expo-kuala-lumpur@go
+ expoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:AISSE 2027 – Asia International Security Summit & Expo
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/aisse-2027-asia-international-security-s
+ ummit-and-expo-kuala-lumpur/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/aisse-202
+ 7-asia-international-security-summit-and-expo-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:drt-show-malaysia-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:DRT Show Malaysia 2027
+LOCATION:Kuala Lumpur Convention Centre\, Kuala Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/drt-show-malaysia-2027-kuala-lumpur/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/drt-show-ma
+ laysia-2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
 UID:miff-2027-kuala-lumpur@goexpoatlas.com
 DTSTAMP:20270301T000000Z
 DTSTART;VALUE=DATE:20270301

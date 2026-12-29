@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aisse-2027-asia-international-security-summit-and-expo-kuala-lumpur@go
+ expoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:AISSE 2027 – Asia International Security Summit & Expo
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/aisse-2027-asia-international-security-s
+ ummit-and-expo-kuala-lumpur/
+DESCRIPTION:AISSE\, hosted by Malaysia's Home Ministry at MITEC\, showcase
+ s homeland-security\, law-enforcement and cybersecurity technology to gov
+ ernment and trade buyers. — https://goexpoatlas.com/fairs/aisse-2027-as
+ ia-international-security-summit-and-expo-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

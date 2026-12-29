@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Security & Defence exhibitions in Malaysia — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lima-2027-langkawi@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270425
+SUMMARY:LIMA 2027
+LOCATION:Mahsuri International Exhibition Centre (MIEC)\, Langkawi\, Langk
+ awi\, Malaysia
+URL:https://goexpoatlas.com/fairs/lima-2027-langkawi/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/lima-2027
+ -langkawi/
+END:VEVENT
+BEGIN:VEVENT
+UID:cyberdsa-2027-kuala-lumpur@goexpoatlas.com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:CyberDSA 2027
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/cyberdsa-2027-kuala-lumpur/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/cyberdsa-
+ 2027-kuala-lumpur/
+END:VEVENT
+BEGIN:VEVENT
+UID:aisse-2027-asia-international-security-summit-and-expo-kuala-lumpur@go
+ expoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:AISSE 2027 – Asia International Security Summit & Expo
+LOCATION:Malaysia International Trade & Exhibition Centre (MITEC)\, Kuala 
+ Lumpur\, Malaysia
+URL:https://goexpoatlas.com/fairs/aisse-2027-asia-international-security-s
+ ummit-and-expo-kuala-lumpur/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/aisse-202
+ 7-asia-international-security-summit-and-expo-kuala-lumpur/
+END:VEVENT
+END:VCALENDAR

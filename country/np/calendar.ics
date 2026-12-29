@@ -8,6 +8,17 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:hotel-expo-2027-kathmandu@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Hotel Expo 2027
+LOCATION:Royal Tulip Kathmandu\, Kathmandu\, Nepal
+URL:https://goexpoatlas.com/fairs/hotel-expo-2027-kathmandu/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hotel-expo-
+ 2027-kathmandu/
+END:VEVENT
+BEGIN:VEVENT
 UID:nepal-wood-international-expo-2027-kathmandu@goexpoatlas.com
 DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128

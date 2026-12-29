@@ -61,6 +61,19 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/btkg-2027-bangladesh
  -international-textile-knitting-and-garment-machinery-exhibi/
 END:VEVENT
 BEGIN:VEVENT
+UID:batexpo-2027-bangladesh-apparel-and-textile-exposition-dhaka@goexpoatl
+ as.com
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:BATEXPO 2027 – Bangladesh Apparel & Textile Exposition
+LOCATION:United Convention Center\, Dhaka\, Dhaka\, Bangladesh
+URL:https://goexpoatlas.com/fairs/batexpo-2027-bangladesh-apparel-and-text
+ ile-exposition-dhaka/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/batexpo-2027-banglad
+ esh-apparel-and-textile-exposition-dhaka/
+END:VEVENT
+BEGIN:VEVENT
 UID:asia-pharma-expo-and-asia-lab-expo-2027-dhaka@goexpoatlas.com
 DTSTAMP:20270325T000000Z
 DTSTART;VALUE=DATE:20270325

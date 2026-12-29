@@ -31,6 +31,18 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/vifa-e
  xpo-2027-ho-chi-minh-city/
 END:VEVENT
 BEGIN:VEVENT
+UID:hawaexpo-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:HAWAEXPO 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/hawaexpo-2027-ho-chi-minh-city/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/hawaex
+ po-2027-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
 UID:propak-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
 DTSTAMP:20270310T000000Z
 DTSTART;VALUE=DATE:20270310

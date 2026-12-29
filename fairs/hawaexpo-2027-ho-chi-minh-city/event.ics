@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hawaexpo-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:HAWAEXPO 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/hawaexpo-2027-ho-chi-minh-city/
+DESCRIPTION:HAWAEXPO is Ho Chi Minh City's export furniture and wood-produ
+ cts sourcing fair at SECC\, aimed at international buyers of Vietnamese f
+ urniture. — https://goexpoatlas.com/fairs/hawaexpo-2027-ho-chi-minh-cit
+ y/
+END:VEVENT
+END:VCALENDAR

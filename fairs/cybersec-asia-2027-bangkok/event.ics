@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cybersec-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270122
+SUMMARY:Cybersec Asia 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/cybersec-asia-2027-bangkok/
+DESCRIPTION:Cybersec Asia is a cybersecurity exhibition and conference at 
+ QSNCC Bangkok\, part of Asia Technology Week and run with Thailand's Nati
+ onal Cyber Security Agency. — https://goexpoatlas.com/fairs/cybersec-as
+ ia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR
