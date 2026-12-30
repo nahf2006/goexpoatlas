@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:web-summit-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270204
+SUMMARY:Web Summit Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/web-summit-qatar-2027-doha/
+DESCRIPTION:Fourth edition of Web Summit Qatar at DECC: a tech summit with
+  a sold-out exhibition floor for startups and technology partners\, bring
+ ing founders and investors from the region and beyond together. — https
+ ://goexpoatlas.com/fairs/web-summit-qatar-2027-doha/
+END:VEVENT
+END:VCALENDAR

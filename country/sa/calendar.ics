@@ -65,6 +65,17 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/c
  ityscape-global-2026-riyadh/
 END:VEVENT
 BEGIN:VEVENT
+UID:jewellery-salon-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270323
+SUMMARY:Jewellery Salon Riyadh 2027
+LOCATION:Mandarin Oriental Al Faisaliah\, Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/jewellery-salon-riyadh-2027-riyadh/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/jewellery-salon-riya
+ dh-2027-riyadh/
+END:VEVENT
+BEGIN:VEVENT
 UID:world-water-forum-2027-riyadh@goexpoatlas.com
 DTSTAMP:20270321T000000Z
 DTSTART;VALUE=DATE:20270321

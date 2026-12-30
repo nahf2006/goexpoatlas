@@ -19,6 +19,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/doha-winter
  -trade-fair-2026-doha/
 END:VEVENT
 BEGIN:VEVENT
+UID:katara-international-amber-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Katara International Amber Exhibition 2027
+LOCATION:Katara Cultural Village\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/katara-international-amber-exhibition-20
+ 27-doha/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/katara-international
+ -amber-exhibition-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
 UID:agriteq-2027-doha@goexpoatlas.com
 DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
@@ -39,6 +51,17 @@ LOCATION:Msheireb Downtown Doha (M7 & Doha Design District)\, Doha\, Qatar
 URL:https://goexpoatlas.com/fairs/art-basel-qatar-2027-doha/
 DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-basel
  -qatar-2027-doha/
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-qatar-2027-doha@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270204
+SUMMARY:Web Summit Qatar 2027
+LOCATION:Doha Exhibition & Convention Center (DECC)\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/web-summit-qatar-2027-doha/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/web-summit-q
+ atar-2027-doha/
 END:VEVENT
 BEGIN:VEVENT
 UID:qatar-perfume-and-oud-exhibition-2027-doha@goexpoatlas.com

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:katara-international-amber-exhibition-2027-doha@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:Katara International Amber Exhibition 2027
+LOCATION:Katara Cultural Village\, Doha\, Qatar
+URL:https://goexpoatlas.com/fairs/katara-international-amber-exhibition-20
+ 27-doha/
+DESCRIPTION:The 7th Katara International Amber Exhibition brings dealers a
+ nd experts from 13 countries to 125 booths across two halls\, with on-sit
+ e gem testing labs\, an auction and a drawing contest. — https://goexpo
+ atlas.com/fairs/katara-international-amber-exhibition-2027-doha/
+END:VEVENT
+END:VCALENDAR

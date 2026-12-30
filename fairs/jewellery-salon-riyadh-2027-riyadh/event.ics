@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jewellery-salon-riyadh-2027-riyadh@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270323
+SUMMARY:Jewellery Salon Riyadh 2027
+LOCATION:Mandarin Oriental Al Faisaliah\, Riyadh\, Riyadh\, Saudi Arabia
+URL:https://goexpoatlas.com/fairs/jewellery-salon-riyadh-2027-riyadh/
+DESCRIPTION:Jewellery Salon Riyadh\, organised by Sunaidi Expo\, gathers f
+ ine jewellery\, diamond and luxury watch houses at Mandarin Oriental Al F
+ aisaliah. — https://goexpoatlas.com/fairs/jewellery-salon-riyadh-2027-r
+ iyadh/
+END:VEVENT
+END:VCALENDAR
