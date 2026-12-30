@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kyiv-international-furniture-forum-kiff-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Kyiv International Furniture Forum (KIFF) 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/kyiv-international-furniture-forum-kiff-
+ 2027-kyiv/
+DESCRIPTION:KIFF\, the Kyiv International Furniture Forum\, Ukraine's larg
+ est furniture and interior exhibition\, held yearly at Kyiv IEC with talk
+ s and workshops. — https://goexpoatlas.com/fairs/kyiv-international-fur
+ niture-forum-kiff-2027-kyiv/
+END:VEVENT
+END:VCALENDAR

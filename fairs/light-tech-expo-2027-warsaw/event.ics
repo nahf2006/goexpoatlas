@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:light-tech-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Light-Tech Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/light-tech-expo-2027-warsaw/
+DESCRIPTION:The 3rd Light-Tech Expo international lighting fair at Ptak Wa
+ rsaw Expo\, showing street\, building and smart-control lighting solution
+ s to designers and contractors\, alongside a Polish lighting-technology c
+ onference. — https://goexpoatlas.com/fairs/light-tech-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

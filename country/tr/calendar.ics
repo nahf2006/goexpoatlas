@@ -79,6 +79,28 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/if-wedding-fashion-i
  zmir-2027-izmir/
 END:VEVENT
 BEGIN:VEVENT
+UID:intermoda-shoes-expo-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Intermoda Shoes Expo İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/intermoda-shoes-expo-izmir-2027-izmir/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/intermoda-shoes-expo
+ -izmir-2027-izmir/
+END:VEVENT
+BEGIN:VEVENT
+UID:modexpo-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:MODEXPO İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/modexpo-izmir-2027-izmir/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/modexpo-izmir-2027-i
+ zmir/
+END:VEVENT
+BEGIN:VEVENT
 UID:icci-2027-international-energy-and-environment-fair-and-conference-ist
  anbul@goexpoatlas.com
 DTSTAMP:20270120T000000Z
@@ -436,6 +458,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/replast-eur
  asia-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:antalya-exclusive-jewellery-show-2027-antalya@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:Antalya Exclusive Jewellery Show 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/antalya-exclusive-jewellery-show-2027-an
+ talya/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/antalya-exclusive-je
+ wellery-show-2027-antalya/
+END:VEVENT
+BEGIN:VEVENT
 UID:idef-2027-istanbul@goexpoatlas.com
 DTSTAMP:20270503T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -607,6 +641,18 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/zuchex
  -2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
+UID:fdi-furnishings-and-design-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:FDI – Furnishings & Design Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/fdi-furnishings-and-design-istanbul-2027
+ -istanbul/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/fdi-fu
+ rnishings-and-design-istanbul-2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
 UID:isaf-international-2027-istanbul@goexpoatlas.com
 DTSTAMP:20270929T000000Z
 DTSTART;VALUE=DATE:20270929
@@ -627,6 +673,17 @@ LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
 URL:https://goexpoatlas.com/fairs/mobisad-imex-2027-istanbul/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/mobisad-imex
  -2027-istanbul/
+END:VEVENT
+BEGIN:VEVENT
+UID:nobel-mastershoes-konya-2027-konya@goexpoatlas.com
+DTSTAMP:20271006T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271010
+SUMMARY:Nobel MasterShoes Konya 2027
+LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
+URL:https://goexpoatlas.com/fairs/nobel-mastershoes-konya-2027-konya/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/nobel-mastershoes-ko
+ nya-2027-konya/
 END:VEVENT
 BEGIN:VEVENT
 UID:woodtech-intermob-2027-istanbul@goexpoatlas.com
@@ -672,6 +729,18 @@ LOCATION:Tüyap Konya International Exhibition Center\, Konya\, Türkiye
 URL:https://goexpoatlas.com/fairs/maktek-konya-2027-konya/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/maktek-kony
  a-2027-konya/
+END:VEVENT
+BEGIN:VEVENT
+UID:quality-27-kalite-fuar-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271107
+SUMMARY:Quality'27 – Kalite Fuarı Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/quality-27-kalite-fuar-istanbul-2027-ist
+ anbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/quality-27-
+ kalite-fuar-istanbul-2027-istanbul/
 END:VEVENT
 BEGIN:VEVENT
 UID:smtech-eurasia-2027-istanbul@goexpoatlas.com

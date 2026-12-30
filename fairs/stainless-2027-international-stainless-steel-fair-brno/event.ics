@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stainless-2027-international-stainless-steel-fair-brno@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:Stainless 2027 – International Stainless Steel Fair
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/stainless-2027-international-stainless-s
+ teel-fair-brno/
+DESCRIPTION:Specialised international stainless steel fair in Brno\, a mee
+ ting point for steel producers and traders in Central and Eastern Europe 
+ with a largely foreign exhibitor base. — https://goexpoatlas.com/fairs/
+ stainless-2027-international-stainless-steel-fair-brno/
+END:VEVENT
+END:VCALENDAR

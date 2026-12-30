@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nais-2027-national-aviation-infrastructure-show-moscow@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:NAIS 2027 – National Aviation Infrastructure Show
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/nais-2027-national-aviation-infrastructu
+ re-show-moscow/
+DESCRIPTION:NAIS\, Russia's national aviation infrastructure show at Crocu
+ s Expo\, bringing together airports\, airlines and ground-equipment suppl
+ iers\, co-located with the DRONETECH unmanned and robotic systems exhibit
+ ion. — https://goexpoatlas.com/fairs/nais-2027-national-aviation-infras
+ tructure-show-moscow/
+END:VEVENT
+END:VCALENDAR

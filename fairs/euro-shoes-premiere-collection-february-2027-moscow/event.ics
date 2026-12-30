@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:euro-shoes-premiere-collection-february-2027-moscow@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:Euro Shoes Premiere Collection February 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/euro-shoes-premiere-collection-february-
+ 2027-moscow/
+DESCRIPTION:Euro Shoes\, Moscow's twice-yearly B2B trade fair for footwear
+ \, bags and accessories\; the February 2027 edition is held at VDNH Expo.
+  — https://goexpoatlas.com/fairs/euro-shoes-premiere-collection-februar
+ y-2027-moscow/
+END:VEVENT
+END:VCALENDAR

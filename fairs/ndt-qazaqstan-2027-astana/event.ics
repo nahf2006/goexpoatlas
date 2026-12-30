@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ndt-qazaqstan-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:NDT Qazaqstan 2027
+LOCATION:EXPO International Exhibition Centre\, Astana\, Astana\, Kazakhst
+ an
+URL:https://goexpoatlas.com/fairs/ndt-qazaqstan-2027-astana/
+DESCRIPTION:NDT Qazaqstan is a conference and exhibition on non-destructiv
+ e testing and technical diagnostics for industrial assets\, held at the E
+ XPO centre in Astana alongside AstanaBuild and KIOSH. — https://goexpoa
+ tlas.com/fairs/ndt-qazaqstan-2027-astana/
+END:VEVENT
+END:VCALENDAR

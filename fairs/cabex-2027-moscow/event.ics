@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cabex-2027-moscow@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Cabex 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cabex-2027-moscow/
+DESCRIPTION:Cabex\, Moscow's international exhibition of cable and wire pr
+ oducts and the equipment and materials to make them\, at Timiryazev Cente
+ r\, backed by the cable industry research institute VNIIKP and the Electr
+ ocable association. — https://goexpoatlas.com/fairs/cabex-2027-moscow/
+END:VEVENT
+END:VCALENDAR

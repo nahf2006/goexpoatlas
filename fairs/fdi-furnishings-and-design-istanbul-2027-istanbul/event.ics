@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdi-furnishings-and-design-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:FDI – Furnishings & Design Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/fdi-furnishings-and-design-istanbul-2027
+ -istanbul/
+DESCRIPTION:FDI – Furnishings & Design Istanbul is MOSFED's design-led f
+ urniture and interiors fair in Halls 9–10 of Istanbul Expo Center\, foc
+ used on new and original interior products and on linking manufacturers w
+ ith designers. — https://goexpoatlas.com/fairs/fdi-furnishings-and-desi
+ gn-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

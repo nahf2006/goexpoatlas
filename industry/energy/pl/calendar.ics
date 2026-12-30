@@ -38,4 +38,26 @@ URL:https://goexpoatlas.com/fairs/solar-energy-expo-2027-warsaw/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-energy-expo-202
  7-warsaw/
 END:VEVENT
+BEGIN:VEVENT
+UID:world-of-cable-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:World of CABLE 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/world-of-cable-2027-warsaw/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-of-cable-2027-w
+ arsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-hydrogen-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:World of Hydrogen Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/world-of-hydrogen-expo-2027-warsaw/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-of-hydrogen-exp
+ o-2027-warsaw/
+END:VEVENT
 END:VCALENDAR

@@ -8,6 +8,29 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:kyiv-fashion-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Kyiv Fashion 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/kyiv-fashion-2027-kyiv/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/kyiv-fashion-2027-ky
+ iv/
+END:VEVENT
+BEGIN:VEVENT
+UID:kyiv-international-furniture-forum-kiff-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:Kyiv International Furniture Forum (KIFF) 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/kyiv-international-furniture-forum-kiff-
+ 2027-kyiv/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/kyiv-i
+ nternational-furniture-forum-kiff-2027-kyiv/
+END:VEVENT
+BEGIN:VEVENT
 UID:worldfood-ukraine-2027-kyiv@goexpoatlas.com
 DTSTAMP:20270421T000000Z
 DTSTART;VALUE=DATE:20270421

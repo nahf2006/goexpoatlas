@@ -154,6 +154,17 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/gitex-ai-bel
  grade-2027-belgrade/
 END:VEVENT
 BEGIN:VEVENT
+UID:belgrade-future-gaming-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Belgrade Future Gaming 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/belgrade-future-gaming-2027-belgrade/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/belgrade-fu
+ ture-gaming-2027-belgrade/
+END:VEVENT
+BEGIN:VEVENT
 UID:international-energy-fair-belgrade-2027-belgrade@goexpoatlas.com
 DTSTAMP:20271020T000000Z
 DTSTART;VALUE=DATE:20271020

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gast-zagreb-2027-zagreb@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:GAST Zagreb 2027
+LOCATION:Arena Zagreb\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/gast-zagreb-2027-zagreb/
+DESCRIPTION:Annual international fair for gastronomy\, hospitality and tou
+ rism at Arena Zagreb\, aimed at restaurant and hotel owners and their sup
+ pliers from Croatia and the region. — https://goexpoatlas.com/fairs/gas
+ t-zagreb-2027-zagreb/
+END:VEVENT
+END:VCALENDAR

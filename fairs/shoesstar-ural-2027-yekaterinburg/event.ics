@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:shoesstar-ural-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Shoesstar-Ural 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/shoesstar-ural-2027-yekaterinburg/
+DESCRIPTION:Shoesstar-Ural\, the wholesale footwear\, leather goods and ou
+ terwear fair at Ekaterinburg-Expo\, where manufacturers and distributors 
+ meet retailers from the Urals and Siberia. — https://goexpoatlas.com/fa
+ irs/shoesstar-ural-2027-yekaterinburg/
+END:VEVENT
+END:VCALENDAR

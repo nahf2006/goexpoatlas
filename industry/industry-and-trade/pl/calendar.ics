@@ -141,4 +141,26 @@ URL:https://goexpoatlas.com/fairs/remadays-warsaw-2027-warsaw/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/remadays-wa
  rsaw-2027-warsaw/
 END:VEVENT
+BEGIN:VEVENT
+UID:light-tech-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Light-Tech Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/light-tech-expo-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/light-tech-
+ expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:franczyza-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Franczyza Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/franczyza-expo-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/franczyza-e
+ xpo-2027-warsaw/
+END:VEVENT
 END:VCALENDAR

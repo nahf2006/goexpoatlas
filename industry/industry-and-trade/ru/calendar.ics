@@ -265,4 +265,16 @@ URL:https://goexpoatlas.com/fairs/metalworking-welding-ural-2027-yekaterin
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/metalworkin
  g-welding-ural-2027-yekaterinburg/
 END:VEVENT
+BEGIN:VEVENT
+UID:nais-2027-national-aviation-infrastructure-show-moscow@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:NAIS 2027 – National Aviation Infrastructure Show
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/nais-2027-national-aviation-infrastructu
+ re-show-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nais-2027-n
+ ational-aviation-infrastructure-show-moscow/
+END:VEVENT
 END:VCALENDAR

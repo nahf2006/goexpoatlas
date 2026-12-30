@@ -56,4 +56,16 @@ URL:https://goexpoatlas.com/fairs/zuchex-2027-istanbul/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/zuchex
  -2027-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:fdi-furnishings-and-design-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:FDI – Furnishings & Design Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/fdi-furnishings-and-design-istanbul-2027
+ -istanbul/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/fdi-fu
+ rnishings-and-design-istanbul-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:intermoda-shoes-expo-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Intermoda Shoes Expo İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/intermoda-shoes-expo-izmir-2027-izmir/
+DESCRIPTION:Intermoda Shoes Expo returns to Fuar İzmir for its second edi
+ tion\, bringing Turkish footwear and bag makers together with buyers duri
+ ng the same week as IF Wedding Fashion İzmir. — https://goexpoatlas.co
+ m/fairs/intermoda-shoes-expo-izmir-2027-izmir/
+END:VEVENT
+END:VCALENDAR

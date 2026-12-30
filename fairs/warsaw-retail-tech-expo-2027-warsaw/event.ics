@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warsaw-retail-tech-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Warsaw Retail Tech Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-retail-tech-expo-2027-warsaw/
+DESCRIPTION:The 2nd Warsaw Retail Tech Expo for retail technologies at Pta
+ k Warsaw Expo\, showing checkout\, self-service and store-analytics solut
+ ions within Warsaw Marketing Week\; its first edition had 63 exhibitors a
+ nd 2\,609 visitors. — https://goexpoatlas.com/fairs/warsaw-retail-tech-
+ expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in Poland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:robotics-warsaw-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Robotics Warsaw 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/robotics-warsaw-2027-warsaw/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/robotics-war
+ saw-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:etrade-show-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:eTrade Show 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/etrade-show-2027-warsaw/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/etrade-show-
+ 2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-retail-tech-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Warsaw Retail Tech Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-retail-tech-expo-2027-warsaw/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/warsaw-retai
+ l-tech-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

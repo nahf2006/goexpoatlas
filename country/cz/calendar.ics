@@ -19,6 +19,17 @@ DESCRIPTION:Education — https://goexpoatlas.com/fairs/gaudeamus-praha-20
  27-prague/
 END:VEVENT
 BEGIN:VEVENT
+UID:czech-on-line-expo-2027-prague@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Czech On-line Expo 2027
+LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
+URL:https://goexpoatlas.com/fairs/czech-on-line-expo-2027-prague/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/czech-on-lin
+ e-expo-2027-prague/
+END:VEVENT
+BEGIN:VEVENT
 UID:for-wood-2027-prague@goexpoatlas.com
 DTSTAMP:20270211T000000Z
 DTSTART;VALUE=DATE:20270211
@@ -185,6 +196,18 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/mobite
  x-2027-brno/
 END:VEVENT
 BEGIN:VEVENT
+UID:dsb-timber-construction-fair-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:DSB – Timber Construction Fair Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/dsb-timber-construction-fair-brno-2027-b
+ rno/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/d
+ sb-timber-construction-fair-brno-2027-brno/
+END:VEVENT
+BEGIN:VEVENT
 UID:for-pets-2027-prague@goexpoatlas.com
 DTSTAMP:20270401T000000Z
 DTSTART;VALUE=DATE:20270401
@@ -194,6 +217,18 @@ LOCATION:PVA EXPO PRAHA (Letňany)\, Prague\, Czechia
 URL:https://goexpoatlas.com/fairs/for-pets-2027-prague/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/for-pets-20
  27-prague/
+END:VEVENT
+BEGIN:VEVENT
+UID:stainless-2027-international-stainless-steel-fair-brno@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:Stainless 2027 – International Stainless Steel Fair
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/stainless-2027-international-stainless-s
+ teel-fair-brno/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/stainless-2
+ 027-international-stainless-steel-fair-brno/
 END:VEVENT
 BEGIN:VEVENT
 UID:for-garden-2027-prague@goexpoatlas.com
@@ -273,6 +308,17 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/urbis-2027-b
  rno/
 END:VEVENT
 BEGIN:VEVENT
+UID:styl-and-kabo-2027-august-brno@goexpoatlas.com
+DTSTAMP:20270820T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:STYL & KABO 2027 (August)
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/styl-and-kabo-2027-august-brno/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/styl-and-kabo-2027-a
+ ugust-brno/
+END:VEVENT
+BEGIN:VEVENT
 UID:msv-2027-international-engineering-fair-brno@goexpoatlas.com
 DTSTAMP:20270914T000000Z
 DTSTART;VALUE=DATE:20270914
@@ -283,6 +329,17 @@ URL:https://goexpoatlas.com/fairs/msv-2027-international-engineering-fair-
  brno/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/msv-2027-in
  ternational-engineering-fair-brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:transport-and-logistics-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Transport and Logistics Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/transport-and-logistics-brno-2027-brno/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/transport-a
+ nd-logistics-brno-2027-brno/
 END:VEVENT
 BEGIN:VEVENT
 UID:pragodent-2027-prague@goexpoatlas.com

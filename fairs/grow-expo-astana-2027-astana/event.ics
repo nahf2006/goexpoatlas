@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:grow-expo-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Grow Expo Astana 2027
+LOCATION:EXPO International Exhibition Centre\, Astana\, Astana\, Kazakhst
+ an
+URL:https://goexpoatlas.com/fairs/grow-expo-astana-2027-astana/
+DESCRIPTION:Grow Expo Astana covers greenhouse equipment and plant-growing
+  technologies\, held at the EXPO centre in Astana alongside Flora Expo As
+ tana. — https://goexpoatlas.com/fairs/grow-expo-astana-2027-astana/
+END:VEVENT
+END:VCALENDAR

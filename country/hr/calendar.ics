@@ -41,6 +41,17 @@ DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/zagreb-boat
  -show-2027-zagreb/
 END:VEVENT
 BEGIN:VEVENT
+UID:gast-zagreb-2027-zagreb@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:GAST Zagreb 2027
+LOCATION:Arena Zagreb\, Zagreb\, Croatia
+URL:https://goexpoatlas.com/fairs/gast-zagreb-2027-zagreb/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/gast-zagreb
+ -2027-zagreb/
+END:VEVENT
+BEGIN:VEVENT
 UID:dalmatia-boat-show-2027-seget-donji@goexpoatlas.com
 DTSTAMP:20270415T000000Z
 DTSTART;VALUE=DATE:20270415

@@ -41,4 +41,27 @@ URL:https://goexpoatlas.com/fairs/vodovody-kanalizace-vod-ka-2027-brno/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/vodovody-ka
  nalizace-vod-ka-2027-brno/
 END:VEVENT
+BEGIN:VEVENT
+UID:stainless-2027-international-stainless-steel-fair-brno@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:Stainless 2027 – International Stainless Steel Fair
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/stainless-2027-international-stainless-s
+ teel-fair-brno/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/stainless-2
+ 027-international-stainless-steel-fair-brno/
+END:VEVENT
+BEGIN:VEVENT
+UID:transport-and-logistics-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Transport and Logistics Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/transport-and-logistics-brno-2027-brno/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/transport-a
+ nd-logistics-brno-2027-brno/
+END:VEVENT
 END:VCALENDAR

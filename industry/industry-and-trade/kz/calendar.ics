@@ -101,4 +101,16 @@ URL:https://goexpoatlas.com/fairs/kiosh-2027-astana/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kiosh-2027-
  astana/
 END:VEVENT
+BEGIN:VEVENT
+UID:ndt-qazaqstan-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:NDT Qazaqstan 2027
+LOCATION:EXPO International Exhibition Centre\, Astana\, Astana\, Kazakhst
+ an
+URL:https://goexpoatlas.com/fairs/ndt-qazaqstan-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ndt-qazaqst
+ an-2027-astana/
+END:VEVENT
 END:VCALENDAR

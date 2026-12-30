@@ -19,6 +19,39 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-energy-expo-202
  7-warsaw/
 END:VEVENT
 BEGIN:VEVENT
+UID:world-of-cable-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:World of CABLE 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/world-of-cable-2027-warsaw/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-of-cable-2027-w
+ arsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-hydrogen-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:World of Hydrogen Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/world-of-hydrogen-expo-2027-warsaw/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/world-of-hydrogen-exp
+ o-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:light-tech-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Light-Tech Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/light-tech-expo-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/light-tech-
+ expo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:tsw-2027-kielce@goexpoatlas.com
 DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
@@ -72,6 +105,39 @@ LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
 URL:https://goexpoatlas.com/fairs/remadays-warsaw-2027-warsaw/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/remadays-wa
  rsaw-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:franczyza-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Franczyza Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/franczyza-expo-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/franczyza-e
+ xpo-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:etrade-show-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:eTrade Show 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/etrade-show-2027-warsaw/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/etrade-show-
+ 2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-retail-tech-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Warsaw Retail Tech Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/warsaw-retail-tech-expo-2027-warsaw/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/warsaw-retai
+ l-tech-expo-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
 UID:warsaw-fleet-expo-2027-warsaw@goexpoatlas.com

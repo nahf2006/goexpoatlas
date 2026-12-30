@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kyiv-fashion-2027-kyiv@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Kyiv Fashion 2027
+LOCATION:International Exhibition Centre (IEC)\, Kyiv\, Kyiv\, Ukraine
+URL:https://goexpoatlas.com/fairs/kyiv-fashion-2027-kyiv/
+DESCRIPTION:Kyiv Fashion\, the international fashion festival and trade sh
+ ow held twice a year at Kyiv IEC\, with sections for fabrics\, furs and l
+ ingerie. — https://goexpoatlas.com/fairs/kyiv-fashion-2027-kyiv/
+END:VEVENT
+END:VCALENDAR

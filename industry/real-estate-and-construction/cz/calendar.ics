@@ -63,4 +63,16 @@ URL:https://goexpoatlas.com/fairs/for-therm-2027-prague/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/f
  or-therm-2027-prague/
 END:VEVENT
+BEGIN:VEVENT
+UID:dsb-timber-construction-fair-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:DSB – Timber Construction Fair Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/dsb-timber-construction-fair-brno-2027-b
+ rno/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/d
+ sb-timber-construction-fair-brno-2027-brno/
+END:VEVENT
 END:VCALENDAR

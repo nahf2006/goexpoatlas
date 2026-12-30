@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:modexpo-izmir-2027-izmir@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:MODEXPO İzmir 2027
+LOCATION:Fuar İzmir (İzmir Fair Center)\, İzmir\, Türkiye
+URL:https://goexpoatlas.com/fairs/modexpo-izmir-2027-izmir/
+DESCRIPTION:MODEXPO is a ready-to-wear and textile fair at Fuar İzmir\, h
+ eld in January alongside IF Wedding Fashion and Intermoda Shoes Expo as p
+ art of İzmir's fashion trade week. — https://goexpoatlas.com/fairs/mod
+ expo-izmir-2027-izmir/
+END:VEVENT
+END:VCALENDAR

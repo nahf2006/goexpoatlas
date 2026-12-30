@@ -87,6 +87,18 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/junwex-st-petersburg
  -2027-saint-petersburg/
 END:VEVENT
 BEGIN:VEVENT
+UID:nais-2027-national-aviation-infrastructure-show-moscow@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:NAIS 2027 – National Aviation Infrastructure Show
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/nais-2027-national-aviation-infrastructu
+ re-show-moscow/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nais-2027-n
+ ational-aviation-infrastructure-show-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:siberian-building-week-2027-novosibirsk@goexpoatlas.com
 DTSTAMP:20270216T000000Z
 DTSTART;VALUE=DATE:20270216
@@ -134,6 +146,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/skrepka-exp
  o-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:tb-forum-2027-digital-technologies-and-security-moscow@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:TB Forum 2027 – Digital Technologies and Security
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/tb-forum-2027-digital-technologies-and-s
+ ecurity-moscow/
+DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/tb-forum-
+ 2027-digital-technologies-and-security-moscow/
+END:VEVENT
+BEGIN:VEVENT
 UID:artdom-2027-moscow@goexpoatlas.com
 DTSTAMP:20270218T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -177,6 +201,18 @@ URL:https://goexpoatlas.com/fairs/cpm-collection-premiere-moscow-spring-20
  27-moscow/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/cpm-collection-premi
  ere-moscow-spring-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:euro-shoes-premiere-collection-february-2027-moscow@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:Euro Shoes Premiere Collection February 2027
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/euro-shoes-premiere-collection-february-
+ 2027-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/euro-shoes-premiere-
+ collection-february-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:world-of-glass-2027-moscow@goexpoatlas.com
@@ -223,6 +259,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/prodexpo-202
  7-moscow/
 END:VEVENT
 BEGIN:VEVENT
+UID:shoesstar-ural-2027-yekaterinburg@goexpoatlas.com
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Shoesstar-Ural 2027
+LOCATION:Ekaterinburg-Expo International Exhibition Centre\, Yekaterinburg
+ \, Russia
+URL:https://goexpoatlas.com/fairs/shoesstar-ural-2027-yekaterinburg/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/shoesstar-ural-2027-
+ yekaterinburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:mashexpo-siberia-2027-novosibirsk@goexpoatlas.com
 DTSTAMP:20270302T000000Z
 DTSTART;VALUE=DATE:20270302
@@ -233,6 +281,16 @@ LOCATION:Novosibirsk Expocentre International Exhibition Centre\, Novosibi
 URL:https://goexpoatlas.com/fairs/mashexpo-siberia-2027-novosibirsk/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mashexpo-si
  beria-2027-novosibirsk/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabex-2027-moscow@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Cabex 2027
+LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/cabex-2027-moscow/
+DESCRIPTION:Energy — https://goexpoatlas.com/fairs/cabex-2027-moscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:petindustry-2027-saint-petersburg@goexpoatlas.com
@@ -349,6 +407,18 @@ LOCATION:Timiryazev Center\, Moscow\, Moscow\, Russia
 URL:https://goexpoatlas.com/fairs/modern-bakery-moscow-confex-2027-moscow/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/modern-baker
  y-moscow-confex-2027-moscow/
+END:VEVENT
+BEGIN:VEVENT
+UID:obuv-mir-kozhi-shoes-leather-world-2027-spring-moscow@goexpoatlas.com
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Obuv. Mir Kozhi (Shoes. Leather World) 2027. Spring
+LOCATION:VDNH All-Russian Exhibition Centre\, Moscow\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/obuv-mir-kozhi-shoes-leather-world-2027-
+ spring-moscow/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/obuv-mir-kozhi-shoes
+ -leather-world-2027-spring-moscow/
 END:VEVENT
 BEGIN:VEVENT
 UID:mosbuild-2027-moscow@goexpoatlas.com

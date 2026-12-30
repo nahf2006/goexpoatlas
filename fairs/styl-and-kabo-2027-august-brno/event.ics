@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:styl-and-kabo-2027-august-brno@goexpoatlas.com
+DTSTAMP:20270820T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:STYL & KABO 2027 (August)
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/styl-and-kabo-2027-august-brno/
+DESCRIPTION:Summer edition of the twice-yearly B2B fashion\, footwear and 
+ leather goods fair in Brno\, presenting collections for the coming season
+ . — https://goexpoatlas.com/fairs/styl-and-kabo-2027-august-brno/
+END:VEVENT
+END:VCALENDAR

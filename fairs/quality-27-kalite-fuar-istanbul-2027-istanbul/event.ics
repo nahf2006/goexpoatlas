@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:quality-27-kalite-fuar-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271107
+SUMMARY:Quality'27 – Kalite Fuarı Istanbul 2027
+LOCATION:Istanbul Expo Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/quality-27-kalite-fuar-istanbul-2027-ist
+ anbul/
+DESCRIPTION:Quality'27\, the 15th edition of Istanbul's quality-control fa
+ ir in Hall 10 of Istanbul Expo Center\, covering metrology\, calibration\
+ , test equipment and quality software for automotive\, aerospace and othe
+ r industries. — https://goexpoatlas.com/fairs/quality-27-kalite-fuar-is
+ tanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

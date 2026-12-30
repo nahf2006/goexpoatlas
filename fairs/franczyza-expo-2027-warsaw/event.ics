@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:franczyza-expo-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Franczyza Expo 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/franczyza-expo-2027-warsaw/
+DESCRIPTION:The 10th Franczyza Expo for franchising and proven business mo
+ dels at Ptak Warsaw Expo\, where brand owners meet prospective franchisee
+ s\, held within Warsaw Marketing Week. — https://goexpoatlas.com/fairs/
+ franczyza-expo-2027-warsaw/
+END:VEVENT
+END:VCALENDAR

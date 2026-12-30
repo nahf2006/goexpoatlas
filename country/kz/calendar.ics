@@ -125,6 +125,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/flora-expo-a
  stana-2027-astana/
 END:VEVENT
 BEGIN:VEVENT
+UID:grow-expo-astana-2027-astana@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Grow Expo Astana 2027
+LOCATION:EXPO International Exhibition Centre\, Astana\, Astana\, Kazakhst
+ an
+URL:https://goexpoatlas.com/fairs/grow-expo-astana-2027-astana/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/grow-expo-as
+ tana-2027-astana/
+END:VEVENT
+BEGIN:VEVENT
 UID:automechanika-astana-2027-astana@goexpoatlas.com
 DTSTAMP:20270414T000000Z
 DTSTART;VALUE=DATE:20270414
@@ -181,6 +193,18 @@ LOCATION:EXPO International Exhibition Centre\, Astana\, Astana\, Kazakhst
 URL:https://goexpoatlas.com/fairs/kiosh-2027-astana/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/kiosh-2027-
  astana/
+END:VEVENT
+BEGIN:VEVENT
+UID:ndt-qazaqstan-2027-astana@goexpoatlas.com
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:NDT Qazaqstan 2027
+LOCATION:EXPO International Exhibition Centre\, Astana\, Astana\, Kazakhst
+ an
+URL:https://goexpoatlas.com/fairs/ndt-qazaqstan-2027-astana/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ndt-qazaqst
+ an-2027-astana/
 END:VEVENT
 BEGIN:VEVENT
 UID:kazdentexpo-2027-almaty@goexpoatlas.com

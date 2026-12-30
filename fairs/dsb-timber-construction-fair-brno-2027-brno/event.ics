@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dsb-timber-construction-fair-brno-2027-brno@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:DSB – Timber Construction Fair Brno 2027
+LOCATION:Brno Exhibition Centre (BVV)\, Brno\, Czechia
+URL:https://goexpoatlas.com/fairs/dsb-timber-construction-fair-brno-2027-b
+ rno/
+DESCRIPTION:Brno fair for timber construction covering wooden building typ
+ es\, materials\, foundations and cladding\, held before the building seas
+ on alongside Building Fair Brno and MOBITEX. — https://goexpoatlas.com/
+ fairs/dsb-timber-construction-fair-brno-2027-brno/
+END:VEVENT
+END:VCALENDAR

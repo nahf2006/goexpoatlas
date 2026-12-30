@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tb-forum-2027-digital-technologies-and-security-moscow@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:TB Forum 2027 – Digital Technologies and Security
+LOCATION:Crocus Expo IEC\, Krasnogorsk\, Moscow\, Russia
+URL:https://goexpoatlas.com/fairs/tb-forum-2027-digital-technologies-and-s
+ ecurity-moscow/
+DESCRIPTION:TB Forum\, the international digital technologies and security
+  forum and exhibition at Crocus Expo\, where suppliers show security\, su
+ rveillance and digital-protection systems to corporate and government sec
+ urity managers. — https://goexpoatlas.com/fairs/tb-forum-2027-digital-t
+ echnologies-and-security-moscow/
+END:VEVENT
+END:VCALENDAR

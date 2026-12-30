@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:antalya-exclusive-jewellery-show-2027-antalya@goexpoatlas.com
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:Antalya Exclusive Jewellery Show 2027
+LOCATION:Anfaş Antalya Expo Center\, Antalya\, Türkiye
+URL:https://goexpoatlas.com/fairs/antalya-exclusive-jewellery-show-2027-an
+ talya/
+DESCRIPTION:Antalya Exclusive Jewellery Show at the ANFAŞ centre\, run by
+  ESFA Fuarcılık\, where Turkish gold and jewellery makers and wholesale
+ rs show their collections to retailers from southern Türkiye. — https:
+ //goexpoatlas.com/fairs/antalya-exclusive-jewellery-show-2027-antalya/
+END:VEVENT
+END:VCALENDAR

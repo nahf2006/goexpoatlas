@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:belgrade-future-gaming-2027-belgrade@goexpoatlas.com
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:Belgrade Future Gaming 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+URL:https://goexpoatlas.com/fairs/belgrade-future-gaming-2027-belgrade/
+DESCRIPTION:The 19th Belgrade Future Gaming show at the Belgrade Fair\, de
+ dicated to gaming-industry equipment\, software and services and aimed at
+  buyers from Serbia and neighbouring Balkan markets. — https://goexpoat
+ las.com/fairs/belgrade-future-gaming-2027-belgrade/
+END:VEVENT
+END:VCALENDAR
