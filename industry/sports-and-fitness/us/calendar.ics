@@ -40,4 +40,16 @@ URL:https://goexpoatlas.com/fairs/outdoor-retailer-2027-minneapolis/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/outdoor-ret
  ailer-2027-minneapolis/
 END:VEVENT
+BEGIN:VEVENT
+UID:new-england-boat-show-2027-boston@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:New England Boat Show 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, Boston
+ \, United States
+URL:https://goexpoatlas.com/fairs/new-england-boat-show-2027-boston/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/new-england
+ -boat-show-2027-boston/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-total-home-and-gift-market-january-2027-dallas@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270113
+SUMMARY:Dallas Total Home & Gift Market January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-total-home-and-gift-market-januar
+ y-2027-dallas/
+DESCRIPTION:A wholesale market for retailers at Dallas Market Center with 
+ hundreds of permanent showrooms and temporary exhibits of gifts\, home de
+ cor and seasonal goods\, held alongside Lightovation. — https://goexpoa
+ tlas.com/fairs/dallas-total-home-and-gift-market-january-2027-dallas/
+END:VEVENT
+END:VCALENDAR

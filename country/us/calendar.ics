@@ -30,6 +30,31 @@ DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/surf-expo-j
  anuary-2027-orlando/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-total-home-and-gift-market-january-2027-dallas@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270113
+SUMMARY:Dallas Total Home & Gift Market January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-total-home-and-gift-market-januar
+ y-2027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dallas
+ -total-home-and-gift-market-january-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:lightovation-dallas-international-lighting-show-january-2027-dallas@go
+ expoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:Lightovation: Dallas International Lighting Show January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/lightovation-dallas-international-lighti
+ ng-show-january-2027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/lighto
+ vation-dallas-international-lighting-show-january-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:nrf-2027-retail-s-big-show-new-york@goexpoatlas.com
 DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -63,6 +88,19 @@ LOCATION:Huntington Place\, Detroit\, Detroit\, United States
 URL:https://goexpoatlas.com/fairs/detroit-auto-show-2027-detroit/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/detroit-auto-show
  -2027-detroit/
+END:VEVENT
+BEGIN:VEVENT
+UID:philadelphia-auto-show-2027-philadelphia@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:Philadelphia Auto Show 2027
+LOCATION:Pennsylvania Convention Center\, Philadelphia\, Philadelphia\, Un
+ ited States
+URL:https://goexpoatlas.com/fairs/philadelphia-auto-show-2027-philadelphia
+ /
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/philadelphia-auto
+ -show-2027-philadelphia/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-fancyfaire-2027-san-francisco@goexpoatlas.com
@@ -108,6 +146,19 @@ LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
 URL:https://goexpoatlas.com/fairs/shot-show-2027-las-vegas/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/shot-show
  -2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-dc-auto-show-2027-washington-d-c@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270201
+SUMMARY:Washington DC Auto Show 2027
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unit
+ ed States
+URL:https://goexpoatlas.com/fairs/washington-dc-auto-show-2027-washington-
+ d-c/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/washington-dc-aut
+ o-show-2027-washington-d-c/
 END:VEVENT
 BEGIN:VEVENT
 UID:las-vegas-market-winter-2027-las-vegas@goexpoatlas.com
@@ -247,6 +298,18 @@ URL:https://goexpoatlas.com/fairs/discover-boating-miami-international-boa
  t-show-2027-miami/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/discover-bo
  ating-miami-international-boat-show-2027-miami/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-england-boat-show-2027-boston@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:New England Boat Show 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, Boston
+ \, United States
+URL:https://goexpoatlas.com/fairs/new-england-boat-show-2027-boston/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/new-england
+ -boat-show-2027-boston/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-auto-show-2027-chicago@goexpoatlas.com
@@ -844,6 +907,18 @@ URL:https://goexpoatlas.com/fairs/whx-miami-2027-world-health-expo-formerl
  y-fime-miami/
 DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-miami-
  2027-world-health-expo-formerly-fime-miami/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-total-home-and-gift-market-june-2027-dallas@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270630
+SUMMARY:Dallas Total Home & Gift Market June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-total-home-and-gift-market-june-2
+ 027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dallas
+ -total-home-and-gift-market-june-2027-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:ift-first-2027-chicago@goexpoatlas.com

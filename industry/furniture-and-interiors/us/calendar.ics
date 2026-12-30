@@ -66,4 +66,41 @@ URL:https://goexpoatlas.com/fairs/ny-now-winter-show-2027-new-york/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/ny-now
  -winter-show-2027-new-york/
 END:VEVENT
+BEGIN:VEVENT
+UID:dallas-total-home-and-gift-market-january-2027-dallas@goexpoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270113
+SUMMARY:Dallas Total Home & Gift Market January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-total-home-and-gift-market-januar
+ y-2027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dallas
+ -total-home-and-gift-market-january-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:lightovation-dallas-international-lighting-show-january-2027-dallas@go
+ expoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:Lightovation: Dallas International Lighting Show January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/lightovation-dallas-international-lighti
+ ng-show-january-2027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/lighto
+ vation-dallas-international-lighting-show-january-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-total-home-and-gift-market-june-2027-dallas@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270630
+SUMMARY:Dallas Total Home & Gift Market June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-total-home-and-gift-market-june-2
+ 027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dallas
+ -total-home-and-gift-market-june-2027-dallas/
+END:VEVENT
 END:VCALENDAR

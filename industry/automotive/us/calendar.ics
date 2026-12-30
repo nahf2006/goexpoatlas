@@ -99,4 +99,30 @@ URL:https://goexpoatlas.com/fairs/act-expo-2027-advanced-clean-transportat
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/act-expo-2027-adv
  anced-clean-transportation-las-vegas/
 END:VEVENT
+BEGIN:VEVENT
+UID:philadelphia-auto-show-2027-philadelphia@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:Philadelphia Auto Show 2027
+LOCATION:Pennsylvania Convention Center\, Philadelphia\, Philadelphia\, Un
+ ited States
+URL:https://goexpoatlas.com/fairs/philadelphia-auto-show-2027-philadelphia
+ /
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/philadelphia-auto
+ -show-2027-philadelphia/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-dc-auto-show-2027-washington-d-c@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270201
+SUMMARY:Washington DC Auto Show 2027
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unit
+ ed States
+URL:https://goexpoatlas.com/fairs/washington-dc-auto-show-2027-washington-
+ d-c/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/washington-dc-aut
+ o-show-2027-washington-d-c/
+END:VEVENT
 END:VCALENDAR

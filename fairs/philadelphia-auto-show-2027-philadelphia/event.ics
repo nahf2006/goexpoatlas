@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:philadelphia-auto-show-2027-philadelphia@goexpoatlas.com
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:Philadelphia Auto Show 2027
+LOCATION:Pennsylvania Convention Center\, Philadelphia\, Philadelphia\, Un
+ ited States
+URL:https://goexpoatlas.com/fairs/philadelphia-auto-show-2027-philadelphia
+ /
+DESCRIPTION:Philadelphia's nine-day public auto show of new models at the 
+ Pennsylvania Convention Center\; every ticket includes the Custom Alley c
+ ustom-car showcase\, plus the Track '27 ride-along course. — https://go
+ expoatlas.com/fairs/philadelphia-auto-show-2027-philadelphia/
+END:VEVENT
+END:VCALENDAR

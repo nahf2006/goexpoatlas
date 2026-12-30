@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:washington-dc-auto-show-2027-washington-d-c@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270201
+SUMMARY:Washington DC Auto Show 2027
+LOCATION:Walter E. Washington Convention Center\, Washington\, D.C.\, Unit
+ ed States
+URL:https://goexpoatlas.com/fairs/washington-dc-auto-show-2027-washington-
+ d-c/
+DESCRIPTION:The Washington DC Auto Show presents hundreds of new vehicles 
+ over ten days at the Walter E. Washington Convention Center\, with a free
+  Military Tribute Day and a discounted Student Day. — https://goexpoatl
+ as.com/fairs/washington-dc-auto-show-2027-washington-d-c/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-total-home-and-gift-market-june-2027-dallas@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270630
+SUMMARY:Dallas Total Home & Gift Market June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-total-home-and-gift-market-june-2
+ 027-dallas/
+DESCRIPTION:The summer edition of Dallas Total Home & Gift Market\, held w
+ ith KidsWorld and Lightovation so retailers can buy gift and decor lines 
+ for the coming season. — https://goexpoatlas.com/fairs/dallas-total-hom
+ e-and-gift-market-june-2027-dallas/
+END:VEVENT
+END:VCALENDAR

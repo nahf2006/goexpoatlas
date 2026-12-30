@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lightovation-dallas-international-lighting-show-january-2027-dallas@go
+ expoatlas.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:Lightovation: Dallas International Lighting Show January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/lightovation-dallas-international-lighti
+ ng-show-january-2027-dallas/
+DESCRIPTION:North America's leading residential lighting trade show\, span
+ ning about one million square feet at Dallas Market Center with indoor an
+ d outdoor lighting\, ceiling fans and smart lighting\; preceded by Design
+  + Build Day on January 5. — https://goexpoatlas.com/fairs/lightovation
+ -dallas-international-lighting-show-january-2027-dallas/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:new-england-boat-show-2027-boston@goexpoatlas.com
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:New England Boat Show 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, Boston
+ \, United States
+URL:https://goexpoatlas.com/fairs/new-england-boat-show-2027-boston/
+DESCRIPTION:Boston's New England Boat Show returns to its traditional Febr
+ uary slot in 2027\, showing boats\, engines and marine gear to New Englan
+ d boaters. — https://goexpoatlas.com/fairs/new-england-boat-show-2027-b
+ oston/
+END:VEVENT
+END:VCALENDAR
