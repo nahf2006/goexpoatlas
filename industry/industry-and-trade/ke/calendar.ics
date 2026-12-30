@@ -75,4 +75,26 @@ URL:https://goexpoatlas.com/fairs/tools-and-hardware-kenya-2027-nairobi/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tools-and-h
  ardware-kenya-2027-nairobi/
 END:VEVENT
+BEGIN:VEVENT
+UID:interplastpack-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Interplastpack Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/interplastpack-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/interplastp
+ ack-kenya-2027-nairobi/
+END:VEVENT
+BEGIN:VEVENT
+UID:indusmach-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Indusmach Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/indusmach-kenya-2027-nairobi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/indusmach-k
+ enya-2027-nairobi/
+END:VEVENT
 END:VCALENDAR

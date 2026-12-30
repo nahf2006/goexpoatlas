@@ -65,6 +65,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ghana-trade
  -show-2027-accra/
 END:VEVENT
 BEGIN:VEVENT
+UID:beauty-ghana-2027-accra@goexpoatlas.com
+DTSTAMP:20270909T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:Beauty Ghana 2027
+LOCATION:Accra International Conference Centre\, Accra\, Ghana
+URL:https://goexpoatlas.com/fairs/beauty-ghana-2027-accra/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/beauty-ghan
+ a-2027-accra/
+END:VEVENT
+BEGIN:VEVENT
 UID:agrofood-west-africa-accra-2027-accra@goexpoatlas.com
 DTSTAMP:20271014T000000Z
 DTSTART;VALUE=DATE:20271014

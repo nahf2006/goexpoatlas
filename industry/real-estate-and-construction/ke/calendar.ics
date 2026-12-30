@@ -41,4 +41,16 @@ URL:https://goexpoatlas.com/fairs/afriglass-windex-africa-2027-nairobi/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/a
  friglass-windex-africa-2027-nairobi/
 END:VEVENT
+BEGIN:VEVENT
+UID:kenya-buildcon-international-expo-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Kenya Buildcon International Expo 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/kenya-buildcon-international-expo-2027-n
+ airobi/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ enya-buildcon-international-expo-2027-nairobi/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:indusmach-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270714T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+SUMMARY:Indusmach Kenya 2027
+LOCATION:Carnivore Grounds\, Langata Road\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/indusmach-kenya-2027-nairobi/
+DESCRIPTION:27th edition of the trade-only industrial machinery and equipm
+ ent show at Nairobi's Carnivore Grounds\, aimed at factory owners\, engin
+ eers and procurement teams. — https://goexpoatlas.com/fairs/indusmach-k
+ enya-2027-nairobi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:interplastpack-kenya-2027-nairobi@goexpoatlas.com
+DTSTAMP:20270827T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Interplastpack Kenya 2027
+LOCATION:Sarit Expo Centre\, Nairobi\, Nairobi\, Kenya
+URL:https://goexpoatlas.com/fairs/interplastpack-kenya-2027-nairobi/
+DESCRIPTION:11th edition of the plastics\, packaging\, printing and paper 
+ trade show at Sarit Expo Centre\, co-located with MXM's Food & Beverages 
+ Africa. — https://goexpoatlas.com/fairs/interplastpack-kenya-2027-nairo
+ bi/
+END:VEVENT
+END:VCALENDAR
