@@ -57,4 +57,18 @@ URL:https://goexpoatlas.com/fairs/taiwan-international-fisheries-and-seafo
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/taiwan-inter
  national-fisheries-and-seafood-show-2027-taipei/
 END:VEVENT
+BEGIN:VEVENT
+UID:taichung-international-tea-coffee-and-bakery-show-2027-taichung@goexpo
+ atlas.com
+DTSTAMP:20270709T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270713
+SUMMARY:Taichung International Tea\, Coffee & Bakery Show 2027
+LOCATION:Taichung International Convention and Exhibition Center\, Taichun
+ g\, Taiwan
+URL:https://goexpoatlas.com/fairs/taichung-international-tea-coffee-and-ba
+ kery-show-2027-taichung/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/taichung-int
+ ernational-tea-coffee-and-bakery-show-2027-taichung/
+END:VEVENT
 END:VCALENDAR

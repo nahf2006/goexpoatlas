@@ -136,6 +136,19 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/atlife-202
  7-taipei/
 END:VEVENT
 BEGIN:VEVENT
+UID:chan-chao-taichung-pets-show-2027-taichung@goexpoatlas.com
+DTSTAMP:20270514T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270518
+SUMMARY:Chan Chao Taichung Pets Show 2027
+LOCATION:Taichung International Convention and Exhibition Center\, Taichun
+ g\, Taiwan
+URL:https://goexpoatlas.com/fairs/chan-chao-taichung-pets-show-2027-taichu
+ ng/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/chan-chao-t
+ aichung-pets-show-2027-taichung/
+END:VEVENT
+BEGIN:VEVENT
 UID:computex-2027-taipei@goexpoatlas.com
 DTSTAMP:20270601T000000Z
 DTSTART;VALUE=DATE:20270601
@@ -167,6 +180,20 @@ LOCATION:Taipei Nangang Exhibition Center\, Taipei\, Taiwan
 URL:https://goexpoatlas.com/fairs/chan-chao-taipei-pets-show-2027-taipei/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/chan-chao-t
  aipei-pets-show-2027-taipei/
+END:VEVENT
+BEGIN:VEVENT
+UID:taichung-international-tea-coffee-and-bakery-show-2027-taichung@goexpo
+ atlas.com
+DTSTAMP:20270709T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270713
+SUMMARY:Taichung International Tea\, Coffee & Bakery Show 2027
+LOCATION:Taichung International Convention and Exhibition Center\, Taichun
+ g\, Taiwan
+URL:https://goexpoatlas.com/fairs/taichung-international-tea-coffee-and-ba
+ kery-show-2027-taichung/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/taichung-int
+ ernational-tea-coffee-and-bakery-show-2027-taichung/
 END:VEVENT
 BEGIN:VEVENT
 UID:bio-asia-taiwan-exhibition-2027-taipei@goexpoatlas.com
