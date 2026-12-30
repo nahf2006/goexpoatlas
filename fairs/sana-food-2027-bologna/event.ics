@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sana-food-2027-bologna@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:SANA Food 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/sana-food-2027-bologna/
+DESCRIPTION:SANA Food is BolognaFiere's B2B show for organic and natural f
+ ood\, aimed at Horeca and specialty-retail buyers and held alongside Slow
+  Wine Fair. — https://goexpoatlas.com/fairs/sana-food-2027-bologna/
+END:VEVENT
+END:VCALENDAR

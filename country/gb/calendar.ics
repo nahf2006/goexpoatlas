@@ -19,6 +19,17 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/top-dr
  awer-london-january-2027-london/
 END:VEVENT
 BEGIN:VEVENT
+UID:eag360-2027-london@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:EAG360 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/eag360-2027-london/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/eag360-2027
+ -london/
+END:VEVENT
+BEGIN:VEVENT
 UID:toy-fair-2027-london@goexpoatlas.com
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -28,6 +39,17 @@ LOCATION:Olympia London\, London\, United Kingdom
 URL:https://goexpoatlas.com/fairs/toy-fair-2027-london/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/toy-fair-20
  27-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:source-fashion-january-2027-london@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Source Fashion January 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/source-fashion-january-2027-london/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/source-fashion-janua
+ ry-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:bett-uk-2027-london@goexpoatlas.com
@@ -52,6 +74,17 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/london-ar
  t-fair-2027-london/
 END:VEVENT
 BEGIN:VEVENT
+UID:january-furniture-show-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270128
+SUMMARY:January Furniture Show 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/january-furniture-show-2027-birmingham/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/januar
+ y-furniture-show-2027-birmingham/
+END:VEVENT
+BEGIN:VEVENT
 UID:destinations-the-holiday-and-travel-show-london-2027-london@goexpoatla
  s.com
 DTSTAMP:20270128T000000Z
@@ -63,6 +96,17 @@ URL:https://goexpoatlas.com/fairs/destinations-the-holiday-and-travel-show
  -london-2027-london/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/destination
  s-the-holiday-and-travel-show-london-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:techex-global-2027-london@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:TechEx Global 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/techex-global-2027-london/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/techex-globa
+ l-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:spring-fair-2027-birmingham@goexpoatlas.com
@@ -88,6 +132,18 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/packaging-i
  nnovations-and-empack-2027-birmingham/
 END:VEVENT
 BEGIN:VEVENT
+UID:london-international-motor-show-2027-london@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:London International Motor Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/london-international-motor-show-2027-lon
+ don/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/london-internatio
+ nal-motor-show-2027-london/
+END:VEVENT
+BEGIN:VEVENT
 UID:100-optical-2027-london@goexpoatlas.com
 DTSTAMP:20270227T000000Z
 DTSTART;VALUE=DATE:20270227
@@ -108,6 +164,17 @@ LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
 URL:https://goexpoatlas.com/fairs/crufts-2027-birmingham/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/crufts-2027
  -birmingham/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-baby-show-london-2027-london@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:The Baby Show London 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-baby-show-london-2027-london/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/the-baby-s
+ how-london-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-show-london-2027-london@goexpoatlas.com
@@ -312,6 +379,17 @@ URL:https://goexpoatlas.com/fairs/uk-construction-week-birmingham-2027-bir
  mingham/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/u
  k-construction-week-birmingham-2027-birmingham/
+END:VEVENT
+BEGIN:VEVENT
+UID:frieze-london-2027-london@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:Frieze London 2027
+LOCATION:The Regent's Park\, London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/frieze-london-2027-london/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/frieze-lo
+ ndon-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:wtm-london-2027-london@goexpoatlas.com

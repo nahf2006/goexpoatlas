@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:best-wien-2027-vienna@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:BeSt Wien 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/best-wien-2027-vienna/
+DESCRIPTION:BeSt Wien is Austria's largest education fair\, bringing unive
+ rsities\, training providers and employers together to advise on study\, 
+ careers and further education. — https://goexpoatlas.com/fairs/best-wie
+ n-2027-vienna/
+END:VEVENT
+END:VCALENDAR

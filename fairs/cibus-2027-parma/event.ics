@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cibus-2027-parma@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Cibus 2027
+LOCATION:Fiere di Parma\, Parma\, Italy
+URL:https://goexpoatlas.com/fairs/cibus-2027-parma/
+DESCRIPTION:Cibus in Parma is the flagship international show for Italian 
+ food\, connecting thousands of Made in Italy brands with retail and food-
+ service buyers. — https://goexpoatlas.com/fairs/cibus-2027-parma/
+END:VEVENT
+END:VCALENDAR

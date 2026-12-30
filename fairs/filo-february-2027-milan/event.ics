@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:filo-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Filo February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/filo-february-2027-milan/
+DESCRIPTION:Filo is an international B2B show of yarns and fibres from Bie
+ lla\, connecting spinners with textile and fashion designers at Fiera Mil
+ ano Rho. — https://goexpoatlas.com/fairs/filo-february-2027-milan/
+END:VEVENT
+END:VCALENDAR

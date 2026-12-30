@@ -19,6 +19,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/the-future-
  of-refit-2027-monaco/
 END:VEVENT
 BEGIN:VEVENT
+UID:art-monte-carlo-2027-monaco@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Art Monte-Carlo 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/art-monte-carlo-2027-monaco/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-monte
+ -carlo-2027-monaco/
+END:VEVENT
+BEGIN:VEVENT
 UID:top-marques-monaco-2027-monaco@goexpoatlas.com
 DTSTAMP:20270505T000000Z
 DTSTART;VALUE=DATE:20270505

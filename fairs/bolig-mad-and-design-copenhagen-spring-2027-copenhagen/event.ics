@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bolig-mad-and-design-copenhagen-spring-2027-copenhagen@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Bolig\, Mad & Design Copenhagen Spring 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/bolig-mad-and-design-copenhagen-spring-2
+ 027-copenhagen/
+DESCRIPTION:Bolig\, Mad & Design is a consumer home\, food and design fair
+  at Bella Center Copenhagen\, showing furniture\, décor\, lifestyle prod
+ ucts and food. — https://goexpoatlas.com/fairs/bolig-mad-and-design-cop
+ enhagen-spring-2027-copenhagen/
+END:VEVENT
+END:VCALENDAR

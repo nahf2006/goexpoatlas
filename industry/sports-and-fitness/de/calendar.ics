@@ -84,4 +84,26 @@ URL:https://goexpoatlas.com/fairs/interboot-2027-friedrichshafen/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/interboot-2
  027-friedrichshafen/
 END:VEVENT
+BEGIN:VEVENT
+UID:fahrrad-essen-2027-essen@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:FAHRRAD Essen 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/fahrrad-essen-2027-essen/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fahrrad-ess
+ en-2027-essen/
+END:VEVENT
+BEGIN:VEVENT
+UID:jagd-and-hund-2027-dortmund@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270208
+SUMMARY:JAGD & HUND 2027
+LOCATION:Messe Dortmund (Westfalenhallen)\, Dortmund\, Germany
+URL:https://goexpoatlas.com/fairs/jagd-and-hund-2027-dortmund/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/jagd-and-hu
+ nd-2027-dortmund/
+END:VEVENT
 END:VCALENDAR

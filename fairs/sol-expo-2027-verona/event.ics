@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sol-expo-2027-verona@goexpoatlas.com
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270303
+SUMMARY:SOL Expo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/sol-expo-2027-verona/
+DESCRIPTION:SOL Expo is Veronafiere's show dedicated to extra virgin olive
+  oil\, bringing producers\, mills and international buyers together with 
+ tastings. — https://goexpoatlas.com/fairs/sol-expo-2027-verona/
+END:VEVENT
+END:VCALENDAR

@@ -129,6 +129,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/spielwarenm
  esse-2027-nuremberg/
 END:VEVENT
 BEGIN:VEVENT
+UID:jagd-and-hund-2027-dortmund@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270208
+SUMMARY:JAGD & HUND 2027
+LOCATION:Messe Dortmund (Westfalenhallen)\, Dortmund\, Germany
+URL:https://goexpoatlas.com/fairs/jagd-and-hund-2027-dortmund/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/jagd-and-hu
+ nd-2027-dortmund/
+END:VEVENT
+BEGIN:VEVENT
 UID:fruit-logistica-2027-berlin@goexpoatlas.com
 DTSTAMP:20270203T000000Z
 DTSTART;VALUE=DATE:20270203
@@ -260,6 +271,17 @@ LOCATION:Messe Essen\, Essen\, Germany
 URL:https://goexpoatlas.com/fairs/reise-camping-2027-essen/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/reise-campi
  ng-2027-essen/
+END:VEVENT
+BEGIN:VEVENT
+UID:fahrrad-essen-2027-essen@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:FAHRRAD Essen 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/fahrrad-essen-2027-essen/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fahrrad-ess
+ en-2027-essen/
 END:VEVENT
 BEGIN:VEVENT
 UID:enforce-tac-2027-nuremberg@goexpoatlas.com

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:january-furniture-show-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270128
+SUMMARY:January Furniture Show 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/january-furniture-show-2027-birmingham/
+DESCRIPTION:The January Furniture Show is the UK furniture trade's main an
+ nual buying event\, filling four halls at the NEC Birmingham with new fur
+ niture and furnishing collections. — https://goexpoatlas.com/fairs/janu
+ ary-furniture-show-2027-birmingham/
+END:VEVENT
+END:VCALENDAR

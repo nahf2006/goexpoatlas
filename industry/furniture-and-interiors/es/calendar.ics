@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/feria-habitat-valencia-2027-valencia/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/feria-
  habitat-valencia-2027-valencia/
 END:VEVENT
+BEGIN:VEVENT
+UID:souvenir-expo-spain-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Souvenir Expo Spain 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/souvenir-expo-spain-2027-barcelona/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/souven
+ ir-expo-spain-2027-barcelona/
+END:VEVENT
 END:VCALENDAR

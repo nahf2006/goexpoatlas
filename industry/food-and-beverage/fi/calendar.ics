@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Food & Beverage exhibitions in Finland — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:food-fair-2027-ruokamessut-helsinki@goexpoatlas.com
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Food Fair 2027 (Ruokamessut)
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/food-fair-2027-ruokamessut-helsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-fair-20
+ 27-ruokamessut-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:tastepro-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:TastePro 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/tastepro-2027-helsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/tastepro-202
+ 7-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffcr-fastfood-cafe-and-ravintola-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270115
+SUMMARY:FFCR – Fastfood\, Café & Ravintola Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/ffcr-fastfood-cafe-and-ravintola-expo-20
+ 27-helsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ffcr-fastfoo
+ d-cafe-and-ravintola-expo-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:wine-and-food-fair-2027-viini-ja-ruoka-helsinki@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:Wine and Food Fair 2027 (Viini ja Ruoka)
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/wine-and-food-fair-2027-viini-ja-ruoka-h
+ elsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wine-and-foo
+ d-fair-2027-viini-ja-ruoka-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:koneagria-2027-tampere@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:KoneAgria 2027
+LOCATION:Tampere Exhibition and Sports Centre\, Tampere\, Finland
+URL:https://goexpoatlas.com/fairs/koneagria-2027-tampere/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/koneagria-20
+ 27-tampere/
+END:VEVENT
+END:VCALENDAR

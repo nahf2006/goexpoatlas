@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in Netherlands — Exp
+ o Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bouwbeurs-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:BouwBeurs 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/bouwbeurs-2027-utrecht/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ ouwbeurs-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:infratech-2027-rotterdam@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:InfraTech 2027
+LOCATION:Rotterdam Ahoy\, Rotterdam\, Netherlands
+URL:https://goexpoatlas.com/fairs/infratech-2027-rotterdam/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/i
+ nfratech-2027-rotterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:beurs-eigen-huis-march-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Beurs Eigen Huis March 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/beurs-eigen-huis-march-2027-utrecht/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ eurs-eigen-huis-march-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:second-home-beurs-utrecht-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Second Home Beurs Utrecht 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/second-home-beurs-utrecht-2027-utrecht/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ econd-home-beurs-utrecht-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

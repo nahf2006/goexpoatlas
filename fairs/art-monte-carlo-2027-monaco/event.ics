@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-monte-carlo-2027-monaco@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Art Monte-Carlo 2027
+LOCATION:Grimaldi Forum Monaco\, Monaco\, Monaco
+URL:https://goexpoatlas.com/fairs/art-monte-carlo-2027-monaco/
+DESCRIPTION:Art Monte-Carlo is a spring modern and contemporary art fair a
+ t the Grimaldi Forum gathering some thirty international galleries\; its 
+ 11th edition adds a design section. — https://goexpoatlas.com/fairs/art
+ -monte-carlo-2027-monaco/
+END:VEVENT
+END:VCALENDAR

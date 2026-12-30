@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:austromobil-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:AustroMobil 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/austromobil-2027-dornbirn/
+DESCRIPTION:AustroMobil is a new car and mobility show for western Austria
+  in Dornbirn\, gathering brands and dealers with 150+ vehicles and a B2B 
+ opening day. — https://goexpoatlas.com/fairs/austromobil-2027-dornbirn/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-capital-2027-paris@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Art Capital 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/art-capital-2027-paris/
+DESCRIPTION:Art Capital brings historic Paris art salons — including the
+  Salon des Artistes Français\, Salon des Indépendants and Comparaisons 
+ — together at the Grand Palais with thousands of exhibiting artists. 
+ — https://goexpoatlas.com/fairs/art-capital-2027-paris/
+END:VEVENT
+END:VCALENDAR

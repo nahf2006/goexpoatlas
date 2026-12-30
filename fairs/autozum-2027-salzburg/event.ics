@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:autozum-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270124
+SUMMARY:AutoZum 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/autozum-2027-salzburg/
+DESCRIPTION:AutoZum is Austria's biennial trade fair for automotive afters
+ ales in Salzburg\, covering parts\, workshop and petrol-station equipment
+ \, vehicle washing and accessories. — https://goexpoatlas.com/fairs/aut
+ ozum-2027-salzburg/
+END:VEVENT
+END:VCALENDAR

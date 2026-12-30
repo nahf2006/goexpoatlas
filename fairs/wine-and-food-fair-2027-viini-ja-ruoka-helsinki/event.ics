@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wine-and-food-fair-2027-viini-ja-ruoka-helsinki@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:Wine and Food Fair 2027 (Viini ja Ruoka)
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/wine-and-food-fair-2027-viini-ja-ruoka-h
+ elsinki/
+DESCRIPTION:Helsinki's Wine and Food fair runs alongside the Helsinki Book
+  Fair on a shared ticket\, presenting wines\, drinks and gourmet food wit
+ h tastings. — https://goexpoatlas.com/fairs/wine-and-food-fair-2027-vii
+ ni-ja-ruoka-helsinki/
+END:VEVENT
+END:VCALENDAR

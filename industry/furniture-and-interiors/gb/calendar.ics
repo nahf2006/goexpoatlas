@@ -74,4 +74,15 @@ URL:https://goexpoatlas.com/fairs/top-drawer-london-january-2027-london/
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/top-dr
  awer-london-january-2027-london/
 END:VEVENT
+BEGIN:VEVENT
+UID:january-furniture-show-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270128
+SUMMARY:January Furniture Show 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/january-furniture-show-2027-birmingham/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/januar
+ y-furniture-show-2027-birmingham/
+END:VEVENT
 END:VCALENDAR

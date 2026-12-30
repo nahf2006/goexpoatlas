@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Austria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vienna-drive-2027-vienna@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Vienna Drive 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/vienna-drive-2027-vienna/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/vienna-drive-2027
+ -vienna/
+END:VEVENT
+BEGIN:VEVENT
+UID:moto-austria-2027-wels@goexpoatlas.com
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:moto-austria 2027
+LOCATION:Messe Wels\, Wels\, Austria
+URL:https://goexpoatlas.com/fairs/moto-austria-2027-wels/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/moto-austria-2027
+ -wels/
+END:VEVENT
+BEGIN:VEVENT
+UID:autozum-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270124
+SUMMARY:AutoZum 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/autozum-2027-salzburg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/autozum-2027-salz
+ burg/
+END:VEVENT
+BEGIN:VEVENT
+UID:austromobil-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:AustroMobil 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/austromobil-2027-dornbirn/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/austromobil-2027-
+ dornbirn/
+END:VEVENT
+END:VCALENDAR

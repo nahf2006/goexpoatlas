@@ -30,6 +30,17 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/fitur-2027-
  madrid/
 END:VEVENT
 BEGIN:VEVENT
+UID:souvenir-expo-spain-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Souvenir Expo Spain 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/souvenir-expo-spain-2027-barcelona/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/souven
+ ir-expo-spain-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
 UID:madrid-fusion-2027-madrid@goexpoatlas.com
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -150,6 +161,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/iberpet-202
  7-madrid/
 END:VEVENT
 BEGIN:VEVENT
+UID:b-travel-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:B-Travel 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/b-travel-2027-barcelona/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/b-travel-20
+ 27-barcelona/
+END:VEVENT
+BEGIN:VEVENT
 UID:rebuild-2027-madrid@goexpoatlas.com
 DTSTAMP:20270316T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -215,6 +237,19 @@ LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
 URL:https://goexpoatlas.com/fairs/automobile-barcelona-2027-barcelona/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automobile-barcel
  ona-2027-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:professional-beauty-salon-international-barcelona-2027-barcelona@goexp
+ oatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:Professional Beauty Salon International Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/professional-beauty-salon-international-
+ barcelona-2027-barcelona/
+DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/professiona
+ l-beauty-salon-international-barcelona-2027-barcelona/
 END:VEVENT
 BEGIN:VEVENT
 UID:barcelona-bridal-fashion-week-2027-barcelona@goexpoatlas.com

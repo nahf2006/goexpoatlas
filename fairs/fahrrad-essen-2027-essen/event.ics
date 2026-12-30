@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fahrrad-essen-2027-essen@goexpoatlas.com
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:FAHRRAD Essen 2027
+LOCATION:Messe Essen\, Essen\, Germany
+URL:https://goexpoatlas.com/fairs/fahrrad-essen-2027-essen/
+DESCRIPTION:FAHRRAD Essen is a cycling show that opens Germany's bike seas
+ on with e-bikes\, cargo bikes and accessories plus a test track\, held al
+ ongside REISE + CAMPING at Messe Essen. — https://goexpoatlas.com/fairs
+ /fahrrad-essen-2027-essen/
+END:VEVENT
+END:VCALENDAR

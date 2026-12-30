@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:brollopsfeber-stockholm-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Bröllopsfeber Stockholm 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/brollopsfeber-stockholm-2027-stockholm/
+DESCRIPTION:Bröllopsfeber is Sweden's largest wedding fair\, with its Sto
+ ckholm edition held over a weekend at Stockholmsmässan. Bridal designers
+ \, photographers\, florists and venues present their services to couples 
+ planning a wedding. — https://goexpoatlas.com/fairs/brollopsfeber-stock
+ holm-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

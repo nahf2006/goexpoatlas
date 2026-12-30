@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:freizeit-messe-salzburg-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Freizeit Messe Salzburg 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/freizeit-messe-salzburg-2027-salzburg/
+DESCRIPTION:Freizeit Messe Salzburg is a consumer show for caravanning\, c
+ amper vans\, camping and travel\, part of the Salzburg spring fairs along
+ side the car and garden shows. — https://goexpoatlas.com/fairs/freizeit
+ -messe-salzburg-2027-salzburg/
+END:VEVENT
+END:VCALENDAR

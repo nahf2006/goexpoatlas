@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:slow-wine-fair-2027-bologna@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:Slow Wine Fair 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/slow-wine-fair-2027-bologna/
+DESCRIPTION:Slow Wine Fair is BolognaFiere's 'good\, clean and fair' wine 
+ show with Slow Food as artistic director\, gathering over a thousand Ital
+ ian and international wineries. — https://goexpoatlas.com/fairs/slow-wi
+ ne-fair-2027-bologna/
+END:VEVENT
+END:VCALENDAR

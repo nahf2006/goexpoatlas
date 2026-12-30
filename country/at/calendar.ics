@@ -43,6 +43,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agrarmesse-a
  lpen-adria-2027-klagenfurt/
 END:VEVENT
 BEGIN:VEVENT
+UID:autozum-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270124
+SUMMARY:AutoZum 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/autozum-2027-salzburg/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/autozum-2027-salz
+ burg/
+END:VEVENT
+BEGIN:VEVENT
 UID:hauslbauermesse-graz-2027-graz@goexpoatlas.com
 DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
@@ -86,6 +97,17 @@ LOCATION:Messe Wels\, Wels\, Austria
 URL:https://goexpoatlas.com/fairs/moto-austria-2027-wels/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/moto-austria-2027
  -wels/
+END:VEVENT
+BEGIN:VEVENT
+UID:austromobil-2027-dornbirn@goexpoatlas.com
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:AustroMobil 2027
+LOCATION:Messe Dornbirn\, Dornbirn\, Austria
+URL:https://goexpoatlas.com/fairs/austromobil-2027-dornbirn/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/austromobil-2027-
+ dornbirn/
 END:VEVENT
 BEGIN:VEVENT
 UID:die-hohe-jagd-and-fischerei-2027-salzburg@goexpoatlas.com
@@ -144,6 +166,40 @@ LOCATION:Messe Wels\, Wels\, Austria
 URL:https://goexpoatlas.com/fairs/energiesparmesse-wels-2027-wels/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/energiesparmesse-wels
  -2027-wels/
+END:VEVENT
+BEGIN:VEVENT
+UID:best-wien-2027-vienna@goexpoatlas.com
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:BeSt Wien 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/best-wien-2027-vienna/
+DESCRIPTION:Education — https://goexpoatlas.com/fairs/best-wien-2027-vie
+ nna/
+END:VEVENT
+BEGIN:VEVENT
+UID:freizeit-messe-salzburg-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Freizeit Messe Salzburg 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/freizeit-messe-salzburg-2027-salzburg/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/freizeit-me
+ sse-salzburg-2027-salzburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:garten-messe-salzburg-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Garten Messe Salzburg 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/garten-messe-salzburg-2027-salzburg/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/garten
+ -messe-salzburg-2027-salzburg/
 END:VEVENT
 BEGIN:VEVENT
 UID:wohnen-and-interieur-x-bauen-and-exterieur-2027-vienna@goexpoatlas.com

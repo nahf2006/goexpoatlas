@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:professional-beauty-salon-international-barcelona-2027-barcelona@goexp
+ oatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:Professional Beauty Salon International Barcelona 2027
+LOCATION:Fira Barcelona Gran Via\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/professional-beauty-salon-international-
+ barcelona-2027-barcelona/
+DESCRIPTION:A professional beauty and hairdressing show at Fira Barcelona 
+ Gran Via (Hall 8)\, bringing together hair\, barbering\, aesthetics and n
+ ail brands with an on-stage training programme. — https://goexpoatlas.c
+ om/fairs/professional-beauty-salon-international-barcelona-2027-barcelona
+ /
+END:VEVENT
+END:VCALENDAR

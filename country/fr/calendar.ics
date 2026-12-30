@@ -123,6 +123,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wine-paris-a
  nd-vinexpo-paris-2027-paris/
 END:VEVENT
 BEGIN:VEVENT
+UID:art-capital-2027-paris@goexpoatlas.com
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Art Capital 2027
+LOCATION:Grand Palais\, Paris\, Paris\, France
+URL:https://goexpoatlas.com/fairs/art-capital-2027-paris/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-capit
+ al-2027-paris/
+END:VEVENT
+BEGIN:VEVENT
 UID:salon-international-de-l-agriculture-2027-paris@goexpoatlas.com
 DTSTAMP:20270227T000000Z
 DTSTART;VALUE=DATE:20270227

@@ -79,6 +79,18 @@ DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/sy-and-hantverksfest
  ivalen-stockholm-2027-stockholm/
 END:VEVENT
 BEGIN:VEVENT
+UID:brollopsfeber-stockholm-2027-stockholm@goexpoatlas.com
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Bröllopsfeber Stockholm 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/brollopsfeber-stockholm-2027-stockholm/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/brollopsfeber-stockh
+ olm-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
 UID:antikmassan-2027-stockholm@goexpoatlas.com
 DTSTAMP:20270311T000000Z
 DTSTART;VALUE=DATE:20270311
@@ -125,6 +137,19 @@ LOCATION:Svenska Mässan Gothia Towers\, Gothenburg\, Gothenburg\, Sweden
 URL:https://goexpoatlas.com/fairs/eurohorse-2027-gothenburg/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/eurohorse-2
  027-gothenburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:bilsport-performance-and-custom-motor-show-2027-jonkoping@goexpoatlas.
+ com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Bilsport Performance & Custom Motor Show 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/bilsport-performance-and-custom-motor-sh
+ ow-2027-jonkoping/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/bilsport-performa
+ nce-and-custom-motor-show-2027-jonkoping/
 END:VEVENT
 BEGIN:VEVENT
 UID:nordbygg-vast-2027-gothenburg@goexpoatlas.com
@@ -249,6 +274,19 @@ LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
 URL:https://goexpoatlas.com/fairs/sectech-sweden-2027-stockholm/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/sectech-s
  weden-2027-stockholm/
+END:VEVENT
+BEGIN:VEVENT
+UID:comic-con-stockholm-winter-2027-stockholm@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:Comic Con Stockholm Winter 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/comic-con-stockholm-winter-2027-stockhol
+ m/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/comic-con
+ -stockholm-winter-2027-stockholm/
 END:VEVENT
 BEGIN:VEVENT
 UID:elmia-subcontractor-2027-jonkoping@goexpoatlas.com

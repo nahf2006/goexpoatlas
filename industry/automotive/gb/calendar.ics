@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in United Kingdom — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-commercial-vehicle-show-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:The Commercial Vehicle Show 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-commercial-vehicle-show-2027-birming
+ ham/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/the-commercial-ve
+ hicle-show-2027-birmingham/
+END:VEVENT
+BEGIN:VEVENT
+UID:automechanika-birmingham-2027-birmingham@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Automechanika Birmingham 2027
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://goexpoatlas.com/fairs/automechanika-birmingham-2027-birmingham
+ /
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/automechanika-bir
+ mingham-2027-birmingham/
+END:VEVENT
+BEGIN:VEVENT
+UID:london-international-motor-show-2027-london@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:London International Motor Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/london-international-motor-show-2027-lon
+ don/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/london-internatio
+ nal-motor-show-2027-london/
+END:VEVENT
+END:VCALENDAR

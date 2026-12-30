@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exhibitions in Liechtenstein — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wine-date-vaduz-2027-vaduz@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:WINE DATE Vaduz 2027
+LOCATION:Ballenlager\, Spoerry Areal\, Vaduz\, Vaduz\, Liechtenstein
+URL:https://goexpoatlas.com/fairs/wine-date-vaduz-2027-vaduz/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wine-date-va
+ duz-2027-vaduz/
+END:VEVENT
+END:VCALENDAR

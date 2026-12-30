@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Culture & Heritage exhibitions in United Kingdom — Expo Atl
+ as
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-photography-and-video-show-2027-london@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270317
+SUMMARY:The Photography & Video Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-photography-and-video-show-2027-lond
+ on/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/the-photo
+ graphy-and-video-show-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:london-art-fair-2027-london@goexpoatlas.com
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270125
+SUMMARY:London Art Fair 2027
+LOCATION:Business Design Centre\, Islington\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/london-art-fair-2027-london/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/london-ar
+ t-fair-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:frieze-london-2027-london@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:Frieze London 2027
+LOCATION:The Regent's Park\, London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/frieze-london-2027-london/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/frieze-lo
+ ndon-2027-london/
+END:VEVENT
+END:VCALENDAR

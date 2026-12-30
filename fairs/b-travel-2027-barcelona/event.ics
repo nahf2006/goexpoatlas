@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b-travel-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:B-Travel 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/b-travel-2027-barcelona/
+DESCRIPTION:Fira de Barcelona's tourism show at Montjuïc\, presenting des
+ tinations and travel offers to the public\, with a Professional Area for 
+ B2B meetings on 11–12 March. — https://goexpoatlas.com/fairs/b-travel
+ -2027-barcelona/
+END:VEVENT
+END:VCALENDAR

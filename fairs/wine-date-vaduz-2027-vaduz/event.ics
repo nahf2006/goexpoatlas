@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wine-date-vaduz-2027-vaduz@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:WINE DATE Vaduz 2027
+LOCATION:Ballenlager\, Spoerry Areal\, Vaduz\, Vaduz\, Liechtenstein
+URL:https://goexpoatlas.com/fairs/wine-date-vaduz-2027-vaduz/
+DESCRIPTION:WINE DATE Vaduz is a public wine-tasting fair in Liechtenstein
+ 's capital where visitors meet winemakers and merchants and taste their w
+ ines. The 2027 show is its second edition\, held in the Ballenlager hall 
+ on the Spoerry site. — https://goexpoatlas.com/fairs/wine-date-vaduz-20
+ 27-vaduz/
+END:VEVENT
+END:VCALENDAR

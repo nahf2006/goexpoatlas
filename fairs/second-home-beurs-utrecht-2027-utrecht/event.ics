@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:second-home-beurs-utrecht-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Second Home Beurs Utrecht 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/second-home-beurs-utrecht-2027-utrecht/
+DESCRIPTION:A Dutch fair for buyers of holiday homes and property abroad\,
+  bringing estate agents\, developers and advisers together at Jaarbeurs U
+ trecht. — https://goexpoatlas.com/fairs/second-home-beurs-utrecht-2027-
+ utrecht/
+END:VEVENT
+END:VCALENDAR

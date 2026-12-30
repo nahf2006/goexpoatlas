@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:london-international-motor-show-2027-london@goexpoatlas.com
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:London International Motor Show 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/london-international-motor-show-2027-lon
+ don/
+DESCRIPTION:The London International Motor Show returns in 2027 at ExCeL L
+ ondon with manufacturer displays\, new technology and test drives\, along
+ side the co-located Motorsport Expo and Car Culture UK. — https://goexp
+ oatlas.com/fairs/london-international-motor-show-2027-london/
+END:VEVENT
+END:VCALENDAR

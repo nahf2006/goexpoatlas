@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:souvenir-expo-spain-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Souvenir Expo Spain 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/souvenir-expo-spain-2027-barcelona/
+DESCRIPTION:A trade show for souvenirs and tourist gift products at Fira B
+ arcelona Montjuïc\, connecting manufacturers and distributors with gift-
+ shop retailers from tourist areas. — https://goexpoatlas.com/fairs/souv
+ enir-expo-spain-2027-barcelona/
+END:VEVENT
+END:VCALENDAR

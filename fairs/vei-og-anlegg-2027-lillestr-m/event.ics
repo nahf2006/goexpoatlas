@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vei-og-anlegg-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270425
+SUMMARY:Vei og Anlegg 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/vei-og-anlegg-2027-lillestr-m/
+DESCRIPTION:Vei og Anlegg is Norway's largest fair for construction\, road
+ -building and civil-engineering machinery\, held at NOVA Spektrum in Lill
+ estrøm. Machinery suppliers show the latest excavators\, cranes and truc
+ ks\, with live demonstrations. — https://goexpoatlas.com/fairs/vei-og-a
+ nlegg-2027-lillestr-m/
+END:VEVENT
+END:VCALENDAR

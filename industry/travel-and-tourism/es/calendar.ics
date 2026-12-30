@@ -40,4 +40,15 @@ URL:https://goexpoatlas.com/fairs/ibtm-world-2027-barcelona/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ibtm-world-
  2027-barcelona/
 END:VEVENT
+BEGIN:VEVENT
+UID:b-travel-2027-barcelona@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:B-Travel 2027
+LOCATION:Fira de Barcelona Montjuïc\, Barcelona\, Spain
+URL:https://goexpoatlas.com/fairs/b-travel-2027-barcelona/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/b-travel-20
+ 27-barcelona/
+END:VEVENT
 END:VCALENDAR

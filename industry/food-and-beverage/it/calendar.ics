@@ -84,4 +84,48 @@ URL:https://goexpoatlas.com/fairs/beer-and-food-attraction-2027-rimini/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/beer-and-foo
  d-attraction-2027-rimini/
 END:VEVENT
+BEGIN:VEVENT
+UID:sana-food-2027-bologna@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:SANA Food 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/sana-food-2027-bologna/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sana-food-20
+ 27-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:slow-wine-fair-2027-bologna@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:Slow Wine Fair 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/slow-wine-fair-2027-bologna/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/slow-wine-fa
+ ir-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:sol-expo-2027-verona@goexpoatlas.com
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270303
+SUMMARY:SOL Expo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/sol-expo-2027-verona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sol-expo-202
+ 7-verona/
+END:VEVENT
+BEGIN:VEVENT
+UID:cibus-2027-parma@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Cibus 2027
+LOCATION:Fiere di Parma\, Parma\, Italy
+URL:https://goexpoatlas.com/fairs/cibus-2027-parma/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/cibus-2027-p
+ arma/
+END:VEVENT
 END:VCALENDAR

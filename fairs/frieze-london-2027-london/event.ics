@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:frieze-london-2027-london@goexpoatlas.com
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:Frieze London 2027
+LOCATION:The Regent's Park\, London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/frieze-london-2027-london/
+DESCRIPTION:Frieze London is one of the world's leading contemporary art f
+ airs\, held each October in a large tent in The Regent's Park alongside F
+ rieze Masters. — https://goexpoatlas.com/fairs/frieze-london-2027-londo
+ n/
+END:VEVENT
+END:VCALENDAR

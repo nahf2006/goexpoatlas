@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-baby-show-london-2027-london@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:The Baby Show London 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/the-baby-show-london-2027-london/
+DESCRIPTION:The Baby Show is the UK's biggest consumer show for parents-to
+ -be and new parents\, showcasing prams\, car seats\, feeding and baby-car
+ e products with expert advice at ExCeL London. — https://goexpoatlas.co
+ m/fairs/the-baby-show-london-2027-london/
+END:VEVENT
+END:VCALENDAR

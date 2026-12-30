@@ -141,4 +141,37 @@ URL:https://goexpoatlas.com/fairs/the-one-milano-february-2027-milan/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/the-one-milano-febru
  ary-2027-milan/
 END:VEVENT
+BEGIN:VEVENT
+UID:mipel-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:MIPEL February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/mipel-february-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/mipel-february-2027-
+ milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:filo-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Filo February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/filo-february-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/filo-february-2027-m
+ ilan/
+END:VEVENT
+BEGIN:VEVENT
+UID:filo-september-2027-milan@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270923
+SUMMARY:Filo September 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/filo-september-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/filo-september-2027-
+ milan/
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beurs-eigen-huis-march-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Beurs Eigen Huis March 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/beurs-eigen-huis-march-2027-utrecht/
+DESCRIPTION:The Dutch consumer fair for people planning to build\, renovat
+ e or make their home more sustainable\, held twice a year in Halls 3 and 
+ 4 at Jaarbeurs Utrecht. — https://goexpoatlas.com/fairs/beurs-eigen-hui
+ s-march-2027-utrecht/
+END:VEVENT
+END:VCALENDAR

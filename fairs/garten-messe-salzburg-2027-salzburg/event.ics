@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:garten-messe-salzburg-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Garten Messe Salzburg 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/garten-messe-salzburg-2027-salzburg/
+DESCRIPTION:Garten Messe Salzburg is a consumer garden show where visitors
+  can buy plants and garden products directly from exhibitors\, part of th
+ e Salzburg spring fairs. — https://goexpoatlas.com/fairs/garten-messe-s
+ alzburg-2027-salzburg/
+END:VEVENT
+END:VCALENDAR

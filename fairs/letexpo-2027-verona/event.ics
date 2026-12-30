@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:letexpo-2027-verona@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:LetExpo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/letexpo-2027-verona/
+DESCRIPTION:LetExpo is the sustainable logistics and transport show in Ver
+ ona organised by ALIS with Veronafiere\, covering road\, sea and rail fre
+ ight. — https://goexpoatlas.com/fairs/letexpo-2027-verona/
+END:VEVENT
+END:VCALENDAR

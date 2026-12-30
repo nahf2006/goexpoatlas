@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technology & AI exhibitions in United Kingdom — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:infosecurity-europe-2027-london@goexpoatlas.com
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Infosecurity Europe 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/infosecurity-europe-2027-london/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/infosecurity
+ -europe-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-show-london-2027-london@goexpoatlas.com
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Tech Show London 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/tech-show-london-2027-london/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tech-show-lo
+ ndon-2027-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:techex-global-2027-london@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:TechEx Global 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/techex-global-2027-london/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/techex-globa
+ l-2027-london/
+END:VEVENT
+END:VCALENDAR

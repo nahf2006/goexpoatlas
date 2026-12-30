@@ -73,4 +73,15 @@ URL:https://goexpoatlas.com/fairs/zoomark-2027-bologna/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/zoomark-202
  7-bologna/
 END:VEVENT
+BEGIN:VEVENT
+UID:letexpo-2027-verona@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:LetExpo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/letexpo-2027-verona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/letexpo-202
+ 7-verona/
+END:VEVENT
 END:VCALENDAR

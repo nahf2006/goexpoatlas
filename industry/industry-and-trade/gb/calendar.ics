@@ -75,4 +75,15 @@ URL:https://goexpoatlas.com/fairs/the-cleaning-show-2027-london/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/the-cleanin
  g-show-2027-london/
 END:VEVENT
+BEGIN:VEVENT
+UID:eag360-2027-london@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:EAG360 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/eag360-2027-london/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/eag360-2027
+ -london/
+END:VEVENT
 END:VCALENDAR

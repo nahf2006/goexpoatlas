@@ -52,6 +52,17 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/hageme
  ssen-2027-lillestr-m/
 END:VEVENT
 BEGIN:VEVENT
+UID:vei-og-anlegg-2027-lillestr-m@goexpoatlas.com
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270425
+SUMMARY:Vei og Anlegg 2027
+LOCATION:NOVA Spektrum\, Lillestrøm\, Lillestrøm\, Norway
+URL:https://goexpoatlas.com/fairs/vei-og-anlegg-2027-lillestr-m/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/v
+ ei-og-anlegg-2027-lillestr-m/
+END:VEVENT
+BEGIN:VEVENT
 UID:nor-shipping-2027-lillestr-m@goexpoatlas.com
 DTSTAMP:20270607T000000Z
 DTSTART;VALUE=DATE:20270607

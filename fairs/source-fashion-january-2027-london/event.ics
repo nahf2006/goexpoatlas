@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:source-fashion-january-2027-london@goexpoatlas.com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:Source Fashion January 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/source-fashion-january-2027-london/
+DESCRIPTION:Source Fashion is the UK's main fashion sourcing show\, connec
+ ting brands and retailers with apparel manufacturers and textile supplier
+ s\; it moved to January to get ahead of the buying season. — https://go
+ expoatlas.com/fairs/source-fashion-january-2027-london/
+END:VEVENT
+END:VCALENDAR

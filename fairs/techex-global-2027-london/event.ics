@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:techex-global-2027-london@goexpoatlas.com
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:TechEx Global 2027
+LOCATION:Olympia London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/techex-global-2027-london/
+DESCRIPTION:TechEx Global brings eight co-located enterprise-technology ex
+ pos and conferences — AI & Big Data\, Cyber Security & Cloud\, IoT\, Ed
+ ge\, Data Centre and more — to Olympia London. — https://goexpoatlas.
+ com/fairs/techex-global-2027-london/
+END:VEVENT
+END:VCALENDAR

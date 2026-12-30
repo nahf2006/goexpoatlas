@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travel & Tourism exhibitions in Austria — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ferien-messe-wien-2027-vienna@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ferien-Messe Wien 2027
+LOCATION:VIECON Messe Wien (Vienna Congress & Convention Center)\, Vienna\
+ , Austria
+URL:https://goexpoatlas.com/fairs/ferien-messe-wien-2027-vienna/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ferien-mess
+ e-wien-2027-vienna/
+END:VEVENT
+BEGIN:VEVENT
+UID:alles-fur-den-gast-2027-salzburg@goexpoatlas.com
+DTSTAMP:20271106T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271110
+SUMMARY:Alles für den Gast 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/alles-fur-den-gast-2027-salzburg/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/alles-fur-d
+ en-gast-2027-salzburg/
+END:VEVENT
+BEGIN:VEVENT
+UID:freizeit-messe-salzburg-2027-salzburg@goexpoatlas.com
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Freizeit Messe Salzburg 2027
+LOCATION:Messezentrum Salzburg\, Salzburg\, Austria
+URL:https://goexpoatlas.com/fairs/freizeit-messe-salzburg-2027-salzburg/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/freizeit-me
+ sse-salzburg-2027-salzburg/
+END:VEVENT
+END:VCALENDAR

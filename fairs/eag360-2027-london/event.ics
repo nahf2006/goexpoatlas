@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eag360-2027-london@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:EAG360 2027
+LOCATION:ExCeL London\, London\, United Kingdom
+URL:https://goexpoatlas.com/fairs/eag360-2027-london/
+DESCRIPTION:EAG360 (formerly EAG Expo) is the UK trade exhibition for the 
+ amusements\, attractions and gaming sector\, bringing together Amuse Expo
+ \, CompSocUK and the London Gaming Show at ExCeL London. — https://goex
+ poatlas.com/fairs/eag360-2027-london/
+END:VEVENT
+END:VCALENDAR

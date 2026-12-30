@@ -76,6 +76,18 @@ DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/horse-and-r
  ider-2027-herning/
 END:VEVENT
 BEGIN:VEVENT
+UID:bolig-mad-and-design-copenhagen-spring-2027-copenhagen@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Bolig\, Mad & Design Copenhagen Spring 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/bolig-mad-and-design-copenhagen-spring-2
+ 027-copenhagen/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/bolig-
+ mad-and-design-copenhagen-spring-2027-copenhagen/
+END:VEVENT
+BEGIN:VEVENT
 UID:health-and-rehab-scandinavia-2027-copenhagen@goexpoatlas.com
 DTSTAMP:20270406T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -115,7 +127,7 @@ DTSTAMP:20270610T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270613
 SUMMARY:E&H – Entreprenør & Håndværk 2027
-LOCATION:Herning\, Denmark
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
 URL:https://goexpoatlas.com/fairs/e-and-h-entrepren-r-and-handv-rk-2027-he
  rning/
 DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/e

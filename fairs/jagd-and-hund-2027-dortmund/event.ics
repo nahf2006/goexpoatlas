@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jagd-and-hund-2027-dortmund@goexpoatlas.com
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270208
+SUMMARY:JAGD & HUND 2027
+LOCATION:Messe Dortmund (Westfalenhallen)\, Dortmund\, Germany
+URL:https://goexpoatlas.com/fairs/jagd-and-hund-2027-dortmund/
+DESCRIPTION:JAGD & HUND in Dortmund is Europe's largest hunting exhibition
+ \, showing hunting gear\, optics\, clothing\, fishing\, hunting trips and
+  dogs. — https://goexpoatlas.com/fairs/jagd-and-hund-2027-dortmund/
+END:VEVENT
+END:VCALENDAR

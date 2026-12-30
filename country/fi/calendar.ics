@@ -8,6 +8,19 @@ X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ffcr-fastfood-cafe-and-ravintola-expo-2027-helsinki@goexpoatlas.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270115
+SUMMARY:FFCR – Fastfood\, Café & Ravintola Expo 2027
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/ffcr-fastfood-cafe-and-ravintola-expo-20
+ 27-helsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/ffcr-fastfoo
+ d-cafe-and-ravintola-expo-2027-helsinki/
+END:VEVENT
+BEGIN:VEVENT
 UID:verkosto-2027-tampere@goexpoatlas.com
 DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -225,6 +238,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/alihankinta
  -subcontracting-fair-2027-tampere/
 END:VEVENT
 BEGIN:VEVENT
+UID:koneagria-2027-tampere@goexpoatlas.com
+DTSTAMP:20271014T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:KoneAgria 2027
+LOCATION:Tampere Exhibition and Sports Centre\, Tampere\, Finland
+URL:https://goexpoatlas.com/fairs/koneagria-2027-tampere/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/koneagria-20
+ 27-tampere/
+END:VEVENT
+BEGIN:VEVENT
 UID:helsinki-book-fair-2027-helsinki@goexpoatlas.com
 DTSTAMP:20271028T000000Z
 DTSTART;VALUE=DATE:20271028
@@ -235,6 +259,19 @@ LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
 URL:https://goexpoatlas.com/fairs/helsinki-book-fair-2027-helsinki/
 DESCRIPTION:Books — https://goexpoatlas.com/fairs/helsinki-book-fair-202
  7-helsinki/
+END:VEVENT
+BEGIN:VEVENT
+UID:wine-and-food-fair-2027-viini-ja-ruoka-helsinki@goexpoatlas.com
+DTSTAMP:20271028T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:Wine and Food Fair 2027 (Viini ja Ruoka)
+LOCATION:Messukeskus Helsinki Expo and Convention Centre\, Helsinki\, Finl
+ and
+URL:https://goexpoatlas.com/fairs/wine-and-food-fair-2027-viini-ja-ruoka-h
+ elsinki/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/wine-and-foo
+ d-fair-2027-viini-ja-ruoka-helsinki/
 END:VEVENT
 BEGIN:VEVENT
 UID:teknologia-27-helsinki@goexpoatlas.com

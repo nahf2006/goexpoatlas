@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Furniture & Interiors exhibitions in Denmark — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:formland-spring-2027-herning@goexpoatlas.com
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270203
+SUMMARY:Formland Spring 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/formland-spring-2027-herning/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formla
+ nd-spring-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
+UID:formland-autumn-2027-herning@goexpoatlas.com
+DTSTAMP:20270815T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270818
+SUMMARY:Formland Autumn 2027
+LOCATION:MCH Messecenter Herning\, Herning\, Denmark
+URL:https://goexpoatlas.com/fairs/formland-autumn-2027-herning/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/formla
+ nd-autumn-2027-herning/
+END:VEVENT
+BEGIN:VEVENT
+UID:bolig-mad-and-design-copenhagen-spring-2027-copenhagen@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Bolig\, Mad & Design Copenhagen Spring 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+URL:https://goexpoatlas.com/fairs/bolig-mad-and-design-copenhagen-spring-2
+ 027-copenhagen/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/bolig-
+ mad-and-design-copenhagen-spring-2027-copenhagen/
+END:VEVENT
+END:VCALENDAR

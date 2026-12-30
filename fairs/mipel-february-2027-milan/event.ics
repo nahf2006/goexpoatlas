@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mipel-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:MIPEL February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/mipel-february-2027-milan/
+DESCRIPTION:MIPEL is Milan's international bags and leather goods show\, p
+ resenting FW 2027/28 collections at Fiera Milano Rho as part of the Fashi
+ on Link Milano week. — https://goexpoatlas.com/fairs/mipel-february-202
+ 7-milan/
+END:VEVENT
+END:VCALENDAR

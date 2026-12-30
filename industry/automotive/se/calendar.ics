@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Automotive exhibitions in Sweden — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:elmia-husvagn-husbil-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270908T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270913
+SUMMARY:Elmia Husvagn Husbil 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/elmia-husvagn-husbil-2027-jonkoping/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/elmia-husvagn-hus
+ bil-2027-jonkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:mc-massan-2027-jonkoping@goexpoatlas.com
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:MC-Mässan 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/mc-massan-2027-jonkoping/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/mc-massan-2027-jo
+ nkoping/
+END:VEVENT
+BEGIN:VEVENT
+UID:bilsport-performance-and-custom-motor-show-2027-jonkoping@goexpoatlas.
+ com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Bilsport Performance & Custom Motor Show 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/bilsport-performance-and-custom-motor-sh
+ ow-2027-jonkoping/
+DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/bilsport-performa
+ nce-and-custom-motor-show-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

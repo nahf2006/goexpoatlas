@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:comic-con-stockholm-winter-2027-stockholm@goexpoatlas.com
+DTSTAMP:20271105T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:Comic Con Stockholm Winter 2027
+LOCATION:Stockholmsmässan (Stockholm International Fairs & Congress Cente
+ r)\, Stockholm\, Sweden
+URL:https://goexpoatlas.com/fairs/comic-con-stockholm-winter-2027-stockhol
+ m/
+DESCRIPTION:Comic Con Stockholm Winter is the winter pop-culture conventio
+ n at Stockholmsmässan\, bringing film and TV guests\, comic artists\, co
+ splayers and gamers together with vendor and collectibles stands. — htt
+ ps://goexpoatlas.com/fairs/comic-con-stockholm-winter-2027-stockholm/
+END:VEVENT
+END:VCALENDAR

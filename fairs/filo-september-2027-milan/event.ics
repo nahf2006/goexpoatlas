@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:filo-september-2027-milan@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270923
+SUMMARY:Filo September 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/filo-september-2027-milan/
+DESCRIPTION:Filo's 68th edition presents new-season yarn and fibre collect
+ ions to textile and fashion buyers at Fiera Milano Rho. — https://goexp
+ oatlas.com/fairs/filo-september-2027-milan/
+END:VEVENT
+END:VCALENDAR

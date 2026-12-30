@@ -132,6 +132,39 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/aquatech-am
  sterdam-2027-amsterdam/
 END:VEVENT
 BEGIN:VEVENT
+UID:beurs-eigen-huis-march-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Beurs Eigen Huis March 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/beurs-eigen-huis-march-2027-utrecht/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/b
+ eurs-eigen-huis-march-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:second-home-beurs-utrecht-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Second Home Beurs Utrecht 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/second-home-beurs-utrecht-2027-utrecht/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/s
+ econd-home-beurs-utrecht-2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
+UID:camperexpo-2027-utrecht@goexpoatlas.com
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:CamperExpo 2027
+LOCATION:Jaarbeurs Utrecht\, Utrecht\, Netherlands
+URL:https://goexpoatlas.com/fairs/camperexpo-2027-utrecht/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/camperexpo-
+ 2027-utrecht/
+END:VEVENT
+BEGIN:VEVENT
 UID:tefaf-maastricht-2027-maastricht@goexpoatlas.com
 DTSTAMP:20270313T000000Z
 DTSTART;VALUE=DATE:20270313

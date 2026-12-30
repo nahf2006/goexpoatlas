@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bilsport-performance-and-custom-motor-show-2027-jonkoping@goexpoatlas.
+ com
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Bilsport Performance & Custom Motor Show 2027
+LOCATION:Elmia Exhibition Centre\, Jönköping\, Jönköping\, Sweden
+URL:https://goexpoatlas.com/fairs/bilsport-performance-and-custom-motor-sh
+ ow-2027-jonkoping/
+DESCRIPTION:Bilsport Performance & Custom Motor Show is Scandinavia's larg
+ est custom car and motorcycle show\, held every Easter weekend at Elmia i
+ n Jönköping. It displays hundreds of custom-built cars\, bikes and truc
+ ks alongside live action shows. — https://goexpoatlas.com/fairs/bilspor
+ t-performance-and-custom-motor-show-2027-jonkoping/
+END:VEVENT
+END:VCALENDAR

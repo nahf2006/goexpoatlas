@@ -231,6 +231,39 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/beer-and-foo
  d-attraction-2027-rimini/
 END:VEVENT
 BEGIN:VEVENT
+UID:mipel-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:MIPEL February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/mipel-february-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/mipel-february-2027-
+ milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:sana-food-2027-bologna@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:SANA Food 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/sana-food-2027-bologna/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sana-food-20
+ 27-bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:slow-wine-fair-2027-bologna@goexpoatlas.com
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:Slow Wine Fair 2027
+LOCATION:BolognaFiere\, Bologna\, Italy
+URL:https://goexpoatlas.com/fairs/slow-wine-fair-2027-bologna/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/slow-wine-fa
+ ir-2027-bologna/
+END:VEVENT
+BEGIN:VEVENT
 UID:lineapelle-february-2027-milan@goexpoatlas.com
 DTSTAMP:20270223T000000Z
 DTSTART;VALUE=DATE:20270223
@@ -240,6 +273,17 @@ LOCATION:Fiera Milano Rho\, Milan\, Italy
 URL:https://goexpoatlas.com/fairs/lineapelle-february-2027-milan/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/lineapelle-february-
  2027-milan/
+END:VEVENT
+BEGIN:VEVENT
+UID:filo-february-2027-milan@goexpoatlas.com
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Filo February 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/filo-february-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/filo-february-2027-m
+ ilan/
 END:VEVENT
 BEGIN:VEVENT
 UID:esxence-2027-milan@goexpoatlas.com
@@ -253,6 +297,17 @@ DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/esxence-202
  7-milan/
 END:VEVENT
 BEGIN:VEVENT
+UID:sol-expo-2027-verona@goexpoatlas.com
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270303
+SUMMARY:SOL Expo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/sol-expo-2027-verona/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sol-expo-202
+ 7-verona/
+END:VEVENT
+BEGIN:VEVENT
 UID:mecspe-2027-bologna@goexpoatlas.com
 DTSTAMP:20270303T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -262,6 +317,17 @@ LOCATION:BolognaFiere\, Bologna\, Italy
 URL:https://goexpoatlas.com/fairs/mecspe-2027-bologna/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mecspe-2027
  -bologna/
+END:VEVENT
+BEGIN:VEVENT
+UID:letexpo-2027-verona@goexpoatlas.com
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:LetExpo 2027
+LOCATION:Veronafiere\, Verona\, Italy
+URL:https://goexpoatlas.com/fairs/letexpo-2027-verona/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/letexpo-202
+ 7-verona/
 END:VEVENT
 BEGIN:VEVENT
 UID:key-the-energy-transition-expo-2027-rimini@goexpoatlas.com
@@ -367,6 +433,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/macfrut-2027
  -rimini/
 END:VEVENT
 BEGIN:VEVENT
+UID:cibus-2027-parma@goexpoatlas.com
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Cibus 2027
+LOCATION:Fiere di Parma\, Parma\, Italy
+URL:https://goexpoatlas.com/fairs/cibus-2027-parma/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/cibus-2027-p
+ arma/
+END:VEVENT
+BEGIN:VEVENT
 UID:lamiera-2027-milan@goexpoatlas.com
 DTSTAMP:20270511T000000Z
 DTSTART;VALUE=DATE:20270511
@@ -455,6 +532,17 @@ LOCATION:Florence\, Italy
 URL:https://goexpoatlas.com/fairs/pitti-uomo-june-2027-florence/
 DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/pitti-uomo-june-2027
  -florence/
+END:VEVENT
+BEGIN:VEVENT
+UID:filo-september-2027-milan@goexpoatlas.com
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270923
+SUMMARY:Filo September 2027
+LOCATION:Fiera Milano Rho\, Milan\, Italy
+URL:https://goexpoatlas.com/fairs/filo-september-2027-milan/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/filo-september-2027-
+ milan/
 END:VEVENT
 BEGIN:VEVENT
 UID:cersaie-2027-bologna@goexpoatlas.com
