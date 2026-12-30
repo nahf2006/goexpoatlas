@@ -1509,3 +1509,11 @@
 - 2026-12-30 | الشرق الأوسط وشمال أفريقيا | tn | لا إضافة: معارض الكرم 2027 (الصناعات التقليدية، مكونات السيارات، Pack Print، Plastic Expo، Elek Ener) من eventseye فقط وموقع fkram.com.tn لم يُفتح
 - 2026-12-30 | الشرق الأوسط وشمال أفريقيا | sa | أضيف Jewellery Salon Riyadh 2027 (18–22 مارس، ماندارين أورينتال الفيصلية، blueprintexhibits + eventseye ومطابق لتقويم السنيدي المسجل 12-28)؛ موقع sunaidiexpo.com لم يُفتح في هذا التشغيل؛ باقي للفحص: جدة 28 أكتوبر–3 نوفمبر والرياض 6–13 نوفمبر 2027. منظّمون: Sunaidi Expo (عبر الأدلة)
 - 2026-12-30 | الشرق الأوسط وشمال أفريقيا | iq | عنوان وإحداثيات أرض معرض أربيل الدولي
+- 2026-12-30 | الأمريكتان | us | أُضيف 6 رسمياً: Philadelphia Auto Show وWashington DC Auto Show وNew England Boat Show (فبراير، NMMA) وDallas Total Home & Gift Market (يناير ويونيو) وLightovation يناير (مدينة دالاس جديدة)؛ دُقّق رسمياً Detroit وChicago Auto Show وNADA Show (chk، روابط تسجيل/تذاكر). Lightovation يونيو (23–26) بمصدر رسمي فقط. أُضيفت عناوين BCEC وWalter E. Washington وPennsylvania CC. منظّمون: Dallas Market Center، NMMA؛ مراكز: Dallas Market Center. باقي للفحص: Dallas Apparel & Accessories Market (19–22 يناير)، Dallas Men's Show.
+- 2026-12-30 | الأمريكتان | ca | مراجعة سريعة: لا جديد مؤكد. باقي للفحص: Winnipeg Home + Garden Show وHalifax Ideal Home Show 2027 (أدلة فقط).
+- 2026-12-30 | الأمريكتان | mx | مراجعة سريعة: Plastimagen 2027 بلا تواريخ منشورة (آخر دورة 10–13 نوفمبر 2026).
+- 2026-12-30 | الأمريكتان | br | تقويم Expo Center Norte (يناير–مارس 2027): CIOSP وABCASA مطابقان؛ Couromoda غير مدرج لـ2027 فلم يُضف؛ Abradilan Conexão Farma (16–18 مارس) وGotex Show (21–23 سبتمبر) بمصدر واحد. مراكز: Expo Center Norte.
+- 2026-12-30 | الأمريكتان | co | ANATO 2027 مؤكد رسمياً (24–26 فبراير، الدورة 46، 09:00–18:30، chk)؛ Colombiatex 2027 (19–21 يناير، الدورة 39) مؤكد صحفياً فقط.
+- 2026-12-30 | الأمريكتان | bz | لا يوجد موثّق: NATS 2027 بلا تواريخ.
+- 2026-12-30 | الأمريكتان | sv | لا يوجد موثّق: CIFCO وTradeExpo بلا تواريخ 2027.
+- 2026-12-30 | الأمريكتان | ni | لا يوجد موثّق: لا معارض بتواريخ 2027.
