@@ -1,0 +1,290 @@
+{
+ "for_day": "2026-12-30",
+ "fetched_at_utc": "2026-12-31T01:36:34Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-30",
+   "views": 18,
+   "visitors": 14,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 4,
+     "views": 4
+    },
+    {
+     "country": "BR",
+     "visitors": 3,
+     "views": 3
+    },
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 4
+    },
+    {
+     "country": "NL",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "PH",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "AZ",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#explore",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/enex-2027-kielce/",
+     "views": 1
+    },
+    {
+     "path": "/en/industry/industry-and-trade/ae/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/transformit-europe-2027-brussels/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/kyivbuild-ukraine-2027-kyiv/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/project-qatar-2027-doha/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/iran-cerafair-2027-tehran/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/biojapan-2027-yokohama/",
+     "views": 1
+    },
+    {
+     "path": "/organizer/adnec-group/",
+     "views": 1
+    },
+    {
+     "path": "/venue/adnec/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 9
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 3
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "cn.bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "duckduckgo.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1741
+  },
+  "day_before": {
+   "day": "2026-12-29",
+   "views": 36,
+   "visitors": 26,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 9,
+     "views": 9
+    },
+    {
+     "country": "IQ",
+     "visitors": 2,
+     "views": 6
+    },
+    {
+     "country": "DZ",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "SA",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "TH",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "IN",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "CD",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "VN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "GB",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "HK",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "JP",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "NL",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SY",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/venue/kif/",
+     "views": 10
+    },
+    {
+     "path": "/fairs/iqdex-2027-baghdad/",
+     "views": 4
+    },
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/fairs/bouwbeurs-2027-utrecht/",
+     "views": 2
+    },
+    {
+     "path": "/#f-iqdex-2027-baghdad",
+     "views": 2
+    },
+    {
+     "path": "/en/month/2027-08/kr/",
+     "views": 2
+    },
+    {
+     "path": "/guides/2026-12-24-cityscape-global-2027-riyadh-visitor-guide/",
+     "views": 2
+    },
+    {
+     "path": "/en/month/2027-02/es/",
+     "views": 1
+    },
+    {
+     "path": "/industry/food-and-beverage/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/cphi-korea-2027-seoul/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 20
+    },
+    {
+     "source": "bing.com",
+     "visitors": 5
+    },
+    {
+     "source": "google.com",
+     "visitors": 1
+    },
+    {
+     "source": "perplexity.ai",
+     "visitors": 1
+    },
+    {
+     "source": "t.co",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1741
+  },
+  "today_so_far": {
+   "day": "2026-12-31",
+   "views": 1,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "IR",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/en/fairs/iran-cerafair-2027-tehran/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "chatgpt.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1741
+  }
+ }
+}
