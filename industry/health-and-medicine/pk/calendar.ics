@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Health & Medicine exhibitions in Pakistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pharma-asia-2027-karachi@goexpoatlas.com
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:Pharma Asia 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/pharma-asia-2027-karachi/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pharma-asi
+ a-2027-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:pak-pharma-and-healthcare-expo-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:Pak Pharma & Healthcare Expo Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/pak-pharma-and-healthcare-expo-lahore-20
+ 27-lahore/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pak-pharma
+ -and-healthcare-expo-lahore-2027-lahore/
+END:VEVENT
+BEGIN:VEVENT
+UID:health-asia-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Health Asia Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/health-asia-lahore-2027-lahore/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/health-asi
+ a-lahore-2027-lahore/
+END:VEVENT
+END:VCALENDAR

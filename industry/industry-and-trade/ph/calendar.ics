@@ -52,4 +52,15 @@ URL:https://goexpoatlas.com/fairs/wire-and-cable-show-philippines-2027-man
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/wire-and-ca
  ble-show-philippines-2027-manila/
 END:VEVENT
+BEGIN:VEVENT
+UID:franchise-asia-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Franchise Asia Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/franchise-asia-philippines-2027-manila/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/franchise-a
+ sia-philippines-2027-manila/
+END:VEVENT
 END:VCALENDAR

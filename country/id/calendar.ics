@@ -34,6 +34,18 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/whx-jakart
  a-2027-tangerang/
 END:VEVENT
 BEGIN:VEVENT
+UID:franchise-and-license-expo-indonesia-flei-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Franchise & License Expo Indonesia (FLEI) 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/franchise-and-license-expo-indonesia-fle
+ i-2027-jakarta/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/franchise-a
+ nd-license-expo-indonesia-flei-2027-jakarta/
+END:VEVENT
+BEGIN:VEVENT
 UID:indo-intertex-2027-jakarta@goexpoatlas.com
 DTSTAMP:20270414T000000Z
 DTSTART;VALUE=DATE:20270414
@@ -104,6 +116,18 @@ URL:https://goexpoatlas.com/fairs/ipa-convention-and-exhibition-ipa-convex
  -2027-tangerang/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/ipa-convention-and-ex
  hibition-ipa-convex-2027-tangerang/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-beverage-indonesia-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:Food + Beverage Indonesia 2027
+LOCATION:Nusantara International Convention Exhibition (NICE)\, PIK 2\, Ta
+ ngerang\, Indonesia
+URL:https://goexpoatlas.com/fairs/food-beverage-indonesia-2027-tangerang/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/food-beverag
+ e-indonesia-2027-tangerang/
 END:VEVENT
 BEGIN:VEVENT
 UID:megabuild-indonesia-2027-tangerang@goexpoatlas.com

@@ -19,6 +19,19 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printpak-20
  27-karachi/
 END:VEVENT
 BEGIN:VEVENT
+UID:mera-brand-pakistan-my-brand-pakistan-expo-2027-karachi@goexpoatlas.co
+ m
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Mera Brand Pakistan (My Brand Pakistan) Expo 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/mera-brand-pakistan-my-brand-pakistan-ex
+ po-2027-karachi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mera-brand-
+ pakistan-my-brand-pakistan-expo-2027-karachi/
+END:VEVENT
+BEGIN:VEVENT
 UID:itcn-asia-lahore-2027-lahore@goexpoatlas.com
 DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -62,6 +75,28 @@ LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
 URL:https://goexpoatlas.com/fairs/solar-pakistan-2027-lahore-lahore/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/solar-pakistan-2027-l
  ahore-lahore/
+END:VEVENT
+BEGIN:VEVENT
+UID:health-asia-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Health Asia Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/health-asia-lahore-2027-lahore/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/health-asi
+ a-lahore-2027-lahore/
+END:VEVENT
+BEGIN:VEVENT
+UID:itif-asia-karachi-2027-karachi@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:ITIF Asia Karachi 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/itif-asia-karachi-2027-karachi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/itif-asia-k
+ arachi-2027-karachi/
 END:VEVENT
 BEGIN:VEVENT
 UID:textile-asia-lahore-2027-lahore@goexpoatlas.com

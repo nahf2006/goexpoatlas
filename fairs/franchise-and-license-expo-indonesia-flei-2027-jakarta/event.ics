@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:franchise-and-license-expo-indonesia-flei-2027-jakarta@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Franchise & License Expo Indonesia (FLEI) 2027
+LOCATION:JIExpo Kemayoran\, Jakarta\, Indonesia
+URL:https://goexpoatlas.com/fairs/franchise-and-license-expo-indonesia-fle
+ i-2027-jakarta/
+DESCRIPTION:Franchise & License Expo Indonesia at JIExpo presents local an
+ d international franchise and licensing brands in F&B\, retail and servic
+ es. — https://goexpoatlas.com/fairs/franchise-and-license-expo-indonesi
+ a-flei-2027-jakarta/
+END:VEVENT
+END:VCALENDAR

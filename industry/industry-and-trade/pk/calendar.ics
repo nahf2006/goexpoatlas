@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Pakistan — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:printpak-2027-karachi@goexpoatlas.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:PrintPak 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/printpak-2027-karachi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printpak-20
+ 27-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:mera-brand-pakistan-my-brand-pakistan-expo-2027-karachi@goexpoatlas.co
+ m
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Mera Brand Pakistan (My Brand Pakistan) Expo 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/mera-brand-pakistan-my-brand-pakistan-ex
+ po-2027-karachi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/mera-brand-
+ pakistan-my-brand-pakistan-expo-2027-karachi/
+END:VEVENT
+BEGIN:VEVENT
+UID:itif-asia-karachi-2027-karachi@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:ITIF Asia Karachi 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/itif-asia-karachi-2027-karachi/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/itif-asia-k
+ arachi-2027-karachi/
+END:VEVENT
+END:VCALENDAR

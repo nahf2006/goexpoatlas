@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:itif-asia-karachi-2027-karachi@goexpoatlas.com
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:ITIF Asia Karachi 2027
+LOCATION:Karachi Expo Centre\, Karachi\, Pakistan
+URL:https://goexpoatlas.com/fairs/itif-asia-karachi-2027-karachi/
+DESCRIPTION:ITIF Asia is a multi-sector industrial fair in Karachi coverin
+ g plastics\, chemicals\, pumps\, engineering machinery\, power and fire s
+ afety. — https://goexpoatlas.com/fairs/itif-asia-karachi-2027-karachi/
+END:VEVENT
+END:VCALENDAR

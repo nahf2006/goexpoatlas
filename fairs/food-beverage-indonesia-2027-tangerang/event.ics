@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-beverage-indonesia-2027-tangerang@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270606
+SUMMARY:Food + Beverage Indonesia 2027
+LOCATION:Nusantara International Convention Exhibition (NICE)\, PIK 2\, Ta
+ ngerang\, Indonesia
+URL:https://goexpoatlas.com/fairs/food-beverage-indonesia-2027-tangerang/
+DESCRIPTION:B2B food and beverage trade show at NICE PIK2\, co-located wit
+ h Indonesia Cold Chain Expo and warehousing and logistics shows. — http
+ s://goexpoatlas.com/fairs/food-beverage-indonesia-2027-tangerang/
+END:VEVENT
+END:VCALENDAR

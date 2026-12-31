@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:health-asia-lahore-2027-lahore@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Health Asia Lahore 2027
+LOCATION:Lahore International Expo Centre\, Lahore\, Pakistan
+URL:https://goexpoatlas.com/fairs/health-asia-lahore-2027-lahore/
+DESCRIPTION:Health Asia Lahore covers medical\, surgical\, dental and hosp
+ ital equipment\, co-located with Dentech Asia and HANO Asia at Expo Centr
+ e Lahore. — https://goexpoatlas.com/fairs/health-asia-lahore-2027-lahor
+ e/
+END:VEVENT
+END:VCALENDAR

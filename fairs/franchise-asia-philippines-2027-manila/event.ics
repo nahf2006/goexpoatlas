@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:franchise-asia-philippines-2027-manila@goexpoatlas.com
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Franchise Asia Philippines 2027
+LOCATION:SMX Convention Center Manila\, Manila\, Philippines
+URL:https://goexpoatlas.com/fairs/franchise-asia-philippines-2027-manila/
+DESCRIPTION:Franchise Asia Philippines showcases 1\,000+ franchise brands 
+ in food\, retail and services for entrepreneurs and investors at SMX Mani
+ la. — https://goexpoatlas.com/fairs/franchise-asia-philippines-2027-man
+ ila/
+END:VEVENT
+END:VCALENDAR
