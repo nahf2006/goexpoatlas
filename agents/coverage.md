@@ -1485,3 +1485,17 @@
 - 2026-12-31 | شرق آسيا وأوقيانوسيا | fm | بحث: لا يوجد موثّق.
 - 2026-12-31 | شرق آسيا وأوقيانوسيا | tv | بحث: لا يوجد موثّق.
 - 2026-12-31 | شرق آسيا وأوقيانوسيا | vu | بحث: لا يوجد موثّق (National Agriculture Expo بلا تواريخ 2027).
+- 2026-12-31 | جنوب وجنوب شرق آسيا | id | +2: Food + Beverage Indonesia 2027 (2–5 يونيو، NICE؛ رسمي + tradefairdates) وFLEI 2027 (8–11 أبريل، JIExpo؛ eventseye + tradefairdates + luminik). IFEX أُضيف vis (2026). لا تعارض في تواريخ المعارض الموجودة. رُفض GPPE (26 مايو مقابل 2 يونيو)، Café & Brasserie (تعارض المكان)، IIW (eventseye «يونيو؟»)، ARCH:ID (بلا نهاية). باقي للفحص: رسوم IIMS 2027 (غير معلنة)، موقع IFEX الرسمي (محجوب). مراكز: ICE BSD (رسمي)، JIExpo وNICE عبر tradefairdates/eventseye.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | pk | +3: Mera Brand Pakistan 2027 (22–24 يناير، إكسبو كراتشي؛ جدول TDAP + The News)، Health Asia Lahore 2027 (22–24 أبريل)، ITIF Asia Karachi 2027 (27–29 أبريل) من تقويم Ecommerce Gateway الرسمي + مصدر ثانٍ. chk وروابط تسجيل لـ PrintPak وITCN Lahore وPak Pharma وBuild Asia. رُفض DPS & Build Show (تعارض)، RAH Expo (مصدر واحد). منظّمون: Ecommerce Gateway، Prime Events؛ مراكز: إكسبو كراتشي (TDAP)، إكسبو لاهور (luminik).
+- 2026-12-31 | جنوب وجنوب شرق آسيا | ph | +2: Philippine Food Expo 2027 (16–18 أبريل، WTC) وFranchise Asia Philippines 2027 (23–25 أبريل، SMX) رسمي + تقويم سفارة الهند. ProPak fee:2+reg (الموقع الرسمي ما زال 2026 فلا chk)؛ PIFS chk+hrs+reg؛ Water PH chk؛ WORLDBEX hrs+reg (المكان WTC وSMX معاً). رُفض Philippine Pharma Expo (تعارض)، PhilEnergy وWOFEX Visayas (مصدر واحد). مراكز: WTC Manila؛ SMX بلا تقويم رسمي.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | mv | TechEng Maldives chk (1–3 فبراير). رُفض Maldives Marine Expo 2027 (تاريخ eventseye فقط) وF&B Show (مصدر واحد).
+- 2026-12-31 | جنوب وجنوب شرق آسيا | mm | لا جديد؛ معارض YCC ديسمبر 2027 مطابقة لموقع Chan Chao. لا شي موثّق في ماندالاي.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | bt | لا يوجد موثّق: BITM 2027 (22–24 يوليو) مصدر واحد Daily Bhutan؛ Invest Bhutan Summit قمة بلا معرض.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | tl | لا يوجد موثّق: فعاليات الرئاسة لـ 2027 مؤتمرات ورياضة؛ Dili Trade Expo آخرها نوفمبر 2026.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | af | لا يوجد موثّق لعام 2027 (معرض الإمام أبي حنيفة دورة 2026).
+- 2026-12-31 | جنوب وجنوب شرق آسيا | la | لا يوجد موثّق: Traders Fair Laos (29 مايو) فعالية تداول يوم واحد لم تُضف.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | in | تدقيق رسمي (chk) لكتاب كولكاتا (+web) وPRINTPACK INDIA. Vibrant Gujarat: 9 يناير رسمي والنهاية 13 يناير من DeshGujarat فقط. ACETECH وKISAN بلا تأكيد رسمي (مواقع محجوبة). عنوان NSIC أوكلا.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | th | Cybersec Asia chk+fee:2؛ Food Pack Asia chk+reg+web. Thailand Industrial Fair موقعه ما زال 2026.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | my | AISSE: إشعار إعادة الجدولة (18 ديسمبر) صورة لم تُقرأ، باقي للفحص. EFE 2027 بلا تأكيد رسمي. عنوان WTCKL.
+- 2026-12-31 | جنوب وجنوب شرق آسيا | sg | مراجعة سريعة: FHA وSea Asia وOSEA موجودة. باقي للفحص: IASEA (23–25 مارس)، TyreXpo Asia (17–19 مارس)، Digital Construction/Geo Connect Asia (17–18 مارس)، Black Hat Asia، GITEX AI Asia (تعارض أبريل/مايو). مراكز: Singapore EXPO (استهلاكي فقط)، MBS (عطل).
+- 2026-12-31 | جنوب وجنوب شرق آسيا | bd | Yarn & Fabric Show Winter 2027 chk+hrs+reg+ed:27.
