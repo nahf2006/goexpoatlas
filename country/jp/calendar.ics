@@ -75,6 +75,18 @@ DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosme-week-
  tokyo-2027-tokyo/
 END:VEVENT
 BEGIN:VEVENT
+UID:fiw-factory-innovation-week-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:FIW – Factory Innovation Week Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/fiw-factory-innovation-week-tokyo-2027-t
+ okyo/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fiw-factory
+ -innovation-week-tokyo-2027-tokyo/
+END:VEVENT
+BEGIN:VEVENT
 UID:tokyo-international-gift-show-spring-2027-tokyo@goexpoatlas.com
 DTSTAMP:20270224T000000Z
 DTSTART;VALUE=DATE:20270224

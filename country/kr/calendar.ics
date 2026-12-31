@@ -120,6 +120,30 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/seoul-mobility-sh
  ow-2027-goyang/
 END:VEVENT
 BEGIN:VEVENT
+UID:ifs-international-franchise-show-seoul-spring-2027-seoul@goexpoatlas.c
+ om
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:IFS International Franchise Show Seoul – Spring 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/ifs-international-franchise-show-seoul-s
+ pring-2027-seoul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifs-interna
+ tional-franchise-show-seoul-spring-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
+UID:hvac-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:HVAC KOREA 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/hvac-korea-2027-seoul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ vac-korea-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
 UID:ai-expo-korea-2027-seoul@goexpoatlas.com
 DTSTAMP:20270414T000000Z
 DTSTART;VALUE=DATE:20270414

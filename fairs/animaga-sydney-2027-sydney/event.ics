@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:animaga-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Animaga Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/animaga-sydney-2027-sydney/
+DESCRIPTION:Animaga Sydney anime and manga festival in Halls 6–7 of ICC 
+ Sydney\, with a large Artist Alley\, cosplay competitions\, gaming zones 
+ and an exhibitor hall of official merchandise. Day and weekend passes\; u
+ nder-7s free. — https://goexpoatlas.com/fairs/animaga-sydney-2027-sydne
+ y/
+END:VEVENT
+END:VCALENDAR

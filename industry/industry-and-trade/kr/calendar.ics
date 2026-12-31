@@ -85,4 +85,17 @@ URL:https://goexpoatlas.com/fairs/korea-lab-2027-goyang/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/korea-lab-2
  027-goyang/
 END:VEVENT
+BEGIN:VEVENT
+UID:ifs-international-franchise-show-seoul-spring-2027-seoul@goexpoatlas.c
+ om
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:IFS International Franchise Show Seoul – Spring 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/ifs-international-franchise-show-seoul-s
+ pring-2027-seoul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/ifs-interna
+ tional-franchise-show-seoul-spring-2027-seoul/
+END:VEVENT
 END:VCALENDAR

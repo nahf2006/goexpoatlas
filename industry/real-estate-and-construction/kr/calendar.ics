@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Estate & Construction exhibitions in South Korea — Exp
+ o Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:korea-build-week-2027-goyang@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Korea Build Week 2027
+LOCATION:KINTEX\, Goyang\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-build-week-2027-goyang/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ orea-build-week-2027-goyang/
+END:VEVENT
+BEGIN:VEVENT
+UID:korea-build-week-coex-2027-seoul@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:KOREA BUILD WEEK (COEX) 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/korea-build-week-coex-2027-seoul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/k
+ orea-build-week-coex-2027-seoul/
+END:VEVENT
+BEGIN:VEVENT
+UID:hvac-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:HVAC KOREA 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/hvac-korea-2027-seoul/
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/h
+ vac-korea-2027-seoul/
+END:VEVENT
+END:VCALENDAR

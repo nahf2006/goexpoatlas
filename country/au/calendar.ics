@@ -80,6 +80,17 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/melbourne-in
  ternational-coffee-expo-mice-2027-melbourne/
 END:VEVENT
 BEGIN:VEVENT
+UID:animaga-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Animaga Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/animaga-sydney-2027-sydney/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/animaga-s
+ ydney-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
 UID:victorian-caravan-camping-and-touring-supershow-2027-melbourne@goexpoa
  tlas.com
 DTSTAMP:20270311T000000Z
@@ -156,6 +167,18 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/australian
  -pharmacy-professional-conference-and-trade-exhibition-app-2027-gold-c/
 END:VEVENT
 BEGIN:VEVENT
+UID:mindbodyspirit-festival-sydney-2027-sydney@goexpoatlas.com
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:MindBodySpirit Festival Sydney 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/mindbodyspirit-festival-sydney-2027-sydn
+ ey/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/mindbodysp
+ irit-festival-sydney-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
 UID:sydney-royal-easter-show-2027-sydney@goexpoatlas.com
 DTSTAMP:20270319T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -165,6 +188,17 @@ LOCATION:Sydney Olympic Park\, Sydney\, Australia
 URL:https://goexpoatlas.com/fairs/sydney-royal-easter-show-2027-sydney/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/sydney-royal
  -easter-show-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-collectfest-2027-sydney@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sydney CollectFest 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-collectfest-2027-sydney/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/sydney-co
+ llectfest-2027-sydney/
 END:VEVENT
 BEGIN:VEVENT
 UID:nsw-caravan-camping-holiday-supershow-2027-sydney@goexpoatlas.com

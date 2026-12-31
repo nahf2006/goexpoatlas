@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sydney-collectfest-2027-sydney@goexpoatlas.com
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sydney CollectFest 2027
+LOCATION:ICC Sydney\, Sydney\, Australia
+URL:https://goexpoatlas.com/fairs/sydney-collectfest-2027-sydney/
+DESCRIPTION:Sydney CollectFest at ICC Sydney gathers traders of trading ca
+ rds\, sneakers\, coins and comics for collectors to find\, trade and sell
+ . — https://goexpoatlas.com/fairs/sydney-collectfest-2027-sydney/
+END:VEVENT
+END:VCALENDAR

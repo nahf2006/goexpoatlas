@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hvac-korea-2027-seoul@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:HVAC KOREA 2027
+LOCATION:COEX Seoul\, Seoul\, South Korea
+URL:https://goexpoatlas.com/fairs/hvac-korea-2027-seoul/
+DESCRIPTION:HVAC KOREA at COEX Seoul is Korea's leading show for heating\,
+  cooling\, refrigeration\, plumbing and MEP building services. Entry is f
+ ree with pre-registration by 6 April\, otherwise KRW 20\,000 on site. —
+  https://goexpoatlas.com/fairs/hvac-korea-2027-seoul/
+END:VEVENT
+END:VCALENDAR

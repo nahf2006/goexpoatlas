@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fiw-factory-innovation-week-tokyo-2027-tokyo@goexpoatlas.com
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:FIW – Factory Innovation Week Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+URL:https://goexpoatlas.com/fairs/fiw-factory-innovation-week-tokyo-2027-t
+ okyo/
+DESCRIPTION:Factory Innovation Week at Tokyo Big Sight groups five shows: 
+ Smart Factory Expo\, RoboDEX\, Green Factory Expo\, the Manufacturing Ind
+ ustry HR Expo and the Factory Safety & Accessibility Expo. Free with regi
+ stration until 14 Feb\, then JPY 5\,500. — https://goexpoatlas.com/fair
+ s/fiw-factory-innovation-week-tokyo-2027-tokyo/
+END:VEVENT
+END:VCALENDAR
