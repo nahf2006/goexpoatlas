@@ -74,16 +74,18 @@ footer{text-align:center;color:#55616a;font-size:14px;padding:24px}dd{min-width:
 
 // Pages that also exist in English under /en/ (same path). Arabic stays x-default.
 const hasEn = u => u === '/' || /^\/(fairs|city|country|venue|organizer|exhibitor-lists|industry|month|this-week)\//.test(u) || u === '/guide/';
-const arOf = u => u.replace(/^\/en\//, '/');
-const hreflang = u => { const a = arOf(u); return hasEn(a) ? `<link rel="alternate" hreflang="ar" href="${SITE}${a}"><link rel="alternate" hreflang="en" href="${SITE}/en${a}"><link rel="alternate" hreflang="x-default" href="${SITE}${a}">` : ''; };
+const arOf = u => u.replace(/^\/(en|zh)\//, '/');
+// Simplified-Chinese edition (/zh/): home, fair, city, country and industry pages (for Baidu & Chinese visitors)
+const hasZh = u => u === '/' || /^\/(fairs|city|country|industry)\/[^/]+\/$/.test(u);
+const hreflang = u => { const a = arOf(u); return hasEn(a) ? `<link rel="alternate" hreflang="ar" href="${SITE}${a}"><link rel="alternate" hreflang="en" href="${SITE}/en${a}">${hasZh(a) ? `<link rel="alternate" hreflang="zh-Hans" href="${SITE}/zh${a}">` : ''}<link rel="alternate" hreflang="x-default" href="${SITE}${a}">` : ''; };
 const page = ({ title, desc, url, body, jsonld, lang }) => `<!DOCTYPE html>
-<html lang="${lang === 'en' ? 'en" dir="ltr' : 'ar" dir="rtl'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="${lang === 'zh' ? 'zh-CN" dir="ltr' : lang === 'en' ? 'en" dir="ltr' : 'ar" dir="rtl'}"><head><meta charset="utf-8">${lang === 'zh' ? '<meta http-equiv="Content-Language" content="zh-CN"><meta name="applicable-device" content="pc,mobile">' : ''}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}">${hreflang(url)}
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:site_name" content="${lang === 'en' ? 'Expo Atlas' : 'أطلس المعارض · Expo Atlas'}">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:site_name" content="${lang === 'zh' ? 'Expo Atlas 展会地图' : lang === 'en' ? 'Expo Atlas' : 'أطلس المعارض · Expo Atlas'}">
 <meta property="og:image" content="${SITE}/og.jpg"><link rel="alternate" type="application/rss+xml" title="Expo Atlas" href="/feed.xml"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@goexpoatlas"><meta name="twitter:image" content="${SITE}/og.jpg">${[].concat(jsonld || []).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
-<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>${CSS}</style></head><body><header>${lang === 'en' ? `<a href="/en/" style="display:inline-flex;align-items:center;gap:8px"><img src="/logo.svg" alt="" width="34" height="34"> Expo Atlas</a><a href="${arOf(url)}" lang="ar" style="float:right;font-weight:400;margin-top:6px">العربية</a>` : `<a href="/" style="display:inline-flex;align-items:center;gap:8px"><img src="/logo.svg" alt="" width="34" height="34"> أطلس المعارض · Expo Atlas</a>${hasEn(url) ? `<a href="/en${url}" lang="en" style="float:left;font-weight:400;margin-top:6px">English</a>` : ''}`}</header><main>${body}</main>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>${CSS}</style></head><body><header>${lang === 'zh' ? `<a href="/zh/" style="display:inline-flex;align-items:center;gap:8px"><img src="/logo.svg" alt="" width="34" height="34"> Expo Atlas 展会地图</a><span style="float:right;font-weight:400;margin-top:6px"><a href="/en${arOf(url)}" lang="en">English</a> · <a href="${arOf(url)}" lang="ar">العربية</a></span>` : lang === 'en' ? `<a href="/en/" style="display:inline-flex;align-items:center;gap:8px"><img src="/logo.svg" alt="" width="34" height="34"> Expo Atlas</a><span style="float:right;font-weight:400;margin-top:6px">${hasZh(arOf(url)) ? `<a href="/zh${arOf(url)}" lang="zh-CN">中文</a> · ` : ''}<a href="${arOf(url)}" lang="ar">العربية</a></span>` : `<a href="/" style="display:inline-flex;align-items:center;gap:8px"><img src="/logo.svg" alt="" width="34" height="34"> أطلس المعارض · Expo Atlas</a>${hasEn(url) ? `<span style="float:left;font-weight:400;margin-top:6px"><a href="/en${url}" lang="en">English</a>${hasZh(url) ? ` · <a href="/zh${url}" lang="zh-CN">中文</a>` : ''}</span>` : ''}`}</header><main>${body}</main>
 <script>(function(){try{var s=localStorage,q=location.search;if(/[?&]me=1/.test(q))s.setItem('expoMe','1');if(/[?&]me=0/.test(q))s.removeItem('expoMe');if(s.getItem('expoMe')||navigator.webdriver)return;var v=s.getItem('expoVid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);s.setItem('expoVid',v)}var d=0,t=0,i,go=function(){if(d)return;d=1;clearInterval(i);fetch('/api/hit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname,r:document.referrer,v:v})}).catch(function(){})};['pointerdown','scroll','keydown','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});i=setInterval(function(){if(document.visibilityState==='visible'&&++t>=5)go()},1000)}catch(e){}})()</script>
-${lang === 'en' ? `<footer>Expo Atlas — <a href="/en/">goexpoatlas.com</a> · <a href="/?lang=en#explore">Explore all exhibitions</a> · <a href="/en/guide/">Exhibition guide</a> · <a href="/?lang=en#add">Add your exhibition</a> · <a href="https://x.com/goexpoatlas" rel="noopener me">𝕏 @goexpoatlas</a> · <a href="https://www.linkedin.com/company/goexpoatlas" rel="noopener me">in LinkedIn</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer>` : `<footer>أطلس المعارض · Expo Atlas — <a href="/">goexpoatlas.com</a> · <a href="/#explore">استكشف كل المعارض</a> · <a href="/guide/">دليل المعارض</a> · <a href="/#add">أضف معرضك</a> · <a href="https://x.com/goexpoatlas" rel="noopener me">𝕏 @goexpoatlas</a> · <a href="https://www.linkedin.com/company/goexpoatlas" rel="noopener me">in LinkedIn</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer>`}</body></html>`;
+${lang === 'zh' ? `<footer>Expo Atlas 展会地图 — <a href="/zh/">goexpoatlas.com</a> · <a href="/?lang=zh#explore">浏览全部展会</a> · <a href="/?lang=zh#add">免费添加您的展会</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer>` : lang === 'en' ? `<footer>Expo Atlas — <a href="/en/">goexpoatlas.com</a> · <a href="/?lang=en#explore">Explore all exhibitions</a> · <a href="/en/guide/">Exhibition guide</a> · <a href="/?lang=en#add">Add your exhibition</a> · <a href="https://x.com/goexpoatlas" rel="noopener me">𝕏 @goexpoatlas</a> · <a href="https://www.linkedin.com/company/goexpoatlas" rel="noopener me">in LinkedIn</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer>` : `<footer>أطلس المعارض · Expo Atlas — <a href="/">goexpoatlas.com</a> · <a href="/#explore">استكشف كل المعارض</a> · <a href="/guide/">دليل المعارض</a> · <a href="/#add">أضف معرضك</a> · <a href="https://x.com/goexpoatlas" rel="noopener me">𝕏 @goexpoatlas</a> · <a href="https://www.linkedin.com/company/goexpoatlas" rel="noopener me">in LinkedIn</a> · <a href="mailto:hello@goexpoatlas.com">✉️ hello@goexpoatlas.com</a></footer>`}</body></html>`;
 
 const status = f => f.past ? ['g', 'انتهى', 'Ended'] : f.x.st === 2 ? ['r', 'ملغي', 'Cancelled'] : f.x.st === 1 ? ['y', 'مؤجّل', 'Postponed'] : f.x.book === 0 ? ['g', 'غير متاح للتسجيل', 'Registration not available'] : f.x.fee === 0 ? ['', 'الدخول مجاني', 'Free entry'] : ['', 'متاح للحجز', 'Open for booking'];
 const audAr = ['للمختصين فقط', 'مفتوح للجمهور', 'للمختصين والجمهور'], audEn = ['Trade visitors only', 'Open to the public', 'Trade and public'];
@@ -116,7 +118,7 @@ try {
 const oldHomeSeo = (html.match(/<!--SEO:BODY-->[\s\S]*?<!--\/SEO:BODY-->/) || [''])[0];
 
 // Wipe old generated folders so removed fairs disappear
-for (const d of ['fairs', 'city', 'country', 'venue', 'organizer', 'exhibitor-lists', 'this-week', 'industry', 'month', 'guide', 'guides', 'en']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
+for (const d of ['fairs', 'city', 'country', 'venue', 'organizer', 'exhibitor-lists', 'this-week', 'industry', 'month', 'guide', 'guides', 'en', 'zh']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
 
 // ---- calendar + breadcrumb helpers ----
 const ymd = d => iso(d).replace(/-/g, '');
@@ -866,6 +868,108 @@ ${cms.length > 1 ? `<h2>Other countries in ${mEn}</h2><ul class="chips">${cms.fi
     jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Expo Atlas', alternateName: 'أطلس المعارض', url: SITE + '/en/', inLanguage: 'en' } }));
   push('/en/');
   console.log(`english edition: ${enUrls.length} pages`);
+}
+
+
+// ---------- Simplified-Chinese edition (/zh/): fair, city, country, industry and home pages, for Baidu and Chinese visitors ----------
+{
+  const Z = u => '/zh' + u, PZ = o => page({ ...o, lang: 'zh' }), appZ = h => `/?lang=zh#${h}`;
+  const zh = v => { const p = String(v || '').split('|'); return p[5] || p[1] || p[0]; };
+  const DNzh = new Intl.DisplayNames(['zh-CN'], { type: 'region' }), cZh = k => { try { return DNzh.of(k.toUpperCase()); } catch { return k; } };
+  const fZ = d => d.toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' });
+  const stZ = f => { const [sc] = status(f); const t = f.past ? '已结束' : f.x.st === 2 ? '已取消' : f.x.st === 1 ? '已延期' : f.x.book === 0 ? '暂不开放登记' : f.x.fee === 0 ? '免费入场' : '可预约参观'; return `<span class="tag ${sc}">${t}</span>`; };
+  const audZ = ['仅限专业观众', '向公众开放', '专业观众与公众'], feeZ = ['免费', '收费', '免费（需预先登记）'], cycZ = { y: '每年一届', '2y': '两年一届', '3y': '三年一届', '4y': '四年一届', h: '每年两届', o: '单届' };
+  const ZC = {mow:'莫斯科',sao:'圣保罗',tyo:'东京',kul:'吉隆坡',waw:'华沙',bkk:'曼谷',tpe:'台北',nbo:'内罗毕',hkg:'香港',lon:'伦敦',los:'拉各斯',mnl:'马尼拉',sin:'新加坡',sel:'首尔',tas:'塔什干',dac:'达卡',jnb:'约翰内斯堡',syd:'悉尼',bog:'波哥大',hel:'赫尔辛基',prg:'布拉格',del:'新德里',sgn:'胡志明市',brq:'布尔诺',doh:'多哈',rix:'里加',beg:'贝尔格莱德',buh:'布加勒斯特',evn:'埃里温',nqz:'阿斯塔纳',bak:'巴库',mel:'墨尔本',akl:'奥克兰',ala:'阿拉木图',gdl:'瓜达拉哈拉',cpt:'开普敦',lis:'里斯本',sto:'斯德哥尔摩',kielce:'凯尔采',ath:'雅典',goy:'高阳',chb:'千叶',szx:'深圳',bjs:'北京',mfm:'澳门',pus:'釜山',osa:'大阪',yok:'横滨',ngo:'名古屋',rmq:'台中',tae:'大邱',xmn:'厦门',ctu:'成都'};
+  const cityZ = ci => { const p = String(CITY[ci] || '').split('|'); return p[5] || ZC[ci] || p[1] || p[0] || ci; }, whereZ = f => `${cZh(f.cc)} · ${cityZ(f.ci)}`;
+  const listZ = (L, sub = whereZ) => `<ul class="l">${L.map(f => { const k = [f.x.vis ? `${num(f.x.vis)} 名观众` : '', f.x.exh ? `${num(f.x.exh)} 家展商` : ''].filter(Boolean).join(' · '); return `<li><a href="${Z(`/fairs/${f.slug}/`)}"><b>${esc(f.name)}</b></a><br><small>${esc(fZ(f.s))} – ${esc(fZ(f.e))} · ${esc(sub(f))}${k ? ' · ' + k : ''}</small> ${stZ(f)}</li>`; }).join('')}</ul>`;
+  const crumbZ = L => `<p class="mut">${L.map(([n, u]) => `<a href="${u}">${esc(n)}</a>`).join(' › ')}</p>`;
+  const itemZ = (name, L) => ({ '@context': 'https://schema.org', '@type': 'ItemList', name, itemListElement: L.slice(0, 100).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${Z(`/fairs/${f.slug}/`)}`, name: f.name })) });
+  const yrZ = `${now.getFullYear()}–${now.getFullYear() + 1}`, zUrls = [];
+  const pushZ = u => { urls.push(u); zUrls.push(u); };
+  const arSet = new Set(urls.filter(hasZh));
+  for (const f of fairs) {
+    if (!arSet.has(`/fairs/${f.slug}/`)) continue;
+    const x = f.x, cityN = cityZ(f.ci), cN = cZh(f.cc), venEn = f.ven ? en(VEN[f.ven]) : '', tZ = zh(TYPE[f.ti]);
+    const addr = ADDR && ADDR[f.ven], url = Z(`/fairs/${f.slug}/`), days = Math.round((f.e - f.s) / 864e5) + 1;
+    const descZ = `${f.name}${f.past ? '曾于' : '将于'}${fZ(f.s)}至${fZ(f.e)}在${cN}${cityN}${venEn ? '（' + venEn + '）' : ''}举办，是一场${tZ}领域的展会，为期${days}天。`;
+    const descEn = x.desc ? en(x.desc) : '';
+    const row = (a, v) => v == null || v === '' ? '' : `<dt>${a}</dt><dd>${v}</dd>`;
+    const host = u => esc(new URL(u).hostname.replace('www.', ''));
+    const eds = fairs.filter(g => g.ci === f.ci && g !== f && baseN(g.name) === baseN(f.name) && arSet.has(`/fairs/${g.slug}/`)).sort((a, b) => a.s - b.s);
+    const Q = [[`${f.name}什么时候举办？`, `${f.name}${f.past ? '曾于' : '将于'}${fZ(f.s)}至${fZ(f.e)}举办，共${days}天${x.st === 2 ? '（已宣布取消）' : x.st === 1 ? '（已宣布延期）' : ''}。`],
+      [`${f.name}在哪里举办？`, `${venEn ? `在${venEn}，` : ''}${cN}${cityN}${addr && addr[1] ? `，地址：${addr[1]}` : ''}。`]];
+    if ([0, 1, 2].includes(x.aud) || [0, 1, 2].includes(x.fee)) Q.push([`谁可以参加${f.name}？需要门票吗？`, [[0, 1, 2].includes(x.aud) ? `观众类型：${audZ[x.aud]}` : '', [0, 1, 2].includes(x.fee) ? `入场：${feeZ[x.fee]}` : ''].filter(Boolean).join('；') + '。']);
+    if (x.exh != null || x.vis != null || x.cty != null) Q.push([`${f.name}规模有多大？`, '根据最新公布的数据：' + [x.exh != null ? `${num(x.exh)} 家展商` : '', x.vis != null ? `${num(x.vis)} 名观众` : '', x.cty != null ? `来自 ${num(x.cty)} 个国家和地区` : ''].filter(Boolean).join('，') + (x.area != null ? `，展览面积 ${num(x.area)} 平方米` : '') + '。']);
+    if (x.org) Q.push([`${f.name}的主办方是谁？`, `主办方：${en(x.org)}。`]);
+    if (!f.past && x.st !== 2 && x.book !== 0) Q.push([`如何参观${f.name}？`, x.fee === 0 ? '根据主办方信息，免费入场且无需登记，开放时间内直接前往即可。出发前请查看主办方官网。' : x.fee === 1 ? '需购买门票。您可以在 Expo Atlas 提交参观申请，并通过官网链接购票。' : '您可以在 Expo Atlas 免费提交参观申请，并通过官网完成观众登记以领取入场证件。']);
+    const city = near(fairs.filter(g => g !== f && g.ci === f.ci && !g.past && baseN(g.name) !== baseN(f.name) && arSet.has(`/fairs/${g.slug}/`)), f);
+    const body = `${crumbZ([['首页', '/zh/'], [cN, Z(`/country/${f.cc}/`)], [cityN, Z(`/city/${f.ci}/`)]])}
+<div class="card">${stZ(f)}<h1>${esc(f.name)}</h1><p>${esc(descZ)}</p>${descEn ? `<p lang="en" class="en">${esc(descEn)}</p>` : ''}
+${f.past || x.st === 2 || x.book === 0 ? '' : x.fee === 0 ? '<p class="ok">✅ 免费入场，无需登记——开放时间内直接前往即可。出发前请查看主办方官网。</p>' : `<a class="cta" href="${appZ('f-' + f.slug)}">免费预约参观</a>`}</div>
+<div class="card"><dl>
+${row('行业', esc(tZ))}${row('日期', esc(`${fZ(f.s)} – ${fZ(f.e)}`))}${row('展期', `${days} 天`)}${row('城市', esc(`${cityN}，${cN}`))}${row('场馆', venEn ? esc(venEn) : null)}${row('地址', addr && addr[1] ? esc(addr[1]) : null)}
+${row('开放时间', x.hrs ? esc(x.hrs) : f.h != null ? `${f.h}:00` : null)}${row('主办方', x.org ? esc(en(x.org)) : null)}${row('届次', x.ed != null ? `第 ${num(x.ed)} 届` : null)}${row('周期', x.cyc && cycZ[x.cyc] ? cycZ[x.cyc] : null)}
+${row('观众类型', [0, 1, 2].includes(x.aud) ? audZ[x.aud] : null)}${row('入场', [0, 1, 2].includes(x.fee) ? feeZ[x.fee] : null)}${row('展品', x.prod ? esc(en(x.prod)) : null)}${row('展商数量', x.exh != null ? num(x.exh) : null)}${row('观众人数', x.vis != null ? num(x.vis) : null)}${row('参展国家和地区', x.cty != null ? num(x.cty) : null)}${row('展览面积', x.area != null ? num(x.area) + ' m²' : null)}
+${row('官方网站', httpsOk(x.web) ? `<a href="${esc(x.web)}" rel="noopener">${host(x.web)}</a>` : null)}${row('观众登记', httpsOk(x.reg) ? `<a href="${esc(x.reg)}" rel="noopener">${host(x.reg)}</a>` : null)}${row('信息来源', httpsOk(f.src) ? `<a href="${esc(f.src)}" rel="noopener nofollow">${host(f.src)}</a>` : null)}
+</dl><p><small>日期来自公开发布的信息，可能会有变动，出行前请查看主办方官网。</small></p>
+${f.past || x.st === 2 ? '' : `<p>📅 添加到日历：<a href="/fairs/${f.slug}/event.ics" download>Apple / Outlook (.ics)</a></p>`}</div>
+${eds.length ? `<div class="card"><h2>往届与下届</h2><ul class="l">${eds.map(g => `<li><a href="${Z(`/fairs/${g.slug}/`)}">${esc(g.name)}</a> <small>— ${esc(fZ(g.s))}</small></li>`).join('')}</ul></div>` : ''}
+${city.length ? `<div class="card"><h2>${esc(cityN)}的其他展会</h2>${listZ(city, g => zh(TYPE[g.ti]))}</div>` : ''}
+<div class="card faq"><h2>常见问题</h2>${Q.map(([q, a]) => `<h3 style="font-size:16px;line-height:1.5;margin:16px 0 4px">${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</div>
+<div class="card"><a href="${Z(`/city/${f.ci}/`)}">${esc(cityN)}全部展会</a> · <a href="${Z(`/industry/${indSlug(f.ti)}/`)}">全部${esc(tZ)}展会</a> · <a href="${Z(`/country/${f.cc}/`)}">${esc(cN)}展会</a></div>`;
+    const ev = { '@context': 'https://schema.org', '@type': 'ExhibitionEvent', name: f.name, startDate: iso(f.s), endDate: iso(f.e), inLanguage: 'zh-CN',
+      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/' + (x.st === 2 ? 'EventCancelled' : x.st === 1 ? 'EventPostponed' : 'EventScheduled'),
+      description: descZ, url: SITE + url, image: [SITE + '/og.jpg'],
+      location: { '@type': 'Place', name: venEn || en(CITY[f.ci]), address: { '@type': 'PostalAddress', streetAddress: addr && addr[1] || undefined, addressLocality: en(CITY[f.ci]), addressCountry: f.cc.toUpperCase() } } };
+    if (x.org) ev.organizer = { '@type': 'Organization', name: en(x.org), url: httpsOk(x.web) ? x.web : undefined };
+    if ([0, 2].includes(x.fee)) ev.isAccessibleForFree = true;
+    out(url, PZ({ title: `${f.name} — ${cityN}，${cN} | ${fZ(f.s)} | Expo Atlas 展会地图`, desc: descZ.slice(0, 200), url, body,
+      jsonld: [ev, crumbsLD([['Expo Atlas', '/zh/'], [cN, Z(`/country/${f.cc}/`)], [cityN, Z(`/city/${f.ci}/`)], [f.name, url]]),
+        { '@context': 'https://schema.org', '@type': 'FAQPage', url: SITE + url, mainEntity: Q.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] }));
+    pushZ(url);
+  }
+  for (const w of W) {
+    const cN = cZh(w.k);
+    for (const ci of w.c) {
+      if (!arSet.has(`/city/${ci}/`)) continue;
+      const L = fairs.filter(f => f.ci === ci).sort((a, b) => a.s - b.s), upC = L.filter(f => !f.past), past = L.filter(f => f.past).reverse(), cityN = cityZ(ci), url = Z(`/city/${ci}/`);
+      out(url, PZ({ title: `${cityN}展会 ${yrZ} — ${cN}${cityN}展会时间表 | Expo Atlas 展会地图`, desc: `${cN}${cityN}即将举办的 ${upC.length} 场展会：准确日期、场馆、观众人数，可免费预约参观。`, url,
+        body: `${crumbZ([['首页', '/zh/'], [cN, Z(`/country/${w.k}/`)]])}<div class="card"><h1>${esc(cityN)}即将举办的展会</h1><p>共 ${upC.length} 场即将举办</p><a class="cta" href="${appZ(`c-${w.k}-${ci}`)}">在 Expo Atlas 中打开</a></div>
+<div class="card">${upC.length ? listZ(upC, f => zh(TYPE[f.ti])) : '<p>目前暂无即将举办的展会。</p>'}</div>${past.length ? `<div class="card"><h2>往期展会</h2>${listZ(past.slice(0, 30), f => zh(TYPE[f.ti]))}</div>` : ''}`,
+        jsonld: [itemZ(`${cityN}展会`, upC), crumbsLD([['Expo Atlas', '/zh/'], [cN, Z(`/country/${w.k}/`)], [cityN, url]])] }));
+      pushZ(url);
+    }
+    if (!arSet.has(`/country/${w.k}/`)) continue;
+    const url = Z(`/country/${w.k}/`), upK = fairs.filter(f => f.cc === w.k && !f.past).sort((a, b) => a.s - b.s);
+    const cities = w.c.filter(ci => arSet.has(`/city/${ci}/`)).map(ci => ({ ci, n: fairs.filter(f => f.ci === ci && !f.past).length }));
+    out(url, PZ({ title: `${cN}展会 ${yrZ} — ${cN}展会时间表 | Expo Atlas 展会地图`, desc: `${cN}即将举办的 ${upK.length} 场展会，按城市和行业分类：${cities.map(c => cityZ(c.ci)).slice(0, 8).join('、')}。`, url,
+      body: `${crumbZ([['首页', '/zh/']])}<div class="card"><h1>${esc(cN)}展会</h1><p>${cities.length} 个城市共 ${upK.length} 场即将举办</p><a class="cta" href="${appZ(`c-${w.k}`)}">在 Expo Atlas 中打开</a></div>
+<div class="card"><h2>城市</h2><ul class="l">${cities.map(c => `<li><a href="${Z(`/city/${c.ci}/`)}"><b>${esc(cityZ(c.ci))}</b></a> <small>— ${c.n} 场即将举办</small></li>`).join('')}</ul></div>
+<div class="card">${calBox(`/country/${w.k}/calendar.ics`, true).replace('Subscribe to this calendar', '订阅日历').replace(/new exhibitions appear in your calendar automatically, no sign-up/, '新展会会自动出现在您的日历中，无需注册')}</div>
+<div class="card"><h2>即将举办的展会</h2>${listZ(upK.slice(0, 60))}</div>`,
+      jsonld: [itemZ(`${cN}展会`, upK), crumbsLD([['Expo Atlas', '/zh/'], [cN, url]])] }));
+    pushZ(url);
+  }
+  const indZ = [];
+  TYPE.forEach((T, ti) => {
+    const a = `/industry/${indSlug(ti)}/`; if (!arSet.has(a)) return;
+    const L = up.filter(f => f.ti === ti), tZ = zh(T), url = Z(a), countries = [...new Set(L.map(f => f.cc))];
+    const g = {}; L.forEach(f => (g[mKey(f.s)] = g[mKey(f.s)] || []).push(f));
+    out(url, PZ({ title: `${tZ}展会 ${yrZ} — 全球${tZ}展会时间表 | Expo Atlas 展会地图`, desc: `全球 ${countries.length} 个国家和地区即将举办的 ${L.length} 场${tZ}展会，含准确日期、场馆和观众人数。`, url,
+      body: `${crumbZ([['首页', '/zh/']])}<div class="card"><h1>全球即将举办的${esc(tZ)}展会</h1><p>${countries.length} 个国家和地区共 ${L.length} 场</p><a class="cta" href="${appZ('explore')}">搜索与筛选</a></div>
+<div class="card">${Object.entries(g).map(([k, A]) => `<h2>${k.slice(0, 4)}年${+k.slice(5)}月</h2>${listZ(A)}`).join('')}</div>`,
+      jsonld: itemZ(`${tZ}展会`, L) }));
+    pushZ(url); indZ.push(`<li><a href="${url}">${esc(tZ)} (${L.length})</a></li>`);
+  });
+  const cRankZ = W.map(w => ({ k: w.k, n: up.filter(f => f.cc === w.k).length })).filter(c => c.n && arSet.has(`/country/${c.k}/`)).sort((a, b) => b.n - a.n);
+  out('/zh/', PZ({ title: 'Expo Atlas 展会地图 — 全球展会一站汇集，日期准确', desc: `全球 ${cRankZ.length} 个国家和地区即将举办的 ${up.length} 场展会和贸易展：准确日期、场馆、观众人数，可免费预约参观，无需注册。`, url: '/zh/',
+    body: `<div class="card"><h1>全球展会，一站汇集</h1><p>全球 ${cRankZ.length} 个国家和地区共 ${up.length} 场即将举办的展会和贸易展——准确日期（绝不写“待定”）、场馆、观众人数、可核实的信息来源，以及免费预约参观。无需注册，没有广告。</p><a class="cta" href="${appZ('explore')}">浏览全部展会</a></div>
+<div class="card"><h2>最近的展会</h2>${listZ(up.filter(f => arSet.has(`/fairs/${f.slug}/`)).slice(0, 12))}</div>
+<div class="card"><h2>按国家和地区</h2><ul class="chips">${cRankZ.map(c => `<li><a href="${Z(`/country/${c.k}/`)}">${esc(cZh(c.k))} (${c.n})</a></li>`).join('')}</ul></div>
+<div class="card"><h2>按行业</h2><ul class="chips">${indZ.join('')}</ul></div>`,
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Expo Atlas 展会地图', alternateName: ['Expo Atlas', 'أطلس المعارض'], url: SITE + '/zh/', inLanguage: 'zh-CN' } }));
+  pushZ('/zh/');
+  console.log(`chinese edition: ${zUrls.length} pages`);
 }
 
 // RSS feed of upcoming exhibitions (aggregators and readers pick it up automatically)
