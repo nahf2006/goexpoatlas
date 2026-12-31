@@ -208,4 +208,15 @@ URL:https://goexpoatlas.com/fairs/quality-27-kalite-fuar-istanbul-2027-ist
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/quality-27-
  kalite-fuar-istanbul-2027-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:plast-eurasia-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:Plast Eurasia Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/plast-eurasia-istanbul-2027-istanbul/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/plast-euras
+ ia-istanbul-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

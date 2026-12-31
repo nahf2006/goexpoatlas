@@ -40,4 +40,26 @@ URL:https://goexpoatlas.com/fairs/agraria-2027-cluj-napoca/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/agraria-2027
  -cluj-napoca/
 END:VEVENT
+BEGIN:VEVENT
+UID:petexpo-romania-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:PetExpo Romania 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/petexpo-romania-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/petexpo-roma
+ nia-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:coffeeast-festival-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:COFFeEAST Festival 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/coffeeast-festival-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/coffeeast-fe
+ stival-2027-bucharest/
+END:VEVENT
 END:VCALENDAR

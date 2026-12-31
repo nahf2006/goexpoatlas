@@ -120,4 +120,15 @@ URL:https://goexpoatlas.com/fairs/fni-2027-food-and-nutritional-ingredient
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/fni-2027-foo
  d-and-nutritional-ingredients-exhibition-istanbul/
 END:VEVENT
+BEGIN:VEVENT
+UID:foodist-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270905
+SUMMARY:Foodist İstanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/foodist-istanbul-2027-istanbul/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/foodist-ista
+ nbul-2027-istanbul/
+END:VEVENT
 END:VCALENDAR

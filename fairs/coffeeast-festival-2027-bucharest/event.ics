@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:coffeeast-festival-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:COFFeEAST Festival 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/coffeeast-festival-2027-bucharest/
+DESCRIPTION:COFFeEAST at Romexpo Bucharest is Eastern Europe's largest spe
+ cialty coffee festival\, bringing roasters\, green coffee suppliers and e
+ spresso machine makers together with baristas and competitions over three
+  days. — https://goexpoatlas.com/fairs/coffeeast-festival-2027-buchares
+ t/
+END:VEVENT
+END:VCALENDAR

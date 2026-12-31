@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:miningmetals-caspian-2027-baku@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:MiningMetals Caspian 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/miningmetals-caspian-2027-baku/
+DESCRIPTION:The first MiningMetals Caspian at Baku Expo Center covers mini
+ ng and metallurgy in Azerbaijan and the Caspian region\, featuring explor
+ ation\, drilling and ore processing equipment with a focus on gold and co
+ pper. — https://goexpoatlas.com/fairs/miningmetals-caspian-2027-baku/
+END:VEVENT
+END:VCALENDAR

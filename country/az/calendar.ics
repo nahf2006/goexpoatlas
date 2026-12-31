@@ -85,6 +85,17 @@ DESCRIPTION:Energy — https://goexpoatlas.com/fairs/caspian-power-2027-ba
  ku/
 END:VEVENT
 BEGIN:VEVENT
+UID:miningmetals-caspian-2027-baku@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:MiningMetals Caspian 2027
+LOCATION:Baku Expo Center\, Baku\, Azerbaijan
+URL:https://goexpoatlas.com/fairs/miningmetals-caspian-2027-baku/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/miningmetal
+ s-caspian-2027-baku/
+END:VEVENT
+BEGIN:VEVENT
 UID:azerbaijan-mining-expo-2027-baku@goexpoatlas.com
 DTSTAMP:20270908T000000Z
 DTSTART;VALUE=DATE:20270908

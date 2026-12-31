@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-nautical-salon-bucharest-caravan-motorhome-and-adventure
+ -2027-buch@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:International Nautical Salon Bucharest – Caravan\, Motorhome & A
+ dventure 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/international-nautical-salon-bucharest-c
+ aravan-motorhome-and-adventure-2027-buch/
+DESCRIPTION:The 17th International Nautical Salon Bucharest in Romexpo's C
+ entral Pavilion shows boats\, yachts and water sports equipment\, combine
+ d with the Caravan\, Motorhome & Adventure show. — https://goexpoatlas.
+ com/fairs/international-nautical-salon-bucharest-caravan-motorhome-and-ad
+ venture-2027-buch/
+END:VEVENT
+END:VCALENDAR

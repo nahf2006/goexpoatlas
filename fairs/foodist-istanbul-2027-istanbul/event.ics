@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:foodist-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270905
+SUMMARY:Foodist İstanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/foodist-istanbul-2027-istanbul/
+DESCRIPTION:Foodist Istanbul\, the international food and beverage fair\, 
+ returns to Tüyap for its second edition with support from the Turkish Fo
+ od Platform\, targeting exporters\, distributors\, retail chains and HORE
+ CA buyers with hosted buyer delegations from dozens of countries. — htt
+ ps://goexpoatlas.com/fairs/foodist-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

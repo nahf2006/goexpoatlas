@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:plast-eurasia-istanbul-2027-istanbul@goexpoatlas.com
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271205
+SUMMARY:Plast Eurasia Istanbul 2027
+LOCATION:Tüyap Fair Convention & Congress Center\, Istanbul\, Türkiye
+URL:https://goexpoatlas.com/fairs/plast-eurasia-istanbul-2027-istanbul/
+DESCRIPTION:The 36th Plast Eurasia Istanbul at Tüyap\, organised by Tüya
+ p with the PAGEV plastics foundation\, showcases moulding\, injection and
+  extrusion machinery\, raw materials and recycling technology for industr
+ y buyers from Eurasia and the Middle East. — https://goexpoatlas.com/fa
+ irs/plast-eurasia-istanbul-2027-istanbul/
+END:VEVENT
+END:VCALENDAR

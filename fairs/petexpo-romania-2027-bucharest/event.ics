@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:petexpo-romania-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:PetExpo Romania 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/petexpo-romania-2027-bucharest/
+DESCRIPTION:PetExpo Romania at Romexpo Bucharest is the country's main pet
+  event\, gathering pet food\, supplies and veterinary service brands with
+  animal shows and contests over one weekend for thousands of pet owners. 
+ — https://goexpoatlas.com/fairs/petexpo-romania-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

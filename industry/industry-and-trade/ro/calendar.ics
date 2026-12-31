@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Industry & Trade exhibitions in Romania — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:digital-metal-and-tib-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:Digital Metal & TIB 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/digital-metal-and-tib-2027-bucharest/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/digital-met
+ al-and-tib-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:tibco-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:TIBCO 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/tibco-2027-bucharest/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tibco-2027-
+ bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-boom-show-spring-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Baby Boom Show (Spring) 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/baby-boom-show-spring-2027-bucharest/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/baby-boom-s
+ how-spring-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

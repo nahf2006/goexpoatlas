@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baby-boom-show-spring-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Baby Boom Show (Spring) 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/baby-boom-show-spring-2027-bucharest/
+DESCRIPTION:Baby Boom Show at Romexpo Bucharest\, spring edition\, is aime
+ d at parents and expectant mothers\, featuring baby gear\, strollers\, ch
+ ildren's clothing\, toys and maternity products with show discounts. — 
+ https://goexpoatlas.com/fairs/baby-boom-show-spring-2027-bucharest/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:new-label-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:NEW LABEL POLAND 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/new-label-poland-2027-warsaw/
+DESCRIPTION:NEW LABEL POLAND at Ptak Warsaw Expo is a trade fair for priva
+ te label products and emerging FMCG brands\, connecting manufacturers wit
+ h retail chain buyers. This is its second edition after a 2026 debut that
+  drew 2\,681 visitors. — https://goexpoatlas.com/fairs/new-label-poland
+ -2027-warsaw/
+END:VEVENT
+END:VCALENDAR

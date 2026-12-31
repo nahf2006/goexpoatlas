@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:antique-market-targul-de-antichitati-february-2027-bucharest@goexpoatl
+ as.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Antique Market (Târgul de Antichități) – February 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/antique-market-targul-de-antichitati-feb
+ ruary-2027-bucharest/
+DESCRIPTION:The 10th Antique Market at Romexpo Pavilion C2 in Bucharest br
+ ings dealers and collectors selling antiques\, vintage furniture\, painti
+ ngs and collectibles\, running alongside the TTR tourism fair. — https:
+ //goexpoatlas.com/fairs/antique-market-targul-de-antichitati-february-202
+ 7-bucharest/
+END:VEVENT
+END:VCALENDAR

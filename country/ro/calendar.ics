@@ -20,6 +20,19 @@ DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ttr-romania
  n-tourism-fair-spring-2027-bucharest/
 END:VEVENT
 BEGIN:VEVENT
+UID:antique-market-targul-de-antichitati-february-2027-bucharest@goexpoatl
+ as.com
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Antique Market (Târgul de Antichități) – February 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/antique-market-targul-de-antichitati-feb
+ ruary-2027-bucharest/
+DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/antique-m
+ arket-targul-de-antichitati-february-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
 UID:fishing-and-hunting-expo-2027-bucharest@goexpoatlas.com
 DTSTAMP:20270312T000000Z
 DTSTART;VALUE=DATE:20270312
@@ -29,6 +42,17 @@ LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
 URL:https://goexpoatlas.com/fairs/fishing-and-hunting-expo-2027-bucharest/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/fishing-and
  -hunting-expo-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:petexpo-romania-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:PetExpo Romania 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/petexpo-romania-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/petexpo-roma
+ nia-2027-bucharest/
 END:VEVENT
 BEGIN:VEVENT
 UID:green-energy-expo-and-romenvirotec-2027-bucharest@goexpoatlas.com
@@ -41,6 +65,20 @@ URL:https://goexpoatlas.com/fairs/green-energy-expo-and-romenvirotec-2027-
  bucharest/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/green-energy-expo-and
  -romenvirotec-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:international-nautical-salon-bucharest-caravan-motorhome-and-adventure
+ -2027-buch@goexpoatlas.com
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:International Nautical Salon Bucharest – Caravan\, Motorhome & A
+ dventure 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/international-nautical-salon-bucharest-c
+ aravan-motorhome-and-adventure-2027-buch/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/internation
+ al-nautical-salon-bucharest-caravan-motorhome-and-adventure-2027-buch/
 END:VEVENT
 BEGIN:VEVENT
 UID:construct-ambient-expo-2027-bucharest@goexpoatlas.com
@@ -87,6 +125,28 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/expo-flowers
  -and-garden-2027-bucharest/
 END:VEVENT
 BEGIN:VEVENT
+UID:baby-boom-show-spring-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:Baby Boom Show (Spring) 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/baby-boom-show-spring-2027-bucharest/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/baby-boom-s
+ how-spring-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:coffeeast-festival-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:COFFeEAST Festival 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/coffeeast-festival-2027-bucharest/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/coffeeast-fe
+ stival-2027-bucharest/
+END:VEVENT
+BEGIN:VEVENT
 UID:agraria-2027-cluj-napoca@goexpoatlas.com
 DTSTAMP:20270422T000000Z
 DTSTART;VALUE=DATE:20270422
@@ -118,6 +178,17 @@ LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
 URL:https://goexpoatlas.com/fairs/expo-petro-gas-2027-bucharest/
 DESCRIPTION:Energy — https://goexpoatlas.com/fairs/expo-petro-gas-2027-b
  ucharest/
+END:VEVENT
+BEGIN:VEVENT
+UID:bookfest-2027-bucharest@goexpoatlas.com
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270607
+SUMMARY:Bookfest 2027
+LOCATION:Romexpo Exhibition Centre\, Bucharest\, Romania
+URL:https://goexpoatlas.com/fairs/bookfest-2027-bucharest/
+DESCRIPTION:Books — https://goexpoatlas.com/fairs/bookfest-2027-buchares
+ t/
 END:VEVENT
 BEGIN:VEVENT
 UID:bife-sim-2027-bucharest@goexpoatlas.com

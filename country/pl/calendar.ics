@@ -140,6 +140,17 @@ DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/warsaw-retai
  l-tech-expo-2027-warsaw/
 END:VEVENT
 BEGIN:VEVENT
+UID:new-label-poland-2027-warsaw@goexpoatlas.com
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:NEW LABEL POLAND 2027
+LOCATION:PTAK Warsaw Expo\, Nadarzyn\, Warsaw\, Poland
+URL:https://goexpoatlas.com/fairs/new-label-poland-2027-warsaw/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/new-label-p
+ oland-2027-warsaw/
+END:VEVENT
+BEGIN:VEVENT
 UID:warsaw-fleet-expo-2027-warsaw@goexpoatlas.com
 DTSTAMP:20270202T000000Z
 DTSTART;VALUE=DATE:20270202
