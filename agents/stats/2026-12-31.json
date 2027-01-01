@@ -1,0 +1,295 @@
+{
+ "for_day": "2026-12-31",
+ "fetched_at_utc": "2027-01-01T01:51:10Z",
+ "stats": {
+  "yesterday": {
+   "day": "2026-12-31",
+   "views": 46,
+   "visitors": 12,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "BR",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 17
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 14
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "IE",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "IR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "KZ",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MY",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#f-qatar-perfume-and-oud-exhibition-2027-doha",
+     "views": 4
+    },
+    {
+     "path": "/en/fairs/qatar-perfume-and-oud-exhibition-2027-doha/",
+     "views": 3
+    },
+    {
+     "path": "/#explore",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/european-motor-show-2027-dublin/",
+     "views": 2
+    },
+    {
+     "path": "/#join",
+     "views": 2
+    },
+    {
+     "path": "/city/doh/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/highways-ksa-2026-riyadh/",
+     "views": 1
+    },
+    {
+     "path": "/en/venue/mitec/",
+     "views": 1
+    },
+    {
+     "path": "/en/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/hvac-r-saudi-arabia-2026-riyadh/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 9
+    },
+    {
+     "source": "chatgpt.com",
+     "visitors": 2
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "ecosia.org",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1755
+  },
+  "day_before": {
+   "day": "2026-12-30",
+   "views": 18,
+   "visitors": 14,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 4,
+     "views": 4
+    },
+    {
+     "country": "BR",
+     "visitors": 3,
+     "views": 3
+    },
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 4
+    },
+    {
+     "country": "NL",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "PH",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "AZ",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#explore",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/enex-2027-kielce/",
+     "views": 1
+    },
+    {
+     "path": "/en/industry/industry-and-trade/ae/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/transformit-europe-2027-brussels/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/kyivbuild-ukraine-2027-kyiv/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/project-qatar-2027-doha/",
+     "views": 1
+    },
+    {
+     "path": "/en/fairs/iran-cerafair-2027-tehran/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/biojapan-2027-yokohama/",
+     "views": 1
+    },
+    {
+     "path": "/organizer/adnec-group/",
+     "views": 1
+    },
+    {
+     "path": "/venue/adnec/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 9
+    },
+    {
+     "source": "m.baidu.com",
+     "visitors": 3
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "cn.bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "duckduckgo.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1755
+  },
+  "today_so_far": {
+   "day": "2027-01-01",
+   "views": 10,
+   "visitors": 4,
+   "countries": [
+    {
+     "country": "BR",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 7
+    },
+    {
+     "country": "SG",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 3
+    },
+    {
+     "path": "/#f-maison-chic-expo-riyadh-2027-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/sema-show-2027-las-vegas/",
+     "views": 1
+    },
+    {
+     "path": "/#explore",
+     "views": 1
+    },
+    {
+     "path": "/#join",
+     "views": 1
+    },
+    {
+     "path": "/#add",
+     "views": 1
+    },
+    {
+     "path": "/industry/industry-and-trade/in/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 4
+    }
+   ],
+   "total_all_time": 1755
+  }
+ }
+}
