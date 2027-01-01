@@ -27,6 +27,7 @@ vm.runInContext(
   ctx
 );
 const { REAL, VEN, CITY, TYPE, W, ADDR } = ctx;
+const ORG_ALIAS = ctx.ORG_ALIAS && typeof ctx.ORG_ALIAS === 'object' ? ctx.ORG_ALIAS : {};
 
 const now = new Date(); now.setHours(0, 0, 0, 0);
 const dt = s => { const [a, b, c] = s.split('-').map(Number); return new Date(a, b - 1, c); };
@@ -209,12 +210,13 @@ fairs.forEach(f => { if (f.ven) (VENP[f.ven] = VENP[f.ven] || []).push(f); });
 Object.keys(VENP).forEach(k => { if (VENP[k].length < 2) delete VENP[k]; });
 const venLink = k => VENP[k] ? `/venue/${k}/` : '';
 // ---- Organiser pages (clocate has organiser filters but they canonicalise to its global list and show no profile): every organiser with 3+ listed fairs, 1+ upcoming, gets /organizer/<slug>/ ----
-const orgSlug = o => slugify(en(o));
+const orgCanon = o => typeof ORG_ALIAS[o] === 'string' && ORG_ALIAS[o] ? ORG_ALIAS[o] : o; // idea 11: one organiser, one page
+const orgSlug = o => slugify(en(orgCanon(o)));
 const ORGP = {};
 fairs.forEach(f => { if (f.x.org && typeof f.x.org === 'string') { const k = orgSlug(f.x.org); if (k && k !== 'expo') (ORGP[k] = ORGP[k] || []).push(f); } });
 Object.keys(ORGP).forEach(k => { if (ORGP[k].length < 3 || !ORGP[k].some(f => !f.past)) delete ORGP[k]; else ORGP[k].sort((a, b) => a.s - b.s); });
 const orgLink = o => o && typeof o === 'string' && ORGP[orgSlug(o)] ? `/organizer/${orgSlug(o)}/` : '';
-const orgName = k => { const c = {}; ORGP[k].forEach(f => c[f.x.org] = (c[f.x.org] || 0) + 1); return Object.keys(c).sort((a, b) => c[b] - c[a])[0]; };
+const orgName = k => { const c = {}; ORGP[k].forEach(f => { const o = orgCanon(f.x.org); c[o] = (c[o] || 0) + 1; }); return Object.keys(c).sort((a, b) => c[b] - c[a])[0]; };
 // ---- Industry × country landing pages: 3+ upcoming fairs of one industry in one country ----
 const indSlug = ti => slugify(en(TYPE[ti]));
 const IC = {};
@@ -490,6 +492,12 @@ out('/organizer/', page({
   jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Exhibition organisers', itemListElement: orgKeys.slice(0, 100).map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/organizer/${k}/`, name: en(orgName(k)) })) }, crumbsLD([['أطلس المعارض', '/'], ['منظّمو المعارض', '/organizer/']])],
 }));
 urls.push('/organizer/');
+// Old organiser URLs of names now merged by ORG_ALIAS keep working: tiny redirect pages (meta refresh + canonical), not listed in the sitemap.
+const orgMoved = [];
+for (const [al, cn] of Object.entries(ORG_ALIAS)) { const from = slugify(en(al)), to = orgSlug(cn);
+  if (from === to || ORGP[from] || !ORGP[to] || orgMoved.some(m => m[0] === from)) continue; orgMoved.push([from, to]);
+  for (const pre of ['', '/en']) { const u = `${pre}/organizer/${to}/`;
+    outFile(`${pre}/organizer/${from}/index.html`, `<!DOCTYPE html><html lang="${pre ? 'en' : 'ar'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(en(cn))}</title><link rel="canonical" href="${SITE}${u}"><meta http-equiv="refresh" content="0;url=${u}"></head><body><p><a href="${u}">${esc(en(cn))}</a></p></body></html>\n`); } }
 
 const indLinks = [], monLinks = [];
 TYPE.forEach((T, ti) => {
@@ -1020,6 +1028,21 @@ ${urls.map(u => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod><c
   const final = txt.replace(rows.length ? rows.join('\n') : '- (لا يوجد)', rows2.length ? rows2.join('\n') : '- (لا يوجد)') + `\n## ليست مكررة\n${notDup.join('\n')}\n`;
   if (!fs.existsSync(fp2) || fs.readFileSync(fp2, 'utf8') !== final) fs.writeFileSync(fp2, final);
   console.log(`duplicates: ${rows2.length} probable pair(s) → agents/corrections/duplicates.md`);
+}
+// Organiser names that look like the same body but are not merged yet (idea 11) → agents/corrections/org-aliases.md for the data agents
+{ const fp3 = path.join(ROOT, 'agents', 'corrections', 'org-aliases.md');
+  const STOP = /\b(the|ltd|limited|llc|inc|co|company|corp|corporation|gmbh|ag|sa|srl|spa|s p a|plc|pte|pvt|private|fze|fzco|wll|kg|bv|gk|kk|est|group|holding|holdings|exhibitions?|events?|expos?|messe|fairs?|international|intl|organi[sz](ers|ing|ation)|management|services|and)\b/g;
+  const okey = n => en(n).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9]+/g, ' ').replace(STOP, ' ').replace(/\s+/g, ' ').trim();
+  const cnt = {}; fairs.forEach(f => { if (f.x.org && typeof f.x.org === 'string') cnt[f.x.org] = (cnt[f.x.org] || 0) + 1; });
+  const G = {}; Object.keys(cnt).forEach(n => { const k = okey(n); if (k.length >= 2) (G[k] = G[k] || []).push(n); });
+  const rows = []; Object.keys(G).sort().forEach(k => { const L = G[k]; if (new Set(L.map(orgCanon)).size < 2) return;
+    rows.push(`- ${L.sort((a, b) => cnt[b] - cnt[a] || a.localeCompare(b)).map(n => `«${n}» (${cnt[n]}${orgCanon(n) !== n ? ` → ${orgCanon(n)}` : ''})`).join(' ⇄ ')}`); });
+  const keep = fs.existsSync(fp3) ? (fs.readFileSync(fp3, 'utf8').split('## ليست نفس الجهة')[1] || '') : '';
+  const notSame = keep.split('\n').filter(l => l.startsWith('- '));
+  const rows2 = rows.filter(r => !notSame.some(n => n.trim() === r.trim()));
+  const final = `# أسماء منظّمين يحتمل إنها نفس الجهة · Probable organiser name variants\n\nيولّده build/gen.mjs تلقائياً: أسماء منظّمين متقاربة (بعد حذف GmbH وLtd وGroup وما بين الأقواس…) وما هي مجموعة في ORG_ALIAS في data.js. الرقم بين القوسين = عدد المعارض. الرحّال يراجع كل سطر: إذا هي **نفس الجهة** أضف الاسم البديل في ORG_ALIAS (الاسم البديل ← الاسم الرسمي الأكثر استخداماً)؛ وإذا هي **جهات مختلفة** (شركة أم وفرع بدولة ثانية مثلاً) انقل السطر كما هو تحت «ليست نفس الجهة».\n\n${rows2.length ? rows2.join('\n') : '- (لا يوجد)'}\n\n## ليست نفس الجهة\n${notSame.join('\n')}\n`;
+  if (!fs.existsSync(fp3) || fs.readFileSync(fp3, 'utf8') !== final) fs.writeFileSync(fp3, final);
+  console.log(`organisers: ${orgKeys.length} pages, ${Object.keys(ORG_ALIAS).length} aliases, ${orgMoved.length} old URLs redirected, ${rows2.length} probable variant group(s) → agents/corrections/org-aliases.md`);
 }
 console.log(`generated ${fairs.length} fair pages, ${urls.length} urls`);
 if (deadLinks.length) console.log(`unlinked ${deadLinks.length} dead internal link(s) in guides: ${[...new Set(deadLinks)].join(' ')}`);

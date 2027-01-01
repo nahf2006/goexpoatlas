@@ -10,7 +10,7 @@
 
 خطوات الوصول:
 1. استدعِ أداة add_repo بالقيم owner=nahf2006 وrepo=goexpoatlas وaccess=push، ثم اعمل clone حسب تعليماتها (git clone --depth 1).
-2. لا تعدّل أي ملف غير data.js وagents/coverage.md وagents/corrections/done.md وagents/corrections/duplicates.md (قسم «ليست مكررة» فقط). ممنوع لمس index.html وconfig.js وsupabase.sql و_headers.
+2. لا تعدّل أي ملف غير data.js وagents/coverage.md وagents/corrections/done.md وagents/corrections/duplicates.md (قسم «ليست مكررة» فقط) وagents/corrections/org-aliases.md (قسم «ليست نفس الجهة» فقط). ممنوع لمس index.html وconfig.js وsupabase.sql و_headers.
 
 المصادر: استخدم أولاً الموقع الرسمي للمعرض ومنظّمه ومركز المعارض، ثم الجهات الحكومية وغرف التجارة ووكالات الأنباء، ثم tradefairdates.com، showsbee.com، expobeds.com، trade-fair-trips.com، eventseye.com، 10times.com، cantonfair.net، clocate.com. حد أقصى نحو 40 معرضاً جديداً في التشغيل الواحد مع الأولوية للأهم، وخصّص باقي وقتك لإثراء تفاصيل المعارض الموجودة في دول اليوم (خصوصاً القادمة خلال 90 يوماً).
 
@@ -92,7 +92,7 @@
 - شغّل الفحوص المذكورة فوق (node --check، العلامات، المفاتيح). لا تنشر ملف فيه أي خطأ.
 
 ### النشر
-- مسموح لك تعدّل أربعة ملفات فقط: data.js وagents/coverage.md وagents/corrections/done.md وagents/corrections/duplicates.md (قسم «ليست مكررة» فقط)، وانشرهم في نفس الـ commit.
+- مسموح لك تعدّل خمسة ملفات فقط: data.js وagents/coverage.md وagents/corrections/done.md وagents/corrections/duplicates.md (قسم «ليست مكررة» فقط) وagents/corrections/org-aliases.md (قسم «ليست نفس الجهة» فقط)، وانشرهم في نفس الـ commit.
 
 ### التقرير (إضافة)
 - اذكر عدد الدول اللي فحصتها اليوم، وكم دولة في منطقتك ما انفحصت خلال آخر 7 أيام (المفروض صفر)، وأي معرض رفضته لأن مصادره ما كانت كافية.
@@ -181,3 +181,13 @@
   `مفتاح_المدينة|روسي|صيني|هندي|أردو|ياباني|كوري|أسماء لاتينية ثانية` (الأخير ممكن فاضي، والبدائل بفاصلة). مثال: `tpa|Тампа|坦帕|टाम्पा|ٹیمپا|タンパ|탬파|`
 - مسموح لك تعدّل في `search.js` أسطر المدن فقط، وتنشره مع data.js في نفس الـ commit. إذا أضفت مدينة، زِد رقم النسخة في `index.html` في سطر `search.js?v=N` فقط (هذا الاستثناء الوحيد لمنع تعديل index.html).
 - قبل النشر: `node --check search.js` ينجح، والعلامة `/*CITIES-END*/` موجودة. إذا ما تأكدت من اسم مدينة بلغة، راجعه في ويكيبيديا بنفس اللغة، ولا تخمّن.
+
+## إضافة معتمدة من صاحب المشروع (2026-12-26، نفّذها المطوّر 2027-01-01)
+
+### 6) توحيد أسماء المنظّمين (ORG_ALIAS في data.js + agents/corrections/org-aliases.md)
+- في data.js قبل `const REAL=[` فيه قائمة `ORG_ALIAS`: كل سطر `"الاسم البديل":"الاسم الرسمي"`. gen.mjs يجمع كل معارض الأسماء البديلة في صفحة منظّم واحدة (/organizer/)، والروابط القديمة تتحوّل تلقائياً.
+- لما تضيف معرض جديد، اكتب `org` بنفس الاسم الرسمي الموجود في ORG_ALIAS أو في معارض نفس الجهة (مثلاً «RX Japan» مو «RX Japan GK»). لا تغيّر أسماء org الموجودة عشان التوحيد — القائمة تكفي.
+- كل ما تتحدث الصفحات، gen.mjs يكتب في `agents/corrections/org-aliases.md` أسماء منظّمين متقاربة مو مجموعة. راجع الأسطر من موقع المنظّم الرسمي:
+  - إذا هي **نفس الجهة** (نفس الشركة بصيغة ثانية مثل GmbH/Ltd أو اختصار): أضف سطر في ORG_ALIAS (البديل ← الاسم الأكثر استخداماً). لا تجعل الاسم الرسمي نفسه بديل لاسم ثاني (بدون سلاسل).
+  - إذا هي **جهات مختلفة** (شركة أم وفرعها في دولة ثانية، أو شركتين بأسماء متشابهة): انقل السطر كما هو تحت `## ليست نفس الجهة`.
+- فحص قبل النشر: `node --check data.js` ينجح، وكل قيمة في ORG_ALIAS مكتوبة بين علامتي تنصيص.
