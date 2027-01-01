@@ -26,3 +26,4 @@
 - 2026-12-29 | مقال: أهم معارض السعودية والخليج في مارس 2027 | https://goexpoatlas.com/guides/2026-12-29-saudi-gulf-exhibitions-march-2027/ | مجدول
 - 2026-12-30 | معرض IDEX 2027 أبوظبي | https://goexpoatlas.com/fairs/idex-2027-abu-dhabi/ | مجدول
 - 2026-12-31 | مقال: دليل زيارة معرض القاهرة الدولي للكتاب 2027 | https://goexpoatlas.com/guides/2026-12-31-cairo-international-book-fair-2027-visitor-guide/ | مجدول
+- 2027-01-01 | معرض Light + Intelligent Building Middle East 2027 دبي | https://goexpoatlas.com/fairs/light-intelligent-building-middle-east-2027-dubai/ | مجدول
