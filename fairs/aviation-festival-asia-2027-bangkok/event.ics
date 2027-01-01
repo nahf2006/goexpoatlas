@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aviation-festival-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Aviation Festival Asia 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/aviation-festival-asia-2027-bangkok/
+DESCRIPTION:Airline and airport technology conference and exhibition at QS
+ NCC Bangkok focused on passenger experience\, retailing and aviation IT. 
+ — https://goexpoatlas.com/fairs/aviation-festival-asia-2027-bangkok/
+END:VEVENT
+END:VCALENDAR

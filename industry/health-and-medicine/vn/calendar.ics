@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Health & Medicine exhibitions in Vietnam — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vietnam-medi-pharm-2027-hanoi@goexpoatlas.com
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Vietnam Medi-Pharm 2027
+LOCATION:I.C.E. International Center for Exhibition Hanoi\, Hanoi\, Vietna
+ m
+URL:https://goexpoatlas.com/fairs/vietnam-medi-pharm-2027-hanoi/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/vietnam-me
+ di-pharm-2027-hanoi/
+END:VEVENT
+BEGIN:VEVENT
+UID:pharmedi-vietnam-2027-pharmed-and-healthcare-vietnam-ho-chi-minh-city@
+ goexpoatlas.com
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Pharmedi Vietnam 2027 (Pharmed & Healthcare Vietnam)
+LOCATION:Ho Chi Minh City\, Vietnam
+URL:https://goexpoatlas.com/fairs/pharmedi-vietnam-2027-pharmed-and-health
+ care-vietnam-ho-chi-minh-city/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pharmedi-v
+ ietnam-2027-pharmed-and-healthcare-vietnam-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:analytica-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:analytica Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/analytica-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/analytica-
+ vietnam-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

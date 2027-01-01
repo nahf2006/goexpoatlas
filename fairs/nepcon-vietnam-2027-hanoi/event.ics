@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nepcon-vietnam-2027-hanoi@goexpoatlas.com
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270807
+SUMMARY:NEPCON Vietnam 2027
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/nepcon-vietnam-2027-hanoi/
+DESCRIPTION:Electronics manufacturing and SMT exhibition at VEC Hanoi\, fl
+ agship of the ITWA Asia industrial technology show. — https://goexpoatl
+ as.com/fairs/nepcon-vietnam-2027-hanoi/
+END:VEVENT
+END:VCALENDAR

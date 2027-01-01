@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:analytica-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:analytica Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/analytica-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Biennial laboratory\, analysis and biotechnology trade fair in
+  Ho Chi Minh City by Messe München\; the 2025 edition drew 214 exhibitor
+ s from 30 countries and 6\,657 trade visitors. — https://goexpoatlas.co
+ m/fairs/analytica-vietnam-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

@@ -32,6 +32,18 @@ DESCRIPTION:Culture & Heritage — https://goexpoatlas.com/fairs/art-sg-20
  27-singapore/
 END:VEVENT
 BEGIN:VEVENT
+UID:black-hat-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:Black Hat Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/black-hat-asia-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/black-hat-as
+ ia-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
 UID:asia-photonics-expo-ape-2027-singapore@goexpoatlas.com
 DTSTAMP:20270303T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -54,6 +66,31 @@ LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
 URL:https://goexpoatlas.com/fairs/tyrexpo-asia-2027-singapore/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/tyrexpo-asia-2027
  -singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-construction-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Digital Construction Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/digital-construction-asia-2027-singapore
+ /
+DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/d
+ igital-construction-asia-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:geo-connect-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Geo Connect Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/geo-connect-asia-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/geo-connect-
+ asia-2027-singapore/
 END:VEVENT
 BEGIN:VEVENT
 UID:inter-airport-south-east-asia-iasea-2027-singapore@goexpoatlas.com
@@ -115,6 +152,19 @@ LOCATION:Changi Exhibition Centre\, Singapore\, Singapore\, Singapore
 URL:https://goexpoatlas.com/fairs/imdex-asia-2027-singapore/
 DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/imdex-asi
  a-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:tfwa-asia-pacific-exhibition-and-conference-2027-singapore@goexpoatlas
+ .com
+DTSTAMP:20270509T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270514
+SUMMARY:TFWA Asia Pacific Exhibition & Conference 2027
+LOCATION:Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/tfwa-asia-pacific-exhibition-and-confere
+ nce-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tfwa-asia-p
+ acific-exhibition-and-conference-2027-singapore/
 END:VEVENT
 BEGIN:VEVENT
 UID:asia-tech-x-singapore-2027-singapore@goexpoatlas.com

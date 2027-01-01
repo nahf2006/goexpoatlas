@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hortex-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:HortEx Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/hortex-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Horticulture and floriculture technology show at SECC\, co-loc
+ ated with Agritechnica Asia Vietnam\, serving fruit\, vegetable and flowe
+ r growers. — https://goexpoatlas.com/fairs/hortex-vietnam-2027-ho-chi-m
+ inh-city/
+END:VEVENT
+END:VCALENDAR

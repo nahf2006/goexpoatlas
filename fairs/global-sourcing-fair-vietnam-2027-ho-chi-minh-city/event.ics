@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:global-sourcing-fair-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:Global Sourcing Fair Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/global-sourcing-fair-vietnam-2027-ho-chi
+ -minh-city/
+DESCRIPTION:Global Sources' Vietnam sourcing fair at SECC\, connecting int
+ ernational buyers with Vietnamese and Asian manufacturers of consumer goo
+ ds. — https://goexpoatlas.com/fairs/global-sourcing-fair-vietnam-2027-h
+ o-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

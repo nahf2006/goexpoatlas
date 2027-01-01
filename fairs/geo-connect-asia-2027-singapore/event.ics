@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:geo-connect-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Geo Connect Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/geo-connect-asia-2027-singapore/
+DESCRIPTION:Geospatial\, surveying and remote-sensing technology exhibitio
+ n in Singapore\, co-located with Digital Construction Asia. — https://g
+ oexpoatlas.com/fairs/geo-connect-asia-2027-singapore/
+END:VEVENT
+END:VCALENDAR

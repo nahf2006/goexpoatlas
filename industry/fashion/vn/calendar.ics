@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in Vietnam — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:viatt-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:VIATT 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/viatt-2027-ho-chi-minh-city/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/viatt-2027-ho-chi-mi
+ nh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:saigontex-and-saigonfabric-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:SaigonTex & SaigonFabric 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/saigontex-and-saigonfabric-2027-ho-chi-m
+ inh-city/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/saigontex-and-saigon
+ fabric-2027-ho-chi-minh-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:gentexh-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:GENTEXH Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/gentexh-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/gentexh-vietnam-2027
+ -ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

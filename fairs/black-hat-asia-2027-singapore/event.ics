@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:black-hat-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:Black Hat Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/black-hat-asia-2027-singapore/
+DESCRIPTION:Black Hat Asia's Business Hall at Marina Bay Sands\, open 2–
+ 3 March after the training days\, showcasing information security and thr
+ eat-intelligence vendors. — https://goexpoatlas.com/fairs/black-hat-asi
+ a-2027-singapore/
+END:VEVENT
+END:VCALENDAR

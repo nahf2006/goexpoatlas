@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tfwa-asia-pacific-exhibition-and-conference-2027-singapore@goexpoatlas
+ .com
+DTSTAMP:20270509T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270514
+SUMMARY:TFWA Asia Pacific Exhibition & Conference 2027
+LOCATION:Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/tfwa-asia-pacific-exhibition-and-confere
+ nce-2027-singapore/
+DESCRIPTION:The Asia Pacific duty-free and travel-retail trade show\, wher
+ e airport and port retailers meet fragrance\, spirits and luxury brands. 
+ — https://goexpoatlas.com/fairs/tfwa-asia-pacific-exhibition-and-confer
+ ence-2027-singapore/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paper-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:Paper Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/paper-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Pulp\, paper and tissue industry exhibition at SECC showing pr
+ oduction machinery\, chemicals and paperboard. — https://goexpoatlas.co
+ m/fairs/paper-vietnam-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

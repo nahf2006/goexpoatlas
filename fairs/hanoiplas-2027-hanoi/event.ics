@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hanoiplas-2027-hanoi@goexpoatlas.com
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270704
+SUMMARY:HanoiPlas 2027
+LOCATION:Vietnam National Exhibition Center (VEC)\, Hanoi\, Vietnam
+URL:https://goexpoatlas.com/fairs/hanoiplas-2027-hanoi/
+DESCRIPTION:15th Hanoi plastics and rubber industry fair at VEC\, co-locat
+ ed with HanoiPrintPack\; the 2026 edition covered 15\,000 m² with exhibi
+ tors from 11 countries and regions. — https://goexpoatlas.com/fairs/han
+ oiplas-2027-hanoi/
+END:VEVENT
+END:VCALENDAR

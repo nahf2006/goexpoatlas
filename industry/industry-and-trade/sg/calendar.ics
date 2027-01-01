@@ -57,4 +57,17 @@ URL:https://goexpoatlas.com/fairs/inter-airport-south-east-asia-iasea-2027
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/inter-airpo
  rt-south-east-asia-iasea-2027-singapore/
 END:VEVENT
+BEGIN:VEVENT
+UID:tfwa-asia-pacific-exhibition-and-conference-2027-singapore@goexpoatlas
+ .com
+DTSTAMP:20270509T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270514
+SUMMARY:TFWA Asia Pacific Exhibition & Conference 2027
+LOCATION:Singapore\, Singapore
+URL:https://goexpoatlas.com/fairs/tfwa-asia-pacific-exhibition-and-confere
+ nce-2027-singapore/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/tfwa-asia-p
+ acific-exhibition-and-conference-2027-singapore/
+END:VEVENT
 END:VCALENDAR

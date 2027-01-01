@@ -57,4 +57,16 @@ URL:https://goexpoatlas.com/fairs/vietnam-foodexpo-2027-ho-chi-minh-city/
 DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/vietnam-food
  expo-2027-ho-chi-minh-city/
 END:VEVENT
+BEGIN:VEVENT
+UID:hortex-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:HortEx Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/hortex-vietnam-2027-ho-chi-minh-city/
+DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/hortex-vietn
+ am-2027-ho-chi-minh-city/
+END:VEVENT
 END:VCALENDAR

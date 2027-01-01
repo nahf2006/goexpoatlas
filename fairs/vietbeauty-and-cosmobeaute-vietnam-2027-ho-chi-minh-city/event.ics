@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vietbeauty-and-cosmobeaute-vietnam-2027-ho-chi-minh-city@goexpoatlas.c
+ om
+DTSTAMP:20270729T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270801
+SUMMARY:VietBeauty & Cosmobeauté Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/vietbeauty-and-cosmobeaute-vietnam-2027-
+ ho-chi-minh-city/
+DESCRIPTION:Vietnam's largest beauty trade show\, part of the Cosmoprof ne
+ twork\; the 2026 edition had 608 exhibitors from 33 countries and over 15
+ \,000 trade buyers. — https://goexpoatlas.com/fairs/vietbeauty-and-cosm
+ obeaute-vietnam-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

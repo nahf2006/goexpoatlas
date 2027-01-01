@@ -102,6 +102,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/meat-pro-asi
  a-2027-bangkok/
 END:VEVENT
 BEGIN:VEVENT
+UID:aviation-festival-asia-2027-bangkok@goexpoatlas.com
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Aviation Festival Asia 2027
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thai
+ land
+URL:https://goexpoatlas.com/fairs/aviation-festival-asia-2027-bangkok/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/aviation-fe
+ stival-asia-2027-bangkok/
+END:VEVENT
+BEGIN:VEVENT
 UID:asee-asean-smart-energy-and-energy-storage-expo-2027-bangkok@goexpoatl
  as.com
 DTSTAMP:20270317T000000Z

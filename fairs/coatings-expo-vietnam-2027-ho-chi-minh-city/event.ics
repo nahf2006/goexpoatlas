@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:coatings-expo-vietnam-2027-ho-chi-minh-city@goexpoatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:Coatings Expo Vietnam 2027
+LOCATION:Saigon Exhibition & Convention Center (SECC)\, Ho Chi Minh City\,
+  Vietnam
+URL:https://goexpoatlas.com/fairs/coatings-expo-vietnam-2027-ho-chi-minh-c
+ ity/
+DESCRIPTION:Paints\, coatings\, inks and resins exhibition at SECC\, co-lo
+ cated with Paper Vietnam. — https://goexpoatlas.com/fairs/coatings-expo
+ -vietnam-2027-ho-chi-minh-city/
+END:VEVENT
+END:VCALENDAR

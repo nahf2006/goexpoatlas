@@ -54,4 +54,28 @@ URL:https://goexpoatlas.com/fairs/tech-week-singapore-2027-singapore/
 DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/tech-week-si
  ngapore-2027-singapore/
 END:VEVENT
+BEGIN:VEVENT
+UID:black-hat-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:Black Hat Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/black-hat-asia-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/black-hat-as
+ ia-2027-singapore/
+END:VEVENT
+BEGIN:VEVENT
+UID:geo-connect-asia-2027-singapore@goexpoatlas.com
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Geo Connect Asia 2027
+LOCATION:Sands Expo & Convention Centre\, Marina Bay Sands\, Singapore\, S
+ ingapore
+URL:https://goexpoatlas.com/fairs/geo-connect-asia-2027-singapore/
+DESCRIPTION:Technology & AI — https://goexpoatlas.com/fairs/geo-connect-
+ asia-2027-singapore/
+END:VEVENT
 END:VCALENDAR
