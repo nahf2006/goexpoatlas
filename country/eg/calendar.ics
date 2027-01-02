@@ -30,6 +30,19 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/egypt-coati
  ngs-show-2027-cairo/
 END:VEVENT
 BEGIN:VEVENT
+UID:egypt-international-boat-show-2027-cairo@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Egypt International Boat Show 2027
+LOCATION:Cairo International Convention & Exhibition Centre\, Cairo\, Egyp
+ t
+URL:https://goexpoatlas.com/fairs/egypt-international-boat-show-2027-cairo
+ /
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/egypt-inter
+ national-boat-show-2027-cairo/
+END:VEVENT
+BEGIN:VEVENT
 UID:cairo-international-book-fair-2027-cairo@goexpoatlas.com
 DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120

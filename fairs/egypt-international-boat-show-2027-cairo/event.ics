@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:egypt-international-boat-show-2027-cairo@goexpoatlas.com
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Egypt International Boat Show 2027
+LOCATION:Cairo International Convention & Exhibition Centre\, Cairo\, Egyp
+ t
+URL:https://goexpoatlas.com/fairs/egypt-international-boat-show-2027-cairo
+ /
+DESCRIPTION:Ninth Egypt International Boat Show (EIBS) at the Cairo Intern
+ ational Convention Centre\, 20 years after its 2007 launch\, showcasing y
+ achts\, speedboats\, jet skis and marine-sports gear from brands in more 
+ than 25 countries. — https://goexpoatlas.com/fairs/egypt-international-
+ boat-show-2027-cairo/
+END:VEVENT
+END:VCALENDAR
