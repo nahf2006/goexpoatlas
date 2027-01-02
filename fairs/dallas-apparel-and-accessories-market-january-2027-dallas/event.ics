@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-january-2027-dallas@goexpoatlas.
+ com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Dallas Apparel & Accessories Market January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ja
+ nuary-2027-dallas/
+DESCRIPTION:The January edition of the Dallas Apparel & Accessories Market
+ \, a wholesale market for retailers at Dallas Market Center showing appar
+ el and accessory lines for the coming season\, held alongside KidsWorld a
+ nd the AETA western and English trade show. — https://goexpoatlas.com/f
+ airs/dallas-apparel-and-accessories-market-january-2027-dallas/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ipw-2027-u-s-travel-s-ipw-new-orleans@goexpoatlas.com
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270507
+SUMMARY:IPW 2027 (U.S. Travel's IPW)
+LOCATION:New Orleans\, United States
+URL:https://goexpoatlas.com/fairs/ipw-2027-u-s-travel-s-ipw-new-orleans/
+DESCRIPTION:U.S. Travel Association's IPW in New Orleans\, the leading mar
+ ketplace for inbound travel to the United States\, connecting US destinat
+ ions\, hotels and suppliers with international buyers and media through p
+ re-scheduled appointments and exhibit booths. — https://goexpoatlas.com
+ /fairs/ipw-2027-u-s-travel-s-ipw-new-orleans/
+END:VEVENT
+END:VCALENDAR

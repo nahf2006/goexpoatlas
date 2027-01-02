@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-march-2027-dallas@goexpoatlas.co
+ m
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Dallas Apparel & Accessories Market March 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ma
+ rch-2027-dallas/
+DESCRIPTION:The March edition of the Dallas Apparel & Accessories Market\,
+  a wholesale market for retailers at Dallas Market Center showing apparel
+  and accessory lines for the coming season\, held together with the Gift 
+ & Home Market and KidsWorld. — https://goexpoatlas.com/fairs/dallas-app
+ arel-and-accessories-market-march-2027-dallas/
+END:VEVENT
+END:VCALENDAR

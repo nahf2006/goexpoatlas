@@ -52,4 +52,17 @@ URL:https://goexpoatlas.com/fairs/new-england-boat-show-2027-boston/
 DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/new-england
  -boat-show-2027-boston/
 END:VEVENT
+BEGIN:VEVENT
+UID:palm-beach-international-boat-show-2027-west-palm-beach@goexpoatlas.co
+ m
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Palm Beach International Boat Show 2027
+LOCATION:West Palm Beach\, United States
+URL:https://goexpoatlas.com/fairs/palm-beach-international-boat-show-2027-
+ west-palm-beach/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/palm-beach-
+ international-boat-show-2027-west-palm-beach/
+END:VEVENT
 END:VCALENDAR

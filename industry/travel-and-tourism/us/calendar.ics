@@ -53,4 +53,15 @@ URL:https://goexpoatlas.com/fairs/hd-expo-conference-2027-las-vegas/
 DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/hd-expo-con
  ference-2027-las-vegas/
 END:VEVENT
+BEGIN:VEVENT
+UID:ipw-2027-u-s-travel-s-ipw-new-orleans@goexpoatlas.com
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270507
+SUMMARY:IPW 2027 (U.S. Travel's IPW)
+LOCATION:New Orleans\, United States
+URL:https://goexpoatlas.com/fairs/ipw-2027-u-s-travel-s-ipw-new-orleans/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ipw-2027-u-
+ s-travel-s-ipw-new-orleans/
+END:VEVENT
 END:VCALENDAR

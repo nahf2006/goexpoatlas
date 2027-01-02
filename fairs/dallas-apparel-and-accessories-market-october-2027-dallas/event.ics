@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-october-2027-dallas@goexpoatlas.
+ com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:Dallas Apparel & Accessories Market October 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-oc
+ tober-2027-dallas/
+DESCRIPTION:The October edition of the Dallas Apparel & Accessories Market
+ \, a wholesale market for retailers at Dallas Market Center showing appar
+ el and accessory lines for the coming season. — https://goexpoatlas.com
+ /fairs/dallas-apparel-and-accessories-market-october-2027-dallas/
+END:VEVENT
+END:VCALENDAR

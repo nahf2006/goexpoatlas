@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:printing-united-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:PRINTING United Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/printing-united-expo-2027-las-vegas/
+DESCRIPTION:PRINTING United Expo\, the printing industry's major North Ame
+ rican show\, fills the North and Central Halls of the Las Vegas Conventio
+ n Center with digital and commercial presses\, signage\, packaging and te
+ xtile printing technology. — https://goexpoatlas.com/fairs/printing-uni
+ ted-expo-2027-las-vegas/
+END:VEVENT
+END:VCALENDAR

@@ -197,4 +197,15 @@ URL:https://goexpoatlas.com/fairs/isa-international-sign-expo-2027-las-veg
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/isa-interna
  tional-sign-expo-2027-las-vegas/
 END:VEVENT
+BEGIN:VEVENT
+UID:printing-united-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:PRINTING United Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/printing-united-expo-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printing-un
+ ited-expo-2027-las-vegas/
+END:VEVENT
 END:VCALENDAR

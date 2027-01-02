@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:palm-beach-international-boat-show-2027-west-palm-beach@goexpoatlas.co
+ m
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Palm Beach International Boat Show 2027
+LOCATION:West Palm Beach\, United States
+URL:https://goexpoatlas.com/fairs/palm-beach-international-boat-show-2027-
+ west-palm-beach/
+DESCRIPTION:A waterfront boat show along Flagler Drive in downtown West Pa
+ lm Beach\, owned by the Marine Industries Association of Palm Beach Count
+ y and produced by Informa Markets. It features luxury yachts\, superyacht
+ s\, fishing boats and marine gear\, with tickets sold online in advance. 
+ — https://goexpoatlas.com/fairs/palm-beach-international-boat-show-2027
+ -west-palm-beach/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-men-s-show-january-2027-dallas@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270126
+SUMMARY:Dallas Men's Show January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-men-s-show-january-2027-dallas/
+DESCRIPTION:The January edition of the Dallas Men's Show\, a dedicated who
+ lesale market where menswear and men's accessory suppliers present lines 
+ to retailers at Dallas Market Center. — https://goexpoatlas.com/fairs/d
+ allas-men-s-show-january-2027-dallas/
+END:VEVENT
+END:VCALENDAR

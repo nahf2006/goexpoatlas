@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lightovation-dallas-international-lighting-show-june-2027-dallas@goexp
+ oatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Lightovation: Dallas International Lighting Show June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/lightovation-dallas-international-lighti
+ ng-show-june-2027-dallas/
+DESCRIPTION:The summer edition of Lightovation\, the residential lighting 
+ market at Dallas Market Center\, held with the Total Home & Gift Market\,
+  where manufacturers show new chandeliers\, fans and lighting systems to 
+ retailers and designers. — https://goexpoatlas.com/fairs/lightovation-d
+ allas-international-lighting-show-june-2027-dallas/
+END:VEVENT
+END:VCALENDAR

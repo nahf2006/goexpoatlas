@@ -103,4 +103,17 @@ URL:https://goexpoatlas.com/fairs/dallas-total-home-and-gift-market-june-2
 DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dallas
  -total-home-and-gift-market-june-2027-dallas/
 END:VEVENT
+BEGIN:VEVENT
+UID:lightovation-dallas-international-lighting-show-june-2027-dallas@goexp
+ oatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Lightovation: Dallas International Lighting Show June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/lightovation-dallas-international-lighti
+ ng-show-june-2027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/lighto
+ vation-dallas-international-lighting-show-june-2027-dallas/
+END:VEVENT
 END:VCALENDAR

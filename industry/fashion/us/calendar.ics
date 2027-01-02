@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fashion exhibitions in United States — Expo Atlas
+X-WR-CALDESC:Upcoming exhibitions from goexpoatlas.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:magic-las-vegas-february-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:MAGIC Las Vegas February 2027
+LOCATION:Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/magic-las-vegas-february-2027-las-vegas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/magic-las-vegas-febr
+ uary-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:jck-las-vegas-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270604T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270608
+SUMMARY:JCK Las Vegas 2027
+LOCATION:Venetian Expo\, Las Vegas\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/jck-las-vegas-2027-las-vegas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/jck-las-vegas-2027-l
+ as-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-january-2027-dallas@goexpoatlas.
+ com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Dallas Apparel & Accessories Market January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ja
+ nuary-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-january-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-march-2027-dallas@goexpoatlas.co
+ m
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Dallas Apparel & Accessories Market March 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ma
+ rch-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-march-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-june-2027-dallas@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:Dallas Apparel & Accessories Market June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ju
+ ne-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-june-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-october-2027-dallas@goexpoatlas.
+ com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:Dallas Apparel & Accessories Market October 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-oc
+ tober-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-october-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-men-s-show-january-2027-dallas@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270126
+SUMMARY:Dallas Men's Show January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-men-s-show-january-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-men-s-show-ja
+ nuary-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-men-s-show-july-2027-dallas@goexpoatlas.com
+DTSTAMP:20270724T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270727
+SUMMARY:Dallas Men's Show July 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-men-s-show-july-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-men-s-show-ju
+ ly-2027-dallas/
+END:VEVENT
+END:VCALENDAR

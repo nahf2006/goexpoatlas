@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Expo Atlas//goexpoatlas.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dallas-men-s-show-july-2027-dallas@goexpoatlas.com
+DTSTAMP:20270724T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270727
+SUMMARY:Dallas Men's Show July 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-men-s-show-july-2027-dallas/
+DESCRIPTION:The July edition of the Dallas Men's Show\, a dedicated wholes
+ ale market where menswear and men's accessory suppliers present lines to 
+ retailers at Dallas Market Center. — https://goexpoatlas.com/fairs/dall
+ as-men-s-show-july-2027-dallas/
+END:VEVENT
+END:VCALENDAR

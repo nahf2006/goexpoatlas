@@ -148,6 +148,19 @@ DESCRIPTION:Security & Defence — https://goexpoatlas.com/fairs/shot-show
  -2027-las-vegas/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-january-2027-dallas@goexpoatlas.
+ com
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Dallas Apparel & Accessories Market January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ja
+ nuary-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-january-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:washington-dc-auto-show-2027-washington-d-c@goexpoatlas.com
 DTSTAMP:20270122T000000Z
 DTSTART;VALUE=DATE:20270122
@@ -159,6 +172,17 @@ URL:https://goexpoatlas.com/fairs/washington-dc-auto-show-2027-washington-
  d-c/
 DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/washington-dc-aut
  o-show-2027-washington-d-c/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-men-s-show-january-2027-dallas@goexpoatlas.com
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270126
+SUMMARY:Dallas Men's Show January 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-men-s-show-january-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-men-s-show-ja
+ nuary-2027-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:las-vegas-market-winter-2027-las-vegas@goexpoatlas.com
@@ -509,6 +533,19 @@ DESCRIPTION:Real Estate & Construction — https://goexpoatlas.com/fairs/w
  orld-of-asphalt-and-agg1-2027-new-orleans/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-march-2027-dallas@goexpoatlas.co
+ m
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:Dallas Apparel & Accessories Market March 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ma
+ rch-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-march-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:global-pet-expo-2027-orlando@goexpoatlas.com
 DTSTAMP:20270317T000000Z
 DTSTART;VALUE=DATE:20270317
@@ -518,6 +555,19 @@ LOCATION:Orange County Convention Center\, Orlando\, United States
 URL:https://goexpoatlas.com/fairs/global-pet-expo-2027-orlando/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/global-pet-
  expo-2027-orlando/
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-beach-international-boat-show-2027-west-palm-beach@goexpoatlas.co
+ m
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Palm Beach International Boat Show 2027
+LOCATION:West Palm Beach\, United States
+URL:https://goexpoatlas.com/fairs/palm-beach-international-boat-show-2027-
+ west-palm-beach/
+DESCRIPTION:Sports & Fitness — https://goexpoatlas.com/fairs/palm-beach-
+ international-boat-show-2027-west-palm-beach/
 END:VEVENT
 BEGIN:VEVENT
 UID:mid-america-trucking-show-2027-mats-louisville@goexpoatlas.com
@@ -727,6 +777,17 @@ DESCRIPTION:Health & Medicine — https://goexpoatlas.com/fairs/pittcon-20
  27-conference-expo-pittsburgh/
 END:VEVENT
 BEGIN:VEVENT
+UID:ipw-2027-u-s-travel-s-ipw-new-orleans@goexpoatlas.com
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270507
+SUMMARY:IPW 2027 (U.S. Travel's IPW)
+LOCATION:New Orleans\, United States
+URL:https://goexpoatlas.com/fairs/ipw-2027-u-s-travel-s-ipw-new-orleans/
+DESCRIPTION:Travel & Tourism — https://goexpoatlas.com/fairs/ipw-2027-u-
+ s-travel-s-ipw-new-orleans/
+END:VEVENT
+BEGIN:VEVENT
 UID:otc-2027-offshore-technology-conference-houston@goexpoatlas.com
 DTSTAMP:20270503T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -886,6 +947,18 @@ DESCRIPTION:Food & Beverage — https://goexpoatlas.com/fairs/world-pork-e
  xpo-2027-des-moines/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-june-2027-dallas@goexpoatlas.com
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:Dallas Apparel & Accessories Market June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-ju
+ ne-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-june-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:infocomm-2027-orlando@goexpoatlas.com
 DTSTAMP:20270616T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -921,6 +994,19 @@ DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/dallas
  -total-home-and-gift-market-june-2027-dallas/
 END:VEVENT
 BEGIN:VEVENT
+UID:lightovation-dallas-international-lighting-show-june-2027-dallas@goexp
+ oatlas.com
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Lightovation: Dallas International Lighting Show June 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/lightovation-dallas-international-lighti
+ ng-show-june-2027-dallas/
+DESCRIPTION:Furniture & Interiors — https://goexpoatlas.com/fairs/lighto
+ vation-dallas-international-lighting-show-june-2027-dallas/
+END:VEVENT
+BEGIN:VEVENT
 UID:ift-first-2027-chicago@goexpoatlas.com
 DTSTAMP:20270711T000000Z
 DTSTART;VALUE=DATE:20270711
@@ -942,6 +1028,17 @@ URL:https://goexpoatlas.com/fairs/cosmoprof-north-america-las-vegas-2027-l
  as-vegas/
 DESCRIPTION:Perfume & Beauty — https://goexpoatlas.com/fairs/cosmoprof-n
  orth-america-las-vegas-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-men-s-show-july-2027-dallas@goexpoatlas.com
+DTSTAMP:20270724T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270727
+SUMMARY:Dallas Men's Show July 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-men-s-show-july-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-men-s-show-ju
+ ly-2027-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:summer-fancy-food-show-2027-new-york@goexpoatlas.com
@@ -977,6 +1074,17 @@ DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fabtech-202
  7-chicago/
 END:VEVENT
 BEGIN:VEVENT
+UID:printing-united-expo-2027-las-vegas@goexpoatlas.com
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:PRINTING United Expo 2027
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+URL:https://goexpoatlas.com/fairs/printing-united-expo-2027-las-vegas/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/printing-un
+ ited-expo-2027-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
 UID:pack-expo-las-vegas-2027-las-vegas@goexpoatlas.com
 DTSTAMP:20270927T000000Z
 DTSTART;VALUE=DATE:20270927
@@ -1010,6 +1118,19 @@ URL:https://goexpoatlas.com/fairs/nbaa-bace-2027-nbaa-business-aviation-co
  nvention-and-exhibition-las-vegas/
 DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/nbaa-bace-2
  027-nbaa-business-aviation-convention-and-exhibition-las-vegas/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-apparel-and-accessories-market-october-2027-dallas@goexpoatlas.
+ com
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:Dallas Apparel & Accessories Market October 2027
+LOCATION:Dallas Market Center\, Dallas\, United States
+URL:https://goexpoatlas.com/fairs/dallas-apparel-and-accessories-market-oc
+ tober-2027-dallas/
+DESCRIPTION:Fashion — https://goexpoatlas.com/fairs/dallas-apparel-and-a
+ ccessories-market-october-2027-dallas/
 END:VEVENT
 BEGIN:VEVENT
 UID:sema-show-2027-las-vegas@goexpoatlas.com

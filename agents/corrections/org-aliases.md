@@ -6,7 +6,7 @@
 - «Messe Frankfurt (HK) Ltd; VNU Exhibitions Asia Pacific» (1) ⇄ «Messe Frankfurt; VNU Exhibitions Asia Pacific» (1)
 - «GL events» (2) ⇄ «GL Exhibitions» (2)
 - «Informa» (4) ⇄ «Informa (MAGIC by Informa)» (1)
-- «Informa Markets» (53) ⇄ «Informa Markets (ABIMAQ & ABIPLAST)» (1 → Informa Markets) ⇄ «Informa Markets (Informa Fuarcılık)» (1 → Informa Markets) ⇄ «Informa Markets (SES Vietnam)» (1) ⇄ «Informa Markets (Tahaluf)» (1) ⇄ «Informa Markets (with Waste360)» (1 → Informa Markets)
+- «Informa Markets» (54) ⇄ «Informa Markets (ABIMAQ & ABIPLAST)» (1 → Informa Markets) ⇄ «Informa Markets (Informa Fuarcılık)» (1 → Informa Markets) ⇄ «Informa Markets (SES Vietnam)» (1) ⇄ «Informa Markets (Tahaluf)» (1) ⇄ «Informa Markets (with Waste360)» (1 → Informa Markets)
 - «ITE Group» (12) ⇄ «ITE Expo International» (2)
 - «MCH Group» (2) ⇄ «MCH Exhibitions & Events GmbH» (1)
 - «Pyramids Group» (2) ⇄ «Pyramids Fair Group» (1)
