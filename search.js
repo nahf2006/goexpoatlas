@@ -324,6 +324,7 @@ dtm|Дортмунд|多特蒙德|||ドルトムント|도르트문트|Dortmunt
 pmf|Парма|帕尔马|||パルマ|파르마|Parme,Parma
 vaduz|Вадуц|瓦杜兹|||ファドゥーツ|파두츠|Vadúz,Vaduc
 rmq|Тайчжун|台中|||台中|타이중|Taizhong,Taichung City
+pbi|Уэст-Палм-Бич|西棕榈滩|||ウェストパームビーチ|웨스트팜비치|Palm Beach
 /*CITIES-END*/`.replace('\n/*CITIES-END*/','');
 const COUNTRY=`sa|السعودية,المملكة,KSA,Saudi,saoudite,саудия,саудовская аравия,沙特,サウジ,사우디,सऊदी
 ae|الإمارات,UAE,VAE,BAE,ОАЭ,Эмираты,阿联酋,UAE,यूएई,امارات,エミレーツ,에미리트
