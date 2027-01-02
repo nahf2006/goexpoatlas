@@ -1,0 +1,277 @@
+{
+ "for_day": "2027-01-01",
+ "fetched_at_utc": "2027-01-02T01:54:28Z",
+ "stats": {
+  "yesterday": {
+   "day": "2027-01-01",
+   "views": 55,
+   "visitors": 18,
+   "countries": [
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 36
+    },
+    {
+     "country": "US",
+     "visitors": 3,
+     "views": 4
+    },
+    {
+     "country": "BR",
+     "visitors": 3,
+     "views": 3
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "IL",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "VN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "BD",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "ZA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "CA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SG",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 8
+    },
+    {
+     "path": "/#explore",
+     "views": 4
+    },
+    {
+     "path": "/#f-cairo-international-book-fair-2027-cairo",
+     "views": 2
+    },
+    {
+     "path": "/#f-maison-chic-expo-riyadh-2027-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/guides/2026-12-22-food-agriculture-exhibitions-saudi-gulf-2027/",
+     "views": 2
+    },
+    {
+     "path": "/#c-sa",
+     "views": 2
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 2
+    },
+    {
+     "path": "/fairs/21st-lome-international-fair-2026-lome/",
+     "views": 2
+    },
+    {
+     "path": "/organizer/messe-frankfurt/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/in/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 17
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "ca.search.yahoo.com",
+     "visitors": 1
+    },
+    {
+     "source": "duckduckgo.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1768
+  },
+  "day_before": {
+   "day": "2026-12-31",
+   "views": 46,
+   "visitors": 12,
+   "countries": [
+    {
+     "country": "US",
+     "visitors": 2,
+     "views": 3
+    },
+    {
+     "country": "BR",
+     "visitors": 2,
+     "views": 2
+    },
+    {
+     "country": "DE",
+     "visitors": 1,
+     "views": 17
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 14
+    },
+    {
+     "country": "MA",
+     "visitors": 1,
+     "views": 4
+    },
+    {
+     "country": "IE",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "IR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "KZ",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MY",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SA",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/#f-qatar-perfume-and-oud-exhibition-2027-doha",
+     "views": 4
+    },
+    {
+     "path": "/en/fairs/qatar-perfume-and-oud-exhibition-2027-doha/",
+     "views": 3
+    },
+    {
+     "path": "/#explore",
+     "views": 2
+    },
+    {
+     "path": "/en/fairs/european-motor-show-2027-dublin/",
+     "views": 2
+    },
+    {
+     "path": "/#join",
+     "views": 2
+    },
+    {
+     "path": "/city/doh/",
+     "views": 2
+    },
+    {
+     "path": "/fairs/highways-ksa-2026-riyadh/",
+     "views": 1
+    },
+    {
+     "path": "/en/venue/mitec/",
+     "views": 1
+    },
+    {
+     "path": "/en/",
+     "views": 1
+    },
+    {
+     "path": "/fairs/hvac-r-saudi-arabia-2026-riyadh/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 9
+    },
+    {
+     "source": "chatgpt.com",
+     "visitors": 2
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "ecosia.org",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1768
+  },
+  "today_so_far": {
+   "day": "2027-01-02",
+   "views": 1,
+   "visitors": 1,
+   "countries": [
+    {
+     "country": "CN",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/en/fairs/wine-and-food-fair-2027-viini-ja-ruoka-helsinki/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "m.baidu.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1768
+  }
+ }
+}

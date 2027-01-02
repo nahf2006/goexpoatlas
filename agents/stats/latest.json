@@ -1,8 +1,136 @@
 {
- "for_day": "2026-12-31",
- "fetched_at_utc": "2027-01-01T01:58:39Z",
+ "for_day": "2027-01-01",
+ "fetched_at_utc": "2027-01-02T01:54:28Z",
  "stats": {
   "yesterday": {
+   "day": "2027-01-01",
+   "views": 55,
+   "visitors": 18,
+   "countries": [
+    {
+     "country": "SA",
+     "visitors": 3,
+     "views": 36
+    },
+    {
+     "country": "US",
+     "visitors": 3,
+     "views": 4
+    },
+    {
+     "country": "BR",
+     "visitors": 3,
+     "views": 3
+    },
+    {
+     "country": "EG",
+     "visitors": 1,
+     "views": 3
+    },
+    {
+     "country": "IL",
+     "visitors": 1,
+     "views": 2
+    },
+    {
+     "country": "VN",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "BD",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "ZA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "CA",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "DZ",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "MR",
+     "visitors": 1,
+     "views": 1
+    },
+    {
+     "country": "SG",
+     "visitors": 1,
+     "views": 1
+    }
+   ],
+   "pages": [
+    {
+     "path": "/",
+     "views": 8
+    },
+    {
+     "path": "/#explore",
+     "views": 4
+    },
+    {
+     "path": "/#f-cairo-international-book-fair-2027-cairo",
+     "views": 2
+    },
+    {
+     "path": "/#f-maison-chic-expo-riyadh-2027-riyadh",
+     "views": 2
+    },
+    {
+     "path": "/guides/2026-12-22-food-agriculture-exhibitions-saudi-gulf-2027/",
+     "views": 2
+    },
+    {
+     "path": "/#c-sa",
+     "views": 2
+    },
+    {
+     "path": "/#c-sa-ruh",
+     "views": 2
+    },
+    {
+     "path": "/fairs/21st-lome-international-fair-2026-lome/",
+     "views": 2
+    },
+    {
+     "path": "/organizer/messe-frankfurt/",
+     "views": 2
+    },
+    {
+     "path": "/industry/industry-and-trade/in/",
+     "views": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "direct",
+     "visitors": 17
+    },
+    {
+     "source": "bing.com",
+     "visitors": 1
+    },
+    {
+     "source": "ca.search.yahoo.com",
+     "visitors": 1
+    },
+    {
+     "source": "duckduckgo.com",
+     "visitors": 1
+    }
+   ],
+   "total_all_time": 1768
+  },
+  "day_before": {
    "day": "2026-12-31",
    "views": 46,
    "visitors": 12,
@@ -118,178 +246,32 @@
      "visitors": 1
     }
    ],
-   "total_all_time": 1755
+   "total_all_time": 1768
   },
-  "day_before": {
-   "day": "2026-12-30",
-   "views": 18,
-   "visitors": 14,
+  "today_so_far": {
+   "day": "2027-01-02",
+   "views": 1,
+   "visitors": 1,
    "countries": [
     {
      "country": "CN",
-     "visitors": 4,
-     "views": 4
-    },
-    {
-     "country": "BR",
-     "visitors": 3,
-     "views": 3
-    },
-    {
-     "country": "US",
-     "visitors": 2,
-     "views": 4
-    },
-    {
-     "country": "NL",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "PH",
-     "visitors": 1,
-     "views": 2
-    },
-    {
-     "country": "DE",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "SA",
-     "visitors": 1,
-     "views": 1
-    },
-    {
-     "country": "AZ",
      "visitors": 1,
      "views": 1
     }
    ],
    "pages": [
     {
-     "path": "/#explore",
-     "views": 1
-    },
-    {
-     "path": "/en/fairs/enex-2027-kielce/",
-     "views": 1
-    },
-    {
-     "path": "/en/industry/industry-and-trade/ae/",
-     "views": 1
-    },
-    {
-     "path": "/en/fairs/transformit-europe-2027-brussels/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/kyivbuild-ukraine-2027-kyiv/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/project-qatar-2027-doha/",
-     "views": 1
-    },
-    {
-     "path": "/en/fairs/iran-cerafair-2027-tehran/",
-     "views": 1
-    },
-    {
-     "path": "/fairs/biojapan-2027-yokohama/",
-     "views": 1
-    },
-    {
-     "path": "/organizer/adnec-group/",
-     "views": 1
-    },
-    {
-     "path": "/venue/adnec/",
+     "path": "/en/fairs/wine-and-food-fair-2027-viini-ja-ruoka-helsinki/",
      "views": 1
     }
    ],
    "sources": [
-    {
-     "source": "direct",
-     "visitors": 9
-    },
     {
      "source": "m.baidu.com",
-     "visitors": 3
-    },
-    {
-     "source": "bing.com",
-     "visitors": 1
-    },
-    {
-     "source": "cn.bing.com",
-     "visitors": 1
-    },
-    {
-     "source": "duckduckgo.com",
      "visitors": 1
     }
    ],
-   "total_all_time": 1755
-  },
-  "today_so_far": {
-   "day": "2027-01-01",
-   "views": 10,
-   "visitors": 4,
-   "countries": [
-    {
-     "country": "BR",
-     "visitors": 2,
-     "views": 2
-    },
-    {
-     "country": "SA",
-     "visitors": 1,
-     "views": 7
-    },
-    {
-     "country": "SG",
-     "visitors": 1,
-     "views": 1
-    }
-   ],
-   "pages": [
-    {
-     "path": "/",
-     "views": 3
-    },
-    {
-     "path": "/#f-maison-chic-expo-riyadh-2027-riyadh",
-     "views": 2
-    },
-    {
-     "path": "/en/fairs/sema-show-2027-las-vegas/",
-     "views": 1
-    },
-    {
-     "path": "/#explore",
-     "views": 1
-    },
-    {
-     "path": "/#join",
-     "views": 1
-    },
-    {
-     "path": "/#add",
-     "views": 1
-    },
-    {
-     "path": "/industry/industry-and-trade/in/",
-     "views": 1
-    }
-   ],
-   "sources": [
-    {
-     "source": "direct",
-     "visitors": 4
-    }
-   ],
-   "total_all_time": 1755
+   "total_all_time": 1768
   }
  }
 }
