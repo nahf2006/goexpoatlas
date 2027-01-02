@@ -27,3 +27,4 @@
 - 2026-12-30 | معرض IDEX 2027 أبوظبي | https://goexpoatlas.com/fairs/idex-2027-abu-dhabi/ | مجدول
 - 2026-12-31 | مقال: دليل زيارة معرض القاهرة الدولي للكتاب 2027 | https://goexpoatlas.com/guides/2026-12-31-cairo-international-book-fair-2027-visitor-guide/ | مجدول
 - 2027-01-01 | معرض Light + Intelligent Building Middle East 2027 دبي | https://goexpoatlas.com/fairs/light-intelligent-building-middle-east-2027-dubai/ | مجدول
+- 2027-01-02 | معارض الأسبوع الجاي: ICFE International Carpet and Flooring Expo 2027 إسطنبول، IIJS Bharat Signature 2027 مومباي، Brussels Motor Show 2027 بروكسل، Afro Plast 2027 القاهرة، NRF 2027: Retail's Big Show نيويورك | https://goexpoatlas.com/#explore | مجدول
