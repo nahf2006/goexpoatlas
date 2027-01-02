@@ -388,6 +388,18 @@ DESCRIPTION:Automotive — https://goexpoatlas.com/fairs/festival-of-motor
  ing-2027-johannesburg/
 END:VEVENT
 BEGIN:VEVENT
+UID:fespa-africa-2027-johannesburg@goexpoatlas.com
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:FESPA Africa 2027
+LOCATION:Gallagher Convention Centre\, Midrand\, Johannesburg\, South Afri
+ ca
+URL:https://goexpoatlas.com/fairs/fespa-africa-2027-johannesburg/
+DESCRIPTION:Industry & Trade — https://goexpoatlas.com/fairs/fespa-afric
+ a-2027-johannesburg/
+END:VEVENT
+BEGIN:VEVENT
 UID:whx-world-health-expo-johannesburg-2027-johannesburg@goexpoatlas.com
 DTSTAMP:20271006T000000Z
 DTSTART;VALUE=DATE:20271006
